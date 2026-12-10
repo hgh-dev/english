@@ -1,7 +1,7 @@
 export const STORAGE_KEY='little-english.progress.v1';
 export const INTERVALS=[0,1,3,7,14,30];
 export const DAY=86400000;
-export const initialState=()=>({schemaVersion:1,profile:{name:'Seol-a',nameKo:'설아',age:7},records:{},attempts:[],sessions:[],settings:{rate:.95,voiceKey:'',dailyMinutes:10},lastUnit:'u01'});
+export const initialState=()=>({schemaVersion:1,profile:{name:'Seol-a',nameKo:'설아',age:7},records:{},attempts:[],sessions:[],settings:{rate:1,voiceKey:'',dailyMinutes:10},lastUnit:'u01'});
 export const shuffle=(items,rng=Math.random)=>{const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
 export function loadState(storage){try{const raw=JSON.parse(storage.getItem(STORAGE_KEY));if(!raw)return initialState();if(raw.schemaVersion!==1||!raw.records||!Array.isArray(raw.attempts))throw Error('unsupported');return {...initialState(),...raw,profile:{...initialState().profile,...raw.profile},settings:{...initialState().settings,...raw.settings}};}catch{return initialState();}}
 export function learnItem(state,id,now=Date.now()){const prev=state.records[id]||{};return {...state,records:{...state.records,[id]:{...prev,learnedAt:prev.learnedAt||now,stage:prev.stage||1,dueAt:prev.dueAt??now,interval:prev.interval||0,recognition:prev.recognition||0,recall:prev.recall||0,application:prev.application||0,delayed:prev.delayed||0}}};}
