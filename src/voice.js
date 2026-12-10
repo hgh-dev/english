@@ -1,5 +1,8 @@
 export const voiceKey=voice=>`${voice.name}||${voice.lang}`;
-export const englishVoices=voices=>Array.from(voices||[]).filter(v=>/^en(?:-|_)/i.test(v.lang));
+const noveltyVoice=/\b(albert|bad[ -]?news|bahh|bells|boing|bubbles|cellos|derby|good[ -]?news|hysterical|jester|junior|organ|pipe[ -]?organ|princess|ralph|trinoids|whisper|wobble|zarvox|superstar|robot|alien|monster|espeak|festival|flite)\b/i;
+const standardVoice=/\b(samantha|ava|allison|karen|moira|victoria|susan|sandy|tessa|daniel|alex|aaron|tom|lee|serena|oliver|stephanie|nicky|evan|zoe|siri)\b/i;
+export const isAllowedVoice=voice=>!noveltyVoice.test(voice.name)&&(/google|microsoft|samsung/i.test(voice.name)||standardVoice.test(voice.name));
+export const englishVoices=voices=>Array.from(voices||[]).filter(v=>/^en(?:-|_)/i.test(v.lang)&&isAllowedVoice(v));
 const naturalFemale=/\b(aria|jenny|ava|emma|michelle|samantha|allison|karen|moira|victoria|susan|sandy|tessa|female|woman)\b/i;
 export function voiceScore(voice){
   const name=voice.name||'';
@@ -32,7 +35,8 @@ export function chooseSpeakerVoice(voices,settings,speaker='A'){
 export function makeUtterance(text,settings,voices,speaker='A'){
   const utterance=new SpeechSynthesisUtterance(text);
   const voice=chooseSpeakerVoice(voices,settings,speaker);
-  utterance.lang=voice?.lang||'en-US';
+  if(!voice)return null;
+  utterance.lang=voice.lang;
   if(voice)utterance.voice=voice;
   utterance.rate=settings.rate;
   // The voice's own pitch and intonation sound more natural than a forced high pitch.
