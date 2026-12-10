@@ -7,3 +7,5 @@
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .quiz-image{width:180px;height:180px;border-radius:18px;object-fit:contain;margin:15px auto}.picture-options{grid-template-columns:1fr 1fr}.picture-options img{width:100%;max-width:170px;max-height:160px;object-fit:contain;border-radius:12px}.word-image{width:125px;height:125px;border-radius:15px}.word-image+.word-en{margin-top:0;font-size:32px}@media(min-width:651px) and (max-width:850px){.level-tabs>button:nth-child(n+5){display:flex}}
 .deliverable-links{margin-top:16px}.deliverable-links a{text-decoration:none}
+/* Keep settings reachable on short laptop and landscape screens. */
+.sidebar{overflow-y:auto}.sidebar>*{flex-shrink:0}
