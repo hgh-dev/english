@@ -16,13 +16,18 @@ export function chooseVoice(voices,savedKey=''){
   const available=sortedEnglishVoices(voices);
   return available.find(v=>voiceKey(v)===savedKey)||available[0]||null;
 }
+// Ana is a child-style Microsoft voice; generic names are not treated as children.
+export const isChildVoice=voice=>!!voice&&(/\b(child|kid|boy|girl)\b/i.test(voice.name)||/microsoft.*\bana\b/i.test(voice.name));
+const maleVoice=/\b(guy|davis|andrew|brian|ryan|christopher|eric|roger|david|mark|daniel|alex|aaron|fred|male|man)\b/i;
 export function chooseSpeakerVoice(voices,settings,speaker='A'){
   const available=sortedEnglishVoices(voices);
-  const first=chooseVoice(available,settings.voiceKey);
+  const adults=available.filter(v=>!isChildVoice(v));
+  const parentPattern=settings.parentRole==='dad'?maleVoice:naturalFemale;
+  const first=available.find(v=>voiceKey(v)===settings.voiceKey)||adults.find(v=>parentPattern.test(v.name))||adults[0]||available[0]||null;
   if(speaker!=='B'||!first)return first;
   const chosen=available.find(v=>voiceKey(v)===settings.voiceKeyB);
   if(chosen)return chosen;
-  return available.find(v=>voiceKey(v)!==voiceKey(first))||first;
+  return available.find(v=>isChildVoice(v)&&voiceKey(v)!==voiceKey(first))||available.find(v=>voiceKey(v)!==voiceKey(first))||first;
 }
 export function makeUtterance(text,settings,voices,speaker='A'){
   const utterance=new SpeechSynthesisUtterance(text);
