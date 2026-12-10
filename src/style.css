@@ -9,3 +9,4 @@
 .deliverable-links{margin-top:16px}.deliverable-links a{text-decoration:none}
 /* Keep settings reachable on short laptop and landscape screens. */
 .sidebar{overflow-y:auto}.sidebar>*{flex-shrink:0}
+.speed-presets{display:flex;gap:8px;margin:12px 0}.speed-presets button{padding:9px 14px;border:1px solid #dfe6d3;border-radius:9px;background:#fff;color:#758666;font-size:12px}.speed-presets button.active{background:#e8efdd;border-color:#94ac76;font-weight:700}

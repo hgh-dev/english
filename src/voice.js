@@ -16,9 +16,17 @@ export function chooseVoice(voices,savedKey=''){
   const available=sortedEnglishVoices(voices);
   return available.find(v=>voiceKey(v)===savedKey)||available[0]||null;
 }
-export function makeUtterance(text,settings,voices){
+export function chooseSpeakerVoice(voices,settings,speaker='A'){
+  const available=sortedEnglishVoices(voices);
+  const first=chooseVoice(available,settings.voiceKey);
+  if(speaker!=='B'||!first)return first;
+  const chosen=available.find(v=>voiceKey(v)===settings.voiceKeyB);
+  if(chosen)return chosen;
+  return available.find(v=>voiceKey(v)!==voiceKey(first))||first;
+}
+export function makeUtterance(text,settings,voices,speaker='A'){
   const utterance=new SpeechSynthesisUtterance(text);
-  const voice=chooseVoice(voices,settings.voiceKey);
+  const voice=chooseSpeakerVoice(voices,settings,speaker);
   utterance.lang=voice?.lang||'en-US';
   if(voice)utterance.voice=voice;
   utterance.rate=settings.rate;
