@@ -1,0 +1,50 @@
+1|I'm + feeling|내 상태 말하기|I'm hungry.|I'm thirsty.|I'm calm.~마음이 차분해요.~🧘;I'm warm.~몸이 따뜻해요.~☀️
+1|I want + something|원하는 것 말하기|I want an apple.|I want some water.|I want a banana.~바나나를 먹고 싶어요.~🍌;I want some milk.~우유를 마시고 싶어요.~🥛
+1|I want to + action|하고 싶은 일 말하기|I want to eat.|I want to sleep.|I want to drink.~마시고 싶어요.~💧;I want to eat an apple.~사과를 먹고 싶어요.~🍎
+2|I need + something / to do|필요한 것 말하기|I need a cup.|I need to pee.|I need some water.~물이 좀 필요해요.~💧;I need to rest.~쉬어야겠어요.~🛋️
+1|Are you + feeling?|상대의 상태 묻기|Are you hungry?|Are you thirsty?|Are you excited?~신나니?~😊;Are you warm?~따뜻하니?~☀️
+6|My + body part + hurts.|아픈 곳 말하기|My head hurts.|My stomach hurts.|My foot hurts.~발이 아파요.~🦶;My hand hurts.~손이 아파요.~🖐️
+12|My name is …|내 이름 말하기|My name is {name}.|My name is {name}.|My name is Ben.~내 이름은 벤이에요.~👦;My name is Lily.~내 이름은 릴리예요.~👧
+12|This is …|가까운 사람과 사물 소개하기|This is my name tag.|This is my mom.|This is my apple.~이건 내 사과예요.~🍎;This is my cup.~이건 내 컵이에요.~☕
+13|He / She is …|다른 사람 소개하기|He is my dad.|She is my sister.|She is happy.~그 아이는 행복해요.~😊;He is tired.~그 아이는 피곤해요.~🥱
+14|I like + something|좋아하는 것 말하기|I like my friends.|I like apples.|I like bananas.~나는 바나나를 좋아해요.~🍌;I like water.~나는 물을 좋아해요.~💧
+13|I love …|사랑하는 것 말하기|I love my family.|I love music.|I love my mom.~나는 엄마를 사랑해요.~❤️;I love this song.~나는 이 노래를 정말 좋아해요.~🎵
+13|I have …|가지고 있는 것 말하기|I have a grandma and a grandpa.|I have two eyes.|I have a cup.~나는 컵이 있어요.~☕;I have a book.~나는 책이 있어요.~📚
+12|What is …?|무엇인지 묻기|What's your name?|What's your favorite food?|What is this?~이건 무엇이니?~🎁;What is your favorite color?~가장 좋아하는 색은 뭐니?~🎨
+21|I + action|내가 하는 일 말하기|I wake up early.|I wash my face.|I eat an apple.~나는 사과를 먹어요.~🍎;I drink milk.~나는 우유를 마셔요.~🥛
+21|I don't + action|하지 않는 일 말하기|I don't want to get up yet.|I don't like spicy food.|I don't like milk.~나는 우유를 좋아하지 않아요.~🥛;I don't eat meat.~나는 고기를 먹지 않아요.~🍗
+21|Do you + action?|평소 하는 일 묻기|Do you wake up early?|Do you take the bus?|Do you like apples?~사과를 좋아하니?~🍎;Do you drink milk?~우유를 마시니?~🥛
+22|Action, please.|행동 부탁하기|Turn on the water.|Open the door.|Close the door, please.~문을 닫아 주세요.~🚪;Open the book, please.~책을 펴 주세요.~📚
+25|Let's + action|함께 하자고 말하기|Let's eat.|Let's play at home.|Let's read.~같이 읽자.~📚;Let's drink some water.~물을 좀 마시자.~💧
+21|It's time to + action|무언가 할 시간 말하기|It's time to get up.|It's time to leave.|It's time to eat.~먹을 시간이야.~🍚;It's time to wash your hands.~손을 씻을 시간이야.~🫧
+32|That is …|멀리 있는 것 말하기|That is a banana.|That is a robot.|That is a tree.~저것은 나무예요.~🌳;That is a flower.~저것은 꽃이에요.~🌼
+32|It's + describing word|특징 말하기|It's red.|It's small and round.|It's sweet.~달콤해요.~🍇;It's cold.~차가워요.~🧊
+32|These / Those are …|여러 개 소개하기|These are strawberries.|Those are towels.|These are apples.~이것들은 사과예요.~🍎;Those are books.~저것들은 책이에요.~📚
+42|How many …?|개수 묻기|How many apples do you have?|How many apples do you have?|How many books do you have?~책이 몇 권 있니?~📚;How many cats are there?~고양이가 몇 마리 있니?~🐱
+32|There is / are …|있는 것 말하기|There is some bread on the plate.|There are two cats.|There is a cat on the bed.~침대 위에 고양이가 있어요.~🐱;There are three apples.~사과가 세 개 있어요.~🍎
+34|Where is / are …?|위치 묻기|Where is my doll?|Where are my gloves?|Where is my book?~내 책은 어디에 있니?~📚;Where are my shoes?~내 신발은 어디에 있니?~👟
+33|Something is + place|어디에 있는지 말하기|The water is in the glass.|The ball is under the table.|The book is on the table.~책이 탁자 위에 있어요.~📚;The ball is in the box.~공이 상자 안에 있어요.~📦
+35|He / She / It has …|다른 이가 가진 것 말하기|It has long ears.|She has a yellow scarf.|He has a blue bag.~그 아이는 파란 가방이 있어요.~🎒;It has four legs.~다리가 네 개 있어요.~🐕
+41|What color is …?|색깔 묻기|What color is it?|What color is it?|What color is your bag?~네 가방은 무슨 색이니?~🎒;What color is the ball?~공은 무슨 색이니?~⚽
+45|I can + action|할 수 있는 일 말하기|I can run.|I can swim.|I can sing.~나는 노래할 수 있어요.~🎵;I can draw a rabbit.~나는 토끼를 그릴 수 있어요.~🐰
+45|I can't + action|아직 못하는 일 말하기|I can't run that fast.|I can't fly.|I can't reach the book.~나는 책에 손이 닿지 않아요.~📚;I can't find my hat.~나는 모자를 찾을 수 없어요.~🧢
+45|Can you + action?|할 수 있는지 묻기|Can you run fast?|Can you swim?|Can you draw a cat?~고양이를 그릴 수 있니?~🐱;Can you open the door?~문을 열 수 있니?~🚪
+45|I'm + action-ing|지금 하는 일 말하기|I'm running in the park.|I'm reading a book.|I'm drinking water.~나는 물을 마시고 있어요.~💧;I'm eating an apple.~나는 사과를 먹고 있어요.~🍎
+46|He / She is + action-ing|다른 이의 행동 말하기|He is jumping.|She is singing.|She is reading.~그 아이는 읽고 있어요.~📚;He is swimming.~그 아이는 수영하고 있어요.~🏊
+48|I like + action-ing|즐기는 활동 말하기|I like riding my bike.|I like drawing.|I like singing.~나는 노래하기를 좋아해요.~🎵;I like reading books.~나는 책 읽기를 좋아해요.~📚
+49|What are you doing?|지금 하는 일 묻기|What are you doing?|What are you doing?|What are you doing now?~지금 뭐 하고 있니?~❓;What are you doing at home?~집에서 무엇을 하고 있니?~🏡
+57|Can I + action?|허락 구하기|Can I come in?|Can I sit here?|Can I open the door?~문을 열어도 될까요?~🚪;Can I read this book?~이 책을 읽어도 될까요?~📚
+61|Can I have …?|공손하게 요청하기|Can I have some milk?|Can I have a napkin?|Can I have an apple?~사과 하나 주실 수 있나요?~🍎;Can I have some bread?~빵 좀 주실 수 있나요?~🍞
+59|Would you like …?|공손하게 제안하기|Would you like to join us?|Would you like some juice?|Would you like some water?~물 좀 마실래?~💧;Would you like an apple?~사과 하나 먹을래?~🍎
+59|I'd like …|공손하게 원하는 것 말하기|I'd like to play a game.|I'd like a sandwich, please.|I'd like some milk.~우유를 좀 마시고 싶어요.~🥛;I'd like an apple, please.~사과 하나 주세요.~🍎
+62|How much is …?|가격 묻기|How much is this?|How much is this?|How much is this book?~이 책은 얼마예요?~📚;How much is this toy?~이 장난감은 얼마예요?~🧸
+59|Which … do you want?|선택 묻기|Which game do you want?|Which color do you want?|Which apple do you want?~어떤 사과를 원하니?~🍎;Which toy do you want?~어떤 장난감을 원하니?~🧸
+63|How do I get to …?|가는 길 묻기|How do I get to the park?|How do I get to the park?|How do I get to the library?~도서관에 어떻게 가나요?~📚;How do I get to the station?~역에 어떻게 가나요?~🚉
+59|What do you want to …?|하고 싶은 일 묻기|What do you want to play?|What do you want to eat?|What do you want to read?~무엇을 읽고 싶니?~📚;What do you want to make?~무엇을 만들고 싶니?~🧩
+69|I + past action|지난 일 말하기|I ate an apple yesterday.|I went to school today.|I ate a banana.~나는 바나나를 먹었어요.~🍌;I played with my sister.~나는 여자 형제와 놀았어요.~👭
+73|Did you + action?|지난 일 묻기|Did you go to school?|Did you go to school?|Did you eat breakfast?~아침을 먹었니?~🍚;Did you read this book?~이 책을 읽었니?~📚
+69|I will + action|앞으로 할 일 말하기|I will play tomorrow.|I will help you.|I will drink some water.~나는 물을 좀 마실 거예요.~💧;I will read a story.~나는 이야기를 읽을 거예요.~📚
+76|I'm going to + action|계획 말하기|I'm going to visit my grandma.|I'm going to make a cake.|I'm going to draw a cat.~나는 고양이를 그릴 거예요.~🐱;I'm going to read a book.~나는 책을 읽을 거예요.~📚
+78|…er than …|두 가지 비교하기|This is bigger than that.|My bag is smaller than yours.|This apple is bigger than that one.~이 사과는 저것보다 커요.~🍎;My pencil is shorter than yours.~내 연필은 네 것보다 짧아요.~✏️
+72|… because …|이유 덧붙이기|I like spring because it's warm.|I like it because it's fun.|I want to rest because I'm tired.~피곤해서 쉬고 싶어요.~🛋️;I like apples because they're sweet.~사과는 달콤해서 좋아요.~🍎
+79|I think …|내 생각 말하기|I think it's a good idea.|I think we need more time.|I think this book is good.~이 책은 좋은 것 같아요.~📚;I think she is kind.~그 아이는 친절한 것 같아요.~💛

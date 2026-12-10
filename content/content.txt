@@ -1,0 +1,657 @@
+배고플 때|🍎|배가 고파 간식을 먹고 싶어요.
+I'm hungry.|배고파요.
+I want an apple.|사과 하나 먹고 싶어요.
+I want some bread.|빵을 좀 먹고 싶어요.
+I want to eat.|먹고 싶어요.
+Are you hungry?|배고프니?
+
+목마를 때|💧|놀고 나니 목이 말라요.
+I'm thirsty.|목말라요.
+I want some water.|물을 좀 마시고 싶어요.
+I need a cup.|컵이 필요해요.
+Are you thirsty?|목마르니?
+Yes, I am.|네, 그래요.
+
+졸릴 때|🌙|눈이 스르르 감겨요.
+I'm sleepy.|졸려요.
+I want to sleep.|자고 싶어요.
+I need a pillow.|베개가 필요해요.
+I want my teddy bear.|내 곰 인형을 갖고 싶어요.
+Are you sleepy?|졸리니?
+
+피곤할 때|🛋️|많이 놀아서 잠깐 쉬고 싶어요.
+I'm tired.|피곤해요.
+I want to rest.|쉬고 싶어요.
+I need a break.|잠깐 쉬어야겠어요.
+I want to sit down.|앉고 싶어요.
+Are you tired?|피곤하니?
+
+화장실에 가고 싶을 때|🚽|화장실에 가고 싶다고 알려요.
+I need to pee.|소변이 마려워요.
+I need to use the bathroom.|화장실에 가야 해요.
+I need some toilet paper.|휴지가 필요해요.
+I want to wash my hands.|손을 씻고 싶어요.
+I need help.|도움이 필요해요.
+
+몸이 아플 때|🩹|어디가 아픈지 어른에게 알려요.
+My head hurts.|머리가 아파요.
+My stomach hurts.|배가 아파요.
+I'm sick.|몸이 아파요.
+I need a tissue.|티슈가 필요해요.
+I want my mom.|엄마가 보고 싶어요.
+
+기쁠 때|😊|기분 좋은 일을 함께 나눠요.
+I'm happy.|행복해요.
+I'm excited.|신나요.
+I want to smile.|웃고 싶어요.
+I want a hug.|안아 줬으면 좋겠어요.
+Are you happy?|행복하니?
+I'm so happy today.|오늘 정말 행복해요.
+
+슬플 때|🥲|슬픈 마음을 말해도 괜찮아요.
+I'm sad.|슬퍼요.
+I want to cry.|울고 싶어요.
+I need my mom.|엄마가 필요해요.
+Are you sad?|슬프니?
+No, I'm not.|아니요, 그렇지 않아요.
+I need a hug.|안아 주세요.
+
+화가 날 때|😤|화가 나면 잠깐 쉬어 가요.
+I'm angry.|화가 나요.
+I'm upset.|속상해요.
+I need some time.|시간이 좀 필요해요.
+I want to be alone.|혼자 있고 싶어요.
+Are you angry?|화가 났니?
+I want to feel calm.|마음을 진정시키고 싶어요.
+
+무서울 때|🧸|무서울 때 믿을 수 있는 어른에게 말해요.
+I'm scared.|무서워요.
+I need my dad.|아빠가 필요해요.
+I want a light.|불을 켜 줬으면 좋겠어요.
+Are you scared?|무섭니?
+I want to hold your hand.|손을 잡고 싶어요.
+I'm safe here.|여기서는 안전해요.
+
+덥거나 추울 때|🧣|날씨에 맞게 필요한 것을 말해요.
+I'm cold.|추워요.
+I'm hot.|더워요.
+I need a blanket.|담요가 필요해요.
+I want some ice.|얼음이 좀 필요해요.
+Are you cold?|춥니?
+I need my coat.|내 외투가 필요해요.
+
+자기소개|👋|새 친구에게 내 이름을 알려요.
+My name is {name}.|내 이름은 {nameKo}예요.
+What's your name?|이름이 뭐니?
+I'm a girl.|나는 여자아이예요.
+I'm a student.|나는 학생이에요.
+This is my name tag.|이건 내 이름표예요.
+Nice to meet you.|만나서 반가워요.
+
+가족 소개|🏡|우리 가족을 소개해요.
+This is my mom.|이분은 우리 엄마예요.
+He is my dad.|그분은 우리 아빠예요.
+She is my sister.|그 아이는 내 여자 형제예요.
+This is my brother.|이 아이는 내 남자 형제예요.
+I love my family.|나는 우리 가족을 사랑해요.
+I have a grandma and a grandpa.|나에게는 할머니와 할아버지가 계세요.
+
+친구 소개|🤝|소중한 친구를 소개해요.
+She is my friend.|그 아이는 내 친구예요.
+He is kind.|그 아이는 친절해요.
+This is Ben.|이 아이는 벤이에요.
+I have a new friend.|새 친구가 생겼어요.
+I like my friends.|나는 친구들이 좋아요.
+She is funny.|그 아이는 재미있어요.
+
+인사하기|☀️|만날 때와 헤어질 때 인사해요.
+Good morning.|좋은 아침이에요.
+Hello!|안녕!
+How are you?|잘 지내니?
+I'm fine, thank you.|잘 지내요, 고마워요.
+Goodbye!|잘 가!
+See you later.|나중에 봐요.
+Good night.|잘 자요.
+
+감사하기|💐|도움을 받으면 고마움을 전해요.
+Thank you.|고마워요.
+You're welcome.|천만에요.
+Thank you for your help.|도와줘서 고마워요.
+This is for you.|이건 너에게 주는 거야.
+I love this gift.|이 선물이 정말 좋아요.
+That's very kind of you.|정말 친절하시네요.
+
+사과하기|💛|실수했을 때 마음을 전해요.
+I'm sorry.|미안해요.
+That's okay.|괜찮아.
+Are you okay?|괜찮니?
+I'm sorry I'm late.|늦어서 미안해요.
+It was an accident.|실수였어요.
+I feel better now.|이제 기분이 나아졌어요.
+
+신체 부위|🖐️|내 몸을 가리키며 말해요.
+I have two eyes.|눈이 두 개 있어요.
+This is my nose.|이건 내 코예요.
+I have ten fingers.|손가락이 열 개 있어요.
+These are my ears.|이건 내 귀예요.
+My mouth is small.|내 입은 작아요.
+I have two feet.|발이 두 개 있어요.
+
+나이 표현하기|🎂|내 나이를 말하고 생일을 축하해요.
+How old are you?|몇 살이니?
+I'm {age} years old.|나는 {age}살이에요.
+It's my birthday.|오늘은 내 생일이에요.
+This is my birthday cake.|이건 내 생일 케이크예요.
+Happy birthday!|생일 축하해!
+I have seven candles.|초가 일곱 개 있어요.
+
+좋아하는 것 소개하기|❤️|내가 좋아하는 것을 나눠요.
+I like apples.|나는 사과를 좋아해요.
+I love music.|나는 음악을 정말 좋아해요.
+I like this book.|나는 이 책을 좋아해요.
+What's your favorite food?|가장 좋아하는 음식이 뭐니?
+I like milk.|나는 우유를 좋아해요.
+My favorite color is blue.|내가 가장 좋아하는 색은 파란색이에요.
+
+아침에 일어나기|🌅|새로운 하루를 시작해요.
+I wake up early.|나는 일찍 일어나요.
+I get out of bed.|나는 침대에서 나와요.
+I open my eyes.|나는 눈을 떠요.
+It's time to get up.|일어날 시간이야.
+Do you wake up early?|너는 일찍 일어나니?
+I don't want to get up yet.|아직 일어나고 싶지 않아요.
+I stretch my arms.|나는 팔을 쭉 펴요.
+
+세수하기|🫧|물로 얼굴을 깨끗하게 씻어요.
+I wash my face.|나는 세수를 해요.
+Turn on the water.|물을 틀어 줘.
+I use some soap.|나는 비누를 써요.
+I dry my face.|나는 얼굴의 물기를 닦아요.
+Turn off the water.|물을 잠가 줘.
+Do you need a towel?|수건이 필요하니?
+
+양치하기|🪥|이를 깨끗하게 닦아요.
+I brush my teeth.|나는 이를 닦아요.
+This is my toothbrush.|이건 내 칫솔이에요.
+I use a little toothpaste.|치약을 조금 써요.
+I rinse my mouth.|입을 헹궈요.
+Do you brush your teeth every day?|매일 이를 닦니?
+I don't eat after brushing.|양치한 뒤에는 먹지 않아요.
+
+옷 입기|👕|스스로 옷을 입어 봐요.
+I put on my shirt.|나는 셔츠를 입어요.
+I take off my pajamas.|나는 잠옷을 벗어요.
+These are my socks.|이건 내 양말이에요.
+I need my shoes.|내 신발이 필요해요.
+Zip up your jacket.|재킷 지퍼를 올려.
+I don't wear a hat indoors.|나는 실내에서 모자를 쓰지 않아요.
+
+식사하기|🍚|식탁에서 함께 밥을 먹어요.
+I eat breakfast.|나는 아침을 먹어요.
+I drink water.|나는 물을 마셔요.
+Let's eat.|같이 먹자.
+I use a spoon.|나는 숟가락을 써요.
+Do you want some rice?|밥 좀 먹을래?
+I'm full.|배불러요.
+I don't like spicy food.|나는 매운 음식을 좋아하지 않아요.
+
+집에서 생활하기|🚪|집 안에서 쓰는 말을 배워요.
+Open the door.|문을 열어 줘.
+Close the window.|창문을 닫아 줘.
+I sit on the sofa.|나는 소파에 앉아요.
+I don't jump on the bed.|나는 침대에서 뛰지 않아요.
+Let's play at home.|집에서 놀자.
+Do you live here?|여기에 사니?
+
+학교에 가기|🎒|가방을 챙기고 학교로 가요.
+I go to school.|나는 학교에 가요.
+I pack my bag.|나는 가방을 챙겨요.
+It's time to leave.|나갈 시간이야.
+I walk with my mom.|나는 엄마와 함께 걸어요.
+Do you take the bus?|버스를 타니?
+I don't run in the street.|나는 거리에서 뛰지 않아요.
+
+집에 돌아오기|🏠|집에 와서 인사하고 정리해요.
+I come home.|나는 집에 와요.
+I take off my shoes.|나는 신발을 벗어요.
+I'm home!|다녀왔어요!
+I put my bag away.|나는 가방을 제자리에 놓아요.
+Wash your hands.|손을 씻어.
+I want a snack.|간식을 먹고 싶어요.
+
+목욕하기|🛁|따뜻한 물로 몸을 씻어요.
+I take a bath.|나는 목욕을 해요.
+I wash my hair.|나는 머리를 감아요.
+The water is warm.|물이 따뜻해요.
+I don't like cold water.|나는 차가운 물이 싫어요.
+Be careful!|조심해!
+I dry my body with a towel.|나는 수건으로 몸을 닦아요.
+
+방 정리하기|🧺|장난감과 책을 제자리에 놓아요.
+I clean my room.|나는 방을 청소해요.
+Put the toys in the box.|장난감을 상자에 넣어.
+Let's tidy up.|같이 정리하자.
+I pick up my books.|나는 책들을 집어 들어요.
+This is my shelf.|이건 내 선반이에요.
+Do you need help cleaning?|청소하는 데 도움이 필요하니?
+I don't leave toys on the floor.|나는 바닥에 장난감을 놓아두지 않아요.
+
+잠자리에 들기|🌛|하루를 마치고 잠자리에 들어요.
+It's time to go to bed.|잘 시간이야.
+I put on my pajamas.|나는 잠옷을 입어요.
+Read me a story, please.|이야기를 읽어 주세요.
+Turn off the light.|불을 꺼 줘.
+Sleep well.|잘 자.
+I close my eyes.|나는 눈을 감아요.
+See you in the morning.|아침에 만나자.
+
+음식과 과일|🍓|여러 가지 음식과 과일을 알아봐요.
+This is an apple.|이건 사과예요.
+That is a banana.|저건 바나나예요.
+These are strawberries.|이것들은 딸기예요.
+The lemon is sour.|레몬은 셔요.
+I like sweet grapes.|나는 달콤한 포도를 좋아해요.
+There is some bread on the plate.|접시에 빵이 좀 있어요.
+This soup is hot.|이 수프는 뜨거워요.
+
+음료|🥛|컵에 담긴 음료를 살펴봐요.
+This is orange juice.|이건 오렌지 주스예요.
+The water is in the glass.|물이 유리컵 안에 있어요.
+The milk is cold.|우유가 차가워요.
+There is a bottle on the table.|탁자 위에 병이 있어요.
+This cup is empty.|이 컵은 비어 있어요.
+I have a straw.|빨대가 있어요.
+
+장난감|🪁|좋아하는 장난감을 찾아요.
+This is my teddy bear.|이건 내 곰 인형이에요.
+That is a robot.|저건 로봇이에요.
+These are my blocks.|이것들은 내 블록이에요.
+I have a red ball.|빨간 공이 있어요.
+Where is my doll?|내 인형은 어디에 있나요?
+The kite is in the box.|연이 상자 안에 있어요.
+There are two puzzles on the shelf.|선반 위에 퍼즐 두 개가 있어요.
+
+동물|🐰|동물의 생김새를 살펴봐요.
+That is a rabbit.|저건 토끼예요.
+It has long ears.|귀가 길어요.
+There are two cats.|고양이 두 마리가 있어요.
+The dog is small.|강아지가 작아요.
+A bird has two wings.|새는 날개가 두 개 있어요.
+The fish is in the water.|물고기는 물속에 있어요.
+The elephant has a long trunk.|코끼리는 코가 길어요.
+
+식물|🌱|작은 씨앗과 꽃을 관찰해요.
+This is a flower.|이건 꽃이에요.
+The tree is tall.|나무가 커요.
+These leaves are green.|이 잎들은 초록색이에요.
+There is a seed in the pot.|화분 안에 씨앗이 있어요.
+The plant needs water.|식물은 물이 필요해요.
+I see grass in the garden.|정원에 풀이 보여요.
+
+가구|🪑|집 안의 가구와 위치를 말해요.
+This is my bed.|이건 내 침대예요.
+The chair is next to the desk.|의자는 책상 옆에 있어요.
+There is a lamp on the table.|탁자 위에 등이 있어요.
+The sofa is big.|소파가 커요.
+Where is the bookshelf?|책장은 어디에 있나요?
+The mirror is on the wall.|거울은 벽에 있어요.
+
+생활용품|🧴|매일 사용하는 물건을 알아봐요.
+This is a comb.|이건 빗이에요.
+Those are towels.|저것들은 수건이에요.
+The basket is under the sink.|바구니는 세면대 아래에 있어요.
+I have an umbrella.|우산이 있어요.
+Where is my key?|내 열쇠는 어디에 있나요?
+The clock is on the wall.|시계가 벽에 있어요.
+
+옷|👗|옷의 색과 모양을 말해요.
+This is my red hat.|이건 내 빨간 모자예요.
+These are my blue pants.|이건 내 파란 바지예요.
+The dress is pretty.|원피스가 예뻐요.
+My boots are wet.|내 장화가 젖었어요.
+Where are my gloves?|내 장갑은 어디에 있나요?
+She has a yellow scarf.|그 아이는 노란 목도리가 있어요.
+
+교통수단|🚌|길에서 만나는 탈것을 알아봐요.
+That is a bus.|저건 버스예요.
+The car has four wheels.|자동차는 바퀴가 네 개예요.
+There is a train at the station.|역에 기차가 있어요.
+The boat is on the water.|배는 물 위에 있어요.
+This is my bike.|이건 내 자전거예요.
+The airplane is in the sky.|비행기가 하늘에 있어요.
+The truck is behind the car.|트럭이 자동차 뒤에 있어요.
+
+색깔|🎨|주변의 여러 색깔을 찾아봐요.
+What color is it?|무슨 색이니?
+It's red.|빨간색이에요.
+My bag is purple.|내 가방은 보라색이에요.
+The sky is blue.|하늘은 파란색이에요.
+This flower is pink.|이 꽃은 분홍색이에요.
+The cat is black and white.|고양이는 검은색과 흰색이에요.
+I like the brown bear.|나는 갈색 곰이 좋아요.
+
+숫자와 수량|🔢|물건이 몇 개인지 세어 봐요.
+How many apples do you have?|사과가 몇 개 있니?
+I have three apples.|사과 세 개가 있어요.
+There are five ducks.|오리 다섯 마리가 있어요.
+I see six birds.|새 여섯 마리가 보여요.
+There are eight crayons in the box.|상자에 크레용 여덟 개가 있어요.
+I have nine stickers.|스티커 아홉 개가 있어요.
+Let's count to ten.|열까지 세어 보자.
+
+크기와 모양|🔺|크기와 모양을 비교하며 살펴봐요.
+It's small and round.|작고 둥글어요.
+This is a square.|이건 정사각형이에요.
+That is a triangle.|저건 삼각형이에요.
+The box is big.|상자가 커요.
+The pencil is short.|연필이 짧아요.
+This stone is heavy.|이 돌은 무거워요.
+The circle is orange.|동그라미는 주황색이에요.
+
+사물의 위치|📦|숨은 물건의 위치를 찾아요.
+The ball is under the table.|공이 탁자 아래에 있어요.
+There is a book on the desk.|책상 위에 책이 있어요.
+Where is my bag?|내 가방은 어디에 있나요?
+The cat is behind the door.|고양이가 문 뒤에 있어요.
+The shoes are next to the bed.|신발은 침대 옆에 있어요.
+The toy is between the boxes.|장난감이 상자들 사이에 있어요.
+
+걷기와 달리기|🏃|걷고 달리며 할 수 있는 일을 말해요.
+I can run.|나는 달릴 수 있어요.
+I can walk slowly.|나는 천천히 걸을 수 있어요.
+I'm running in the park.|나는 공원에서 달리고 있어요.
+Can you run fast?|빨리 달릴 수 있니?
+Let's walk together.|같이 걷자.
+I can't run that fast.|나는 그렇게 빨리 달릴 수 없어요.
+
+뛰기|🦘|안전한 곳에서 폴짝 뛰어요.
+I can jump high.|나는 높이 뛸 수 있어요.
+Can you hop on one foot?|한 발로 뛸 수 있니?
+I'm jumping over a line.|나는 선을 뛰어넘고 있어요.
+He is jumping.|그 아이는 뛰고 있어요.
+I can't fly.|나는 날 수 없어요.
+Let's jump three times.|세 번 뛰어 보자.
+
+수영하기|🏊|물놀이하며 할 수 있는 것을 말해요.
+I can swim.|나는 수영할 수 있어요.
+Can you swim?|수영할 수 있니?
+Yes, I can.|네, 할 수 있어요.
+No, I can't.|아니요, 할 수 없어요.
+I'm swimming with my dad.|나는 아빠와 수영하고 있어요.
+I can kick my legs.|나는 다리로 물장구를 칠 수 있어요.
+I can't swim alone.|나는 혼자 수영할 수 없어요.
+
+운동하기|⚽|친구와 공을 가지고 운동해요.
+I can kick a ball.|나는 공을 찰 수 있어요.
+Can you catch the ball?|공을 잡을 수 있니?
+I'm playing soccer.|나는 축구하고 있어요.
+She is throwing a ball.|그 아이는 공을 던지고 있어요.
+I like riding my bike.|나는 자전거 타기를 좋아해요.
+Let's practice together.|같이 연습하자.
+
+책 읽기|📚|그림책을 읽고 이야기해요.
+I'm reading a book.|나는 책을 읽고 있어요.
+I can read this word.|나는 이 단어를 읽을 수 있어요.
+Can you read to me?|나에게 읽어 줄 수 있니?
+I like reading stories.|나는 이야기 읽는 걸 좋아해요.
+What are you doing?|뭐 하고 있니?
+She is turning the page.|그 아이는 책장을 넘기고 있어요.
+
+글씨 쓰기|✏️|연필로 내 이름을 써요.
+I can write my name.|나는 내 이름을 쓸 수 있어요.
+I'm writing a letter.|나는 편지를 쓰고 있어요.
+Can you spell your name?|이름의 철자를 말할 수 있니?
+I can't find my pencil.|내 연필을 찾을 수 없어요.
+He is using an eraser.|그 아이는 지우개를 쓰고 있어요.
+I like writing in my notebook.|나는 공책에 쓰는 걸 좋아해요.
+
+그림 그리기|🖍️|마음에 드는 그림을 그려요.
+I'm drawing a cat.|나는 고양이를 그리고 있어요.
+I like drawing.|나는 그림 그리기를 좋아해요.
+I can draw a house.|나는 집을 그릴 수 있어요.
+She is painting a flower.|그 아이는 꽃 그림에 색을 칠하고 있어요.
+Can you draw a star?|별을 그릴 수 있니?
+I'm using a green crayon.|나는 초록 크레용을 쓰고 있어요.
+
+노래하기|🎵|좋아하는 노래를 불러요.
+She is singing.|그 아이는 노래하고 있어요.
+I can sing this song.|나는 이 노래를 부를 수 있어요.
+I like singing with you.|나는 너와 노래하는 걸 좋아해요.
+Can you sing softly?|조용히 노래할 수 있니?
+I'm listening to music.|나는 음악을 듣고 있어요.
+Let's sing again.|다시 노래하자.
+
+춤추기|💃|음악에 맞춰 몸을 움직여요.
+He is dancing.|그 아이는 춤추고 있어요.
+I can clap my hands.|나는 손뼉을 칠 수 있어요.
+I'm moving my feet.|나는 발을 움직이고 있어요.
+Can you turn around?|한 바퀴 돌 수 있니?
+I like dancing to music.|나는 음악에 맞춰 춤추는 걸 좋아해요.
+Let's dance together.|함께 춤추자.
+
+친구와 놀기|🛝|친구와 차례를 지키며 놀아요.
+Let's play together.|같이 놀자.
+I'm playing with my friends.|나는 친구들과 놀고 있어요.
+I can share my toys.|나는 장난감을 함께 쓸 수 있어요.
+She is hiding behind the tree.|그 아이는 나무 뒤에 숨어 있어요.
+Can you find me?|나를 찾을 수 있니?
+I like taking turns.|나는 차례를 번갈아 하는 게 좋아요.
+
+좋아하는 행동 표현하기|🌈|내가 즐기는 활동을 이야기해요.
+I like swimming.|나는 수영을 좋아해요.
+I like playing outside.|나는 밖에서 노는 걸 좋아해요.
+I like making things.|나는 무언가 만들기를 좋아해요.
+I don't like waiting.|나는 기다리는 걸 좋아하지 않아요.
+Do you like dancing?|춤추는 걸 좋아하니?
+I like helping my mom.|나는 엄마를 도와드리는 걸 좋아해요.
+I like walking in the rain.|나는 빗속에서 걷는 걸 좋아해요.
+
+할 수 있는 것과 할 수 없는 것|⭐|연습하며 조금씩 할 수 있게 돼요.
+I can do it.|나는 할 수 있어요.
+I can't do it yet.|아직은 할 수 없어요.
+Can you help me?|도와줄 수 있니?
+I can try again.|나는 다시 해 볼 수 있어요.
+I can tie my shoes.|나는 신발 끈을 묶을 수 있어요.
+I can't reach the shelf.|선반에 손이 닿지 않아요.
+I can learn something new.|나는 새로운 걸 배울 수 있어요.
+
+학교생활|🏫|학교에서 선생님과 친구를 만나요.
+Can I come in?|들어가도 될까요?
+I'm ready for school.|학교 갈 준비가 됐어요.
+This is our classroom.|여기는 우리 교실이에요.
+It's my turn.|내 차례예요.
+Can I sit here?|여기 앉아도 될까요?
+Let's line up.|줄을 서자.
+Please wait for me.|나를 기다려 줘.
+
+수업 시간|📝|모르는 것은 물어보고 함께 배워요.
+Can I use your pencil?|네 연필을 써도 될까?
+I don't understand.|이해가 안 돼요.
+Please say that again.|다시 말해 주세요.
+I have a question.|질문이 있어요.
+Can I open the window?|창문을 열어도 될까요?
+Listen carefully.|잘 들어 보렴.
+Please raise your hand.|손을 들어 주세요.
+
+친구와 대화하기|💬|친구의 말을 듣고 내 생각을 말해요.
+What do you want to play?|무엇을 하고 놀고 싶니?
+I'd like to play a game.|게임을 하고 싶어요.
+Would you like to join us?|우리와 함께할래?
+That sounds fun.|재미있겠다.
+Which game do you want?|어떤 게임을 하고 싶니?
+Let's take turns.|번갈아 하자.
+What do you want to draw?|무엇을 그리고 싶니?
+
+놀이터에서 놀기|🎠|놀이터에서 함께 놀자고 말해요.
+Can I play with you?|같이 놀아도 될까?
+Can I go on the slide?|미끄럼틀 타도 될까요?
+Please push me gently.|살살 밀어 주세요.
+Would you like a turn?|한번 해 볼래?
+Let's go to the swings.|그네 타러 가자.
+Wait until I get down.|내가 내려갈 때까지 기다려 줘.
+
+식당에서 주문하기|🥪|먹고 싶은 음식을 공손하게 주문해요.
+I'd like a sandwich, please.|샌드위치 주세요.
+Can I have some milk?|우유 좀 주실 수 있나요?
+Would you like some juice?|주스 좀 마실래?
+Yes, please.|네, 주세요.
+No, thank you.|아니요, 괜찮아요.
+Can I have a napkin?|냅킨 좀 주실 수 있나요?
+Can I have some water?|물 좀 주실 수 있나요?
+
+마트에서 물건 사기|🛒|필요한 물건을 고르고 가격을 물어요.
+How much is this?|이건 얼마예요?
+I'd like two apples.|사과 두 개 주세요.
+Which color do you want?|어떤 색을 원하니?
+Can I have a bag?|봉투 좀 주실 수 있나요?
+It's three dollars.|3달러예요.
+Here you are.|여기 있어요.
+We need some eggs.|우리는 달걀이 좀 필요해요.
+
+길 묻기|🗺️|어른과 함께 가는 길을 물어봐요.
+How do I get to the park?|공원에 어떻게 가나요?
+Where is the library?|도서관은 어디에 있나요?
+Go straight.|곧장 가세요.
+Turn left at the corner.|모퉁이에서 왼쪽으로 도세요.
+Turn right here.|여기서 오른쪽으로 도세요.
+It's next to the school.|학교 옆에 있어요.
+
+도움 요청하기|🛟|어려울 때 도움을 부탁해요.
+Can you help me open this?|이것 여는 걸 도와줄 수 있니?
+I need some help, please.|도움이 좀 필요해요.
+I'm lost.|길을 잃었어요.
+Please call my mom.|우리 엄마에게 전화해 주세요.
+I can't find my bag.|내 가방을 찾을 수 없어요.
+Thank you for helping me.|도와줘서 고마워요.
+Please stay with me.|나와 함께 있어 주세요.
+
+허락 구하기|🙋|무언가 하기 전에 허락을 구해요.
+Can I go outside?|밖에 나가도 될까요?
+Can I use the bathroom?|화장실에 가도 될까요?
+Can I have a cookie?|쿠키 하나 먹어도 될까요?
+Yes, you can.|그래, 해도 돼.
+Not right now.|지금은 안 돼.
+Can I borrow this book?|이 책을 빌려도 될까요?
+
+질문하고 대답하기|❓|궁금한 것을 묻고 대답해요.
+What do you want to eat?|무엇을 먹고 싶니?
+I'd like some soup.|수프를 좀 먹고 싶어요.
+Which book do you want?|어떤 책을 원하니?
+I want this one.|이걸 원해요.
+Who is your teacher?|선생님이 누구시니?
+Her name is Ms. Lee.|선생님 이름은 이 선생님이에요.
+What do you want to drink?|무엇을 마시고 싶니?
+
+제안하기|🧩|함께 할 일을 제안해요.
+Let's make a puzzle.|퍼즐을 만들어 보자.
+Would you like to read a book?|책 읽을래?
+How about a picnic?|소풍은 어때?
+That's a good idea.|좋은 생각이야.
+Let's ask Mom.|엄마에게 여쭤보자.
+Would you like some fruit?|과일 좀 먹을래?
+
+거절하기|🫶|내 마음을 부드럽고 분명하게 말해요.
+Maybe later.|나중에 할래.
+I don't want to, thank you.|하고 싶지 않아, 고마워.
+I'd rather stay here.|나는 여기 있고 싶어.
+Please stop.|그만해 줘.
+I don't like that.|나는 그게 싫어.
+That's okay. Maybe next time.|괜찮아. 다음에 하자.
+No, I don't want a hug.|아니요, 안기고 싶지 않아요.
+
+오늘, 어제, 내일|📅|어제와 오늘, 내일을 구분해요.
+Today is Monday.|오늘은 월요일이에요.
+Yesterday was Sunday.|어제는 일요일이었어요.
+Tomorrow is Tuesday.|내일은 화요일이에요.
+I was happy yesterday.|나는 어제 행복했어요.
+I will play tomorrow.|나는 내일 놀 거예요.
+I ate an apple yesterday.|나는 어제 사과를 먹었어요.
+I went to school today.|나는 오늘 학교에 갔어요.
+
+하루의 시간|🕓|하루 중 언제 하는 일인지 말해요.
+It's seven o'clock.|일곱 시예요.
+I eat lunch at noon.|나는 정오에 점심을 먹어요.
+I read in the evening.|나는 저녁에 책을 읽어요.
+I will sleep early tonight.|나는 오늘 밤 일찍 잘 거예요.
+I played in the afternoon.|나는 오후에 놀았어요.
+It's time for dinner.|저녁 먹을 시간이야.
+I saw the moon last night.|나는 어젯밤 달을 봤어요.
+
+날짜와 요일|🗓️|요일과 특별한 날을 알아봐요.
+Today is Wednesday.|오늘은 수요일이에요.
+We have music class on Thursday.|우리는 목요일에 음악 수업이 있어요.
+I will see you on Friday.|금요일에 만나자.
+Saturday is my favorite day.|토요일은 내가 가장 좋아하는 날이에요.
+My birthday is in May.|내 생일은 5월이에요.
+What day is it today?|오늘은 무슨 요일이니?
+We will visit Grandma this weekend.|우리는 이번 주말에 할머니 댁에 갈 거예요.
+
+날씨와 계절|🌦️|창밖의 날씨와 계절을 말해요.
+It's sunny today.|오늘은 화창해요.
+It was rainy yesterday.|어제는 비가 왔어요.
+It's windy outside.|밖에 바람이 불어요.
+I like spring because it's warm.|봄은 따뜻해서 좋아요.
+It snows in winter.|겨울에는 눈이 와요.
+I will wear my boots tomorrow.|나는 내일 장화를 신을 거예요.
+The leaves fall in autumn.|가을에는 잎이 떨어져요.
+
+과거에 있었던 일|📸|어제 있었던 일을 이야기해요.
+I went to the park yesterday.|나는 어제 공원에 갔어요.
+I ate an apple.|나는 사과를 먹었어요.
+Did you go to school?|학교에 갔니?
+Yes, I did.|네, 갔어요.
+I saw a rabbit.|나는 토끼를 봤어요.
+I drank some water.|나는 물을 좀 마셨어요.
+I made a card for Mom.|나는 엄마에게 드릴 카드를 만들었어요.
+
+지금 하고 있는 일|⏰|지금 하는 일을 이어서 말해요.
+I'm doing my homework now.|나는 지금 숙제를 하고 있어요.
+Mom is cooking dinner.|엄마는 저녁을 만들고 계세요.
+Dad is washing the dishes.|아빠는 설거지하고 계세요.
+I'm waiting for my friend.|나는 친구를 기다리고 있어요.
+The baby is sleeping.|아기는 자고 있어요.
+We're getting ready to leave.|우리는 나갈 준비를 하고 있어요.
+I'm drinking water because I'm thirsty.|나는 목이 말라서 물을 마시고 있어요.
+
+앞으로 할 일|🚀|앞으로 하고 싶은 일을 말해요.
+I will help you.|내가 도와줄게.
+I will clean my room.|나는 방을 청소할 거예요.
+I will read this book tomorrow.|나는 내일 이 책을 읽을 거예요.
+Will you play with me?|나와 같이 놀래?
+I will try my best.|최선을 다할 거예요.
+We will go home soon.|우리는 곧 집에 갈 거예요.
+I won't forget my bag.|나는 가방을 잊지 않을 거예요.
+
+계획 표현하기|🧳|다가올 즐거운 일을 계획해요.
+I'm going to visit my grandma.|나는 할머니 댁에 갈 거예요.
+I'm going to make a cake.|나는 케이크를 만들 거예요.
+We're going to have a picnic.|우리는 소풍 갈 거예요.
+I'm going to bring some water.|나는 물을 좀 가져갈 거예요.
+What are you going to do?|무엇을 할 계획이니?
+I'm going to practice every day.|나는 매일 연습할 거예요.
+
+이유 설명하기|💡|왜 그런지 이유를 덧붙여요.
+I like it because it's fun.|재미있어서 좋아요.
+I'm tired because I ran a lot.|많이 달려서 피곤해요.
+I need a coat because it's cold.|추워서 외투가 필요해요.
+I'm happy because you're here.|네가 여기 있어서 행복해.
+I stayed home because I was sick.|몸이 아파서 집에 있었어요.
+Why are you sad?|왜 슬프니?
+I want water because I'm thirsty.|목이 말라서 물을 마시고 싶어요.
+
+비교하기|🐘|두 가지를 나란히 놓고 비교해요.
+This is bigger than that.|이것이 저것보다 커요.
+My bag is smaller than yours.|내 가방이 네 것보다 작아요.
+A rabbit is faster than a turtle.|토끼는 거북이보다 빨라요.
+This book is heavier than that one.|이 책은 저 책보다 무거워요.
+I'm taller than I was last year.|나는 작년보다 키가 컸어요.
+This pillow is softer than that one.|이 베개는 저 베개보다 부드러워요.
+
+자신의 생각 표현하기|🌟|내 생각을 짧은 이야기로 전해요.
+I think it's a good idea.|좋은 생각인 것 같아요.
+I think this story is funny.|이 이야기는 재미있는 것 같아요.
+I think we need more time.|우리에게 시간이 더 필요한 것 같아요.
+I hope you feel better.|네가 괜찮아지면 좋겠어.
+I think we can do it together.|우리가 함께 할 수 있을 것 같아요.
+I want to be a kind person.|나는 친절한 사람이 되고 싶어요.
+I think tomorrow will be fun.|내일은 재미있을 것 같아요.

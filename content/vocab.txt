@@ -1,0 +1,79 @@
+1|hungry:배고픈:adj food:음식:n apple:사과:n bread:빵:n eat:먹다:v want:원하다:v I:나:pron be:이다/있다:v a:하나의:det some:조금의:det you:너:pron
+2|thirsty:목마른:adj water:물:n cup:컵:n need:필요하다:v yes:네:adv
+3|sleepy:졸린:adj sleep:자다:v pillow:베개:n bear:곰:n my:나의:det
+4|tired:피곤한:adj rest:쉬다:v break:휴식:n sit:앉다:v down:아래로:adv
+5|pee:소변보다:v bathroom:화장실:n toilet:변기:n paper:종이:n wash:씻다:v hand:손:n help:돕다:v use:사용하다:v
+6|head:머리:n stomach:배:n hurt:아프다:v sick:아픈:adj tissue:티슈:n mom:엄마:n
+7|happy:행복한:adj excited:신난:adj smile:웃다:v hug:포옹:n so:정말:adv today:오늘:adv
+8|sad:슬픈:adj cry:울다:v no:아니요:adv not:아닌:adv
+9|angry:화난:adj upset:속상한:adj time:시간:n alone:혼자:adv feel:느끼다:v calm:차분한:adj
+10|scared:무서운:adj dad:아빠:n light:불빛:n hold:잡다:v your:너의:det safe:안전한:adj here:여기:adv
+11|cold:차가운:adj hot:뜨거운:adj blanket:담요:n ice:얼음:n coat:외투:n
+12|name:이름:n what:무엇:pron girl:여자아이:n student:학생:n this:이것:pron tag:표찰:n nice:반가운/좋은:adj meet:만나다:v
+13|he:그:pron she:그녀:pron sister:여자형제:n brother:남자형제:n love:사랑하다:v family:가족:n have:가지다:v grandma:할머니:n grandpa:할아버지:n and:그리고:conj
+14|friend:친구:n kind:친절한:adj new:새로운:adj like:좋아하다:v funny:재미있는:adj
+15|good:좋은:adj morning:아침:n hello:안녕:interj how:어떻게:adv fine:잘지내는:adj thank:감사하다:v goodbye:작별인사:interj see:보다:v later:나중에:adv night:밤:n
+16|for:~을위해:prep gift:선물:n that:저것:pron very:매우:adv of:~의:prep welcome:환영받는:adj
+17|sorry:미안한:adj okay:괜찮은:adj late:늦은:adj it:그것:pron accident:실수/사고:n now:지금:adv
+18|two:둘:num eye:눈:n nose:코:n ten:열:num finger:손가락:n these:이것들:pron ear:귀:n mouth:입:n small:작은:adj foot:발:n
+19|old:나이가든:adj year:해/년:n birthday:생일:n cake:케이크:n seven:일곱:num candle:초:n
+20|music:음악:n book:책:n favorite:가장좋아하는:adj milk:우유:n color:색:n blue:파란:adj
+21|wake:깨다:v early:일찍:adv get:얻다/되다:v out:밖으로:adv bed:침대:n open:열다:v up:위로:adv do:하다:v yet:아직:adv stretch:펴다:v arm:팔:n
+22|face:얼굴:n turn:돌리다:v on:~위에:prep soap:비누:n dry:말리다:v off:떨어져:adv towel:수건:n
+23|brush:닦다:v tooth:이:n little:조금의:det toothpaste:치약:n rinse:헹구다:v every:모든:det day:날:n after:~후에:prep toothbrush:칫솔:n
+24|put:놓다:v shirt:셔츠:n take:가지고가다:v pajamas:잠옷:n sock:양말:n shoe:신발:n zip:지퍼를잠그다:v jacket:재킷:n wear:입다:v hat:모자:n indoors:실내에서:adv
+25|breakfast:아침식사:n drink:마시다:v let:하게하다:v we:우리:pron spoon:숟가락:n rice:밥:n full:배부른:adj spicy:매운:adj
+26|door:문:n close:닫다:v window:창문:n sofa:소파:n jump:뛰다:v play:놀다:v at:~에서:prep home:집:n live:살다:v
+27|go:가다:v school:학교:n pack:챙기다:v bag:가방:n leave:떠나다:v walk:걷다:v with:~와함께:prep bus:버스:n run:달리다:v in:~안에:prep street:거리:n
+28|come:오다:v away:멀리:adv snack:간식:n
+29|bath:목욕:n hair:머리카락:n warm:따뜻한:adj careful:조심하는:adj body:몸:n
+30|clean:청소하다:v room:방:n toy:장난감:n box:상자:n tidy:정리하다:v pick:집다:v shelf:선반:n floor:바닥:n
+31|read:읽다:v me:나를:pron story:이야기:n please:부탁해요:adv well:잘:adv
+32|banana:바나나:n strawberry:딸기:n lemon:레몬:n sour:신:adj sweet:달콤한:adj grape:포도:n there:거기에:adv plate:접시:n soup:수프:n fruit:과일:n orange:오렌지:n pear:배:n peach:복숭아:n cherry:체리:n watermelon:수박:n cheese:치즈:n egg:달걀:n potato:감자:n carrot:당근:n tomato:토마토:n chicken:닭고기:n meat:고기:n noodle:국수:n yogurt:요구르트:n
+33|juice:주스:n glass:유리컵:n bottle:병:n table:탁자:n empty:빈:adj straw:빨대:n tea:차:n lemonade:레모네이드:n chocolate:초콜릿:n
+34|robot:로봇:n block:블록:n red:빨간:adj ball:공:n where:어디:adv doll:인형:n kite:연:n puzzle:퍼즐:n marble:구슬:n balloon:풍선:n
+35|rabbit:토끼:n long:긴:adj cat:고양이:n dog:개:n bird:새:n wing:날개:n fish:물고기:n elephant:코끼리:n trunk:코끼리코:n horse:말:n cow:소:n pig:돼지:n sheep:양:n goat:염소:n lion:사자:n tiger:호랑이:n monkey:원숭이:n giraffe:기린:n zebra:얼룩말:n snake:뱀:n frog:개구리:n butterfly:나비:n bee:벌:n ant:개미:n turtle:거북이:n
+36|flower:꽃:n tree:나무:n tall:키가큰:adj leaf:잎:n green:초록:adj seed:씨앗:n pot:화분:n plant:식물:n grass:풀:n garden:정원:n root:뿌리:n branch:나뭇가지:n
+37|chair:의자:n desk:책상:n lamp:등:n big:큰:adj bookshelf:책장:n mirror:거울:n wall:벽:n drawer:서랍:n closet:옷장:n
+38|comb:빗:n those:저것들:pron basket:바구니:n under:~아래에:prep sink:세면대:n umbrella:우산:n key:열쇠:n clock:시계:n scissors:가위:n glue:풀(접착제):n tape:테이프:n phone:전화:n
+39|pants:바지:n dress:원피스:n pretty:예쁜:adj boot:장화:n wet:젖은:adj glove:장갑:n yellow:노란:adj scarf:목도리:n skirt:치마:n sweater:스웨터:n pocket:주머니:n button:단추:n
+40|car:자동차:n four:넷:num wheel:바퀴:n train:기차:n station:역:n boat:배:n bike:자전거:n airplane:비행기:n sky:하늘:n truck:트럭:n behind:~뒤에:prep taxi:택시:n subway:지하철:n helmet:헬멧:n
+41|purple:보라:adj pink:분홍:adj black:검은:adj white:흰:adj brown:갈색:adj gray:회색:adj
+42|many:많은:det three:셋:num five:다섯:num duck:오리:n six:여섯:num eight:여덟:num crayon:크레용:n nine:아홉:num sticker:스티커:n count:세다:v one:하나:num zero:영:num eleven:열하나:num twelve:열둘:num
+43|round:둥근:adj square:정사각형:n triangle:삼각형:n pencil:연필:n short:짧은:adj stone:돌:n heavy:무거운:adj circle:원:n shape:모양:n thin:얇은:adj thick:두꺼운:adj soft:부드러운:adj hard:단단한:adj
+44|between:~사이에:prep near:~가까이:prep above:~위쪽에:prep below:~아래쪽에:prep inside:~안쪽에:prep outside:밖에서:adv
+45|can:~할수있다:modal slowly:천천히:adv park:공원:n fast:빠르게:adv together:함께:adv path:길:n step:걸음:n
+46|high:높이:adv hop:한발로뛰다:v over:~너머로:prep line:선:n fly:날다:v once:한번:adv twice:두번:adv
+47|swim:수영하다:v kick:차다:v leg:다리:n pool:수영장:n float:뜨다:v splash:첨벙거리다:v
+48|catch:잡다:v soccer:축구:n throw:던지다:v ride:타다:v practice:연습하다:v team:팀:n sport:운동:n tennis:테니스:n basketball:농구:n
+49|word:단어:n page:책장:n picture:그림:n cover:표지:n
+50|write:쓰다:v letter:편지/글자:n spell:철자를말하다:v find:찾다:v eraser:지우개:n notebook:공책:n sentence:문장:n number:숫자:n
+51|draw:그리다:v house:집:n paint:색칠하다:v star:별:n art:미술:n
+52|sing:노래하다:v song:노래:n softly:조용히:adv listen:듣다:v again:다시:adv sound:소리:n loud:큰소리의:adj quiet:조용한:adj
+53|dance:춤추다:v clap:손뼉치다:v move:움직이다:v around:빙둘러:adv shake:흔들다:v bend:굽히다:v
+54|share:함께쓰다:v hide:숨다:v game:놀이:n swing:그네:n slide:미끄럼틀:n
+55|make:만들다:v thing:것:n wait:기다리다:v rain:비:n enjoy:즐기다:v cook:요리하다:v bake:굽다:v
+56|try:시도하다:v tie:묶다:v reach:닿다:v learn:배우다:v something:무언가:pron difficult:어려운:adj easy:쉬운:adj
+57|ready:준비된:adj our:우리의:det classroom:교실:n teacher:선생님:n class:수업:n rule:규칙:n
+58|understand:이해하다:v say:말하다:v question:질문:n carefully:주의깊게:adv raise:올리다:v answer:대답:n
+59|would:~하겠니:modal to:~하기위해:prep join:함께하다:v us:우리를:pron fun:재미있는:adj which:어느:det talk:말하다:v tell:알려주다:v
+60|push:밀다:v gently:부드럽게:adv until:~할때까지:conj playground:놀이터:n climb:오르다:v ladder:사다리:n
+61|sandwich:샌드위치:n napkin:냅킨:n cookie:쿠키:n menu:메뉴:n restaurant:식당:n fork:포크:n knife:칼:n delicious:맛있는:adj
+62|much:얼마나많은:det dollar:달러:n buy:사다:v shop:가게:n money:돈:n pay:지불하다:v cart:카트:n
+63|library:도서관:n straight:똑바로:adv left:왼쪽:adv corner:모퉁이:n right:오른쪽:adv road:도로:n map:지도:n cross:건너다:v
+64|lost:길을잃은:adj call:전화하다:v stay:머무르다:v adult:어른:n police:경찰:n address:주소:n
+65|borrow:빌리다:v return:돌려주다:v permission:허락:n
+66|who:누구:pron her:그녀의:det his:그의:det their:그들의:det they:그들:pron
+67|about:~에대해:prep picnic:소풍:n idea:생각:n ask:묻다:v plan:계획:n
+68|maybe:아마:adv rather:차라리:adv stop:멈추다:v next:다음의:adj enough:충분한:adj
+69|Monday:월요일:n yesterday:어제:adv Sunday:일요일:n tomorrow:내일:adv Tuesday:화요일:n will:~할것이다:modal before:~전에:prep
+70|o'clock:~시:adv lunch:점심:n noon:정오:n evening:저녁:n tonight:오늘밤:adv afternoon:오후:n dinner:저녁식사:n moon:달:n last:지난:adj hour:시간:n minute:분:n
+71|Wednesday:수요일:n Thursday:목요일:n Friday:금요일:n Saturday:토요일:n May:5월:n weekend:주말:n visit:방문하다:v week:주:n month:달:n date:날짜:n
+72|sunny:화창한:adj rainy:비오는:adj windy:바람부는:adj spring:봄:n because:왜냐하면:conj snow:눈이오다:v winter:겨울:n fall:떨어지다:v autumn:가을:n summer:여름:n weather:날씨:n cloud:구름:n season:계절:n
+73|card:카드:n trip:여행:n remember:기억하다:v
+74|homework:숙제:n dish:접시/그릇:n baby:아기:n busy:바쁜:adj
+75|best:최선:n soon:곧:adv forget:잊다:v promise:약속하다:v
+76|bring:가져오다:v tomorrow:내일:adv
+77|lot:많음:n why:왜:adv reason:이유:n
+78|than:~보다:conj yours:너의것:pron same:같은:adj different:다른:adj
+79|think:생각하다:v more:더많은:det hope:바라다:v person:사람:n agree:동의하다:v wonderful:멋진:adj

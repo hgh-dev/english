@@ -1,0 +1,97 @@
+from pathlib import Path
+import json,re
+root=Path(__file__).resolve().parents[1]
+raw=(root/'content/content.txt').read_text().strip().split('\n\n')
+limits=[11,20,31,44,56,68,79]
+names=['나의 욕구와 감정','나와 주변 사람','나의 일상생활','주변 세계의 이해','행동과 능력','사회생활과 대화','시간과 생각']
+icons=['🌱','🌷','🌿','🌳','🦋','🌈','⭐']
+def level(n):return next(i+1 for i,v in enumerate(limits) if n<=v)
+def uid(n):return f'u{n:02}'
+def norm(s):return s.lower().replace('’',"'").strip()
+forms={'be':['am','is','are','was','were',"I'm","it's","that's","you're","they're","we're"], 'eat':['eats','eating','ate','eaten'],'go':['goes','going','went','gone'],'have':['has','having','had'],'do':['does','doing','did','done',"don't"], 'get':['gets','getting','got'],'make':['makes','making','made'],'take':['takes','taking','took'],'come':['comes','coming','came'],'write':['writes','writing','wrote'],'run':['runs','running','ran'],'swim':['swims','swimming','swam'],'sit':['sits','sitting','sat'],'put':['puts','putting'],'see':['sees','seeing','saw'],'drink':['drinks','drinking','drank'],'wake':['wakes','waking','woke'],'give':['gives','giving','gave'],'read':['reads','reading'],'foot':['feet'],'tooth':['teeth'],'leaf':['leaves'],'strawberry':['strawberries'],'story':['stories'],'big':['bigger','biggest'],'small':['smaller'],'heavy':['heavier'],'tall':['taller'],'soft':['softer','softly'],'fast':['faster'],'short':['shorter'],'good':['better','best'],'can':["can't"],'will':["won't"],'I':["I'm","I'd","I'll"],'you':["you're"],'we':["we're"],'it':["it's"],'that':["that's"],'what':["what's"],'they':["they're"],'a':['an'],'shelf':['shelves'],'knife':['knives'],'scarf':['scarves'],'potato':['potatoes'],'tomato':['tomatoes'],'person':['people'],'sheep':[],'catch':['catches','caught','catching'],'ride':['rides','riding','rode'],'hide':['hides','hiding','hid'],'hold':['holds','holding','held'],'bring':['brings','bringing','brought'],'fall':['falls','falling','fell'],'cry':['cries','crying','cried'],'try':['tries','trying','tried'],'fly':['flies','flying','flew']}
+vocab=[];seen=set()
+for line in (root/'content/vocab.txt').read_text().splitlines():
+ n,entries=line.split('|'); n=int(n)
+ for entry in entries.split():
+  en,ko,pos=entry.split(':'); key=(en.lower(),pos)
+  if key in seen:continue
+  seen.add(key)
+  variants=forms.get(en,[])
+  if en not in forms:
+   if pos=='n':variants=[en+'es' if en.endswith(('s','sh','ch','x')) else en[:-1]+'ies' if en.endswith('y') and en[-2] not in 'aeiou' else en+'s']
+   if pos=='v':variants=[en+'s',en+'ed' if not en.endswith('e') else en+'d',en[:-1]+'ing' if en.endswith('e') else en+'ing']
+  # Explicit overrides are canonical; mass nouns have no plural flashcard.
+  if en in ['water','milk','rice','bread','food','music','soap','ice','grass','juice','meat','homework','glue','pants','pajamas','scissors','police','money','weather','tennis','basketball','soccer','art','permission','tea','lemonade','yogurt','toothpaste']:variants=[]
+  vocab.append(dict(id='v-'+en.lower().replace("'",''),en=en,ko=ko,pos=pos,forms=variants,firstUnit=uid(n),level=level(n),unitIds=[],sentenceIds=[],patternIds=[],difficulty=level(n),imageStatus='context-only' if pos not in ['n','adj','v'] else 'not-produced',pronunciation={'engine':'browser-tts','lang':'en-US','recorded':False}))
+compiled_refs={v['id']:re.compile(r'(?<![a-z])(?:'+'|'.join(re.escape(norm(x)) for x in [v['en']]+v['forms'])+r')(?![a-z])') for v in vocab}
+def refs(text):
+ text=' '+norm(text)+' '
+ result=[]
+ for v in vocab:
+  if compiled_refs[v['id']].search(text):result.append(v['id'])
+ return result
+patterns=[];applications=[]
+for i,line in enumerate((root/'content/patterns.txt').read_text().splitlines(),1):
+ n,label,meaning,base,second,apps=line.split('|');n=int(n);pid=f'p{i:02}'
+ p=dict(id=pid,label=label,meaning=meaning,firstUnit=uid(n),level=level(n),base=base,examples=[base,second],applicationIds=[],sentenceIds=[],vocabIds=[],unitIds=[])
+ for j,a in enumerate(apps.split(';'),1):
+  en,ko,emoji=a.split('~'); aid=f'a{i:02}-{j}'
+  applications.append(dict(id=aid,en=en,ko=ko,emoji=emoji,patternIds=[pid],vocabIds=refs(en),firstUnit=uid(n),essential=False,kind='application',prerequisites={'patternIds':[pid],'vocabIds':refs(en)}));p['applicationIds'].append(aid)
+ patterns.append(p)
+# Conservative recognizers: a sentence can have several patterns; supportive expressions need none.
+regexes=[r"^I'm (?:hungry|thirsty|sleepy|tired|sick|happy|excited|sad|angry|upset|scared|cold|hot|full|safe|so happy)",r'^I want (?!to )',r'^I want to ',r'^I need ',r'^Are you ',r'^My .+ hurts',r'^My name is ',r'^This is ',r'^(He|She) is (?!\w+ing)',r'^I like (?!\w+ing)',r'^I love ',r'^I have ',r'^What(?: is|\x27s) ',r'^I (wake|wash|brush|put|eat|drink|go|come|take|clean|open|close|sit|use|dry|rinse|pack|walk|live|read|stretch|pick)\b',r"^I don't ",r'^Do you ',r'^(Open|Close|Turn|Wash|Put|Read|Sleep|Be|Zip|Listen|Please|Go|Wait)\b',r"^Let's ",r"^It's time to ",r'^That is ',r"^It's (red|small|cold|sunny|windy|sweet)",r'^(These|Those) are ',r'^How many ',r'^There (is|are) ',r'^Where (is|are) ',r'^(The|My).+ (is|are) (in|on|under|behind|next to|between) ',r'^(He|She|It) has ',r'^What color is ',r'^I can ',r"^I can't ",r'^Can you ',r"^I'm \w+ing\b",r'^(He|She) is \w+ing\b',r'^I like \w+ing\b',r'^What are you doing',r'^Can I (?!have)',r'^Can I have ',r'^Would you like ',r"^I'd like ",r'^How much is ',r'^Which .+ do you want',r'^How do I get to ',r'^What do you want to ',r'^I (ate|went|saw|drank|made|played|stayed)\b',r'^Did you ',r'^I will ',r"^I'm going to ",r'\bthan\b',r'\bbecause\b',r'^I think ']
+sentences=[];units=[];senmap={}
+for n,block in enumerate(raw,1):
+ lines=block.splitlines();title,emoji,context=lines[0].split('|'); ids=[]
+ for j,line in enumerate(lines[1:],1):
+  en,ko=line.split('|');key=norm(en)
+  if key in senmap:ids.append(senmap[key]);continue
+  sid=f's{n:02}-{j}';senmap[key]=sid;ids.append(sid)
+  pids=[f'p{i+1:02}' for i,r in enumerate(regexes) if re.search(r,en)]
+  # Preserve meaning chunks, not isolated punctuation.
+  chunks=re.split(r'(?<=I want) |(?<=I need) |(?<=I like) |(?<=I love) |(?<=I have) |(?<=I can) |(?<=I will) |(?<=Can I have) |(?<=Can you) |(?<=Would you like) |(?<=I think) |(?<=There is) |(?<=There are) |(?<=This is) |(?<=That is) |(?<=My name is) |(?<=I\x27m) |(?<=Are you) |(?<=Let\x27s) | (?=because )',en)
+  sentences.append(dict(id=sid,en=en,ko=ko,chunks=chunks,vocabIds=refs(en),patternIds=pids,firstUnit=uid(n),unitIds=[uid(n)],level=level(n),essential=True,kind='essential',difficulty=level(n),audio={'engine':'browser-tts','lang':'en-US'},imageStatus='not-produced',prerequisites={'patternIds':pids,'vocabIds':refs(en)}))
+ units.append(dict(id=uid(n),number=n,level=level(n),title=title,emoji=emoji,context=context,goal=title+' 상황에서 의미를 이해하고 내 말로 표현해요.',sentenceIds=ids,newVocabIds=[],reviewVocabIds=[],newPatternIds=[],reviewPatternIds=[],dialogueId=f'd{n:02}',prerequisiteUnitIds=[uid(n-1)] if n>1 else [],imageStatus='not-produced'))
+for s in sentences:
+ for v in vocab:
+  if v['id'] in s['vocabIds']:
+   v['sentenceIds'].append(s['id']);v['unitIds'].extend(s['unitIds'])
+   if s['firstUnit']<v['firstUnit']:v['firstUnit']=s['firstUnit'];v['level']=level(int(s['firstUnit'][1:]))
+ for pid in s['patternIds']:
+  p=next(p for p in patterns if p['id']==pid);p['sentenceIds'].append(s['id']);p['unitIds']+=s['unitIds'];p['vocabIds']+=s['vocabIds']
+for v in vocab:
+ v['unitIds']=sorted(set(v['unitIds']+[v['firstUnit']]))
+ v['patternIds']=[p['id'] for p in patterns if v['id'] in p['vocabIds']]
+for p in patterns:
+ p['unitIds']=sorted(set(p['unitIds']+[p['firstUnit']]));p['vocabIds']=sorted(set(p['vocabIds']))
+for u in units:
+ u['newVocabIds']=[v['id'] for v in vocab if v['firstUnit']==u['id']]
+ u['reviewVocabIds']=[v['id'] for v in vocab if u['id'] in v['unitIds'] and v['firstUnit']<u['id']]
+ u['newPatternIds']=[p['id'] for p in patterns if p['firstUnit']==u['id']]
+ u['reviewPatternIds']=[p['id'] for p in patterns if u['id'] in p['unitIds'] and p['firstUnit']<u['id']]
+ u['receptiveSentenceIds']=[s['id'] for s in sentences if s['id'] in u['sentenceIds'] and any(next(p for p in patterns if p['id']==pid)['firstUnit']>u['id'] for pid in s['patternIds'])]
+ u['productiveSentenceIds']=[s for s in u['sentenceIds'] if s not in u['receptiveSentenceIds']]
+dialogues=[]
+for i,line in enumerate((root/'content/dialogues.txt').read_text().splitlines(),1):
+ turns=[]
+ for j,t in enumerate(line.split('|')):
+  en,ko=t.split('~');turns.append(dict(speaker='A' if j%2==0 else 'B',en=en,ko=ko,sentenceId=senmap.get(norm(en)),mode='productive' if norm(en) in senmap else 'receptive',alternatives=(["Yes, I'm hungry."] if en=="I'm hungry." else [])))
+ dialogues.append(dict(id=f'd{i:02}',unitId=uid(i),title=units[i-1]['title'],turns=turns,imageStatus='not-produced'))
+chunks=[{'id':f'c{i+1:02}','en':en,'ko':ko,'countAsVocabulary':False} for i,(en,ko) in enumerate([('wake up','잠에서 깨다'),('get up','일어나다'),('put on','입다'),('take off','벗다'),('next to','~옆에'),('some water','물 조금'),('a red apple','빨간 사과 하나'),('I want to','~하고 싶어요'),('Can I have','~을 주실 수 있나요'),("It's time to",'~할 시간이에요')])]
+context_examples=[]
+for i,line in enumerate((root/'content/contexts.txt').read_text().splitlines(),1):
+ en,ko=line.split('|');context_examples.append(dict(id=f'context-{i:03}',en=en,ko=ko,vocabIds=refs(en),mode='receptive',essential=False))
+for v in vocab:
+ v['contextExamples']=[x for x in context_examples if v['id'] in x['vocabIds']]
+for v in vocab:
+ if (root/'public/illustrations'/f"{v['en']}.svg").exists():
+  v['imageUrl']=f"/illustrations/{v['en']}.svg";v['imageStatus']='produced-vector'
+for v in vocab:
+ if v['en']=='orange':v['senses']=[{'pos':'n','ko':'오렌지'},{'pos':'adj','ko':'주황색의'}]
+ if v['en']=='light':v['senses']=[{'pos':'n','ko':'불빛'}]
+ if v['en']=='cold':v['senses']=[{'pos':'adj','ko':'추운 / 차가운'}]
+data=dict(schemaVersion=1,contentVersion='2026.12.1',levels=[{'id':i+1,'title':x,'emoji':icons[i],'unitIds':[u['id'] for u in units if u['level']==i+1]} for i,x in enumerate(names)],units=units,vocabulary=vocab,sentences=sentences,patterns=patterns,applications=applications,dialogues=dialogues,chunks=chunks,mediaPolicy={'voice':'en-US device TTS; voice availability depends on device','illustrations':'Emoji are navigation cues only. Meaning-specific illustrations are not produced.','recording':False},reviewStatus='editorial-review-required')
+(root/'src/content.json').write_text(json.dumps(data,ensure_ascii=False,indent=2))
+assets=[{'id':'img-'+x['id'],'targetId':x['id'],'type':kind,'status':'not-produced','prompt':f'Child-friendly consistent soft watercolor illustration, no text or letters. Depict: {x.get("en",x.get("context",x.get("title","")))}'} for kind,items in [('unit',units),('sentence',sentences),('vocabulary',[v for v in vocab if v['imageStatus']=='not-produced']),('dialogue',dialogues)] for x in items]
+(root/'public/media-manifest.json').write_text(json.dumps(assets,ensure_ascii=False,indent=2))
+print({k:len(data[k]) for k in ['levels','units','vocabulary','sentences','patterns','applications','dialogues','chunks']})
