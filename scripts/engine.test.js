@@ -39,3 +39,20 @@ test('mistake practice draws from all units and removes an item after a correct 
  const unitOnly=generateQuestions(data,state,{unitId:'u01',wrongOnly:true});
  assert.deepEqual(unitOnly.map(q=>q.id),[wrongWord]);
 });
+
+test('learning chunks preserve the original text and reviewed meaning boundaries', () => {
+  for (const sentence of data.sentences) {
+    assert.ok(sentence.chunks.every(chunk => chunk.length > 0));
+    assert.equal(sentence.chunks.join(' '), sentence.en, sentence.id);
+  }
+  const chunksByText = new Map(data.sentences.map(({en, chunks}) => [en, chunks]));
+  assert.deepEqual(chunksByText.get("I'm hungry."), ["I'm hungry."]);
+  assert.deepEqual(chunksByText.get('I want to eat.'), ['I want to', 'eat.']);
+  assert.deepEqual(chunksByText.get("I don't like spicy food."), ["I don't like", 'spicy food.']);
+  assert.deepEqual(chunksByText.get("I'm drinking water because I'm thirsty."), [
+    "I'm drinking water", "because I'm thirsty.",
+  ]);
+  assert.deepEqual(chunksByText.get('The chair is next to the desk.'), [
+    'The chair is', 'next to the desk.',
+  ]);
+});

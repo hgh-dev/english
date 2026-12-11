@@ -1,0 +1,236 @@
+# 문장별 말 덩어리. | 는 발화 경계이며 원문과 구두점은 그대로 둔다.
+# 짧은 독립 표현은 통째로, 재사용하는 표현 틀은 붙여 읽는다.
+# 이유 절과 시간·장소 구절은 내부를 자르지 않는다. 여기 없는 문장은 통째로 읽는다.
+I want | an apple.
+I want | some bread.
+I want to | eat.
+I want | some water.
+I need | a cup.
+I want to | sleep.
+I need | a pillow.
+I want | my teddy bear.
+I want to | rest.
+I need | a break.
+I want to | sit down.
+I need to | pee.
+I need to | use the bathroom.
+I need | some toilet paper.
+I want to | wash my hands.
+I need | a tissue.
+I want | my mom.
+I want to | smile.
+I want | a hug.
+I want to | cry.
+I need | my mom.
+I need | a hug.
+I need | some time.
+I want to | be alone.
+I want to | feel calm.
+I need | my dad.
+I want | a light.
+I want to | hold your hand.
+I need | a blanket.
+I want | some ice.
+I need | my coat.
+This is | my name tag.
+This is | my mom.
+This is | my brother.
+I have | a grandma and a grandpa.
+I have | a new friend.
+I like | my friends.
+This is | my nose.
+These are | my ears.
+This is | my birthday cake.
+I like | this book.
+My favorite color is | blue.
+It's time to | get up.
+I don't want to | get up yet.
+Do you need | a towel?
+Do you brush your teeth | every day?
+I don't eat | after brushing.
+I don't wear a hat | indoors.
+Do you want | some rice?
+I don't like | spicy food.
+I don't jump | on the bed.
+Let's play | at home.
+I don't run | in the street.
+I don't like | cold water.
+I dry my body | with a towel.
+Put the toys | in the box.
+I don't leave toys | on the floor.
+It's time to | go to bed.
+See you | in the morning.
+This is | an apple.
+That is | a banana.
+I like | sweet grapes.
+There is | some bread | on the plate.
+This is | orange juice.
+The water is | in the glass.
+There is | a bottle | on the table.
+This is | my teddy bear.
+That is | a robot.
+These are | my blocks.
+I have | a red ball.
+The kite is | in the box.
+There are | two puzzles | on the shelf.
+That is | a rabbit.
+A bird has | two wings.
+The fish is | in the water.
+The elephant has | a long trunk.
+This is | a flower.
+There is | a seed | in the pot.
+I see grass | in the garden.
+This is | my bed.
+The chair is | next to the desk.
+There is | a lamp | on the table.
+The mirror is | on the wall.
+This is | a comb.
+The basket is | under the sink.
+The clock is | on the wall.
+This is | my red hat.
+These are | my blue pants.
+She has | a yellow scarf.
+That is | a bus.
+The car has | four wheels.
+There is | a train | at the station.
+The boat is | on the water.
+This is | my bike.
+The airplane is | in the sky.
+The truck is | behind the car.
+The cat is | black and white.
+I like | the brown bear.
+How many apples | do you have?
+There are | eight crayons | in the box.
+This is | a square.
+That is | a triangle.
+The ball is | under the table.
+There is | a book | on the desk.
+The cat is | behind the door.
+The shoes are | next to the bed.
+The toy is | between the boxes.
+I'm running | in the park.
+Can you | run fast?
+I can't | run that fast.
+Can you | hop on one foot?
+I'm jumping | over a line.
+Let's jump | three times.
+I'm swimming | with my dad.
+I can | kick my legs.
+I can | kick a ball.
+Can you | catch the ball?
+I like | riding my bike.
+I can | read this word.
+Can you | read to me?
+I like | reading stories.
+I can | write my name.
+Can you | spell your name?
+I can't | find my pencil.
+I like | writing in my notebook.
+I can | draw a house.
+Can you | draw a star?
+I can | sing this song.
+I like | singing with you.
+I can | clap my hands.
+I like | dancing to music.
+I'm playing | with my friends.
+I can | share my toys.
+She is hiding | behind the tree.
+I like | taking turns.
+I like | playing outside.
+I like | making things.
+I don't like | waiting.
+I like | helping my mom.
+I like | walking in the rain.
+I can't | do it yet.
+I can | tie my shoes.
+I can't | reach the shelf.
+I can | learn something new.
+This is | our classroom.
+Can I | use your pencil?
+Can I | open the window?
+What do you want to | play?
+I'd like to | play a game.
+Would you like to | join us?
+Which game | do you want?
+What do you want to | draw?
+Can I | play with you?
+Can I | go on the slide?
+Would you like | a turn?
+Let's go | to the swings.
+Wait | until I get down.
+I'd like | a sandwich, please.
+Can I have | some milk?
+Would you like | some juice?
+Can I have | a napkin?
+Can I have | some water?
+Which color | do you want?
+Can I have | a bag?
+How do I get to | the park?
+Turn left | at the corner.
+Can you help me | open this?
+I need | some help, please.
+I can't | find my bag.
+Thank you | for helping me.
+Can I | use the bathroom?
+Can I have | a cookie?
+Can I | borrow this book?
+What do you want to | eat?
+Which book | do you want?
+I want | this one.
+Her name is | Ms. Lee.
+What do you want to | drink?
+Would you like to | read a book?
+Would you like | some fruit?
+I don't want to, | thank you.
+That's okay. | Maybe next time.
+No, | I don't want a hug.
+I ate an apple | yesterday.
+I went to school | today.
+I eat lunch | at noon.
+I read | in the evening.
+I will sleep early | tonight.
+I played | in the afternoon.
+I saw the moon | last night.
+We have music class | on Thursday.
+I will see you | on Friday.
+We will visit Grandma | this weekend.
+I like spring | because it's warm.
+I will wear my boots | tomorrow.
+The leaves fall | in autumn.
+I went to the park | yesterday.
+Did you | go to school?
+I made a card | for Mom.
+I'm doing my homework | now.
+I'm waiting | for my friend.
+I'm drinking water | because I'm thirsty.
+I will | clean my room.
+I will | read this book | tomorrow.
+Will you | play with me?
+I will | try my best.
+We will | go home soon.
+I won't | forget my bag.
+I'm going to | visit my grandma.
+I'm going to | make a cake.
+We're going to | have a picnic.
+I'm going to | bring some water.
+What are you going to | do?
+I'm going to | practice every day.
+I like it | because it's fun.
+I'm tired | because I ran a lot.
+I need a coat | because it's cold.
+I'm happy | because you're here.
+I stayed home | because I was sick.
+I want water | because I'm thirsty.
+This is bigger | than that.
+My bag is smaller | than yours.
+A rabbit is faster | than a turtle.
+This book is heavier | than that one.
+I'm taller | than I was last year.
+This pillow is softer | than that one.
+I think | it's a good idea.
+I think | this story is funny.
+I think | we need more time.
+I hope | you feel better.
+I think | we can do it together.
+I want to | be a kind person.
+I think | tomorrow will be fun.

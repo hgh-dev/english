@@ -1189,263 +1189,263 @@
 ## 전체 필수 문장
 | ID | 영어 | 뜻 | 패턴 | 청크 |
 |---|---|---|---|---|
-| s01-1 | I'm hungry. | 배고파요. | p01 | I'm / hungry. |
+| s01-1 | I'm hungry. | 배고파요. | p01 | I'm hungry. |
 | s01-2 | I want an apple. | 사과 하나 먹고 싶어요. | p02 | I want / an apple. |
 | s01-3 | I want some bread. | 빵을 좀 먹고 싶어요. | p02 | I want / some bread. |
-| s01-4 | I want to eat. | 먹고 싶어요. | p03 | I want / to eat. |
-| s01-5 | Are you hungry? | 배고프니? | p05 | Are you / hungry? |
-| s02-1 | I'm thirsty. | 목말라요. | p01 | I'm / thirsty. |
+| s01-4 | I want to eat. | 먹고 싶어요. | p03 | I want to / eat. |
+| s01-5 | Are you hungry? | 배고프니? | p05 | Are you hungry? |
+| s02-1 | I'm thirsty. | 목말라요. | p01 | I'm thirsty. |
 | s02-2 | I want some water. | 물을 좀 마시고 싶어요. | p02 | I want / some water. |
 | s02-3 | I need a cup. | 컵이 필요해요. | p04 | I need / a cup. |
-| s02-4 | Are you thirsty? | 목마르니? | p05 | Are you / thirsty? |
+| s02-4 | Are you thirsty? | 목마르니? | p05 | Are you thirsty? |
 | s02-5 | Yes, I am. | 네, 그래요. |  | Yes, I am. |
-| s03-1 | I'm sleepy. | 졸려요. | p01 | I'm / sleepy. |
-| s03-2 | I want to sleep. | 자고 싶어요. | p03 | I want / to sleep. |
+| s03-1 | I'm sleepy. | 졸려요. | p01 | I'm sleepy. |
+| s03-2 | I want to sleep. | 자고 싶어요. | p03 | I want to / sleep. |
 | s03-3 | I need a pillow. | 베개가 필요해요. | p04 | I need / a pillow. |
 | s03-4 | I want my teddy bear. | 내 곰 인형을 갖고 싶어요. | p02 | I want / my teddy bear. |
-| s03-5 | Are you sleepy? | 졸리니? | p05 | Are you / sleepy? |
-| s04-1 | I'm tired. | 피곤해요. | p01 | I'm / tired. |
-| s04-2 | I want to rest. | 쉬고 싶어요. | p03 | I want / to rest. |
+| s03-5 | Are you sleepy? | 졸리니? | p05 | Are you sleepy? |
+| s04-1 | I'm tired. | 피곤해요. | p01 | I'm tired. |
+| s04-2 | I want to rest. | 쉬고 싶어요. | p03 | I want to / rest. |
 | s04-3 | I need a break. | 잠깐 쉬어야겠어요. | p04 | I need / a break. |
-| s04-4 | I want to sit down. | 앉고 싶어요. | p03 | I want / to sit down. |
-| s04-5 | Are you tired? | 피곤하니? | p05 | Are you / tired? |
-| s05-1 | I need to pee. | 소변이 마려워요. | p04 | I need / to pee. |
-| s05-2 | I need to use the bathroom. | 화장실에 가야 해요. | p04 | I need / to use the bathroom. |
+| s04-4 | I want to sit down. | 앉고 싶어요. | p03 | I want to / sit down. |
+| s04-5 | Are you tired? | 피곤하니? | p05 | Are you tired? |
+| s05-1 | I need to pee. | 소변이 마려워요. | p04 | I need to / pee. |
+| s05-2 | I need to use the bathroom. | 화장실에 가야 해요. | p04 | I need to / use the bathroom. |
 | s05-3 | I need some toilet paper. | 휴지가 필요해요. | p04 | I need / some toilet paper. |
-| s05-4 | I want to wash my hands. | 손을 씻고 싶어요. | p03 | I want / to wash my hands. |
-| s05-5 | I need help. | 도움이 필요해요. | p04 | I need / help. |
+| s05-4 | I want to wash my hands. | 손을 씻고 싶어요. | p03 | I want to / wash my hands. |
+| s05-5 | I need help. | 도움이 필요해요. | p04 | I need help. |
 | s06-1 | My head hurts. | 머리가 아파요. | p06 | My head hurts. |
 | s06-2 | My stomach hurts. | 배가 아파요. | p06 | My stomach hurts. |
-| s06-3 | I'm sick. | 몸이 아파요. | p01 | I'm / sick. |
+| s06-3 | I'm sick. | 몸이 아파요. | p01 | I'm sick. |
 | s06-4 | I need a tissue. | 티슈가 필요해요. | p04 | I need / a tissue. |
 | s06-5 | I want my mom. | 엄마가 보고 싶어요. | p02 | I want / my mom. |
-| s07-1 | I'm happy. | 행복해요. | p01 | I'm / happy. |
-| s07-2 | I'm excited. | 신나요. | p01 | I'm / excited. |
-| s07-3 | I want to smile. | 웃고 싶어요. | p03 | I want / to smile. |
+| s07-1 | I'm happy. | 행복해요. | p01 | I'm happy. |
+| s07-2 | I'm excited. | 신나요. | p01 | I'm excited. |
+| s07-3 | I want to smile. | 웃고 싶어요. | p03 | I want to / smile. |
 | s07-4 | I want a hug. | 안아 줬으면 좋겠어요. | p02 | I want / a hug. |
-| s07-5 | Are you happy? | 행복하니? | p05 | Are you / happy? |
-| s07-6 | I'm so happy today. | 오늘 정말 행복해요. | p01 | I'm / so happy today. |
-| s08-1 | I'm sad. | 슬퍼요. | p01 | I'm / sad. |
-| s08-2 | I want to cry. | 울고 싶어요. | p03 | I want / to cry. |
+| s07-5 | Are you happy? | 행복하니? | p05 | Are you happy? |
+| s07-6 | I'm so happy today. | 오늘 정말 행복해요. | p01 | I'm so happy today. |
+| s08-1 | I'm sad. | 슬퍼요. | p01 | I'm sad. |
+| s08-2 | I want to cry. | 울고 싶어요. | p03 | I want to / cry. |
 | s08-3 | I need my mom. | 엄마가 필요해요. | p04 | I need / my mom. |
-| s08-4 | Are you sad? | 슬프니? | p05 | Are you / sad? |
-| s08-5 | No, I'm not. | 아니요, 그렇지 않아요. |  | No, I'm / not. |
+| s08-4 | Are you sad? | 슬프니? | p05 | Are you sad? |
+| s08-5 | No, I'm not. | 아니요, 그렇지 않아요. |  | No, I'm not. |
 | s08-6 | I need a hug. | 안아 주세요. | p04 | I need / a hug. |
-| s09-1 | I'm angry. | 화가 나요. | p01 | I'm / angry. |
-| s09-2 | I'm upset. | 속상해요. | p01 | I'm / upset. |
+| s09-1 | I'm angry. | 화가 나요. | p01 | I'm angry. |
+| s09-2 | I'm upset. | 속상해요. | p01 | I'm upset. |
 | s09-3 | I need some time. | 시간이 좀 필요해요. | p04 | I need / some time. |
-| s09-4 | I want to be alone. | 혼자 있고 싶어요. | p03 | I want / to be alone. |
-| s09-5 | Are you angry? | 화가 났니? | p05 | Are you / angry? |
-| s09-6 | I want to feel calm. | 마음을 진정시키고 싶어요. | p03 | I want / to feel calm. |
-| s10-1 | I'm scared. | 무서워요. | p01 | I'm / scared. |
+| s09-4 | I want to be alone. | 혼자 있고 싶어요. | p03 | I want to / be alone. |
+| s09-5 | Are you angry? | 화가 났니? | p05 | Are you angry? |
+| s09-6 | I want to feel calm. | 마음을 진정시키고 싶어요. | p03 | I want to / feel calm. |
+| s10-1 | I'm scared. | 무서워요. | p01 | I'm scared. |
 | s10-2 | I need my dad. | 아빠가 필요해요. | p04 | I need / my dad. |
 | s10-3 | I want a light. | 불을 켜 줬으면 좋겠어요. | p02 | I want / a light. |
-| s10-4 | Are you scared? | 무섭니? | p05 | Are you / scared? |
-| s10-5 | I want to hold your hand. | 손을 잡고 싶어요. | p03 | I want / to hold your hand. |
-| s10-6 | I'm safe here. | 여기서는 안전해요. | p01 | I'm / safe here. |
-| s11-1 | I'm cold. | 추워요. | p01 | I'm / cold. |
-| s11-2 | I'm hot. | 더워요. | p01 | I'm / hot. |
+| s10-4 | Are you scared? | 무섭니? | p05 | Are you scared? |
+| s10-5 | I want to hold your hand. | 손을 잡고 싶어요. | p03 | I want to / hold your hand. |
+| s10-6 | I'm safe here. | 여기서는 안전해요. | p01 | I'm safe here. |
+| s11-1 | I'm cold. | 추워요. | p01 | I'm cold. |
+| s11-2 | I'm hot. | 더워요. | p01 | I'm hot. |
 | s11-3 | I need a blanket. | 담요가 필요해요. | p04 | I need / a blanket. |
 | s11-4 | I want some ice. | 얼음이 좀 필요해요. | p02 | I want / some ice. |
-| s11-5 | Are you cold? | 춥니? | p05 | Are you / cold? |
+| s11-5 | Are you cold? | 춥니? | p05 | Are you cold? |
 | s11-6 | I need my coat. | 내 외투가 필요해요. | p04 | I need / my coat. |
-| s12-1 | My name is {name}. | 내 이름은 {nameKo}예요. | p07 | My name is / {name}. |
+| s12-1 | My name is {name}. | 내 이름은 {nameKo}예요. | p07 | My name is {name}. |
 | s12-2 | What's your name? | 이름이 뭐니? | p13 | What's your name? |
-| s12-3 | I'm a girl. | 나는 여자아이예요. |  | I'm / a girl. |
-| s12-4 | I'm a student. | 나는 학생이에요. |  | I'm / a student. |
+| s12-3 | I'm a girl. | 나는 여자아이예요. |  | I'm a girl. |
+| s12-4 | I'm a student. | 나는 학생이에요. |  | I'm a student. |
 | s12-5 | This is my name tag. | 이건 내 이름표예요. | p08 | This is / my name tag. |
 | s12-6 | Nice to meet you. | 만나서 반가워요. |  | Nice to meet you. |
 | s13-1 | This is my mom. | 이분은 우리 엄마예요. | p08 | This is / my mom. |
 | s13-2 | He is my dad. | 그분은 우리 아빠예요. | p09 | He is my dad. |
 | s13-3 | She is my sister. | 그 아이는 내 여자 형제예요. | p09 | She is my sister. |
 | s13-4 | This is my brother. | 이 아이는 내 남자 형제예요. | p08 | This is / my brother. |
-| s13-5 | I love my family. | 나는 우리 가족을 사랑해요. | p11 | I love / my family. |
+| s13-5 | I love my family. | 나는 우리 가족을 사랑해요. | p11 | I love my family. |
 | s13-6 | I have a grandma and a grandpa. | 나에게는 할머니와 할아버지가 계세요. | p12 | I have / a grandma and a grandpa. |
 | s14-1 | She is my friend. | 그 아이는 내 친구예요. | p09 | She is my friend. |
 | s14-2 | He is kind. | 그 아이는 친절해요. | p09 | He is kind. |
-| s14-3 | This is Ben. | 이 아이는 벤이에요. | p08 | This is / Ben. |
+| s14-3 | This is Ben. | 이 아이는 벤이에요. | p08 | This is Ben. |
 | s14-4 | I have a new friend. | 새 친구가 생겼어요. | p12 | I have / a new friend. |
 | s14-5 | I like my friends. | 나는 친구들이 좋아요. | p10 | I like / my friends. |
 | s14-6 | She is funny. | 그 아이는 재미있어요. | p09 | She is funny. |
 | s15-1 | Good morning. | 좋은 아침이에요. |  | Good morning. |
 | s15-2 | Hello! | 안녕! |  | Hello! |
 | s15-3 | How are you? | 잘 지내니? |  | How are you? |
-| s15-4 | I'm fine, thank you. | 잘 지내요, 고마워요. |  | I'm / fine, thank you. |
+| s15-4 | I'm fine, thank you. | 잘 지내요, 고마워요. |  | I'm fine, thank you. |
 | s15-5 | Goodbye! | 잘 가! |  | Goodbye! |
 | s15-6 | See you later. | 나중에 봐요. |  | See you later. |
 | s15-7 | Good night. | 잘 자요. |  | Good night. |
 | s16-1 | Thank you. | 고마워요. |  | Thank you. |
 | s16-2 | You're welcome. | 천만에요. |  | You're welcome. |
 | s16-3 | Thank you for your help. | 도와줘서 고마워요. |  | Thank you for your help. |
-| s16-4 | This is for you. | 이건 너에게 주는 거야. | p08 | This is / for you. |
-| s16-5 | I love this gift. | 이 선물이 정말 좋아요. | p11 | I love / this gift. |
+| s16-4 | This is for you. | 이건 너에게 주는 거야. | p08 | This is for you. |
+| s16-5 | I love this gift. | 이 선물이 정말 좋아요. | p11 | I love this gift. |
 | s16-6 | That's very kind of you. | 정말 친절하시네요. |  | That's very kind of you. |
-| s17-1 | I'm sorry. | 미안해요. |  | I'm / sorry. |
+| s17-1 | I'm sorry. | 미안해요. |  | I'm sorry. |
 | s17-2 | That's okay. | 괜찮아. |  | That's okay. |
-| s17-3 | Are you okay? | 괜찮니? | p05 | Are you / okay? |
-| s17-4 | I'm sorry I'm late. | 늦어서 미안해요. |  | I'm / sorry I'm / late. |
+| s17-3 | Are you okay? | 괜찮니? | p05 | Are you okay? |
+| s17-4 | I'm sorry I'm late. | 늦어서 미안해요. |  | I'm sorry I'm late. |
 | s17-5 | It was an accident. | 실수였어요. |  | It was an accident. |
 | s17-6 | I feel better now. | 이제 기분이 나아졌어요. |  | I feel better now. |
-| s18-1 | I have two eyes. | 눈이 두 개 있어요. | p12 | I have / two eyes. |
+| s18-1 | I have two eyes. | 눈이 두 개 있어요. | p12 | I have two eyes. |
 | s18-2 | This is my nose. | 이건 내 코예요. | p08 | This is / my nose. |
-| s18-3 | I have ten fingers. | 손가락이 열 개 있어요. | p12 | I have / ten fingers. |
-| s18-4 | These are my ears. | 이건 내 귀예요. | p22 | These are my ears. |
+| s18-3 | I have ten fingers. | 손가락이 열 개 있어요. | p12 | I have ten fingers. |
+| s18-4 | These are my ears. | 이건 내 귀예요. | p22 | These are / my ears. |
 | s18-5 | My mouth is small. | 내 입은 작아요. |  | My mouth is small. |
-| s18-6 | I have two feet. | 발이 두 개 있어요. | p12 | I have / two feet. |
+| s18-6 | I have two feet. | 발이 두 개 있어요. | p12 | I have two feet. |
 | s19-1 | How old are you? | 몇 살이니? |  | How old are you? |
-| s19-2 | I'm {age} years old. | 나는 {age}살이에요. |  | I'm / {age} years old. |
+| s19-2 | I'm {age} years old. | 나는 {age}살이에요. |  | I'm {age} years old. |
 | s19-3 | It's my birthday. | 오늘은 내 생일이에요. |  | It's my birthday. |
 | s19-4 | This is my birthday cake. | 이건 내 생일 케이크예요. | p08 | This is / my birthday cake. |
 | s19-5 | Happy birthday! | 생일 축하해! |  | Happy birthday! |
-| s19-6 | I have seven candles. | 초가 일곱 개 있어요. | p12 | I have / seven candles. |
-| s20-1 | I like apples. | 나는 사과를 좋아해요. | p10 | I like / apples. |
-| s20-2 | I love music. | 나는 음악을 정말 좋아해요. | p11 | I love / music. |
+| s19-6 | I have seven candles. | 초가 일곱 개 있어요. | p12 | I have seven candles. |
+| s20-1 | I like apples. | 나는 사과를 좋아해요. | p10 | I like apples. |
+| s20-2 | I love music. | 나는 음악을 정말 좋아해요. | p11 | I love music. |
 | s20-3 | I like this book. | 나는 이 책을 좋아해요. | p10 | I like / this book. |
 | s20-4 | What's your favorite food? | 가장 좋아하는 음식이 뭐니? | p13 | What's your favorite food? |
-| s20-5 | I like milk. | 나는 우유를 좋아해요. | p10 | I like / milk. |
-| s20-6 | My favorite color is blue. | 내가 가장 좋아하는 색은 파란색이에요. |  | My favorite color is blue. |
+| s20-5 | I like milk. | 나는 우유를 좋아해요. | p10 | I like milk. |
+| s20-6 | My favorite color is blue. | 내가 가장 좋아하는 색은 파란색이에요. |  | My favorite color is / blue. |
 | s21-1 | I wake up early. | 나는 일찍 일어나요. | p14 | I wake up early. |
 | s21-2 | I get out of bed. | 나는 침대에서 나와요. |  | I get out of bed. |
 | s21-3 | I open my eyes. | 나는 눈을 떠요. | p14 | I open my eyes. |
-| s21-4 | It's time to get up. | 일어날 시간이야. | p19 | It's time to get up. |
+| s21-4 | It's time to get up. | 일어날 시간이야. | p19 | It's time to / get up. |
 | s21-5 | Do you wake up early? | 너는 일찍 일어나니? | p16 | Do you wake up early? |
-| s21-6 | I don't want to get up yet. | 아직 일어나고 싶지 않아요. | p15 | I don't want to get up yet. |
+| s21-6 | I don't want to get up yet. | 아직 일어나고 싶지 않아요. | p15 | I don't want to / get up yet. |
 | s21-7 | I stretch my arms. | 나는 팔을 쭉 펴요. | p14 | I stretch my arms. |
 | s22-1 | I wash my face. | 나는 세수를 해요. | p14 | I wash my face. |
 | s22-2 | Turn on the water. | 물을 틀어 줘. | p17 | Turn on the water. |
 | s22-3 | I use some soap. | 나는 비누를 써요. | p14 | I use some soap. |
 | s22-4 | I dry my face. | 나는 얼굴의 물기를 닦아요. | p14 | I dry my face. |
 | s22-5 | Turn off the water. | 물을 잠가 줘. | p17 | Turn off the water. |
-| s22-6 | Do you need a towel? | 수건이 필요하니? | p16 | Do you need a towel? |
+| s22-6 | Do you need a towel? | 수건이 필요하니? | p16 | Do you need / a towel? |
 | s23-1 | I brush my teeth. | 나는 이를 닦아요. | p14 | I brush my teeth. |
-| s23-2 | This is my toothbrush. | 이건 내 칫솔이에요. | p08 | This is / my toothbrush. |
+| s23-2 | This is my toothbrush. | 이건 내 칫솔이에요. | p08 | This is my toothbrush. |
 | s23-3 | I use a little toothpaste. | 치약을 조금 써요. | p14 | I use a little toothpaste. |
 | s23-4 | I rinse my mouth. | 입을 헹궈요. | p14 | I rinse my mouth. |
-| s23-5 | Do you brush your teeth every day? | 매일 이를 닦니? | p16 | Do you brush your teeth every day? |
-| s23-6 | I don't eat after brushing. | 양치한 뒤에는 먹지 않아요. | p15 | I don't eat after brushing. |
+| s23-5 | Do you brush your teeth every day? | 매일 이를 닦니? | p16 | Do you brush your teeth / every day? |
+| s23-6 | I don't eat after brushing. | 양치한 뒤에는 먹지 않아요. | p15 | I don't eat / after brushing. |
 | s24-1 | I put on my shirt. | 나는 셔츠를 입어요. | p14 | I put on my shirt. |
 | s24-2 | I take off my pajamas. | 나는 잠옷을 벗어요. | p14 | I take off my pajamas. |
 | s24-3 | These are my socks. | 이건 내 양말이에요. | p22 | These are my socks. |
-| s24-4 | I need my shoes. | 내 신발이 필요해요. | p04 | I need / my shoes. |
+| s24-4 | I need my shoes. | 내 신발이 필요해요. | p04 | I need my shoes. |
 | s24-5 | Zip up your jacket. | 재킷 지퍼를 올려. | p17 | Zip up your jacket. |
-| s24-6 | I don't wear a hat indoors. | 나는 실내에서 모자를 쓰지 않아요. | p15 | I don't wear a hat indoors. |
+| s24-6 | I don't wear a hat indoors. | 나는 실내에서 모자를 쓰지 않아요. | p15 | I don't wear a hat / indoors. |
 | s25-1 | I eat breakfast. | 나는 아침을 먹어요. | p14 | I eat breakfast. |
 | s25-2 | I drink water. | 나는 물을 마셔요. | p14 | I drink water. |
-| s25-3 | Let's eat. | 같이 먹자. | p18 | Let's / eat. |
+| s25-3 | Let's eat. | 같이 먹자. | p18 | Let's eat. |
 | s25-4 | I use a spoon. | 나는 숟가락을 써요. | p14 | I use a spoon. |
-| s25-5 | Do you want some rice? | 밥 좀 먹을래? | p16 | Do you want some rice? |
-| s25-6 | I'm full. | 배불러요. | p01 | I'm / full. |
-| s25-7 | I don't like spicy food. | 나는 매운 음식을 좋아하지 않아요. | p15 | I don't like spicy food. |
+| s25-5 | Do you want some rice? | 밥 좀 먹을래? | p16 | Do you want / some rice? |
+| s25-6 | I'm full. | 배불러요. | p01 | I'm full. |
+| s25-7 | I don't like spicy food. | 나는 매운 음식을 좋아하지 않아요. | p15 | I don't like / spicy food. |
 | s26-1 | Open the door. | 문을 열어 줘. | p17 | Open the door. |
 | s26-2 | Close the window. | 창문을 닫아 줘. | p17 | Close the window. |
 | s26-3 | I sit on the sofa. | 나는 소파에 앉아요. | p14 | I sit on the sofa. |
-| s26-4 | I don't jump on the bed. | 나는 침대에서 뛰지 않아요. | p15 | I don't jump on the bed. |
-| s26-5 | Let's play at home. | 집에서 놀자. | p18 | Let's / play at home. |
+| s26-4 | I don't jump on the bed. | 나는 침대에서 뛰지 않아요. | p15 | I don't jump / on the bed. |
+| s26-5 | Let's play at home. | 집에서 놀자. | p18 | Let's play / at home. |
 | s26-6 | Do you live here? | 여기에 사니? | p16 | Do you live here? |
 | s27-1 | I go to school. | 나는 학교에 가요. | p14 | I go to school. |
 | s27-2 | I pack my bag. | 나는 가방을 챙겨요. | p14 | I pack my bag. |
 | s27-3 | It's time to leave. | 나갈 시간이야. | p19 | It's time to leave. |
 | s27-4 | I walk with my mom. | 나는 엄마와 함께 걸어요. | p14 | I walk with my mom. |
 | s27-5 | Do you take the bus? | 버스를 타니? | p16 | Do you take the bus? |
-| s27-6 | I don't run in the street. | 나는 거리에서 뛰지 않아요. | p15 | I don't run in the street. |
+| s27-6 | I don't run in the street. | 나는 거리에서 뛰지 않아요. | p15 | I don't run / in the street. |
 | s28-1 | I come home. | 나는 집에 와요. | p14 | I come home. |
 | s28-2 | I take off my shoes. | 나는 신발을 벗어요. | p14 | I take off my shoes. |
-| s28-3 | I'm home! | 다녀왔어요! |  | I'm / home! |
+| s28-3 | I'm home! | 다녀왔어요! |  | I'm home! |
 | s28-4 | I put my bag away. | 나는 가방을 제자리에 놓아요. | p14 | I put my bag away. |
 | s28-5 | Wash your hands. | 손을 씻어. | p17 | Wash your hands. |
-| s28-6 | I want a snack. | 간식을 먹고 싶어요. | p02 | I want / a snack. |
+| s28-6 | I want a snack. | 간식을 먹고 싶어요. | p02 | I want a snack. |
 | s29-1 | I take a bath. | 나는 목욕을 해요. | p14 | I take a bath. |
 | s29-2 | I wash my hair. | 나는 머리를 감아요. | p14 | I wash my hair. |
 | s29-3 | The water is warm. | 물이 따뜻해요. |  | The water is warm. |
-| s29-4 | I don't like cold water. | 나는 차가운 물이 싫어요. | p15 | I don't like cold water. |
+| s29-4 | I don't like cold water. | 나는 차가운 물이 싫어요. | p15 | I don't like / cold water. |
 | s29-5 | Be careful! | 조심해! | p17 | Be careful! |
-| s29-6 | I dry my body with a towel. | 나는 수건으로 몸을 닦아요. | p14 | I dry my body with a towel. |
+| s29-6 | I dry my body with a towel. | 나는 수건으로 몸을 닦아요. | p14 | I dry my body / with a towel. |
 | s30-1 | I clean my room. | 나는 방을 청소해요. | p14 | I clean my room. |
-| s30-2 | Put the toys in the box. | 장난감을 상자에 넣어. | p17 | Put the toys in the box. |
-| s30-3 | Let's tidy up. | 같이 정리하자. | p18 | Let's / tidy up. |
+| s30-2 | Put the toys in the box. | 장난감을 상자에 넣어. | p17 | Put the toys / in the box. |
+| s30-3 | Let's tidy up. | 같이 정리하자. | p18 | Let's tidy up. |
 | s30-4 | I pick up my books. | 나는 책들을 집어 들어요. | p14 | I pick up my books. |
-| s30-5 | This is my shelf. | 이건 내 선반이에요. | p08 | This is / my shelf. |
+| s30-5 | This is my shelf. | 이건 내 선반이에요. | p08 | This is my shelf. |
 | s30-6 | Do you need help cleaning? | 청소하는 데 도움이 필요하니? | p16 | Do you need help cleaning? |
-| s30-7 | I don't leave toys on the floor. | 나는 바닥에 장난감을 놓아두지 않아요. | p15 | I don't leave toys on the floor. |
-| s31-1 | It's time to go to bed. | 잘 시간이야. | p19 | It's time to go to bed. |
+| s30-7 | I don't leave toys on the floor. | 나는 바닥에 장난감을 놓아두지 않아요. | p15 | I don't leave toys / on the floor. |
+| s31-1 | It's time to go to bed. | 잘 시간이야. | p19 | It's time to / go to bed. |
 | s31-2 | I put on my pajamas. | 나는 잠옷을 입어요. | p14 | I put on my pajamas. |
 | s31-3 | Read me a story, please. | 이야기를 읽어 주세요. | p17 | Read me a story, please. |
 | s31-4 | Turn off the light. | 불을 꺼 줘. | p17 | Turn off the light. |
 | s31-5 | Sleep well. | 잘 자. | p17 | Sleep well. |
 | s31-6 | I close my eyes. | 나는 눈을 감아요. | p14 | I close my eyes. |
-| s31-7 | See you in the morning. | 아침에 만나자. |  | See you in the morning. |
+| s31-7 | See you in the morning. | 아침에 만나자. |  | See you / in the morning. |
 | s32-1 | This is an apple. | 이건 사과예요. | p08 | This is / an apple. |
 | s32-2 | That is a banana. | 저건 바나나예요. | p20 | That is / a banana. |
 | s32-3 | These are strawberries. | 이것들은 딸기예요. | p22 | These are strawberries. |
 | s32-4 | The lemon is sour. | 레몬은 셔요. |  | The lemon is sour. |
 | s32-5 | I like sweet grapes. | 나는 달콤한 포도를 좋아해요. | p10 | I like / sweet grapes. |
-| s32-6 | There is some bread on the plate. | 접시에 빵이 좀 있어요. | p24 | There is / some bread on the plate. |
+| s32-6 | There is some bread on the plate. | 접시에 빵이 좀 있어요. | p24 | There is / some bread / on the plate. |
 | s32-7 | This soup is hot. | 이 수프는 뜨거워요. |  | This soup is hot. |
 | s33-1 | This is orange juice. | 이건 오렌지 주스예요. | p08 | This is / orange juice. |
-| s33-2 | The water is in the glass. | 물이 유리컵 안에 있어요. | p26 | The water is in the glass. |
+| s33-2 | The water is in the glass. | 물이 유리컵 안에 있어요. | p26 | The water is / in the glass. |
 | s33-3 | The milk is cold. | 우유가 차가워요. |  | The milk is cold. |
-| s33-4 | There is a bottle on the table. | 탁자 위에 병이 있어요. | p24 | There is / a bottle on the table. |
+| s33-4 | There is a bottle on the table. | 탁자 위에 병이 있어요. | p24 | There is / a bottle / on the table. |
 | s33-5 | This cup is empty. | 이 컵은 비어 있어요. |  | This cup is empty. |
-| s33-6 | I have a straw. | 빨대가 있어요. | p12 | I have / a straw. |
+| s33-6 | I have a straw. | 빨대가 있어요. | p12 | I have a straw. |
 | s34-1 | This is my teddy bear. | 이건 내 곰 인형이에요. | p08 | This is / my teddy bear. |
 | s34-2 | That is a robot. | 저건 로봇이에요. | p20 | That is / a robot. |
-| s34-3 | These are my blocks. | 이것들은 내 블록이에요. | p22 | These are my blocks. |
+| s34-3 | These are my blocks. | 이것들은 내 블록이에요. | p22 | These are / my blocks. |
 | s34-4 | I have a red ball. | 빨간 공이 있어요. | p12 | I have / a red ball. |
 | s34-5 | Where is my doll? | 내 인형은 어디에 있나요? | p25 | Where is my doll? |
-| s34-6 | The kite is in the box. | 연이 상자 안에 있어요. | p26 | The kite is in the box. |
-| s34-7 | There are two puzzles on the shelf. | 선반 위에 퍼즐 두 개가 있어요. | p24 | There are / two puzzles on the shelf. |
+| s34-6 | The kite is in the box. | 연이 상자 안에 있어요. | p26 | The kite is / in the box. |
+| s34-7 | There are two puzzles on the shelf. | 선반 위에 퍼즐 두 개가 있어요. | p24 | There are / two puzzles / on the shelf. |
 | s35-1 | That is a rabbit. | 저건 토끼예요. | p20 | That is / a rabbit. |
 | s35-2 | It has long ears. | 귀가 길어요. | p27 | It has long ears. |
-| s35-3 | There are two cats. | 고양이 두 마리가 있어요. | p24 | There are / two cats. |
+| s35-3 | There are two cats. | 고양이 두 마리가 있어요. | p24 | There are two cats. |
 | s35-4 | The dog is small. | 강아지가 작아요. |  | The dog is small. |
-| s35-5 | A bird has two wings. | 새는 날개가 두 개 있어요. |  | A bird has two wings. |
-| s35-6 | The fish is in the water. | 물고기는 물속에 있어요. | p26 | The fish is in the water. |
-| s35-7 | The elephant has a long trunk. | 코끼리는 코가 길어요. |  | The elephant has a long trunk. |
+| s35-5 | A bird has two wings. | 새는 날개가 두 개 있어요. |  | A bird has / two wings. |
+| s35-6 | The fish is in the water. | 물고기는 물속에 있어요. | p26 | The fish is / in the water. |
+| s35-7 | The elephant has a long trunk. | 코끼리는 코가 길어요. |  | The elephant has / a long trunk. |
 | s36-1 | This is a flower. | 이건 꽃이에요. | p08 | This is / a flower. |
 | s36-2 | The tree is tall. | 나무가 커요. |  | The tree is tall. |
 | s36-3 | These leaves are green. | 이 잎들은 초록색이에요. |  | These leaves are green. |
-| s36-4 | There is a seed in the pot. | 화분 안에 씨앗이 있어요. | p24 | There is / a seed in the pot. |
+| s36-4 | There is a seed in the pot. | 화분 안에 씨앗이 있어요. | p24 | There is / a seed / in the pot. |
 | s36-5 | The plant needs water. | 식물은 물이 필요해요. |  | The plant needs water. |
-| s36-6 | I see grass in the garden. | 정원에 풀이 보여요. |  | I see grass in the garden. |
+| s36-6 | I see grass in the garden. | 정원에 풀이 보여요. |  | I see grass / in the garden. |
 | s37-1 | This is my bed. | 이건 내 침대예요. | p08 | This is / my bed. |
-| s37-2 | The chair is next to the desk. | 의자는 책상 옆에 있어요. | p26 | The chair is next to the desk. |
-| s37-3 | There is a lamp on the table. | 탁자 위에 등이 있어요. | p24 | There is / a lamp on the table. |
+| s37-2 | The chair is next to the desk. | 의자는 책상 옆에 있어요. | p26 | The chair is / next to the desk. |
+| s37-3 | There is a lamp on the table. | 탁자 위에 등이 있어요. | p24 | There is / a lamp / on the table. |
 | s37-4 | The sofa is big. | 소파가 커요. |  | The sofa is big. |
 | s37-5 | Where is the bookshelf? | 책장은 어디에 있나요? | p25 | Where is the bookshelf? |
-| s37-6 | The mirror is on the wall. | 거울은 벽에 있어요. | p26 | The mirror is on the wall. |
+| s37-6 | The mirror is on the wall. | 거울은 벽에 있어요. | p26 | The mirror is / on the wall. |
 | s38-1 | This is a comb. | 이건 빗이에요. | p08 | This is / a comb. |
 | s38-2 | Those are towels. | 저것들은 수건이에요. | p22 | Those are towels. |
-| s38-3 | The basket is under the sink. | 바구니는 세면대 아래에 있어요. | p26 | The basket is under the sink. |
-| s38-4 | I have an umbrella. | 우산이 있어요. | p12 | I have / an umbrella. |
+| s38-3 | The basket is under the sink. | 바구니는 세면대 아래에 있어요. | p26 | The basket is / under the sink. |
+| s38-4 | I have an umbrella. | 우산이 있어요. | p12 | I have an umbrella. |
 | s38-5 | Where is my key? | 내 열쇠는 어디에 있나요? | p25 | Where is my key? |
-| s38-6 | The clock is on the wall. | 시계가 벽에 있어요. | p26 | The clock is on the wall. |
+| s38-6 | The clock is on the wall. | 시계가 벽에 있어요. | p26 | The clock is / on the wall. |
 | s39-1 | This is my red hat. | 이건 내 빨간 모자예요. | p08 | This is / my red hat. |
-| s39-2 | These are my blue pants. | 이건 내 파란 바지예요. | p22 | These are my blue pants. |
+| s39-2 | These are my blue pants. | 이건 내 파란 바지예요. | p22 | These are / my blue pants. |
 | s39-3 | The dress is pretty. | 원피스가 예뻐요. |  | The dress is pretty. |
 | s39-4 | My boots are wet. | 내 장화가 젖었어요. |  | My boots are wet. |
 | s39-5 | Where are my gloves? | 내 장갑은 어디에 있나요? | p25 | Where are my gloves? |
-| s39-6 | She has a yellow scarf. | 그 아이는 노란 목도리가 있어요. | p27 | She has a yellow scarf. |
+| s39-6 | She has a yellow scarf. | 그 아이는 노란 목도리가 있어요. | p27 | She has / a yellow scarf. |
 | s40-1 | That is a bus. | 저건 버스예요. | p20 | That is / a bus. |
-| s40-2 | The car has four wheels. | 자동차는 바퀴가 네 개예요. |  | The car has four wheels. |
-| s40-3 | There is a train at the station. | 역에 기차가 있어요. | p24 | There is / a train at the station. |
-| s40-4 | The boat is on the water. | 배는 물 위에 있어요. | p26 | The boat is on the water. |
+| s40-2 | The car has four wheels. | 자동차는 바퀴가 네 개예요. |  | The car has / four wheels. |
+| s40-3 | There is a train at the station. | 역에 기차가 있어요. | p24 | There is / a train / at the station. |
+| s40-4 | The boat is on the water. | 배는 물 위에 있어요. | p26 | The boat is / on the water. |
 | s40-5 | This is my bike. | 이건 내 자전거예요. | p08 | This is / my bike. |
-| s40-6 | The airplane is in the sky. | 비행기가 하늘에 있어요. | p26 | The airplane is in the sky. |
-| s40-7 | The truck is behind the car. | 트럭이 자동차 뒤에 있어요. | p26 | The truck is behind the car. |
+| s40-6 | The airplane is in the sky. | 비행기가 하늘에 있어요. | p26 | The airplane is / in the sky. |
+| s40-7 | The truck is behind the car. | 트럭이 자동차 뒤에 있어요. | p26 | The truck is / behind the car. |
 | s41-1 | What color is it? | 무슨 색이니? | p28 | What color is it? |
 | s41-2 | It's red. | 빨간색이에요. | p21 | It's red. |
 | s41-3 | My bag is purple. | 내 가방은 보라색이에요. |  | My bag is purple. |
 | s41-4 | The sky is blue. | 하늘은 파란색이에요. |  | The sky is blue. |
 | s41-5 | This flower is pink. | 이 꽃은 분홍색이에요. |  | This flower is pink. |
-| s41-6 | The cat is black and white. | 고양이는 검은색과 흰색이에요. |  | The cat is black and white. |
+| s41-6 | The cat is black and white. | 고양이는 검은색과 흰색이에요. |  | The cat is / black and white. |
 | s41-7 | I like the brown bear. | 나는 갈색 곰이 좋아요. | p10 | I like / the brown bear. |
-| s42-1 | How many apples do you have? | 사과가 몇 개 있니? | p23 | How many apples do you have? |
-| s42-2 | I have three apples. | 사과 세 개가 있어요. | p12 | I have / three apples. |
-| s42-3 | There are five ducks. | 오리 다섯 마리가 있어요. | p24 | There are / five ducks. |
+| s42-1 | How many apples do you have? | 사과가 몇 개 있니? | p23 | How many apples / do you have? |
+| s42-2 | I have three apples. | 사과 세 개가 있어요. | p12 | I have three apples. |
+| s42-3 | There are five ducks. | 오리 다섯 마리가 있어요. | p24 | There are five ducks. |
 | s42-4 | I see six birds. | 새 여섯 마리가 보여요. |  | I see six birds. |
-| s42-5 | There are eight crayons in the box. | 상자에 크레용 여덟 개가 있어요. | p24 | There are / eight crayons in the box. |
-| s42-6 | I have nine stickers. | 스티커 아홉 개가 있어요. | p12 | I have / nine stickers. |
-| s42-7 | Let's count to ten. | 열까지 세어 보자. | p18 | Let's / count to ten. |
+| s42-5 | There are eight crayons in the box. | 상자에 크레용 여덟 개가 있어요. | p24 | There are / eight crayons / in the box. |
+| s42-6 | I have nine stickers. | 스티커 아홉 개가 있어요. | p12 | I have nine stickers. |
+| s42-7 | Let's count to ten. | 열까지 세어 보자. | p18 | Let's count to ten. |
 | s43-1 | It's small and round. | 작고 둥글어요. | p21 | It's small and round. |
 | s43-2 | This is a square. | 이건 정사각형이에요. | p08 | This is / a square. |
 | s43-3 | That is a triangle. | 저건 삼각형이에요. | p20 | That is / a triangle. |
@@ -1453,115 +1453,115 @@
 | s43-5 | The pencil is short. | 연필이 짧아요. |  | The pencil is short. |
 | s43-6 | This stone is heavy. | 이 돌은 무거워요. |  | This stone is heavy. |
 | s43-7 | The circle is orange. | 동그라미는 주황색이에요. |  | The circle is orange. |
-| s44-1 | The ball is under the table. | 공이 탁자 아래에 있어요. | p26 | The ball is under the table. |
-| s44-2 | There is a book on the desk. | 책상 위에 책이 있어요. | p24 | There is / a book on the desk. |
+| s44-1 | The ball is under the table. | 공이 탁자 아래에 있어요. | p26 | The ball is / under the table. |
+| s44-2 | There is a book on the desk. | 책상 위에 책이 있어요. | p24 | There is / a book / on the desk. |
 | s44-3 | Where is my bag? | 내 가방은 어디에 있나요? | p25 | Where is my bag? |
-| s44-4 | The cat is behind the door. | 고양이가 문 뒤에 있어요. | p26 | The cat is behind the door. |
-| s44-5 | The shoes are next to the bed. | 신발은 침대 옆에 있어요. | p26 | The shoes are next to the bed. |
-| s44-6 | The toy is between the boxes. | 장난감이 상자들 사이에 있어요. | p26 | The toy is between the boxes. |
-| s45-1 | I can run. | 나는 달릴 수 있어요. | p29 | I can / run. |
-| s45-2 | I can walk slowly. | 나는 천천히 걸을 수 있어요. | p29 | I can / walk slowly. |
-| s45-3 | I'm running in the park. | 나는 공원에서 달리고 있어요. | p32 | I'm / running in the park. |
+| s44-4 | The cat is behind the door. | 고양이가 문 뒤에 있어요. | p26 | The cat is / behind the door. |
+| s44-5 | The shoes are next to the bed. | 신발은 침대 옆에 있어요. | p26 | The shoes are / next to the bed. |
+| s44-6 | The toy is between the boxes. | 장난감이 상자들 사이에 있어요. | p26 | The toy is / between the boxes. |
+| s45-1 | I can run. | 나는 달릴 수 있어요. | p29 | I can run. |
+| s45-2 | I can walk slowly. | 나는 천천히 걸을 수 있어요. | p29 | I can walk slowly. |
+| s45-3 | I'm running in the park. | 나는 공원에서 달리고 있어요. | p32 | I'm running / in the park. |
 | s45-4 | Can you run fast? | 빨리 달릴 수 있니? | p31 | Can you / run fast? |
-| s45-5 | Let's walk together. | 같이 걷자. | p18 | Let's / walk together. |
-| s45-6 | I can't run that fast. | 나는 그렇게 빨리 달릴 수 없어요. | p30 | I can't run that fast. |
-| s46-1 | I can jump high. | 나는 높이 뛸 수 있어요. | p29 | I can / jump high. |
+| s45-5 | Let's walk together. | 같이 걷자. | p18 | Let's walk together. |
+| s45-6 | I can't run that fast. | 나는 그렇게 빨리 달릴 수 없어요. | p30 | I can't / run that fast. |
+| s46-1 | I can jump high. | 나는 높이 뛸 수 있어요. | p29 | I can jump high. |
 | s46-2 | Can you hop on one foot? | 한 발로 뛸 수 있니? | p31 | Can you / hop on one foot? |
-| s46-3 | I'm jumping over a line. | 나는 선을 뛰어넘고 있어요. | p32 | I'm / jumping over a line. |
+| s46-3 | I'm jumping over a line. | 나는 선을 뛰어넘고 있어요. | p32 | I'm jumping / over a line. |
 | s46-4 | He is jumping. | 그 아이는 뛰고 있어요. | p33 | He is jumping. |
 | s46-5 | I can't fly. | 나는 날 수 없어요. | p30 | I can't fly. |
-| s46-6 | Let's jump three times. | 세 번 뛰어 보자. | p18 | Let's / jump three times. |
-| s47-1 | I can swim. | 나는 수영할 수 있어요. | p29 | I can / swim. |
-| s47-2 | Can you swim? | 수영할 수 있니? | p31 | Can you / swim? |
+| s46-6 | Let's jump three times. | 세 번 뛰어 보자. | p18 | Let's jump / three times. |
+| s47-1 | I can swim. | 나는 수영할 수 있어요. | p29 | I can swim. |
+| s47-2 | Can you swim? | 수영할 수 있니? | p31 | Can you swim? |
 | s47-3 | Yes, I can. | 네, 할 수 있어요. |  | Yes, I can. |
 | s47-4 | No, I can't. | 아니요, 할 수 없어요. |  | No, I can't. |
-| s47-5 | I'm swimming with my dad. | 나는 아빠와 수영하고 있어요. | p32 | I'm / swimming with my dad. |
+| s47-5 | I'm swimming with my dad. | 나는 아빠와 수영하고 있어요. | p32 | I'm swimming / with my dad. |
 | s47-6 | I can kick my legs. | 나는 다리로 물장구를 칠 수 있어요. | p29 | I can / kick my legs. |
 | s47-7 | I can't swim alone. | 나는 혼자 수영할 수 없어요. | p30 | I can't swim alone. |
 | s48-1 | I can kick a ball. | 나는 공을 찰 수 있어요. | p29 | I can / kick a ball. |
 | s48-2 | Can you catch the ball? | 공을 잡을 수 있니? | p31 | Can you / catch the ball? |
-| s48-3 | I'm playing soccer. | 나는 축구하고 있어요. | p32 | I'm / playing soccer. |
+| s48-3 | I'm playing soccer. | 나는 축구하고 있어요. | p32 | I'm playing soccer. |
 | s48-4 | She is throwing a ball. | 그 아이는 공을 던지고 있어요. | p33 | She is throwing a ball. |
 | s48-5 | I like riding my bike. | 나는 자전거 타기를 좋아해요. | p34 | I like / riding my bike. |
-| s48-6 | Let's practice together. | 같이 연습하자. | p18 | Let's / practice together. |
-| s49-1 | I'm reading a book. | 나는 책을 읽고 있어요. | p32 | I'm / reading a book. |
+| s48-6 | Let's practice together. | 같이 연습하자. | p18 | Let's practice together. |
+| s49-1 | I'm reading a book. | 나는 책을 읽고 있어요. | p32 | I'm reading a book. |
 | s49-2 | I can read this word. | 나는 이 단어를 읽을 수 있어요. | p29 | I can / read this word. |
 | s49-3 | Can you read to me? | 나에게 읽어 줄 수 있니? | p31 | Can you / read to me? |
 | s49-4 | I like reading stories. | 나는 이야기 읽는 걸 좋아해요. | p34 | I like / reading stories. |
 | s49-5 | What are you doing? | 뭐 하고 있니? | p35 | What are you doing? |
 | s49-6 | She is turning the page. | 그 아이는 책장을 넘기고 있어요. | p33 | She is turning the page. |
 | s50-1 | I can write my name. | 나는 내 이름을 쓸 수 있어요. | p29 | I can / write my name. |
-| s50-2 | I'm writing a letter. | 나는 편지를 쓰고 있어요. | p32 | I'm / writing a letter. |
+| s50-2 | I'm writing a letter. | 나는 편지를 쓰고 있어요. | p32 | I'm writing a letter. |
 | s50-3 | Can you spell your name? | 이름의 철자를 말할 수 있니? | p31 | Can you / spell your name? |
-| s50-4 | I can't find my pencil. | 내 연필을 찾을 수 없어요. | p30 | I can't find my pencil. |
+| s50-4 | I can't find my pencil. | 내 연필을 찾을 수 없어요. | p30 | I can't / find my pencil. |
 | s50-5 | He is using an eraser. | 그 아이는 지우개를 쓰고 있어요. | p33 | He is using an eraser. |
 | s50-6 | I like writing in my notebook. | 나는 공책에 쓰는 걸 좋아해요. | p34 | I like / writing in my notebook. |
-| s51-1 | I'm drawing a cat. | 나는 고양이를 그리고 있어요. | p32 | I'm / drawing a cat. |
-| s51-2 | I like drawing. | 나는 그림 그리기를 좋아해요. | p34 | I like / drawing. |
+| s51-1 | I'm drawing a cat. | 나는 고양이를 그리고 있어요. | p32 | I'm drawing a cat. |
+| s51-2 | I like drawing. | 나는 그림 그리기를 좋아해요. | p34 | I like drawing. |
 | s51-3 | I can draw a house. | 나는 집을 그릴 수 있어요. | p29 | I can / draw a house. |
 | s51-4 | She is painting a flower. | 그 아이는 꽃 그림에 색을 칠하고 있어요. | p33 | She is painting a flower. |
 | s51-5 | Can you draw a star? | 별을 그릴 수 있니? | p31 | Can you / draw a star? |
-| s51-6 | I'm using a green crayon. | 나는 초록 크레용을 쓰고 있어요. | p32 | I'm / using a green crayon. |
+| s51-6 | I'm using a green crayon. | 나는 초록 크레용을 쓰고 있어요. | p32 | I'm using a green crayon. |
 | s52-1 | She is singing. | 그 아이는 노래하고 있어요. | p33 | She is singing. |
 | s52-2 | I can sing this song. | 나는 이 노래를 부를 수 있어요. | p29 | I can / sing this song. |
 | s52-3 | I like singing with you. | 나는 너와 노래하는 걸 좋아해요. | p34 | I like / singing with you. |
-| s52-4 | Can you sing softly? | 조용히 노래할 수 있니? | p31 | Can you / sing softly? |
-| s52-5 | I'm listening to music. | 나는 음악을 듣고 있어요. | p32 | I'm / listening to music. |
-| s52-6 | Let's sing again. | 다시 노래하자. | p18 | Let's / sing again. |
+| s52-4 | Can you sing softly? | 조용히 노래할 수 있니? | p31 | Can you sing softly? |
+| s52-5 | I'm listening to music. | 나는 음악을 듣고 있어요. | p32 | I'm listening to music. |
+| s52-6 | Let's sing again. | 다시 노래하자. | p18 | Let's sing again. |
 | s53-1 | He is dancing. | 그 아이는 춤추고 있어요. | p33 | He is dancing. |
 | s53-2 | I can clap my hands. | 나는 손뼉을 칠 수 있어요. | p29 | I can / clap my hands. |
-| s53-3 | I'm moving my feet. | 나는 발을 움직이고 있어요. | p32 | I'm / moving my feet. |
-| s53-4 | Can you turn around? | 한 바퀴 돌 수 있니? | p31 | Can you / turn around? |
+| s53-3 | I'm moving my feet. | 나는 발을 움직이고 있어요. | p32 | I'm moving my feet. |
+| s53-4 | Can you turn around? | 한 바퀴 돌 수 있니? | p31 | Can you turn around? |
 | s53-5 | I like dancing to music. | 나는 음악에 맞춰 춤추는 걸 좋아해요. | p34 | I like / dancing to music. |
-| s53-6 | Let's dance together. | 함께 춤추자. | p18 | Let's / dance together. |
-| s54-1 | Let's play together. | 같이 놀자. | p18 | Let's / play together. |
-| s54-2 | I'm playing with my friends. | 나는 친구들과 놀고 있어요. | p32 | I'm / playing with my friends. |
+| s53-6 | Let's dance together. | 함께 춤추자. | p18 | Let's dance together. |
+| s54-1 | Let's play together. | 같이 놀자. | p18 | Let's play together. |
+| s54-2 | I'm playing with my friends. | 나는 친구들과 놀고 있어요. | p32 | I'm playing / with my friends. |
 | s54-3 | I can share my toys. | 나는 장난감을 함께 쓸 수 있어요. | p29 | I can / share my toys. |
-| s54-4 | She is hiding behind the tree. | 그 아이는 나무 뒤에 숨어 있어요. | p33 | She is hiding behind the tree. |
-| s54-5 | Can you find me? | 나를 찾을 수 있니? | p31 | Can you / find me? |
+| s54-4 | She is hiding behind the tree. | 그 아이는 나무 뒤에 숨어 있어요. | p33 | She is hiding / behind the tree. |
+| s54-5 | Can you find me? | 나를 찾을 수 있니? | p31 | Can you find me? |
 | s54-6 | I like taking turns. | 나는 차례를 번갈아 하는 게 좋아요. | p34 | I like / taking turns. |
-| s55-1 | I like swimming. | 나는 수영을 좋아해요. | p34 | I like / swimming. |
+| s55-1 | I like swimming. | 나는 수영을 좋아해요. | p34 | I like swimming. |
 | s55-2 | I like playing outside. | 나는 밖에서 노는 걸 좋아해요. | p34 | I like / playing outside. |
 | s55-3 | I like making things. | 나는 무언가 만들기를 좋아해요. | p34 | I like / making things. |
-| s55-4 | I don't like waiting. | 나는 기다리는 걸 좋아하지 않아요. | p15 | I don't like waiting. |
+| s55-4 | I don't like waiting. | 나는 기다리는 걸 좋아하지 않아요. | p15 | I don't like / waiting. |
 | s55-5 | Do you like dancing? | 춤추는 걸 좋아하니? | p16 | Do you like dancing? |
 | s55-6 | I like helping my mom. | 나는 엄마를 도와드리는 걸 좋아해요. | p34 | I like / helping my mom. |
 | s55-7 | I like walking in the rain. | 나는 빗속에서 걷는 걸 좋아해요. | p34 | I like / walking in the rain. |
-| s56-1 | I can do it. | 나는 할 수 있어요. | p29 | I can / do it. |
-| s56-2 | I can't do it yet. | 아직은 할 수 없어요. | p30 | I can't do it yet. |
-| s56-3 | Can you help me? | 도와줄 수 있니? | p31 | Can you / help me? |
-| s56-4 | I can try again. | 나는 다시 해 볼 수 있어요. | p29 | I can / try again. |
+| s56-1 | I can do it. | 나는 할 수 있어요. | p29 | I can do it. |
+| s56-2 | I can't do it yet. | 아직은 할 수 없어요. | p30 | I can't / do it yet. |
+| s56-3 | Can you help me? | 도와줄 수 있니? | p31 | Can you help me? |
+| s56-4 | I can try again. | 나는 다시 해 볼 수 있어요. | p29 | I can try again. |
 | s56-5 | I can tie my shoes. | 나는 신발 끈을 묶을 수 있어요. | p29 | I can / tie my shoes. |
-| s56-6 | I can't reach the shelf. | 선반에 손이 닿지 않아요. | p30 | I can't reach the shelf. |
+| s56-6 | I can't reach the shelf. | 선반에 손이 닿지 않아요. | p30 | I can't / reach the shelf. |
 | s56-7 | I can learn something new. | 나는 새로운 걸 배울 수 있어요. | p29 | I can / learn something new. |
 | s57-1 | Can I come in? | 들어가도 될까요? | p36 | Can I come in? |
-| s57-2 | I'm ready for school. | 학교 갈 준비가 됐어요. |  | I'm / ready for school. |
+| s57-2 | I'm ready for school. | 학교 갈 준비가 됐어요. |  | I'm ready for school. |
 | s57-3 | This is our classroom. | 여기는 우리 교실이에요. | p08 | This is / our classroom. |
 | s57-4 | It's my turn. | 내 차례예요. |  | It's my turn. |
 | s57-5 | Can I sit here? | 여기 앉아도 될까요? | p36 | Can I sit here? |
-| s57-6 | Let's line up. | 줄을 서자. | p18 | Let's / line up. |
+| s57-6 | Let's line up. | 줄을 서자. | p18 | Let's line up. |
 | s57-7 | Please wait for me. | 나를 기다려 줘. | p17 | Please wait for me. |
-| s58-1 | Can I use your pencil? | 네 연필을 써도 될까? | p36 | Can I use your pencil? |
+| s58-1 | Can I use your pencil? | 네 연필을 써도 될까? | p36 | Can I / use your pencil? |
 | s58-2 | I don't understand. | 이해가 안 돼요. | p15 | I don't understand. |
 | s58-3 | Please say that again. | 다시 말해 주세요. | p17 | Please say that again. |
-| s58-4 | I have a question. | 질문이 있어요. | p12 | I have / a question. |
-| s58-5 | Can I open the window? | 창문을 열어도 될까요? | p36 | Can I open the window? |
+| s58-4 | I have a question. | 질문이 있어요. | p12 | I have a question. |
+| s58-5 | Can I open the window? | 창문을 열어도 될까요? | p36 | Can I / open the window? |
 | s58-6 | Listen carefully. | 잘 들어 보렴. | p17 | Listen carefully. |
 | s58-7 | Please raise your hand. | 손을 들어 주세요. | p17 | Please raise your hand. |
-| s59-1 | What do you want to play? | 무엇을 하고 놀고 싶니? | p43 | What do you want to play? |
-| s59-2 | I'd like to play a game. | 게임을 하고 싶어요. | p39 | I'd like to play a game. |
-| s59-3 | Would you like to join us? | 우리와 함께할래? | p38 | Would you like / to join us? |
+| s59-1 | What do you want to play? | 무엇을 하고 놀고 싶니? | p43 | What do you want to / play? |
+| s59-2 | I'd like to play a game. | 게임을 하고 싶어요. | p39 | I'd like to / play a game. |
+| s59-3 | Would you like to join us? | 우리와 함께할래? | p38 | Would you like to / join us? |
 | s59-4 | That sounds fun. | 재미있겠다. |  | That sounds fun. |
-| s59-5 | Which game do you want? | 어떤 게임을 하고 싶니? | p41 | Which game do you want? |
-| s59-6 | Let's take turns. | 번갈아 하자. | p18 | Let's / take turns. |
-| s59-7 | What do you want to draw? | 무엇을 그리고 싶니? | p43 | What do you want to draw? |
-| s60-1 | Can I play with you? | 같이 놀아도 될까? | p36 | Can I play with you? |
-| s60-2 | Can I go on the slide? | 미끄럼틀 타도 될까요? | p36 | Can I go on the slide? |
+| s59-5 | Which game do you want? | 어떤 게임을 하고 싶니? | p41 | Which game / do you want? |
+| s59-6 | Let's take turns. | 번갈아 하자. | p18 | Let's take turns. |
+| s59-7 | What do you want to draw? | 무엇을 그리고 싶니? | p43 | What do you want to / draw? |
+| s60-1 | Can I play with you? | 같이 놀아도 될까? | p36 | Can I / play with you? |
+| s60-2 | Can I go on the slide? | 미끄럼틀 타도 될까요? | p36 | Can I / go on the slide? |
 | s60-3 | Please push me gently. | 살살 밀어 주세요. | p17 | Please push me gently. |
 | s60-4 | Would you like a turn? | 한번 해 볼래? | p38 | Would you like / a turn? |
-| s60-5 | Let's go to the swings. | 그네 타러 가자. | p18 | Let's / go to the swings. |
-| s60-6 | Wait until I get down. | 내가 내려갈 때까지 기다려 줘. | p17 | Wait until I get down. |
-| s61-1 | I'd like a sandwich, please. | 샌드위치 주세요. | p39 | I'd like a sandwich, please. |
+| s60-5 | Let's go to the swings. | 그네 타러 가자. | p18 | Let's go / to the swings. |
+| s60-6 | Wait until I get down. | 내가 내려갈 때까지 기다려 줘. | p17 | Wait / until I get down. |
+| s61-1 | I'd like a sandwich, please. | 샌드위치 주세요. | p39 | I'd like / a sandwich, please. |
 | s61-2 | Can I have some milk? | 우유 좀 주실 수 있나요? | p37 | Can I have / some milk? |
 | s61-3 | Would you like some juice? | 주스 좀 마실래? | p38 | Would you like / some juice? |
 | s61-4 | Yes, please. | 네, 주세요. |  | Yes, please. |
@@ -1570,124 +1570,124 @@
 | s61-7 | Can I have some water? | 물 좀 주실 수 있나요? | p37 | Can I have / some water? |
 | s62-1 | How much is this? | 이건 얼마예요? | p40 | How much is this? |
 | s62-2 | I'd like two apples. | 사과 두 개 주세요. | p39 | I'd like two apples. |
-| s62-3 | Which color do you want? | 어떤 색을 원하니? | p41 | Which color do you want? |
+| s62-3 | Which color do you want? | 어떤 색을 원하니? | p41 | Which color / do you want? |
 | s62-4 | Can I have a bag? | 봉투 좀 주실 수 있나요? | p37 | Can I have / a bag? |
 | s62-5 | It's three dollars. | 3달러예요. |  | It's three dollars. |
 | s62-6 | Here you are. | 여기 있어요. |  | Here you are. |
 | s62-7 | We need some eggs. | 우리는 달걀이 좀 필요해요. |  | We need some eggs. |
-| s63-1 | How do I get to the park? | 공원에 어떻게 가나요? | p42 | How do I get to the park? |
+| s63-1 | How do I get to the park? | 공원에 어떻게 가나요? | p42 | How do I get to / the park? |
 | s63-2 | Where is the library? | 도서관은 어디에 있나요? | p25 | Where is the library? |
 | s63-3 | Go straight. | 곧장 가세요. | p17 | Go straight. |
-| s63-4 | Turn left at the corner. | 모퉁이에서 왼쪽으로 도세요. | p17 | Turn left at the corner. |
+| s63-4 | Turn left at the corner. | 모퉁이에서 왼쪽으로 도세요. | p17 | Turn left / at the corner. |
 | s63-5 | Turn right here. | 여기서 오른쪽으로 도세요. | p17 | Turn right here. |
 | s63-6 | It's next to the school. | 학교 옆에 있어요. |  | It's next to the school. |
-| s64-1 | Can you help me open this? | 이것 여는 걸 도와줄 수 있니? | p31 | Can you / help me open this? |
+| s64-1 | Can you help me open this? | 이것 여는 걸 도와줄 수 있니? | p31 | Can you help me / open this? |
 | s64-2 | I need some help, please. | 도움이 좀 필요해요. | p04 | I need / some help, please. |
-| s64-3 | I'm lost. | 길을 잃었어요. |  | I'm / lost. |
+| s64-3 | I'm lost. | 길을 잃었어요. |  | I'm lost. |
 | s64-4 | Please call my mom. | 우리 엄마에게 전화해 주세요. | p17 | Please call my mom. |
-| s64-5 | I can't find my bag. | 내 가방을 찾을 수 없어요. | p30 | I can't find my bag. |
-| s64-6 | Thank you for helping me. | 도와줘서 고마워요. |  | Thank you for helping me. |
+| s64-5 | I can't find my bag. | 내 가방을 찾을 수 없어요. | p30 | I can't / find my bag. |
+| s64-6 | Thank you for helping me. | 도와줘서 고마워요. |  | Thank you / for helping me. |
 | s64-7 | Please stay with me. | 나와 함께 있어 주세요. | p17 | Please stay with me. |
 | s65-1 | Can I go outside? | 밖에 나가도 될까요? | p36 | Can I go outside? |
-| s65-2 | Can I use the bathroom? | 화장실에 가도 될까요? | p36 | Can I use the bathroom? |
+| s65-2 | Can I use the bathroom? | 화장실에 가도 될까요? | p36 | Can I / use the bathroom? |
 | s65-3 | Can I have a cookie? | 쿠키 하나 먹어도 될까요? | p37 | Can I have / a cookie? |
 | s65-4 | Yes, you can. | 그래, 해도 돼. |  | Yes, you can. |
 | s65-5 | Not right now. | 지금은 안 돼. |  | Not right now. |
-| s65-6 | Can I borrow this book? | 이 책을 빌려도 될까요? | p36 | Can I borrow this book? |
-| s66-1 | What do you want to eat? | 무엇을 먹고 싶니? | p43 | What do you want to eat? |
+| s65-6 | Can I borrow this book? | 이 책을 빌려도 될까요? | p36 | Can I / borrow this book? |
+| s66-1 | What do you want to eat? | 무엇을 먹고 싶니? | p43 | What do you want to / eat? |
 | s66-2 | I'd like some soup. | 수프를 좀 먹고 싶어요. | p39 | I'd like some soup. |
-| s66-3 | Which book do you want? | 어떤 책을 원하니? | p41 | Which book do you want? |
+| s66-3 | Which book do you want? | 어떤 책을 원하니? | p41 | Which book / do you want? |
 | s66-4 | I want this one. | 이걸 원해요. | p02 | I want / this one. |
 | s66-5 | Who is your teacher? | 선생님이 누구시니? |  | Who is your teacher? |
-| s66-6 | Her name is Ms. Lee. | 선생님 이름은 이 선생님이에요. |  | Her name is Ms. Lee. |
-| s66-7 | What do you want to drink? | 무엇을 마시고 싶니? | p43 | What do you want to drink? |
-| s67-1 | Let's make a puzzle. | 퍼즐을 만들어 보자. | p18 | Let's / make a puzzle. |
-| s67-2 | Would you like to read a book? | 책 읽을래? | p38 | Would you like / to read a book? |
+| s66-6 | Her name is Ms. Lee. | 선생님 이름은 이 선생님이에요. |  | Her name is / Ms. Lee. |
+| s66-7 | What do you want to drink? | 무엇을 마시고 싶니? | p43 | What do you want to / drink? |
+| s67-1 | Let's make a puzzle. | 퍼즐을 만들어 보자. | p18 | Let's make a puzzle. |
+| s67-2 | Would you like to read a book? | 책 읽을래? | p38 | Would you like to / read a book? |
 | s67-3 | How about a picnic? | 소풍은 어때? |  | How about a picnic? |
 | s67-4 | That's a good idea. | 좋은 생각이야. |  | That's a good idea. |
-| s67-5 | Let's ask Mom. | 엄마에게 여쭤보자. | p18 | Let's / ask Mom. |
+| s67-5 | Let's ask Mom. | 엄마에게 여쭤보자. | p18 | Let's ask Mom. |
 | s67-6 | Would you like some fruit? | 과일 좀 먹을래? | p38 | Would you like / some fruit? |
 | s68-1 | Maybe later. | 나중에 할래. |  | Maybe later. |
-| s68-2 | I don't want to, thank you. | 하고 싶지 않아, 고마워. | p15 | I don't want to, thank you. |
+| s68-2 | I don't want to, thank you. | 하고 싶지 않아, 고마워. | p15 | I don't want to, / thank you. |
 | s68-3 | I'd rather stay here. | 나는 여기 있고 싶어. |  | I'd rather stay here. |
 | s68-4 | Please stop. | 그만해 줘. | p17 | Please stop. |
 | s68-5 | I don't like that. | 나는 그게 싫어. | p15 | I don't like that. |
-| s68-6 | That's okay. Maybe next time. | 괜찮아. 다음에 하자. |  | That's okay. Maybe next time. |
-| s68-7 | No, I don't want a hug. | 아니요, 안기고 싶지 않아요. |  | No, I don't want a hug. |
+| s68-6 | That's okay. Maybe next time. | 괜찮아. 다음에 하자. |  | That's okay. / Maybe next time. |
+| s68-7 | No, I don't want a hug. | 아니요, 안기고 싶지 않아요. |  | No, / I don't want a hug. |
 | s69-1 | Today is Monday. | 오늘은 월요일이에요. |  | Today is Monday. |
 | s69-2 | Yesterday was Sunday. | 어제는 일요일이었어요. |  | Yesterday was Sunday. |
 | s69-3 | Tomorrow is Tuesday. | 내일은 화요일이에요. |  | Tomorrow is Tuesday. |
 | s69-4 | I was happy yesterday. | 나는 어제 행복했어요. |  | I was happy yesterday. |
-| s69-5 | I will play tomorrow. | 나는 내일 놀 거예요. | p46 | I will / play tomorrow. |
-| s69-6 | I ate an apple yesterday. | 나는 어제 사과를 먹었어요. | p44 | I ate an apple yesterday. |
-| s69-7 | I went to school today. | 나는 오늘 학교에 갔어요. | p44 | I went to school today. |
+| s69-5 | I will play tomorrow. | 나는 내일 놀 거예요. | p46 | I will play tomorrow. |
+| s69-6 | I ate an apple yesterday. | 나는 어제 사과를 먹었어요. | p44 | I ate an apple / yesterday. |
+| s69-7 | I went to school today. | 나는 오늘 학교에 갔어요. | p44 | I went to school / today. |
 | s70-1 | It's seven o'clock. | 일곱 시예요. |  | It's seven o'clock. |
-| s70-2 | I eat lunch at noon. | 나는 정오에 점심을 먹어요. | p14 | I eat lunch at noon. |
-| s70-3 | I read in the evening. | 나는 저녁에 책을 읽어요. | p14 | I read in the evening. |
-| s70-4 | I will sleep early tonight. | 나는 오늘 밤 일찍 잘 거예요. | p46 | I will / sleep early tonight. |
-| s70-5 | I played in the afternoon. | 나는 오후에 놀았어요. | p44 | I played in the afternoon. |
+| s70-2 | I eat lunch at noon. | 나는 정오에 점심을 먹어요. | p14 | I eat lunch / at noon. |
+| s70-3 | I read in the evening. | 나는 저녁에 책을 읽어요. | p14 | I read / in the evening. |
+| s70-4 | I will sleep early tonight. | 나는 오늘 밤 일찍 잘 거예요. | p46 | I will sleep early / tonight. |
+| s70-5 | I played in the afternoon. | 나는 오후에 놀았어요. | p44 | I played / in the afternoon. |
 | s70-6 | It's time for dinner. | 저녁 먹을 시간이야. |  | It's time for dinner. |
-| s70-7 | I saw the moon last night. | 나는 어젯밤 달을 봤어요. | p44 | I saw the moon last night. |
+| s70-7 | I saw the moon last night. | 나는 어젯밤 달을 봤어요. | p44 | I saw the moon / last night. |
 | s71-1 | Today is Wednesday. | 오늘은 수요일이에요. |  | Today is Wednesday. |
-| s71-2 | We have music class on Thursday. | 우리는 목요일에 음악 수업이 있어요. |  | We have music class on Thursday. |
-| s71-3 | I will see you on Friday. | 금요일에 만나자. | p46 | I will / see you on Friday. |
+| s71-2 | We have music class on Thursday. | 우리는 목요일에 음악 수업이 있어요. |  | We have music class / on Thursday. |
+| s71-3 | I will see you on Friday. | 금요일에 만나자. | p46 | I will see you / on Friday. |
 | s71-4 | Saturday is my favorite day. | 토요일은 내가 가장 좋아하는 날이에요. |  | Saturday is my favorite day. |
 | s71-5 | My birthday is in May. | 내 생일은 5월이에요. | p26 | My birthday is in May. |
 | s71-6 | What day is it today? | 오늘은 무슨 요일이니? |  | What day is it today? |
-| s71-7 | We will visit Grandma this weekend. | 우리는 이번 주말에 할머니 댁에 갈 거예요. |  | We will visit Grandma this weekend. |
+| s71-7 | We will visit Grandma this weekend. | 우리는 이번 주말에 할머니 댁에 갈 거예요. |  | We will visit Grandma / this weekend. |
 | s72-1 | It's sunny today. | 오늘은 화창해요. | p21 | It's sunny today. |
 | s72-2 | It was rainy yesterday. | 어제는 비가 왔어요. |  | It was rainy yesterday. |
 | s72-3 | It's windy outside. | 밖에 바람이 불어요. | p21 | It's windy outside. |
-| s72-4 | I like spring because it's warm. | 봄은 따뜻해서 좋아요. | p34, p49 | I like / spring / because it's warm. |
+| s72-4 | I like spring because it's warm. | 봄은 따뜻해서 좋아요. | p34, p49 | I like spring / because it's warm. |
 | s72-5 | It snows in winter. | 겨울에는 눈이 와요. |  | It snows in winter. |
-| s72-6 | I will wear my boots tomorrow. | 나는 내일 장화를 신을 거예요. | p46 | I will / wear my boots tomorrow. |
-| s72-7 | The leaves fall in autumn. | 가을에는 잎이 떨어져요. |  | The leaves fall in autumn. |
-| s73-1 | I went to the park yesterday. | 나는 어제 공원에 갔어요. | p44 | I went to the park yesterday. |
+| s72-6 | I will wear my boots tomorrow. | 나는 내일 장화를 신을 거예요. | p46 | I will wear my boots / tomorrow. |
+| s72-7 | The leaves fall in autumn. | 가을에는 잎이 떨어져요. |  | The leaves fall / in autumn. |
+| s73-1 | I went to the park yesterday. | 나는 어제 공원에 갔어요. | p44 | I went to the park / yesterday. |
 | s73-2 | I ate an apple. | 나는 사과를 먹었어요. | p44 | I ate an apple. |
-| s73-3 | Did you go to school? | 학교에 갔니? | p45 | Did you go to school? |
+| s73-3 | Did you go to school? | 학교에 갔니? | p45 | Did you / go to school? |
 | s73-4 | Yes, I did. | 네, 갔어요. |  | Yes, I did. |
 | s73-5 | I saw a rabbit. | 나는 토끼를 봤어요. | p44 | I saw a rabbit. |
 | s73-6 | I drank some water. | 나는 물을 좀 마셨어요. | p44 | I drank some water. |
-| s73-7 | I made a card for Mom. | 나는 엄마에게 드릴 카드를 만들었어요. | p44 | I made a card for Mom. |
-| s74-1 | I'm doing my homework now. | 나는 지금 숙제를 하고 있어요. | p32 | I'm / doing my homework now. |
+| s73-7 | I made a card for Mom. | 나는 엄마에게 드릴 카드를 만들었어요. | p44 | I made a card / for Mom. |
+| s74-1 | I'm doing my homework now. | 나는 지금 숙제를 하고 있어요. | p32 | I'm doing my homework / now. |
 | s74-2 | Mom is cooking dinner. | 엄마는 저녁을 만들고 계세요. |  | Mom is cooking dinner. |
 | s74-3 | Dad is washing the dishes. | 아빠는 설거지하고 계세요. |  | Dad is washing the dishes. |
-| s74-4 | I'm waiting for my friend. | 나는 친구를 기다리고 있어요. | p32 | I'm / waiting for my friend. |
+| s74-4 | I'm waiting for my friend. | 나는 친구를 기다리고 있어요. | p32 | I'm waiting / for my friend. |
 | s74-5 | The baby is sleeping. | 아기는 자고 있어요. |  | The baby is sleeping. |
 | s74-6 | We're getting ready to leave. | 우리는 나갈 준비를 하고 있어요. |  | We're getting ready to leave. |
-| s74-7 | I'm drinking water because I'm thirsty. | 나는 목이 말라서 물을 마시고 있어요. | p32, p49 | I'm / drinking water / because I'm / thirsty. |
-| s75-1 | I will help you. | 내가 도와줄게. | p46 | I will / help you. |
+| s74-7 | I'm drinking water because I'm thirsty. | 나는 목이 말라서 물을 마시고 있어요. | p32, p49 | I'm drinking water / because I'm thirsty. |
+| s75-1 | I will help you. | 내가 도와줄게. | p46 | I will help you. |
 | s75-2 | I will clean my room. | 나는 방을 청소할 거예요. | p46 | I will / clean my room. |
-| s75-3 | I will read this book tomorrow. | 나는 내일 이 책을 읽을 거예요. | p46 | I will / read this book tomorrow. |
-| s75-4 | Will you play with me? | 나와 같이 놀래? |  | Will you play with me? |
+| s75-3 | I will read this book tomorrow. | 나는 내일 이 책을 읽을 거예요. | p46 | I will / read this book / tomorrow. |
+| s75-4 | Will you play with me? | 나와 같이 놀래? |  | Will you / play with me? |
 | s75-5 | I will try my best. | 최선을 다할 거예요. | p46 | I will / try my best. |
-| s75-6 | We will go home soon. | 우리는 곧 집에 갈 거예요. |  | We will go home soon. |
-| s75-7 | I won't forget my bag. | 나는 가방을 잊지 않을 거예요. |  | I won't forget my bag. |
-| s76-1 | I'm going to visit my grandma. | 나는 할머니 댁에 갈 거예요. | p32, p47 | I'm / going to visit my grandma. |
-| s76-2 | I'm going to make a cake. | 나는 케이크를 만들 거예요. | p32, p47 | I'm / going to make a cake. |
-| s76-3 | We're going to have a picnic. | 우리는 소풍 갈 거예요. |  | We're going to have a picnic. |
-| s76-4 | I'm going to bring some water. | 나는 물을 좀 가져갈 거예요. | p32, p47 | I'm / going to bring some water. |
-| s76-5 | What are you going to do? | 무엇을 할 계획이니? |  | What are you going to do? |
-| s76-6 | I'm going to practice every day. | 나는 매일 연습할 거예요. | p32, p47 | I'm / going to practice every day. |
-| s77-1 | I like it because it's fun. | 재미있어서 좋아요. | p10, p49 | I like / it / because it's fun. |
-| s77-2 | I'm tired because I ran a lot. | 많이 달려서 피곤해요. | p01, p49 | I'm / tired / because I ran a lot. |
-| s77-3 | I need a coat because it's cold. | 추워서 외투가 필요해요. | p04, p49 | I need / a coat / because it's cold. |
-| s77-4 | I'm happy because you're here. | 네가 여기 있어서 행복해. | p01, p49 | I'm / happy / because you're here. |
+| s75-6 | We will go home soon. | 우리는 곧 집에 갈 거예요. |  | We will / go home soon. |
+| s75-7 | I won't forget my bag. | 나는 가방을 잊지 않을 거예요. |  | I won't / forget my bag. |
+| s76-1 | I'm going to visit my grandma. | 나는 할머니 댁에 갈 거예요. | p32, p47 | I'm going to / visit my grandma. |
+| s76-2 | I'm going to make a cake. | 나는 케이크를 만들 거예요. | p32, p47 | I'm going to / make a cake. |
+| s76-3 | We're going to have a picnic. | 우리는 소풍 갈 거예요. |  | We're going to / have a picnic. |
+| s76-4 | I'm going to bring some water. | 나는 물을 좀 가져갈 거예요. | p32, p47 | I'm going to / bring some water. |
+| s76-5 | What are you going to do? | 무엇을 할 계획이니? |  | What are you going to / do? |
+| s76-6 | I'm going to practice every day. | 나는 매일 연습할 거예요. | p32, p47 | I'm going to / practice every day. |
+| s77-1 | I like it because it's fun. | 재미있어서 좋아요. | p10, p49 | I like it / because it's fun. |
+| s77-2 | I'm tired because I ran a lot. | 많이 달려서 피곤해요. | p01, p49 | I'm tired / because I ran a lot. |
+| s77-3 | I need a coat because it's cold. | 추워서 외투가 필요해요. | p04, p49 | I need a coat / because it's cold. |
+| s77-4 | I'm happy because you're here. | 네가 여기 있어서 행복해. | p01, p49 | I'm happy / because you're here. |
 | s77-5 | I stayed home because I was sick. | 몸이 아파서 집에 있었어요. | p44, p49 | I stayed home / because I was sick. |
 | s77-6 | Why are you sad? | 왜 슬프니? |  | Why are you sad? |
-| s77-7 | I want water because I'm thirsty. | 목이 말라서 물을 마시고 싶어요. | p02, p49 | I want / water / because I'm / thirsty. |
-| s78-1 | This is bigger than that. | 이것이 저것보다 커요. | p08, p48 | This is / bigger than that. |
-| s78-2 | My bag is smaller than yours. | 내 가방이 네 것보다 작아요. | p48 | My bag is smaller than yours. |
-| s78-3 | A rabbit is faster than a turtle. | 토끼는 거북이보다 빨라요. | p48 | A rabbit is faster than a turtle. |
-| s78-4 | This book is heavier than that one. | 이 책은 저 책보다 무거워요. | p48 | This book is heavier than that one. |
-| s78-5 | I'm taller than I was last year. | 나는 작년보다 키가 컸어요. | p48 | I'm / taller than I was last year. |
-| s78-6 | This pillow is softer than that one. | 이 베개는 저 베개보다 부드러워요. | p48 | This pillow is softer than that one. |
+| s77-7 | I want water because I'm thirsty. | 목이 말라서 물을 마시고 싶어요. | p02, p49 | I want water / because I'm thirsty. |
+| s78-1 | This is bigger than that. | 이것이 저것보다 커요. | p08, p48 | This is bigger / than that. |
+| s78-2 | My bag is smaller than yours. | 내 가방이 네 것보다 작아요. | p48 | My bag is smaller / than yours. |
+| s78-3 | A rabbit is faster than a turtle. | 토끼는 거북이보다 빨라요. | p48 | A rabbit is faster / than a turtle. |
+| s78-4 | This book is heavier than that one. | 이 책은 저 책보다 무거워요. | p48 | This book is heavier / than that one. |
+| s78-5 | I'm taller than I was last year. | 나는 작년보다 키가 컸어요. | p48 | I'm taller / than I was last year. |
+| s78-6 | This pillow is softer than that one. | 이 베개는 저 베개보다 부드러워요. | p48 | This pillow is softer / than that one. |
 | s79-1 | I think it's a good idea. | 좋은 생각인 것 같아요. | p50 | I think / it's a good idea. |
 | s79-2 | I think this story is funny. | 이 이야기는 재미있는 것 같아요. | p50 | I think / this story is funny. |
 | s79-3 | I think we need more time. | 우리에게 시간이 더 필요한 것 같아요. | p50 | I think / we need more time. |
-| s79-4 | I hope you feel better. | 네가 괜찮아지면 좋겠어. |  | I hope you feel better. |
+| s79-4 | I hope you feel better. | 네가 괜찮아지면 좋겠어. |  | I hope / you feel better. |
 | s79-5 | I think we can do it together. | 우리가 함께 할 수 있을 것 같아요. | p50 | I think / we can do it together. |
-| s79-6 | I want to be a kind person. | 나는 친절한 사람이 되고 싶어요. | p03 | I want / to be a kind person. |
+| s79-6 | I want to be a kind person. | 나는 친절한 사람이 되고 싶어요. | p03 | I want to / be a kind person. |
 | s79-7 | I think tomorrow will be fun. | 내일은 재미있을 것 같아요. | p50 | I think / tomorrow will be fun. |
 
 ## 핵심 패턴 및 응용

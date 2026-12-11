@@ -40,6 +40,16 @@ for i,line in enumerate((root/'content/patterns.txt').read_text().splitlines(),1
  patterns.append(p)
 # Conservative recognizers: a sentence can have several patterns; supportive expressions need none.
 regexes=[r"^I'm (?:hungry|thirsty|sleepy|tired|sick|happy|excited|sad|angry|upset|scared|cold|hot|full|safe|so happy)",r'^I want (?!to )',r'^I want to ',r'^I need ',r'^Are you ',r'^My .+ hurts',r'^My name is ',r'^This is ',r'^(He|She) is (?!\w+ing)',r'^I like (?!\w+ing)',r'^I love ',r'^I have ',r'^What(?: is|\x27s) ',r'^I (wake|wash|brush|put|eat|drink|go|come|take|clean|open|close|sit|use|dry|rinse|pack|walk|live|read|stretch|pick)\b',r"^I don't ",r'^Do you ',r'^(Open|Close|Turn|Wash|Put|Read|Sleep|Be|Zip|Listen|Please|Go|Wait)\b',r"^Let's ",r"^It's time to ",r'^That is ',r"^It's (red|small|cold|sunny|windy|sweet)",r'^(These|Those) are ',r'^How many ',r'^There (is|are) ',r'^Where (is|are) ',r'^(The|My).+ (is|are) (in|on|under|behind|next to|between) ',r'^(He|She|It) has ',r'^What color is ',r'^I can ',r"^I can't ",r'^Can you ',r"^I'm \w+ing\b",r'^(He|She) is \w+ing\b',r'^I like \w+ing\b',r'^What are you doing',r'^Can I (?!have)',r'^Can I have ',r'^Would you like ',r"^I'd like ",r'^How much is ',r'^Which .+ do you want',r'^How do I get to ',r'^What do you want to ',r'^I (ate|went|saw|drank|made|played|stayed)\b',r'^Did you ',r'^I will ',r"^I'm going to ",r'\bthan\b',r'\bbecause\b',r'^I think ']
+# Editorial boundaries are keyed by the exact source sentence, including punctuation.
+# New sentences are read as a whole until their boundaries are reviewed.
+sentence_chunks={}
+for line in (root/'content/sentence-chunks.txt').read_text().splitlines():
+ if not line.strip() or line.startswith('#'):continue
+ parts=[part.strip() for part in line.split('|')]
+ sentence=' '.join(parts)
+ if len(parts)<2 or any(not part for part in parts) or sentence in sentence_chunks:
+  raise ValueError(f'Invalid or duplicate sentence chunks: {line}')
+ sentence_chunks[sentence]=parts
 sentences=[];units=[];senmap={}
 for n,block in enumerate(raw,1):
  lines=block.splitlines();title,emoji,context=lines[0].split('|'); ids=[]
@@ -48,10 +58,11 @@ for n,block in enumerate(raw,1):
   if key in senmap:ids.append(senmap[key]);continue
   sid=f's{n:02}-{j}';senmap[key]=sid;ids.append(sid)
   pids=[f'p{i+1:02}' for i,r in enumerate(regexes) if re.search(r,en)]
-  # Preserve meaning chunks, not isolated punctuation.
-  chunks=re.split(r'(?<=I want) |(?<=I need) |(?<=I like) |(?<=I love) |(?<=I have) |(?<=I can) |(?<=I will) |(?<=Can I have) |(?<=Can you) |(?<=Would you like) |(?<=I think) |(?<=There is) |(?<=There are) |(?<=This is) |(?<=That is) |(?<=My name is) |(?<=I\x27m) |(?<=Are you) |(?<=Let\x27s) | (?=because )',en)
+  chunks=sentence_chunks.pop(en,[en])
   sentences.append(dict(id=sid,en=en,ko=ko,chunks=chunks,vocabIds=refs(en),patternIds=pids,firstUnit=uid(n),unitIds=[uid(n)],level=level(n),essential=True,kind='essential',difficulty=level(n),audio={'engine':'browser-tts','lang':'en-US'},imageStatus='not-produced',prerequisites={'patternIds':pids,'vocabIds':refs(en)}))
  units.append(dict(id=uid(n),number=n,level=level(n),title=title,emoji=emoji,context=context,goal=title+' 상황에서 의미를 이해하고 내 말로 표현해요.',sentenceIds=ids,newVocabIds=[],reviewVocabIds=[],newPatternIds=[],reviewPatternIds=[],dialogueId=f'd{n:02}',prerequisiteUnitIds=[uid(n-1)] if n>1 else [],imageStatus='not-produced'))
+if sentence_chunks:
+ raise ValueError(f'Chunk entries do not match the source text: {list(sentence_chunks)}')
 for s in sentences:
  for v in vocab:
   if v['id'] in s['vocabIds']:
