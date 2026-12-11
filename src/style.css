@@ -487,3 +487,21 @@ html:has(dialog[open]) {
   .learning-copy > h2.word-en { font-size: 26px; }
   :is(.learning-copy, .quiz) > h2.english { font-size: 22px; }
 }
+
+.all-units { grid-template-columns: repeat(auto-fit, minmax(min(100%, max(390px, calc((100% - 15px) / 2))), 1fr)); }
+.unit-list-card { justify-content: space-between; text-align: start; }
+.unit-list-card h3 { font-size: clamp(19px, 2.4vw, 23px); }
+.unit-list-card p { font-size: 15px; line-height: 1.55; }
+.unit-list-card small { font-size: 12px; }
+.unit-list-open { display: flex; flex: 1; align-items: center; gap: 14px; min-width: 0; padding: 3px; text-align: start; overflow-wrap: anywhere; }
+.unit-list-actions { flex: none; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.unit-completion { flex-direction: row; align-items: center; padding-block: 8px; font-size: 13px; }
+.unit-completion input { accent-color: var(--green); width: 18px; height: 18px; }
+.progress-danger { color: #a4373f; border-color: #ebcbd0; }
+.history > div > button { flex: none; }
+@media (max-width: 650px) {
+  .unit-list-card { align-items: stretch; flex-direction: column; }
+  .unit-list-actions { justify-content: end; }
+  .history > div { flex-wrap: wrap; padding: 12px; gap: 8px; }
+  .history > div > button { padding-inline: 8px; }
+}
