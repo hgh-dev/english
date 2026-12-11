@@ -80,3 +80,102 @@ html:has(dialog[open]) {
 .settings-dialog-header h2 { margin: 0; }
 .settings-dialog-body { padding: 16px clamp(16px, 4vw, 32px); }
 .app-install { margin-bottom: 16px; }
+
+.spoken-english {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45em;
+  max-width: 100%;
+  padding: 3px 4px;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  overflow-wrap: anywhere;
+}
+.spoken-english svg { flex: none; color: #66834e; }
+.spoken-english:hover { color: #496637; }
+.lesson-view .steps {
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  overflow-x: auto;
+}
+.lesson-view .steps button { min-width: 0; white-space: nowrap; }
+.learning-card {
+  position: relative;
+  padding-inline: clamp(48px, 8vw, 80px);
+  touch-action: pan-y pinch-zoom;
+}
+.learning-card .card-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 8px;
+  min-width: 40px;
+}
+.card-arrow-prev { left: 6px; }
+.card-arrow-next { right: 6px; }
+.learning-card .word-illustration,
+.learning-card .sentence-illustration {
+  width: min(100%, 480px);
+  height: clamp(185px, 29dvh, 348px);
+  flex: none;
+  margin: 0;
+}
+.learning-card .word-illustration:has(img) {
+  width: min(100%, clamp(185px, 29dvh, 348px));
+}
+.learning-card .word-en,
+.learning-card .english,
+.learning-card .word-ko { margin: 0; }
+.learning-card .word-context { margin: 0; }
+@media (max-width: 560px) {
+  .lesson-view .steps { grid-template-columns: repeat(9, minmax(57px, 1fr)); }
+  .learning-card { padding-inline: 49px; }
+}
+@media (orientation: portrait) and (min-width: 600px) {
+  main:has(.lesson-view) { padding-block: 12px; }
+  main:has(.lesson-view) > footer { display: none; }
+  .lesson-view .steps { margin: 10px 0 12px; }
+  .lesson-view .steps button { gap: 4px; padding: 6px 1px; }
+  .lesson-view .page-heading, .lesson-view .page-heading h1,
+  .lesson-view .page-heading p { margin-block: 0; }
+  .learning-card { min-height: 0; gap: 7px; padding-block: 14px; }
+  .lesson-view .lesson-footer { margin-top: 8px; }
+  .learning-card .word-context { padding-block: 6px; }
+  .learning-card .fine { margin-block: 0; }
+}
+.spoken-chunks { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.spoken-chunks > span { border-radius: 8px; padding: 3px 8px; background: #edf1e3; }
+.spoken-option { display: flex; justify-content: space-between; align-items: center; gap: 6px; background: #fffdf8; border: 1px solid #e5e8db; border-radius: 12px; padding-inline: 8px; }
+.spoken-option > button.spoken-english { background: transparent; padding: 8px 3px; }
+@media (orientation: portrait) and (min-width: 600px) {
+  .lesson-view .dialogue-layout { grid-template-columns: minmax(145px, .75fr) minmax(0, 1.5fr); gap: 12px; margin-bottom: 0; align-items: start; }
+  .lesson-view .dialogue-side { display: block; padding: 12px; position: static; min-width: 0; }
+  .lesson-view .dialogue-side h2 { margin: 5px 0; }
+  .lesson-view .bubbles { gap: 6px; }
+  .lesson-view .bubble { width: 96%; padding: 6px 10px; }
+  .lesson-view .bubble p { margin-top: 2px; }
+  .lesson-view .role-card { margin-top: 8px; padding: 10px; }
+  .lesson-view .role-card h3 { margin: 5px 0; }
+}
+.unit-card-open { display: block; width: 100%; padding: 0; text-align: inherit; }
+.unit-preview { padding: 0 14px 12px; }
+.unit-preview p { margin: 0 0 6px; }
+@media (max-width: 650px) {
+  .unit-card { display: block; }
+  .unit-card-open { display: flex; align-items: center; }
+}
+@media (orientation: portrait) and (min-width: 600px) {
+  .lesson-view .pattern-controls { gap: 8px; margin-bottom: 10px; }
+  .lesson-view .pattern-board { padding: 14px; }
+  .lesson-view .pattern-board h2,
+  .lesson-view .pattern-label,
+  .lesson-view .pattern-board p { margin-block: 6px; }
+  .lesson-view .pattern-board .scene-emoji { font-size: 42px; margin: 4px 0; }
+  .lesson-view .expansion-list { gap: 6px; }
+  .lesson-view .expansion-list > div { padding: 10px 14px; }
+  .lesson-view .quiz { padding: 14px; }
+  .lesson-view .quiz h2 { margin-block: 8px; }
+  .lesson-view .quiz-options { gap: 8px; margin-block: 10px; }
+  .lesson-view .quiz-options button { min-height: 44px; padding: 8px; }
+}
