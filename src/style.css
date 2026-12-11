@@ -212,3 +212,22 @@ html:has(dialog[open]) {
 .recall-recorder audio { width: min(100%, 280px); height: 40px; }
 .recall-recorder small { width: 100%; color: #69765c; }
 .recall-recorder [role="alert"] { color: #883d32; }
+.recall-recorder-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+.recall-round-button.speak-icon {
+  margin: 0;
+  border: 0;
+}
+.recall-round-button.is-recording {
+  background: #c63139;
+  color: #fff;
+}
+.recall-playback-time {
+  color: #536047;
+  font-variant-numeric: tabular-nums;
+}

@@ -1,16 +1,25 @@
 import React, {useEffect, useRef, useState} from 'react';
-import {Mic, Square} from 'lucide-react';
+import {Mic, Play, Square} from 'lucide-react';
 
 function releaseMicrophone(session) {
   clearTimeout(session.timer);
   session.stream?.getTracks().forEach(track => track.stop());
 }
 
+function formatTime(seconds) {
+  const whole = Math.floor(seconds);
+  return `${Math.floor(whole / 60)}:${String(whole % 60).padStart(2, '0')}`;
+}
+
 export default function RecallRecorder({onStart}) {
   const active = useRef(null);
   const objectUrl = useRef(null);
   const [phase, setPhase] = useState('idle');
+  const player = useRef(null);
   const [audio, setAudio] = useState(null);
+  const [playing, setPlaying] = useState(false);
+  const [elapsed, setElapsed] = useState(0);
+  const [duration, setDuration] = useState(0);
   const [error, setError] = useState('');
   const supported = !!(navigator.mediaDevices?.getUserMedia && window.MediaRecorder);
 
@@ -25,6 +34,7 @@ export default function RecallRecorder({onStart}) {
   }, []);
 
   async function start() {
+    player.current?.pause();
     const session = {chunks: []};
     active.current = session;
     setError('');
@@ -52,6 +62,8 @@ export default function RecallRecorder({onStart}) {
         if (objectUrl.current) URL.revokeObjectURL(objectUrl.current);
         const clip = new Blob(session.chunks, {type: recorder.mimeType || session.chunks[0].type});
         objectUrl.current = URL.createObjectURL(clip);
+        setElapsed(0);
+        setDuration(((session.endedAt ?? performance.now()) - session.startedAt) / 1000);
         setAudio(objectUrl.current);
       };
       recorder.onerror = () => {
@@ -63,6 +75,7 @@ export default function RecallRecorder({onStart}) {
       };
       onStart();
       recorder.start();
+      session.startedAt = performance.now();
       setPhase('recording');
       session.timer = setTimeout(() => finish(session), 60000);
     } catch (err) {
@@ -79,18 +92,58 @@ export default function RecallRecorder({onStart}) {
   function finish(session) {
     if (!session || session.recorder?.state !== 'recording') return;
     setPhase('stopping');
+    session.endedAt = performance.now();
     session.recorder.stop();
     releaseMicrophone(session);
   }
 
+  async function togglePlayback() {
+    const element = player.current;
+    if (!element) return;
+    if (!element.paused) {
+      element.pause();
+      element.currentTime = 0;
+      setElapsed(0);
+      return;
+    }
+    setError('');
+    onStart();
+    try {
+      await element.play();
+    } catch {
+      setError('녹음을 재생할 수 없어요. 다시 녹음해 주세요.');
+    }
+  }
+
   if (!supported) return <p className="fine">이 브라우저에서는 녹음을 사용할 수 없어요.</p>;
+  const recording = phase === 'recording';
+  const recordLabel = recording ? '녹음 끝내기' : audio ? '다시 녹음' : '녹음하기';
   return <div className="recall-recorder">
-    {phase === 'recording'
-      ? <button type="button" className="primary" onClick={() => finish(active.current)}><Square size={15}/> 녹음 끝내기</button>
-      : <button type="button" className="outline" disabled={phase !== 'idle'} onClick={start}><Mic size={17}/> {phase === 'requesting' ? '마이크 연결 중' : phase === 'stopping' ? '녹음 준비 중' : audio ? '다시 녹음' : '녹음하기'}</button>}
-    {phase === 'recording' && <span role="status">녹음 중 · 최대 1분</span>}
+    <div className="recall-recorder-buttons">
+      <button type="button" className={`speak-icon recall-round-button${recording ? ' is-recording' : ''}`}
+        disabled={phase === 'requesting' || phase === 'stopping'}
+        aria-label={recordLabel} aria-pressed={recording} title={recordLabel}
+        onClick={recording ? () => finish(active.current) : start}>
+        <Mic size={30} aria-hidden="true"/>
+      </button>
+      {audio && phase === 'idle' && <button type="button" className="speak-icon recall-round-button"
+        aria-label={playing ? '재생 정지' : '녹음 재생'} title={playing ? '재생 정지' : '녹음 재생'}
+        onClick={togglePlayback}>
+        {playing ? <Square size={25} aria-hidden="true"/> : <Play size={25} aria-hidden="true"/>}
+      </button>}
+    </div>
+    {audio && <audio key={audio} ref={player} hidden preload="metadata" src={audio}
+      onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)}
+      onEnded={() => {setPlaying(false);if (player.current) player.current.currentTime = 0;setElapsed(0);}}
+      onTimeUpdate={event => setElapsed(event.currentTarget.currentTime)}
+      onDurationChange={event => {
+        const seconds = event.currentTarget.duration;
+        if (Number.isFinite(seconds) && seconds > 0) setDuration(seconds);
+      }}/>}
+    {playing && <span className="recall-playback-time" aria-label="경과 시간 / 전체 재생시간">
+      {formatTime(elapsed)} / {formatTime(duration)}
+    </span>}
+    {phase === 'requesting' && <span role="status">마이크 연결 중</span>}
     {error && <span role="alert">{error}</span>}
-    {audio && phase === 'idle' && <audio controls preload="metadata" src={audio} aria-label="내 녹음 다시 듣기"/>}
-    <small>이 카드에서만 들어볼 수 있어요.</small>
   </div>;
 }
