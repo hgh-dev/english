@@ -482,3 +482,8 @@ html:has(dialog[open]) {
 .quiz > h2:not(.english) {
   font-size: 24px;
 }
+
+@media (max-width: 650px) {
+  .learning-copy > h2.word-en { font-size: 26px; }
+  :is(.learning-copy, .quiz) > h2.english { font-size: 22px; }
+}
