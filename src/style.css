@@ -534,9 +534,11 @@ html:has(dialog[open]) {
   .unit-lesson .expansion-list .expansion-illustration { width: clamp(48px, 7vw, 102px); }
 }
 
-.dictionary-card-header { min-width: 0; }
-.dictionary-card-header .dictionary-thumbnail {
-  width: clamp(40px, 7vw, 62px);
+.dictionary-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 275px), 1fr)); }
+.dictionary-grid .word-card { display: flex; align-items: center; gap: clamp(8px, 1.5vw, 16px); }
+.dictionary-word-copy { flex: 1; min-width: 0; }
+.word-card .dictionary-thumbnail {
+  width: clamp(80px, 14vw, 124px);
   aspect-ratio: 1;
   height: auto;
   flex: none;
