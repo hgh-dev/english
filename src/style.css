@@ -316,14 +316,15 @@ html:has(dialog[open]) {
   .unit-lesson .learning-copy { display: grid; justify-items: center; align-content: center; gap: clamp(8px, 1.7dvh, 20px); min-width: 0; }
   .unit-lesson .learning-copy :is(.english, .word-en) { font-size: clamp(20px, 3vw, 34px); }
   .unit-lesson .learning-copy :is(.fine, h2, p) { margin-block: 0; }
-  .unit-lesson .dialogue-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr); grid-template-rows: auto 1fr; gap: 10px 16px; align-items: start; margin: 0; }
-  .unit-lesson .dialogue-layout > .dialogue-hero { grid-area: 1 / 1; height: clamp(115px, 29dvh, 280px); }
-  .unit-lesson .dialogue-side { grid-area: 2 / 1; position: static; display: block; min-width: 0; padding: 10px; }
-  .unit-lesson .dialogue-layout > :last-child { grid-area: 1 / 2 / span 2; min-width: 0; }
+  .dialogue-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); grid-template-rows: auto 1fr; gap: 10px 16px; align-items: start; }
+  .unit-lesson .dialogue-layout { margin: 0; }
+  .dialogue-layout > .dialogue-hero { grid-area: 1 / 1; height: clamp(150px, 34dvh, 330px); }
+  .dialogue-layout > .dialogue-controls { grid-area: 2 / 1; position: static; min-width: 0; padding: 14px 10px; }
+  .dialogue-layout > .bubbles { grid-area: 1 / 2 / span 2; min-width: 0; }
   .unit-lesson .dialogue-side h2 { margin: 0; font-size: 15px; }
   .unit-lesson .dialogue-side :is(p, select, .toggles) { margin-block: 6px; }
   .unit-lesson .bubbles { gap: clamp(5px, 1.15dvh, 14px); }
-  .unit-lesson .bubble { width: min(100%, 560px); padding: clamp(5px, 1dvh, 12px) 10px; }
+  .dialogue-layout .bubble { width: 90%; padding: clamp(5px, 1dvh, 12px) 10px; }
   .unit-lesson .bubble .speaker { margin-bottom: 2px; }
   .unit-lesson .bubble > div { font-size: clamp(14px, 2.2dvh, 19px); }
   .unit-lesson .bubble p { font-size: 12px; margin-top: 0; }
@@ -382,7 +383,7 @@ html:has(dialog[open]) {
 
   .unit-lesson .page-heading .quiet,
   .unit-lesson .lesson-footer :is(.primary, .quiet) { min-height: 36px; padding-block: 6px; }
-  .unit-lesson .dialogue-layout > .dialogue-hero { height: clamp(90px, calc(100dvh - 460px), 150px); }
+  .dialogue-layout > .dialogue-hero { height: clamp(118px, 29dvh, 185px); }
   .unit-lesson .pattern-board > :is(.hint, .fine) { line-height: 1.45; }
   .unit-lesson .pattern-board > .hint { padding-block: 6px; }
 }
@@ -390,7 +391,9 @@ html:has(dialog[open]) {
 .dialogue-side.dialogue-controls {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  gap: 12px;
+  justify-items: center;
+  gap: clamp(14px, 2.6dvh, 24px);
+  text-align: center;
 }
 .dialogue-side.dialogue-controls > :is(.dialogue-instruction, .toggles) {
   grid-column: 1;
@@ -401,7 +404,7 @@ html:has(dialog[open]) {
   font-size: 14px;
   font-weight: 600;
 }
-.dialogue-controls > .primary { grid-column: 1; justify-self: start; }
-.dialogue-controls .toggles { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+.dialogue-controls > .primary { grid-column: 1; }
+.dialogue-controls .toggles { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 16px; }
 .dialogue-controls .toggles label { flex-direction: row; font-size: 12px; }
 .dialogue-controls .toggles input { margin: 0; }
