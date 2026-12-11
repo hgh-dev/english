@@ -1,0 +1,347 @@
+{
+  "l5-words-01": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      null,
+      "slowly",
+      "park",
+      "fast",
+      "together",
+      "path",
+      "step",
+      "high",
+      "hop",
+      "over",
+      "line",
+      "fly",
+      "once",
+      "twice",
+      "swim",
+      "kick"
+    ]
+  },
+  "l5-words-02": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "leg",
+      "pool",
+      "float",
+      "splash",
+      "catch",
+      "soccer",
+      "throw",
+      "ride",
+      "practice",
+      "team",
+      "sport",
+      "tennis",
+      "basketball",
+      "word",
+      "page",
+      "picture"
+    ]
+  },
+  "l5-words-03": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      null,
+      "write",
+      "letter",
+      null,
+      "find",
+      "eraser",
+      "notebook",
+      "sentence",
+      "number",
+      "draw",
+      "house",
+      "paint",
+      "star",
+      "art",
+      "sing",
+      "song"
+    ]
+  },
+  "l5-words-04": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "softly",
+      "listen",
+      "again",
+      "sound",
+      "loud",
+      "quiet",
+      "dance",
+      "clap",
+      "move",
+      "around",
+      "shake",
+      "bend",
+      "share",
+      "hide",
+      "game",
+      "swing"
+    ]
+  },
+  "l5-words-05": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "slide",
+      "make",
+      "thing",
+      "wait",
+      "rain",
+      "enjoy",
+      "cook",
+      "bake",
+      "try",
+      "tie",
+      "reach",
+      "learn",
+      "something",
+      "difficult",
+      "easy",
+      null
+    ]
+  },
+  "l5-sentences-01": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s45-1",
+      "s45-2",
+      "s45-3",
+      "s45-4",
+      "s45-5",
+      "s45-6",
+      "s46-1",
+      "s46-2",
+      "s46-3"
+    ]
+  },
+  "l5-sentences-02": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      null,
+      "s46-5",
+      null,
+      "s47-1",
+      "s47-2",
+      "s47-3",
+      "s47-4",
+      "s47-5",
+      "s47-6"
+    ]
+  },
+  "l5-sentences-03": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s47-7",
+      "s48-1",
+      "s48-2",
+      "s48-3",
+      "s48-4",
+      "s48-5",
+      "s48-6",
+      "s49-1",
+      "s49-2"
+    ]
+  },
+  "l5-sentences-04": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s49-3",
+      "s49-4",
+      "s49-5",
+      "s49-6",
+      "s50-1",
+      "s50-2",
+      "s50-3",
+      "s50-4",
+      "s50-5"
+    ]
+  },
+  "l5-sentences-05": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s50-6",
+      "s51-1",
+      "s51-2",
+      "s51-3",
+      "s51-4",
+      "s51-5",
+      "s51-6",
+      "s52-1",
+      "s52-2"
+    ]
+  },
+  "l5-sentences-06": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s52-3",
+      "s52-4",
+      "s52-5",
+      "s52-6",
+      "s53-1",
+      "s53-2",
+      "s53-3",
+      "s53-4",
+      "s53-5"
+    ]
+  },
+  "l5-sentences-07": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s53-6",
+      "s54-1",
+      "s54-2",
+      "s54-3",
+      "s54-4",
+      "s54-5",
+      "s54-6",
+      "s55-1",
+      "s55-2"
+    ]
+  },
+  "l5-sentences-08": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s55-3",
+      "s55-4",
+      "s55-5",
+      "s55-6",
+      "s55-7",
+      "s56-1",
+      "s56-2",
+      "s56-3",
+      "s56-4"
+    ]
+  },
+  "l5-sentences-09": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s56-5",
+      "s56-6",
+      "s56-7",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "l5-units-01": {
+    "type": "units",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "u45",
+      "u46",
+      "u47",
+      "u48",
+      "u49",
+      "u50",
+      "u51",
+      "u52",
+      "u53"
+    ]
+  },
+  "l5-units-02": {
+    "type": "units",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "u54",
+      "u55",
+      "u56",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "l5-dialogues-01": {
+    "type": "dialogues",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "d45",
+      "d46",
+      "d47",
+      "d48",
+      "d49",
+      "d50",
+      "d51",
+      "d52",
+      "d53"
+    ]
+  },
+  "l5-dialogues-02": {
+    "type": "dialogues",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "d54",
+      "d55",
+      "d56",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "l5-words-fix": {
+    "type": "words",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "can",
+      "cover",
+      "spell",
+      null
+    ]
+  },
+  "l5-sentences-fix": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s46-4",
+      "s46-6",
+      null,
+      null
+    ]
+  }
+}

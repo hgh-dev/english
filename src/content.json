@@ -3010,9 +3010,9 @@
         "s45-5",
         "s45-6"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u45.webp",
       "coverImageAlt": "걷고 달리며 할 수 있는 일을 말해요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u46",
@@ -3078,9 +3078,9 @@
         "s46-5",
         "s46-6"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u46.webp",
       "coverImageAlt": "안전한 곳에서 폴짝 뛰어요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u47",
@@ -3141,9 +3141,9 @@
         "s47-6",
         "s47-7"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u47.webp",
       "coverImageAlt": "물놀이하며 할 수 있는 것을 말해요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u48",
@@ -3212,9 +3212,9 @@
         "s48-5",
         "s48-6"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u48.webp",
       "coverImageAlt": "친구와 공을 가지고 운동해요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u49",
@@ -3280,9 +3280,9 @@
         "s49-5",
         "s49-6"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u49.webp",
       "coverImageAlt": "그림책을 읽고 이야기해요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u50",
@@ -3348,9 +3348,9 @@
         "s50-5",
         "s50-6"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u50.webp",
       "coverImageAlt": "연필로 내 이름을 써요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u51",
@@ -3411,9 +3411,9 @@
         "s51-5",
         "s51-6"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u51.webp",
       "coverImageAlt": "마음에 드는 그림을 그려요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u52",
@@ -3478,9 +3478,9 @@
         "s52-5",
         "s52-6"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u52.webp",
       "coverImageAlt": "좋아하는 노래를 불러요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u53",
@@ -3545,9 +3545,9 @@
         "s53-5",
         "s53-6"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u53.webp",
       "coverImageAlt": "음악에 맞춰 몸을 움직여요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u54",
@@ -3616,9 +3616,9 @@
         "s54-5",
         "s54-6"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u54.webp",
       "coverImageAlt": "친구와 차례를 지키며 놀아요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u55",
@@ -3682,9 +3682,9 @@
         "s55-6",
         "s55-7"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u55.webp",
       "coverImageAlt": "내가 즐기는 활동을 이야기해요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u56",
@@ -3748,9 +3748,9 @@
         "s56-6",
         "s56-7"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u56.webp",
       "coverImageAlt": "연습하며 조금씩 할 수 있게 돼요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u57",
@@ -25853,7 +25853,7 @@
         "p50"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -25944,9 +25944,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-can.webp",
       "imageAlt": "~할수있다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-can.webp",
       "pictureQuizEligible": true
     },
     {
@@ -25967,16 +25967,16 @@
         "p29"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-slowly.webp",
       "imageAlt": "천천히",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-slowly.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26005,7 +26005,7 @@
         "p44"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -26042,9 +26042,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-park.webp",
       "imageAlt": "공원",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-park.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26072,16 +26072,16 @@
         "p48"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-fast.webp",
       "imageAlt": "빠르게",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-fast.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26111,16 +26111,16 @@
         "p50"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-together.webp",
       "imageAlt": "함께",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-together.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26139,7 +26139,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -26160,9 +26160,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-path.webp",
       "imageAlt": "길",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-path.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26181,7 +26181,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -26201,9 +26201,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-step.webp",
       "imageAlt": "걸음",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-step.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26224,16 +26224,16 @@
         "p29"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-high.webp",
       "imageAlt": "높이",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-high.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26258,16 +26258,16 @@
         "p31"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-hop.webp",
       "imageAlt": "한발로뛰다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-hop.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26288,16 +26288,16 @@
         "p32"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-over.webp",
       "imageAlt": "~너머로",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-over.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26323,16 +26323,16 @@
         "p32"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-line.webp",
       "imageAlt": "선",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-line.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26357,16 +26357,16 @@
         "p30"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-fly.webp",
       "imageAlt": "날다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-fly.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26383,7 +26383,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -26403,9 +26403,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-once.webp",
       "imageAlt": "한번",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-once.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26422,7 +26422,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -26442,9 +26442,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-twice.webp",
       "imageAlt": "두번",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-twice.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26478,7 +26478,7 @@
         "p34"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -26500,9 +26500,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-swim.webp",
       "imageAlt": "수영하다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-swim.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26529,16 +26529,16 @@
         "p29"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-kick.webp",
       "imageAlt": "차다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-kick.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26561,16 +26561,16 @@
         "p29"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-leg.webp",
       "imageAlt": "다리",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-leg.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26589,7 +26589,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -26611,9 +26611,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-pool.webp",
       "imageAlt": "수영장",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-pool.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26634,7 +26634,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -26656,9 +26656,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-float.webp",
       "imageAlt": "뜨다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-float.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26679,7 +26679,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -26701,9 +26701,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-splash.webp",
       "imageAlt": "첨벙거리다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-splash.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26728,16 +26728,16 @@
         "p31"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-catch.webp",
       "imageAlt": "잡다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-catch.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26758,16 +26758,16 @@
         "p32"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-soccer.webp",
       "imageAlt": "축구",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-soccer.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26792,16 +26792,16 @@
         "p33"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-throw.webp",
       "imageAlt": "던지다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-throw.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26826,16 +26826,16 @@
         "p34"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-ride.webp",
       "imageAlt": "타다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-ride.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26864,16 +26864,16 @@
         "p47"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-practice.webp",
       "imageAlt": "연습하다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-practice.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26892,7 +26892,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -26914,9 +26914,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-team.webp",
       "imageAlt": "팀",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-team.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26935,7 +26935,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -26957,9 +26957,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-sport.webp",
       "imageAlt": "운동",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-sport.webp",
       "pictureQuizEligible": true
     },
     {
@@ -26976,7 +26976,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -26998,9 +26998,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-tennis.webp",
       "imageAlt": "테니스",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-tennis.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27017,7 +27017,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -27039,9 +27039,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-basketball.webp",
       "imageAlt": "농구",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-basketball.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27064,16 +27064,16 @@
         "p29"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-word.webp",
       "imageAlt": "단어",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-word.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27096,16 +27096,16 @@
         "p33"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-page.webp",
       "imageAlt": "책장",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-page.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27124,7 +27124,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -27146,9 +27146,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-picture.webp",
       "imageAlt": "그림",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-picture.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27167,7 +27167,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -27190,9 +27190,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-cover.webp",
       "imageAlt": "표지",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-cover.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27221,16 +27221,16 @@
         "p34"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-write.webp",
       "imageAlt": "쓰다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-write.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27253,16 +27253,16 @@
         "p32"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-letter.webp",
       "imageAlt": "편지/글자",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-letter.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27287,16 +27287,16 @@
         "p31"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-spell.webp",
       "imageAlt": "철자를말하다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-spell.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27326,16 +27326,16 @@
         "p31"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-find.webp",
       "imageAlt": "찾다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-find.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27358,16 +27358,16 @@
         "p33"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-eraser.webp",
       "imageAlt": "지우개",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-eraser.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27390,16 +27390,16 @@
         "p34"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-notebook.webp",
       "imageAlt": "공책",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-notebook.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27418,7 +27418,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -27440,9 +27440,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-sentence.webp",
       "imageAlt": "문장",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-sentence.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27461,7 +27461,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -27482,9 +27482,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-number.webp",
       "imageAlt": "숫자",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-number.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27518,16 +27518,16 @@
         "p43"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-draw.webp",
       "imageAlt": "그리다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-draw.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27550,16 +27550,16 @@
         "p29"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-house.webp",
       "imageAlt": "집",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-house.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27584,16 +27584,16 @@
         "p33"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-paint.webp",
       "imageAlt": "색칠하다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-paint.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27616,16 +27616,16 @@
         "p31"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-star.webp",
       "imageAlt": "별",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-star.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27642,7 +27642,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -27663,9 +27663,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-art.webp",
       "imageAlt": "미술",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-art.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27698,16 +27698,16 @@
         "p34"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-sing.webp",
       "imageAlt": "노래하다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-sing.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27730,16 +27730,16 @@
         "p29"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-song.webp",
       "imageAlt": "노래",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-song.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27760,16 +27760,16 @@
         "p31"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-softly.webp",
       "imageAlt": "조용히",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-softly.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27797,16 +27797,16 @@
         "p32"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-listen.webp",
       "imageAlt": "듣다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-listen.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27833,16 +27833,16 @@
         "p29"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-again.webp",
       "imageAlt": "다시",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-again.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27864,16 +27864,16 @@
       ],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-sound.webp",
       "imageAlt": "소리",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-sound.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27890,7 +27890,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -27910,9 +27910,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-loud.webp",
       "imageAlt": "큰소리의",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-loud.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27929,7 +27929,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -27951,9 +27951,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-quiet.webp",
       "imageAlt": "조용한",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-quiet.webp",
       "pictureQuizEligible": true
     },
     {
@@ -27985,16 +27985,16 @@
         "p34"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-dance.webp",
       "imageAlt": "춤추다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-dance.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28019,7 +28019,7 @@
         "p29"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -28039,9 +28039,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-clap.webp",
       "imageAlt": "손뼉치다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-clap.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28066,16 +28066,16 @@
         "p32"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-move.webp",
       "imageAlt": "움직이다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-move.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28096,16 +28096,16 @@
         "p31"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-around.webp",
       "imageAlt": "빙둘러",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-around.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28126,7 +28126,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -28148,9 +28148,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-shake.webp",
       "imageAlt": "흔들다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-shake.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28171,7 +28171,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -28193,9 +28193,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-bend.webp",
       "imageAlt": "굽히다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-bend.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28220,7 +28220,7 @@
         "p29"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -28241,9 +28241,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-share.webp",
       "imageAlt": "함께쓰다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-share.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28268,16 +28268,16 @@
         "p33"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-hide.webp",
       "imageAlt": "숨다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-hide.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28303,16 +28303,16 @@
         "p41"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-game.webp",
       "imageAlt": "놀이",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-game.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28336,16 +28336,16 @@
         "p18"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-swing.webp",
       "imageAlt": "그네",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-swing.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28369,16 +28369,16 @@
         "p36"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-slide.webp",
       "imageAlt": "미끄럼틀",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-slide.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28413,16 +28413,16 @@
         "p47"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-make.webp",
       "imageAlt": "만들다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-make.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28445,16 +28445,16 @@
         "p34"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-thing.webp",
       "imageAlt": "것",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-thing.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28487,7 +28487,7 @@
         "p32"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -28508,9 +28508,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-wait.webp",
       "imageAlt": "기다리다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-wait.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28533,16 +28533,16 @@
         "p34"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-rain.webp",
       "imageAlt": "비",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-rain.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28563,7 +28563,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -28585,9 +28585,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-enjoy.webp",
       "imageAlt": "즐기다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-enjoy.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28611,16 +28611,16 @@
       ],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-cook.webp",
       "imageAlt": "요리하다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-cook.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28641,7 +28641,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -28664,9 +28664,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-bake.webp",
       "imageAlt": "굽다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-bake.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28694,16 +28694,16 @@
         "p46"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-try.webp",
       "imageAlt": "시도하다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-try.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28728,16 +28728,16 @@
         "p29"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-tie.webp",
       "imageAlt": "묶다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-tie.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28762,16 +28762,16 @@
         "p30"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-reach.webp",
       "imageAlt": "닿다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-reach.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28796,16 +28796,16 @@
         "p29"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-learn.webp",
       "imageAlt": "배우다",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-learn.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28826,16 +28826,16 @@
         "p29"
       ],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-something.webp",
       "imageAlt": "무언가",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-something.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28852,7 +28852,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -28876,9 +28876,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-difficult.webp",
       "imageAlt": "어려운",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-difficult.webp",
       "pictureQuizEligible": true
     },
     {
@@ -28895,7 +28895,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 5,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -28919,9 +28919,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-easy.webp",
       "imageAlt": "쉬운",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-easy.webp",
       "pictureQuizEligible": true
     },
     {
@@ -45938,7 +45938,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p29"
@@ -45949,7 +45949,7 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s45-1.webp",
       "imageAlt": "나는 달릴 수 있어요."
     },
     {
@@ -45981,7 +45981,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p29"
@@ -45993,7 +45993,7 @@
           "v-slowly"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s45-2.webp",
       "imageAlt": "나는 천천히 걸을 수 있어요."
     },
     {
@@ -46026,7 +46026,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p32"
@@ -46039,7 +46039,7 @@
           "v-park"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s45-3.webp",
       "imageAlt": "나는 공원에서 달리고 있어요."
     },
     {
@@ -46071,7 +46071,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p31"
@@ -46083,7 +46083,7 @@
           "v-fast"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s45-4.webp",
       "imageAlt": "빨리 달릴 수 있니?"
     },
     {
@@ -46114,7 +46114,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p18"
@@ -46125,7 +46125,7 @@
           "v-together"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s45-5.webp",
       "imageAlt": "같이 걷자."
     },
     {
@@ -46157,7 +46157,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p30"
@@ -46170,7 +46170,7 @@
           "v-fast"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s45-6.webp",
       "imageAlt": "나는 그렇게 빨리 달릴 수 없어요."
     },
     {
@@ -46202,7 +46202,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p29"
@@ -46214,7 +46214,7 @@
           "v-high"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s46-1.webp",
       "imageAlt": "나는 높이 뛸 수 있어요."
     },
     {
@@ -46248,7 +46248,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p31"
@@ -46262,7 +46262,7 @@
           "v-hop"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s46-2.webp",
       "imageAlt": "한 발로 뛸 수 있니?"
     },
     {
@@ -46296,7 +46296,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p32"
@@ -46310,7 +46310,7 @@
           "v-line"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s46-3.webp",
       "imageAlt": "나는 선을 뛰어넘고 있어요."
     },
     {
@@ -46340,7 +46340,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p33"
@@ -46351,7 +46351,7 @@
           "v-jump"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s46-4.webp",
       "imageAlt": "그 아이는 뛰고 있어요."
     },
     {
@@ -46381,7 +46381,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p30"
@@ -46392,7 +46392,7 @@
           "v-fly"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s46-5.webp",
       "imageAlt": "나는 날 수 없어요."
     },
     {
@@ -46424,7 +46424,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p18"
@@ -46436,7 +46436,7 @@
           "v-three"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s46-6.webp",
       "imageAlt": "세 번 뛰어 보자."
     },
     {
@@ -46467,7 +46467,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p29"
@@ -46478,7 +46478,7 @@
           "v-swim"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s47-1.webp",
       "imageAlt": "나는 수영할 수 있어요."
     },
     {
@@ -46509,7 +46509,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p31"
@@ -46520,7 +46520,7 @@
           "v-swim"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s47-2.webp",
       "imageAlt": "수영할 수 있니?"
     },
     {
@@ -46548,7 +46548,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [],
         "vocabIds": [
@@ -46557,7 +46557,7 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s47-3.webp",
       "imageAlt": "네, 할 수 있어요."
     },
     {
@@ -46585,7 +46585,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [],
         "vocabIds": [
@@ -46594,7 +46594,7 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s47-4.webp",
       "imageAlt": "아니요, 할 수 없어요."
     },
     {
@@ -46628,7 +46628,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p32"
@@ -46642,7 +46642,7 @@
           "v-swim"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s47-5.webp",
       "imageAlt": "나는 아빠와 수영하고 있어요."
     },
     {
@@ -46675,7 +46675,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p29"
@@ -46688,7 +46688,7 @@
           "v-leg"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s47-6.webp",
       "imageAlt": "나는 다리로 물장구를 칠 수 있어요."
     },
     {
@@ -46719,7 +46719,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p30"
@@ -46731,7 +46731,7 @@
           "v-swim"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s47-7.webp",
       "imageAlt": "나는 혼자 수영할 수 없어요."
     },
     {
@@ -46764,7 +46764,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p29"
@@ -46777,7 +46777,7 @@
           "v-kick"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s48-1.webp",
       "imageAlt": "나는 공을 찰 수 있어요."
     },
     {
@@ -46809,7 +46809,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p31"
@@ -46821,7 +46821,7 @@
           "v-catch"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s48-2.webp",
       "imageAlt": "공을 잡을 수 있니?"
     },
     {
@@ -46853,7 +46853,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p32"
@@ -46865,7 +46865,7 @@
           "v-soccer"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s48-3.webp",
       "imageAlt": "나는 축구하고 있어요."
     },
     {
@@ -46897,7 +46897,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p33"
@@ -46910,7 +46910,7 @@
           "v-throw"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s48-4.webp",
       "imageAlt": "그 아이는 공을 던지고 있어요."
     },
     {
@@ -46943,7 +46943,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p34"
@@ -46956,7 +46956,7 @@
           "v-ride"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s48-5.webp",
       "imageAlt": "나는 자전거 타기를 좋아해요."
     },
     {
@@ -46987,7 +46987,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p18"
@@ -46998,7 +46998,7 @@
           "v-practice"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s48-6.webp",
       "imageAlt": "같이 연습하자."
     },
     {
@@ -47031,7 +47031,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p32"
@@ -47044,7 +47044,7 @@
           "v-read"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s49-1.webp",
       "imageAlt": "나는 책을 읽고 있어요."
     },
     {
@@ -47077,7 +47077,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p29"
@@ -47090,7 +47090,7 @@
           "v-word"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s49-2.webp",
       "imageAlt": "나는 이 단어를 읽을 수 있어요."
     },
     {
@@ -47123,7 +47123,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p31"
@@ -47136,7 +47136,7 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s49-3.webp",
       "imageAlt": "나에게 읽어 줄 수 있니?"
     },
     {
@@ -47168,7 +47168,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p34"
@@ -47180,7 +47180,7 @@
           "v-story"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s49-4.webp",
       "imageAlt": "나는 이야기 읽는 걸 좋아해요."
     },
     {
@@ -47211,7 +47211,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p35"
@@ -47223,7 +47223,7 @@
           "v-do"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s49-5.webp",
       "imageAlt": "뭐 하고 있니?"
     },
     {
@@ -47254,7 +47254,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p33"
@@ -47266,7 +47266,7 @@
           "v-page"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s49-6.webp",
       "imageAlt": "그 아이는 책장을 넘기고 있어요."
     },
     {
@@ -47299,7 +47299,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p29"
@@ -47312,7 +47312,7 @@
           "v-write"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s50-1.webp",
       "imageAlt": "나는 내 이름을 쓸 수 있어요."
     },
     {
@@ -47345,7 +47345,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p32"
@@ -47358,7 +47358,7 @@
           "v-letter"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s50-2.webp",
       "imageAlt": "나는 편지를 쓰고 있어요."
     },
     {
@@ -47391,7 +47391,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p31"
@@ -47404,7 +47404,7 @@
           "v-spell"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s50-3.webp",
       "imageAlt": "이름의 철자를 말할 수 있니?"
     },
     {
@@ -47436,7 +47436,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p30"
@@ -47449,7 +47449,7 @@
           "v-find"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s50-4.webp",
       "imageAlt": "내 연필을 찾을 수 없어요."
     },
     {
@@ -47481,7 +47481,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p33"
@@ -47494,7 +47494,7 @@
           "v-eraser"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s50-5.webp",
       "imageAlt": "그 아이는 지우개를 쓰고 있어요."
     },
     {
@@ -47528,7 +47528,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p34"
@@ -47542,7 +47542,7 @@
           "v-notebook"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s50-6.webp",
       "imageAlt": "나는 공책에 쓰는 걸 좋아해요."
     },
     {
@@ -47575,7 +47575,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p32"
@@ -47588,7 +47588,7 @@
           "v-draw"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s51-1.webp",
       "imageAlt": "나는 고양이를 그리고 있어요."
     },
     {
@@ -47619,7 +47619,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p34"
@@ -47630,7 +47630,7 @@
           "v-draw"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s51-2.webp",
       "imageAlt": "나는 그림 그리기를 좋아해요."
     },
     {
@@ -47663,7 +47663,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p29"
@@ -47676,7 +47676,7 @@
           "v-house"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s51-3.webp",
       "imageAlt": "나는 집을 그릴 수 있어요."
     },
     {
@@ -47708,7 +47708,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p33"
@@ -47721,7 +47721,7 @@
           "v-paint"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s51-4.webp",
       "imageAlt": "그 아이는 꽃 그림에 색을 칠하고 있어요."
     },
     {
@@ -47754,7 +47754,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p31"
@@ -47767,7 +47767,7 @@
           "v-star"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s51-5.webp",
       "imageAlt": "별을 그릴 수 있니?"
     },
     {
@@ -47801,7 +47801,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p32"
@@ -47815,7 +47815,7 @@
           "v-crayon"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s51-6.webp",
       "imageAlt": "나는 초록 크레용을 쓰고 있어요."
     },
     {
@@ -47845,7 +47845,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p33"
@@ -47856,7 +47856,7 @@
           "v-sing"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s52-1.webp",
       "imageAlt": "그 아이는 노래하고 있어요."
     },
     {
@@ -47889,7 +47889,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p29"
@@ -47902,7 +47902,7 @@
           "v-song"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s52-2.webp",
       "imageAlt": "나는 이 노래를 부를 수 있어요."
     },
     {
@@ -47935,7 +47935,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p34"
@@ -47948,7 +47948,7 @@
           "v-sing"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s52-3.webp",
       "imageAlt": "나는 너와 노래하는 걸 좋아해요."
     },
     {
@@ -47981,7 +47981,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p31"
@@ -47994,7 +47994,7 @@
           "v-softly"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s52-4.webp",
       "imageAlt": "조용히 노래할 수 있니?"
     },
     {
@@ -48027,7 +48027,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p32"
@@ -48040,7 +48040,7 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s52-5.webp",
       "imageAlt": "나는 음악을 듣고 있어요."
     },
     {
@@ -48071,7 +48071,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p18"
@@ -48082,7 +48082,7 @@
           "v-again"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s52-6.webp",
       "imageAlt": "다시 노래하자."
     },
     {
@@ -48112,7 +48112,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p33"
@@ -48123,7 +48123,7 @@
           "v-dance"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s53-1.webp",
       "imageAlt": "그 아이는 춤추고 있어요."
     },
     {
@@ -48156,7 +48156,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p29"
@@ -48169,7 +48169,7 @@
           "v-clap"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s53-2.webp",
       "imageAlt": "나는 손뼉을 칠 수 있어요."
     },
     {
@@ -48202,7 +48202,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p32"
@@ -48215,7 +48215,7 @@
           "v-move"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s53-3.webp",
       "imageAlt": "나는 발을 움직이고 있어요."
     },
     {
@@ -48247,7 +48247,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p31"
@@ -48259,7 +48259,7 @@
           "v-around"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s53-4.webp",
       "imageAlt": "한 바퀴 돌 수 있니?"
     },
     {
@@ -48292,7 +48292,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p34"
@@ -48305,7 +48305,7 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s53-5.webp",
       "imageAlt": "나는 음악에 맞춰 춤추는 걸 좋아해요."
     },
     {
@@ -48336,7 +48336,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p18"
@@ -48347,7 +48347,7 @@
           "v-dance"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s53-6.webp",
       "imageAlt": "함께 춤추자."
     },
     {
@@ -48378,7 +48378,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p18"
@@ -48389,7 +48389,7 @@
           "v-together"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s54-1.webp",
       "imageAlt": "같이 놀자."
     },
     {
@@ -48423,7 +48423,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p32"
@@ -48437,7 +48437,7 @@
           "v-with"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s54-2.webp",
       "imageAlt": "나는 친구들과 놀고 있어요."
     },
     {
@@ -48470,7 +48470,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p29"
@@ -48483,7 +48483,7 @@
           "v-share"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s54-3.webp",
       "imageAlt": "나는 장난감을 함께 쓸 수 있어요."
     },
     {
@@ -48515,7 +48515,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p33"
@@ -48528,7 +48528,7 @@
           "v-hide"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s54-4.webp",
       "imageAlt": "그 아이는 나무 뒤에 숨어 있어요."
     },
     {
@@ -48560,7 +48560,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p31"
@@ -48572,7 +48572,7 @@
           "v-find"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s54-5.webp",
       "imageAlt": "나를 찾을 수 있니?"
     },
     {
@@ -48604,7 +48604,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p34"
@@ -48616,7 +48616,7 @@
           "v-take"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s54-6.webp",
       "imageAlt": "나는 차례를 번갈아 하는 게 좋아요."
     },
     {
@@ -48647,7 +48647,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p34"
@@ -48658,7 +48658,7 @@
           "v-swim"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s55-1.webp",
       "imageAlt": "나는 수영을 좋아해요."
     },
     {
@@ -48690,7 +48690,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p34"
@@ -48702,7 +48702,7 @@
           "v-outside"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s55-2.webp",
       "imageAlt": "나는 밖에서 노는 걸 좋아해요."
     },
     {
@@ -48734,7 +48734,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p34"
@@ -48746,7 +48746,7 @@
           "v-thing"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s55-3.webp",
       "imageAlt": "나는 무언가 만들기를 좋아해요."
     },
     {
@@ -48777,7 +48777,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p15"
@@ -48789,7 +48789,7 @@
           "v-wait"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s55-4.webp",
       "imageAlt": "나는 기다리는 걸 좋아하지 않아요."
     },
     {
@@ -48820,7 +48820,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p16"
@@ -48832,7 +48832,7 @@
           "v-dance"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s55-5.webp",
       "imageAlt": "춤추는 걸 좋아하니?"
     },
     {
@@ -48865,7 +48865,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p34"
@@ -48878,7 +48878,7 @@
           "v-like"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s55-6.webp",
       "imageAlt": "나는 엄마를 도와드리는 걸 좋아해요."
     },
     {
@@ -48911,7 +48911,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p34"
@@ -48924,7 +48924,7 @@
           "v-rain"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s55-7.webp",
       "imageAlt": "나는 빗속에서 걷는 걸 좋아해요."
     },
     {
@@ -48956,7 +48956,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p29"
@@ -48968,7 +48968,7 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s56-1.webp",
       "imageAlt": "나는 할 수 있어요."
     },
     {
@@ -49000,7 +49000,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p30"
@@ -49013,7 +49013,7 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s56-2.webp",
       "imageAlt": "아직은 할 수 없어요."
     },
     {
@@ -49045,7 +49045,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p31"
@@ -49057,7 +49057,7 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s56-3.webp",
       "imageAlt": "도와줄 수 있니?"
     },
     {
@@ -49089,7 +49089,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p29"
@@ -49101,7 +49101,7 @@
           "v-try"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s56-4.webp",
       "imageAlt": "나는 다시 해 볼 수 있어요."
     },
     {
@@ -49134,7 +49134,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p29"
@@ -49147,7 +49147,7 @@
           "v-tie"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s56-5.webp",
       "imageAlt": "나는 신발 끈을 묶을 수 있어요."
     },
     {
@@ -49178,7 +49178,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p30"
@@ -49190,7 +49190,7 @@
           "v-reach"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s56-6.webp",
       "imageAlt": "선반에 손이 닿지 않아요."
     },
     {
@@ -49223,7 +49223,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p29"
@@ -49236,7 +49236,7 @@
           "v-something"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s56-7.webp",
       "imageAlt": "나는 새로운 걸 배울 수 있어요."
     },
     {
@@ -63087,8 +63087,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d45.webp",
       "imageAlt": "걷기와 달리기"
     },
     {
@@ -63113,8 +63113,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d46.webp",
       "imageAlt": "뛰기"
     },
     {
@@ -63155,8 +63155,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d47.webp",
       "imageAlt": "수영하기"
     },
     {
@@ -63197,8 +63197,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d48.webp",
       "imageAlt": "운동하기"
     },
     {
@@ -63223,8 +63223,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d49.webp",
       "imageAlt": "책 읽기"
     },
     {
@@ -63249,8 +63249,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d50.webp",
       "imageAlt": "글씨 쓰기"
     },
     {
@@ -63275,8 +63275,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d51.webp",
       "imageAlt": "그림 그리기"
     },
     {
@@ -63301,8 +63301,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d52.webp",
       "imageAlt": "노래하기"
     },
     {
@@ -63327,8 +63327,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d53.webp",
       "imageAlt": "춤추기"
     },
     {
@@ -63353,8 +63353,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d54.webp",
       "imageAlt": "친구와 놀기"
     },
     {
@@ -63379,8 +63379,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d55.webp",
       "imageAlt": "좋아하는 행동 표현하기"
     },
     {
@@ -63421,8 +63421,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d56.webp",
       "imageAlt": "할 수 있는 것과 할 수 없는 것"
     },
     {
