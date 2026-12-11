@@ -172,7 +172,7 @@ function App(){
       <label className="unit-completion">
        <input type="checkbox" checked={finishedUnits.has(u.id)} onChange={e=>setUnitCompletion(u.id,e.target.checked)} aria-label={`${u.title} 학습 완료`}/> 학습 완료
       </label>
-      <button className="outline" onClick={()=>reviewUnit(u)} aria-label={`${u.title} 복습`}><RotateCcw size={16}/> 복습</button>
+      <button className="outline" disabled={!finishedUnits.has(u.id)} onClick={()=>reviewUnit(u)} aria-label={`${u.title} 복습`}><RotateCcw size={16}/> 복습</button>
      </div>
     </article>)}
    </div>
