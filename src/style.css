@@ -458,3 +458,17 @@ html:has(dialog[open]) {
   .unit-lesson .test-setup .check-label { margin-block: 14px; }
   .unit-lesson .quiz { min-height: 0; }
 }
+
+.recall-round-button.is-recording {
+  animation: recall-recording-pulse 1.1s ease-in-out infinite alternate;
+}
+@keyframes recall-recording-pulse {
+  to { background-color: #90202c; box-shadow: 0 0 0 5px #c6313940; }
+}
+.recall-recording-time {
+  width: 100%;
+  color: #90202c;
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}

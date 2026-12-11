@@ -15,6 +15,7 @@ export default function RecallRecorder({onStart}) {
   const active = useRef(null);
   const objectUrl = useRef(null);
   const [phase, setPhase] = useState('idle');
+  const [recordingElapsed, setRecordingElapsed] = useState(0);
   const player = useRef(null);
   const [audio, setAudio] = useState(null);
   const [playing, setPlaying] = useState(false);
@@ -32,6 +33,15 @@ export default function RecallRecorder({onStart}) {
     }
     if (objectUrl.current) URL.revokeObjectURL(objectUrl.current);
   }, []);
+
+  useEffect(() => {
+    if (phase !== 'recording') return;
+    const startedAt = active.current.startedAt;
+    const timer = window.setInterval(() => {
+      setRecordingElapsed(Math.floor((performance.now() - startedAt) / 1000));
+    }, 200);
+    return () => window.clearInterval(timer);
+  }, [phase]);
 
   async function start() {
     player.current?.pause();
@@ -76,6 +86,7 @@ export default function RecallRecorder({onStart}) {
       onStart();
       recorder.start();
       session.startedAt = performance.now();
+      setRecordingElapsed(0);
       setPhase('recording');
       session.timer = setTimeout(() => finish(session), 60000);
     } catch (err) {
@@ -140,6 +151,9 @@ export default function RecallRecorder({onStart}) {
         const seconds = event.currentTarget.duration;
         if (Number.isFinite(seconds) && seconds > 0) setDuration(seconds);
       }}/>}
+    {recording && <div className="recall-recording-time">
+      <span role="status">녹음 중</span> <time>{formatTime(recordingElapsed)}</time>
+    </div>}
     {playing && <span className="recall-playback-time" aria-label="경과 시간 / 전체 재생시간">
       {formatTime(elapsed)} / {formatTime(duration)}
     </span>}
