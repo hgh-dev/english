@@ -1,8 +1,5 @@
 export const voiceKey=voice=>`${voice.name}||${voice.lang}`;
-const noveltyVoice=/\b(albert|bad[ -]?news|bahh|bells|boing|bubbles|cellos|derby|good[ -]?news|hysterical|jester|junior|organ|pipe[ -]?organ|princess|ralph|trinoids|whisper|wobble|zarvox|superstar|robot|alien|monster|espeak|festival|flite)\b/i;
-const standardVoice=/\b(samantha|ava|allison|karen|moira|victoria|susan|sandy|tessa|daniel|alex|aaron|tom|lee|serena|oliver|stephanie|nicky|evan|zoe|siri)\b/i;
-export const isAllowedVoice=voice=>!noveltyVoice.test(voice.name)&&(/google|microsoft|samsung/i.test(voice.name)||standardVoice.test(voice.name));
-export const englishVoices=voices=>Array.from(voices||[]).filter(v=>/^en(?:-|_)/i.test(v.lang)&&isAllowedVoice(v));
+export const englishVoices=voices=>Array.from(voices||[]).filter(v=>/^en(?:-|_)/i.test(v.lang));
 const naturalFemale=/\b(aria|jenny|ava|emma|michelle|samantha|allison|karen|moira|victoria|susan|sandy|tessa|female|woman)\b/i;
 export function voiceScore(voice){
   const name=voice.name||'';
