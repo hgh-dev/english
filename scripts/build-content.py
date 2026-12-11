@@ -93,13 +93,16 @@ items=[('word',vocab,'image','imageAlt','imageStatus','words'),('sentence',sente
 assets=[]
 for kind,group,pathfield,altfield,statusfield,folder in items:
  for x in group:
-  expected=f'/illustrations/{folder}/{x["id"]}.svg'
-  existing=next((f for ext in ['svg','png'] if (legacy/folder/f'{x["id"]}.{ext}').is_file() for f in [f'/illustrations/{folder}/{x["id"]}.{ext}']),None)
+  expected=f'/illustrations/{folder}/{x["id"]}.webp'
+  existing=next((f for ext in ['webp','svg','png'] if (legacy/folder/f'{x["id"]}.{ext}').is_file() for f in [f'/illustrations/{folder}/{x["id"]}.{ext}']),None)
   x[pathfield]=existing
   x[altfield]=x.get('ko') or x.get('context') or x.get('title') or ''
   x[statusfield]='ready' if existing else 'missing'
-  if kind=='word':x['imageUrl']=existing
-  assets.append(dict(targetId=x['id'],type=kind,en=x.get('en',x.get('title','')),ko=x.get('ko',x.get('context','')),recommendedFileName=f'{x["id"]}.svg',path=existing or expected,status=x[statusfield],priority={'word':1,'unit':2,'dialogue':3,'sentence':4}[kind],prompt=f'Child-friendly consistent soft watercolor illustration, no text or letters. Depict: {x.get("en",x.get("context",x.get("title","")))}'))
+  if kind=='word':
+   x['imageUrl']=existing
+   # Context illustrations do not identify these expressions in isolation.
+   x['pictureQuizEligible']=x['en'].lower() not in {'i','you','a','some','be','my','your','to','so','here','today','not','yes','no','need','want','feel','use','pee','safe','down','time'}
+  assets.append(dict(targetId=x['id'],type=kind,en=x.get('en',x.get('title','')),ko=x.get('ko',x.get('context','')),recommendedFileName=f'{x["id"]}.webp',path=existing or expected,status=x[statusfield],priority={'word':1,'unit':2,'dialogue':3,'sentence':4}[kind],prompt=f'Child-friendly consistent soft watercolor illustration, no text or letters. Depict: {x.get("en",x.get("context",x.get("title","")))}'))
 data=dict(schemaVersion=1,contentVersion='2026.12.2',levels=[{'id':i+1,'title':x,'emoji':icons[i],'unitIds':[u['id'] for u in units if u['level']==i+1]} for i,x in enumerate(names)],units=units,vocabulary=vocab,sentences=sentences,patterns=patterns,applications=applications,dialogues=dialogues,chunks=chunks,mediaPolicy={'voice':'en-US device TTS; voice availability depends on device','illustrations':'Missing images use explicit placeholders.','recording':False},reviewStatus='editorial-review-required')
 (root/'src/content.json').write_text(json.dumps(data,ensure_ascii=False,indent=2))
 (root/'public/media-manifest.json').write_text(json.dumps(assets,ensure_ascii=False,indent=2))

@@ -1,0 +1,9 @@
+{
+  "words-01": {"type":"words","rows":4,"cols":4,"cells":["hungry","food","eat","want","thirsty","sleepy","sleep","pillow",null,"tired","rest","sit","bathroom","toilet","paper","wash"]},
+  "words-02": {"type":"words","rows":4,"cols":4,"cells":["you","i","my","your","hand","head","stomach","hurt","sick","tissue","mom","dad","happy","excited","smile","hug"]},
+  "words-03": {"type":"words","rows":4,"cols":4,"cells":["sad","cry","angry","upset","alone","calm","scared","safe","light","hold","cold","hot","blanket","ice","coat","time"]},
+  "words-04": {"type":"words","rows":4,"cols":4,"cells":["need","yes","no","not","a","some","down","break","pee","help","use","feel","here","so","today","to"]},
+  "words-05": {"type":"words","rows":3,"cols":3,"cells":["apple","bread","water","cup","be","bear",null,null,null]},
+  "sentences-01": {"type":"sentences","rows":2,"cols":2,"cells":["s01-1","s01-2","s01-3","s01-4"]},
+  "sentences-02": {"type":"sentences","rows":2,"cols":2,"cells":["s01-5","s02-1","s02-2","s02-3"]}
+}

@@ -5392,16 +5392,17 @@
         "p05"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-hungry.webp",
       "imageAlt": "배고픈",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-hungry.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-food",
@@ -5425,7 +5426,7 @@
         "p15"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -5462,9 +5463,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-food.webp",
       "imageAlt": "음식",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-food.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-apple",
@@ -5526,9 +5528,10 @@
           "essential": false
         }
       ],
-      "image": "/illustrations/words/v-apple.svg",
+      "image": "/illustrations/words/v-apple.webp",
       "imageAlt": "사과",
-      "imageUrl": "/illustrations/words/v-apple.svg"
+      "imageUrl": "/illustrations/words/v-apple.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-bread",
@@ -5574,9 +5577,10 @@
           "essential": false
         }
       ],
-      "image": "/illustrations/words/v-bread.svg",
+      "image": "/illustrations/words/v-bread.webp",
       "imageAlt": "빵",
-      "imageUrl": "/illustrations/words/v-bread.svg"
+      "imageUrl": "/illustrations/words/v-bread.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-eat",
@@ -5619,7 +5623,7 @@
         "p44"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -5687,9 +5691,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-eat.webp",
       "imageAlt": "먹다",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-eat.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-want",
@@ -5770,7 +5775,7 @@
         "p49"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -5793,9 +5798,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-want.webp",
       "imageAlt": "원하다",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-want.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-i",
@@ -6154,7 +6160,7 @@
         "p50"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -6531,9 +6537,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-i.webp",
       "imageAlt": "나",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-i.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-be",
@@ -6869,7 +6876,7 @@
         "p50"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -7583,9 +7590,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-be.webp",
       "imageAlt": "이다/있다",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-be.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-a",
@@ -7756,7 +7764,7 @@
         "p50"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -8013,9 +8021,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-a.webp",
       "imageAlt": "하나의",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-a.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-some",
@@ -8075,7 +8084,7 @@
         "p47"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -8112,9 +8121,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-some.webp",
       "imageAlt": "조금의",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-some.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-you",
@@ -8269,7 +8279,7 @@
         "p49"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -8333,9 +8343,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-you.webp",
       "imageAlt": "너",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-you.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-thirsty",
@@ -8364,16 +8375,17 @@
         "p49"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-thirsty.webp",
       "imageAlt": "목마른",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-thirsty.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-water",
@@ -8435,9 +8447,10 @@
         "recorded": false
       },
       "contextExamples": [],
-      "image": "/illustrations/words/v-water.svg",
+      "image": "/illustrations/words/v-water.webp",
       "imageAlt": "물",
-      "imageUrl": "/illustrations/words/v-water.svg"
+      "imageUrl": "/illustrations/words/v-water.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-cup",
@@ -8468,9 +8481,10 @@
         "recorded": false
       },
       "contextExamples": [],
-      "image": "/illustrations/words/v-cup.svg",
+      "image": "/illustrations/words/v-cup.webp",
       "imageAlt": "컵",
-      "imageUrl": "/illustrations/words/v-cup.svg"
+      "imageUrl": "/illustrations/words/v-cup.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-need",
@@ -8534,7 +8548,7 @@
         "p50"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -8573,9 +8587,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-need.webp",
       "imageAlt": "필요하다",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-need.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-yes",
@@ -8601,16 +8616,17 @@
       ],
       "patternIds": [],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-yes.webp",
       "imageAlt": "네",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-yes.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-sleepy",
@@ -8632,16 +8648,17 @@
         "p05"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-sleepy.webp",
       "imageAlt": "졸린",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-sleepy.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sleep",
@@ -8673,7 +8690,7 @@
         "p46"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -8693,9 +8710,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-sleep.webp",
       "imageAlt": "자다",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-sleep.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-pillow",
@@ -8720,16 +8738,17 @@
         "p48"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-pillow.webp",
       "imageAlt": "베개",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-pillow.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-bear",
@@ -8757,16 +8776,17 @@
         "p10"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-bear.webp",
       "imageAlt": "곰",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-bear.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-my",
@@ -8929,7 +8949,7 @@
         "p48"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -9096,9 +9116,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-my.webp",
       "imageAlt": "나의",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-my.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-tired",
@@ -9123,16 +9144,17 @@
         "p49"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-tired.webp",
       "imageAlt": "피곤한",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-tired.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-rest",
@@ -9156,16 +9178,17 @@
         "p03"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-rest.webp",
       "imageAlt": "쉬다",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-rest.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-break",
@@ -9187,16 +9210,17 @@
         "p04"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-break.webp",
       "imageAlt": "휴식",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-break.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sit",
@@ -9226,16 +9250,17 @@
         "p36"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-sit.webp",
       "imageAlt": "앉다",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-sit.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-down",
@@ -9258,16 +9283,17 @@
         "p17"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-down.webp",
       "imageAlt": "아래로",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-down.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-pee",
@@ -9291,16 +9317,17 @@
         "p04"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-pee.webp",
       "imageAlt": "소변보다",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-pee.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-bathroom",
@@ -9325,16 +9352,17 @@
         "p36"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-bathroom.webp",
       "imageAlt": "화장실",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-bathroom.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-toilet",
@@ -9356,16 +9384,17 @@
         "p04"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-toilet.webp",
       "imageAlt": "변기",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-toilet.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-paper",
@@ -9387,16 +9416,17 @@
         "p04"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-paper.webp",
       "imageAlt": "종이",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-paper.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-wash",
@@ -9430,7 +9460,7 @@
         "p17"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -9453,9 +9483,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-wash.webp",
       "imageAlt": "씻다",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-wash.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-hand",
@@ -9487,7 +9518,7 @@
         "p29"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -9539,9 +9570,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-hand.webp",
       "imageAlt": "손",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-hand.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-help",
@@ -9583,7 +9615,7 @@
         "p46"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -9618,9 +9650,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-help.webp",
       "imageAlt": "돕다",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-help.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-use",
@@ -9662,7 +9695,7 @@
         "p36"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -9711,9 +9744,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-use.webp",
       "imageAlt": "사용하다",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-use.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-head",
@@ -9735,7 +9769,7 @@
         "p06"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -9757,9 +9791,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-head.webp",
       "imageAlt": "머리",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-head.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-stomach",
@@ -9781,16 +9816,17 @@
         "p06"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-stomach.webp",
       "imageAlt": "배",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-stomach.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-hurt",
@@ -9815,16 +9851,17 @@
         "p06"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-hurt.webp",
       "imageAlt": "아프다",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-hurt.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sick",
@@ -9848,16 +9885,17 @@
         "p49"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-sick.webp",
       "imageAlt": "아픈",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-sick.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-tissue",
@@ -9879,16 +9917,17 @@
         "p04"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-tissue.webp",
       "imageAlt": "티슈",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-tissue.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-mom",
@@ -9933,7 +9972,7 @@
         "p44"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -9969,9 +10008,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-mom.webp",
       "imageAlt": "엄마",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-mom.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-happy",
@@ -10001,16 +10041,17 @@
         "p49"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-happy.webp",
       "imageAlt": "행복한",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-happy.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-excited",
@@ -10030,16 +10071,17 @@
         "p01"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-excited.webp",
       "imageAlt": "신난",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-excited.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-smile",
@@ -10063,16 +10105,17 @@
         "p03"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-smile.webp",
       "imageAlt": "웃다",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-smile.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-hug",
@@ -10099,16 +10142,17 @@
         "p04"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-hug.webp",
       "imageAlt": "포옹",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-hug.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-so",
@@ -10128,16 +10172,17 @@
         "p01"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-so.webp",
       "imageAlt": "정말",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-so.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-today",
@@ -10167,7 +10212,7 @@
         "p44"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -10188,9 +10233,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-today.webp",
       "imageAlt": "오늘",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-today.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-sad",
@@ -10214,16 +10260,17 @@
         "p05"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-sad.webp",
       "imageAlt": "슬픈",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-sad.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-cry",
@@ -10247,16 +10294,17 @@
         "p03"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-cry.webp",
       "imageAlt": "울다",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-cry.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-no",
@@ -10280,16 +10328,17 @@
       ],
       "patternIds": [],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-no.webp",
       "imageAlt": "아니요",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-no.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-not",
@@ -10309,16 +10358,17 @@
       ],
       "patternIds": [],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-not.webp",
       "imageAlt": "아닌",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-not.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-angry",
@@ -10340,16 +10390,17 @@
         "p05"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-angry.webp",
       "imageAlt": "화난",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-angry.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-upset",
@@ -10369,16 +10420,17 @@
         "p01"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-upset.webp",
       "imageAlt": "속상한",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-upset.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-time",
@@ -10417,16 +10469,17 @@
         "p50"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-time.webp",
       "imageAlt": "시간",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-time.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-alone",
@@ -10449,16 +10502,17 @@
         "p30"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-alone.webp",
       "imageAlt": "혼자",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-alone.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-feel",
@@ -10486,16 +10540,17 @@
         "p03"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-feel.webp",
       "imageAlt": "느끼다",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-feel.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-calm",
@@ -10515,16 +10570,17 @@
         "p03"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-calm.webp",
       "imageAlt": "차분한",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-calm.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-scared",
@@ -10546,16 +10602,17 @@
         "p05"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-scared.webp",
       "imageAlt": "무서운",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-scared.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-dad",
@@ -10585,16 +10642,17 @@
         "p32"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-dad.webp",
       "imageAlt": "아빠",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-dad.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-light",
@@ -10619,16 +10677,17 @@
         "p17"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-light.webp",
       "imageAlt": "불빛",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-light.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-hold",
@@ -10652,7 +10711,7 @@
         "p03"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -10675,9 +10734,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-hold.webp",
       "imageAlt": "잡다",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-hold.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-your",
@@ -10721,7 +10781,7 @@
         "p36"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -10801,9 +10861,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-your.webp",
       "imageAlt": "너의",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-your.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-safe",
@@ -10823,16 +10884,17 @@
         "p01"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-safe.webp",
       "imageAlt": "안전한",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-safe.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-here",
@@ -10868,16 +10930,17 @@
         "p49"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-here.webp",
       "imageAlt": "여기",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-here.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-cold",
@@ -10908,16 +10971,17 @@
         "p49"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-cold.webp",
       "imageAlt": "차가운",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-cold.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-hot",
@@ -10939,16 +11003,17 @@
         "p01"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-hot.webp",
       "imageAlt": "뜨거운",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-hot.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-blanket",
@@ -10970,16 +11035,17 @@
         "p04"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-blanket.webp",
       "imageAlt": "담요",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-blanket.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-ice",
@@ -10999,16 +11065,17 @@
         "p02"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-ice.webp",
       "imageAlt": "얼음",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-ice.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-coat",
@@ -11033,7 +11100,7 @@
         "p49"
       ],
       "difficulty": 1,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -11055,9 +11122,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-coat.webp",
       "imageAlt": "외투",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-coat.webp",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-name",
@@ -11114,7 +11182,8 @@
       ],
       "image": null,
       "imageAlt": "이름",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-what",
@@ -11258,7 +11327,8 @@
       ],
       "image": null,
       "imageAlt": "무엇",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-girl",
@@ -11287,7 +11357,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "여자아이",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-student",
@@ -11316,7 +11387,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "학생",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-this",
@@ -11615,7 +11687,8 @@
       ],
       "image": null,
       "imageAlt": "이것",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-tag",
@@ -11646,7 +11719,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "표찰",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-nice",
@@ -11673,7 +11747,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "반가운/좋은",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-meet",
@@ -11704,7 +11779,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "만나다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-he",
@@ -11742,7 +11818,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "그",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-she",
@@ -11788,7 +11865,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "그녀",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sister",
@@ -11819,7 +11897,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "여자형제",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-brother",
@@ -11850,7 +11929,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "남자형제",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-love",
@@ -11887,7 +11967,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "사랑하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-family",
@@ -11918,7 +11999,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "가족",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-have",
@@ -12089,7 +12171,8 @@
       ],
       "image": null,
       "imageAlt": "가지다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-grandma",
@@ -12126,7 +12209,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "할머니",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-grandpa",
@@ -12157,7 +12241,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "할아버지",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-and",
@@ -12325,7 +12410,8 @@
       ],
       "image": null,
       "imageAlt": "그리고",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-friend",
@@ -12365,7 +12451,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "친구",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-kind",
@@ -12414,7 +12501,8 @@
       ],
       "image": null,
       "imageAlt": "친절한",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-new",
@@ -12446,7 +12534,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "새로운",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-like",
@@ -12641,7 +12730,8 @@
       ],
       "image": null,
       "imageAlt": "좋아하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-funny",
@@ -12673,7 +12763,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "재미있는",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-good",
@@ -12716,7 +12807,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "좋은",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-morning",
@@ -12747,7 +12839,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "아침",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-hello",
@@ -12774,7 +12867,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "안녕",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-how",
@@ -12815,7 +12909,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "어떻게",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-fine",
@@ -12842,7 +12937,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "잘지내는",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-thank",
@@ -12884,7 +12980,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "감사하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-goodbye",
@@ -12911,7 +13008,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "작별인사",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-see",
@@ -13003,7 +13101,8 @@
       ],
       "image": null,
       "imageAlt": "보다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-later",
@@ -13032,7 +13131,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "나중에",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-night",
@@ -13065,7 +13165,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "밤",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-for",
@@ -13181,7 +13282,8 @@
       ],
       "image": null,
       "imageAlt": "~을위해",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-gift",
@@ -13212,7 +13314,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "선물",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-that",
@@ -13307,7 +13410,8 @@
       ],
       "image": null,
       "imageAlt": "저것",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-very",
@@ -13334,7 +13438,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "매우",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-of",
@@ -13379,7 +13484,8 @@
       ],
       "image": null,
       "imageAlt": "~의",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-welcome",
@@ -13406,7 +13512,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "환영받는",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sorry",
@@ -13434,7 +13541,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "미안한",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-okay",
@@ -13466,7 +13574,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "괜찮은",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-late",
@@ -13493,7 +13602,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "늦은",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-it",
@@ -13589,7 +13699,8 @@
       ],
       "image": null,
       "imageAlt": "그것",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-accident",
@@ -13618,7 +13729,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "실수/사고",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-now",
@@ -13651,7 +13763,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "지금",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-two",
@@ -13705,7 +13818,8 @@
       ],
       "image": null,
       "imageAlt": "둘",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-eye",
@@ -13741,7 +13855,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "눈",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-nose",
@@ -13772,7 +13887,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "코",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-ten",
@@ -13804,7 +13920,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "열",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-finger",
@@ -13835,7 +13952,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "손가락",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-these",
@@ -13889,7 +14007,8 @@
       ],
       "image": null,
       "imageAlt": "이것들",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-ear",
@@ -13923,7 +14042,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "귀",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-mouth",
@@ -13956,7 +14076,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "입",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-small",
@@ -14021,7 +14142,8 @@
       ],
       "image": null,
       "imageAlt": "작은",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-foot",
@@ -14058,7 +14180,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "발",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-old",
@@ -14086,7 +14209,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "나이가든",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-year",
@@ -14119,7 +14243,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "해/년",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-birthday",
@@ -14155,7 +14280,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "생일",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-cake",
@@ -14206,7 +14332,8 @@
       ],
       "image": null,
       "imageAlt": "케이크",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-seven",
@@ -14254,7 +14381,8 @@
       ],
       "image": null,
       "imageAlt": "일곱",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-candle",
@@ -14285,7 +14413,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "초",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-music",
@@ -14335,7 +14464,8 @@
       ],
       "image": null,
       "imageAlt": "음악",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-book",
@@ -14434,7 +14564,8 @@
       ],
       "image": null,
       "imageAlt": "책",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-favorite",
@@ -14481,7 +14612,8 @@
       ],
       "image": null,
       "imageAlt": "가장좋아하는",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-milk",
@@ -14530,7 +14662,8 @@
       ],
       "image": "/illustrations/words/v-milk.svg",
       "imageAlt": "우유",
-      "imageUrl": "/illustrations/words/v-milk.svg"
+      "imageUrl": "/illustrations/words/v-milk.svg",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-color",
@@ -14581,7 +14714,8 @@
       ],
       "image": null,
       "imageAlt": "색",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-blue",
@@ -14630,7 +14764,8 @@
       ],
       "image": null,
       "imageAlt": "파란",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-wake",
@@ -14665,7 +14800,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "깨다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-early",
@@ -14699,7 +14835,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "일찍",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-get",
@@ -14743,7 +14880,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "얻다/되다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-out",
@@ -14770,7 +14908,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "밖으로",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-bed",
@@ -14812,7 +14951,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "침대",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-open",
@@ -14854,7 +14994,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "열다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-up",
@@ -14898,7 +15039,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "위로",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-do",
@@ -15049,7 +15191,8 @@
       ],
       "image": null,
       "imageAlt": "하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-yet",
@@ -15081,7 +15224,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "아직",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-stretch",
@@ -15114,7 +15258,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "펴다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-arm",
@@ -15145,7 +15290,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "팔",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-face",
@@ -15192,7 +15338,8 @@
       ],
       "image": null,
       "imageAlt": "얼굴",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-turn",
@@ -15248,7 +15395,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "돌리다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-on",
@@ -15391,7 +15539,8 @@
       ],
       "image": null,
       "imageAlt": "~위에",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-soap",
@@ -15420,7 +15569,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "비누",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-dry",
@@ -15455,7 +15605,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "말리다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-off",
@@ -15491,7 +15642,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "떨어져",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-towel",
@@ -15528,7 +15680,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "수건",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-brush",
@@ -15565,7 +15718,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "닦다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-tooth",
@@ -15598,7 +15752,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "이",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-little",
@@ -15627,7 +15782,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "조금의",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-toothpaste",
@@ -15656,7 +15812,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "치약",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-rinse",
@@ -15689,7 +15846,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "헹구다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-every",
@@ -15722,7 +15880,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "모든",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-day",
@@ -15805,7 +15964,8 @@
       ],
       "image": null,
       "imageAlt": "날",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-after",
@@ -15834,7 +15994,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "~후에",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-toothbrush",
@@ -15865,7 +16026,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "칫솔",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-put",
@@ -15918,7 +16080,8 @@
       ],
       "image": null,
       "imageAlt": "놓다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-shirt",
@@ -15949,7 +16112,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "셔츠",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-take",
@@ -16022,7 +16186,8 @@
       ],
       "image": null,
       "imageAlt": "가지고가다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-pajamas",
@@ -16053,7 +16218,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "잠옷",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sock",
@@ -16099,7 +16265,8 @@
       ],
       "image": null,
       "imageAlt": "양말",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-shoe",
@@ -16139,7 +16306,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "신발",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-zip",
@@ -16172,7 +16340,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "지퍼를잠그다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-jacket",
@@ -16203,7 +16372,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "재킷",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-wear",
@@ -16256,7 +16426,8 @@
       ],
       "image": null,
       "imageAlt": "입다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-hat",
@@ -16304,7 +16475,8 @@
       ],
       "image": null,
       "imageAlt": "모자",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-indoors",
@@ -16333,7 +16505,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "실내에서",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-breakfast",
@@ -16379,7 +16552,8 @@
       ],
       "image": null,
       "imageAlt": "아침식사",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-drink",
@@ -16436,7 +16610,8 @@
       ],
       "image": null,
       "imageAlt": "마시다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-let",
@@ -16577,7 +16752,8 @@
       ],
       "image": null,
       "imageAlt": "하게하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-we",
@@ -16695,7 +16871,8 @@
       ],
       "image": null,
       "imageAlt": "우리",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-spoon",
@@ -16726,7 +16903,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "숟가락",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-rice",
@@ -16755,7 +16933,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "밥",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-full",
@@ -16784,7 +16963,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "배부른",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-spicy",
@@ -16813,7 +16993,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "매운",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-door",
@@ -16861,7 +17042,8 @@
       ],
       "image": null,
       "imageAlt": "문",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-close",
@@ -16897,7 +17079,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "닫다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-window",
@@ -16945,7 +17128,8 @@
       ],
       "image": null,
       "imageAlt": "창문",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sofa",
@@ -16978,7 +17162,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "소파",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-jump",
@@ -17033,7 +17218,8 @@
       ],
       "image": null,
       "imageAlt": "뛰다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-play",
@@ -17121,7 +17307,8 @@
       ],
       "image": null,
       "imageAlt": "놀다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-at",
@@ -17202,7 +17389,8 @@
       ],
       "image": null,
       "imageAlt": "~에서",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-home",
@@ -17257,7 +17445,8 @@
       ],
       "image": null,
       "imageAlt": "집",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-live",
@@ -17290,7 +17479,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "살다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-go",
@@ -17369,7 +17559,8 @@
       ],
       "image": null,
       "imageAlt": "가다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-school",
@@ -17410,7 +17601,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "학교",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-pack",
@@ -17443,7 +17635,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "챙기다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-bag",
@@ -17507,7 +17700,8 @@
       ],
       "image": null,
       "imageAlt": "가방",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-leave",
@@ -17549,7 +17743,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "떠나다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-walk",
@@ -17604,7 +17799,8 @@
       ],
       "image": null,
       "imageAlt": "걷다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-with",
@@ -17709,7 +17905,8 @@
       ],
       "image": null,
       "imageAlt": "~와함께",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-bus",
@@ -17743,7 +17940,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "버스",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-run",
@@ -17789,7 +17987,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "달리다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-in",
@@ -18007,7 +18206,8 @@
       ],
       "image": null,
       "imageAlt": "~안에",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-street",
@@ -18038,7 +18238,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "거리",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-come",
@@ -18074,7 +18275,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "오다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-away",
@@ -18103,7 +18305,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "멀리",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-snack",
@@ -18134,7 +18337,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "간식",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-bath",
@@ -18165,7 +18369,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "목욕",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-hair",
@@ -18196,7 +18401,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "머리카락",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-warm",
@@ -18254,7 +18460,8 @@
       ],
       "image": null,
       "imageAlt": "따뜻한",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-careful",
@@ -18298,7 +18505,8 @@
       ],
       "image": null,
       "imageAlt": "조심하는",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-body",
@@ -18329,7 +18537,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "몸",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-clean",
@@ -18367,7 +18576,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "청소하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-room",
@@ -18401,7 +18611,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "방",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-toy",
@@ -18456,7 +18667,8 @@
       ],
       "image": null,
       "imageAlt": "장난감",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-box",
@@ -18526,7 +18738,8 @@
       ],
       "image": null,
       "imageAlt": "상자",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-tidy",
@@ -18559,7 +18772,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "정리하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-pick",
@@ -18592,7 +18806,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "집다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-shelf",
@@ -18629,7 +18844,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "선반",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-floor",
@@ -18660,7 +18876,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "바닥",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-read",
@@ -18725,7 +18942,8 @@
       ],
       "image": null,
       "imageAlt": "읽다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-me",
@@ -18786,7 +19004,8 @@
       ],
       "image": null,
       "imageAlt": "나를",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-story",
@@ -18838,7 +19057,8 @@
       ],
       "image": null,
       "imageAlt": "이야기",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-please",
@@ -18954,7 +19174,8 @@
       ],
       "image": null,
       "imageAlt": "부탁해요",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-well",
@@ -18983,7 +19204,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "잘",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-banana",
@@ -19028,7 +19250,8 @@
       ],
       "image": "/illustrations/words/v-banana.svg",
       "imageAlt": "바나나",
-      "imageUrl": "/illustrations/words/v-banana.svg"
+      "imageUrl": "/illustrations/words/v-banana.svg",
+      "pictureQuizEligible": true
     },
     {
       "id": "v-strawberry",
@@ -19059,7 +19282,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "딸기",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-lemon",
@@ -19088,7 +19312,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "레몬",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sour",
@@ -19115,7 +19340,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "신",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sweet",
@@ -19170,7 +19396,8 @@
       ],
       "image": null,
       "imageAlt": "달콤한",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-grape",
@@ -19201,7 +19428,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "포도",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-there",
@@ -19327,7 +19555,8 @@
       ],
       "image": null,
       "imageAlt": "거기에",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-plate",
@@ -19374,7 +19603,8 @@
       ],
       "image": null,
       "imageAlt": "접시",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-soup",
@@ -19425,7 +19655,8 @@
       ],
       "image": null,
       "imageAlt": "수프",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-fruit",
@@ -19457,7 +19688,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "과일",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-orange",
@@ -19491,7 +19723,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "오렌지",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-pear",
@@ -19531,7 +19764,8 @@
       ],
       "image": null,
       "imageAlt": "배",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-peach",
@@ -19574,7 +19808,8 @@
       ],
       "image": null,
       "imageAlt": "복숭아",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-cherry",
@@ -19617,7 +19852,8 @@
       ],
       "image": null,
       "imageAlt": "체리",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-watermelon",
@@ -19658,7 +19894,8 @@
       ],
       "image": null,
       "imageAlt": "수박",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-cheese",
@@ -19701,7 +19938,8 @@
       ],
       "image": null,
       "imageAlt": "치즈",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-egg",
@@ -19747,7 +19985,8 @@
       ],
       "image": null,
       "imageAlt": "달걀",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-potato",
@@ -19792,7 +20031,8 @@
       ],
       "image": null,
       "imageAlt": "감자",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-carrot",
@@ -19837,7 +20077,8 @@
       ],
       "image": null,
       "imageAlt": "당근",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-tomato",
@@ -19878,7 +20119,8 @@
       ],
       "image": null,
       "imageAlt": "토마토",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-chicken",
@@ -19922,7 +20164,8 @@
       ],
       "image": null,
       "imageAlt": "닭고기",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-meat",
@@ -19964,7 +20207,8 @@
       ],
       "image": null,
       "imageAlt": "고기",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-noodle",
@@ -20007,7 +20251,8 @@
       ],
       "image": null,
       "imageAlt": "국수",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-yogurt",
@@ -20047,7 +20292,8 @@
       ],
       "image": null,
       "imageAlt": "요구르트",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-juice",
@@ -20079,7 +20325,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "주스",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-glass",
@@ -20110,7 +20357,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "유리컵",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-bottle",
@@ -20141,7 +20389,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "병",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-table",
@@ -20177,7 +20426,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "탁자",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-empty",
@@ -20204,7 +20454,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "빈",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-straw",
@@ -20235,7 +20486,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "빨대",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-tea",
@@ -20274,7 +20526,8 @@
       ],
       "image": null,
       "imageAlt": "차",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-lemonade",
@@ -20314,7 +20567,8 @@
       ],
       "image": null,
       "imageAlt": "레모네이드",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-chocolate",
@@ -20355,7 +20609,8 @@
       ],
       "image": null,
       "imageAlt": "초콜릿",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-robot",
@@ -20386,7 +20641,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "로봇",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-block",
@@ -20431,7 +20687,8 @@
       ],
       "image": null,
       "imageAlt": "블록",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-red",
@@ -20480,7 +20737,8 @@
       ],
       "image": null,
       "imageAlt": "빨간",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-ball",
@@ -20521,7 +20779,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "공",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-where",
@@ -20560,7 +20819,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "어디",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-doll",
@@ -20591,7 +20851,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "인형",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-kite",
@@ -20622,7 +20883,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "연",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-puzzle",
@@ -20673,7 +20935,8 @@
       ],
       "image": null,
       "imageAlt": "퍼즐",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-marble",
@@ -20715,7 +20978,8 @@
       ],
       "image": null,
       "imageAlt": "구슬",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-balloon",
@@ -20757,7 +21021,8 @@
       ],
       "image": null,
       "imageAlt": "풍선",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-rabbit",
@@ -20794,7 +21059,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "토끼",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-long",
@@ -20837,7 +21103,8 @@
       ],
       "image": null,
       "imageAlt": "긴",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-cat",
@@ -20890,7 +21157,8 @@
       ],
       "image": null,
       "imageAlt": "고양이",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-dog",
@@ -20919,7 +21187,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "개",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-bird",
@@ -20965,7 +21234,8 @@
       ],
       "image": null,
       "imageAlt": "새",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-wing",
@@ -20994,7 +21264,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "날개",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-fish",
@@ -21025,7 +21296,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "물고기",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-elephant",
@@ -21067,7 +21339,8 @@
       ],
       "image": null,
       "imageAlt": "코끼리",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-trunk",
@@ -21096,7 +21369,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "코끼리코",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-horse",
@@ -21138,7 +21412,8 @@
       ],
       "image": null,
       "imageAlt": "말",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-cow",
@@ -21180,7 +21455,8 @@
       ],
       "image": null,
       "imageAlt": "소",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-pig",
@@ -21220,7 +21496,8 @@
       ],
       "image": null,
       "imageAlt": "돼지",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sheep",
@@ -21261,7 +21538,8 @@
       ],
       "image": null,
       "imageAlt": "양",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-goat",
@@ -21304,7 +21582,8 @@
       ],
       "image": null,
       "imageAlt": "염소",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-lion",
@@ -21346,7 +21625,8 @@
       ],
       "image": null,
       "imageAlt": "사자",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-tiger",
@@ -21387,7 +21667,8 @@
       ],
       "image": null,
       "imageAlt": "호랑이",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-monkey",
@@ -21428,7 +21709,8 @@
       ],
       "image": null,
       "imageAlt": "원숭이",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-giraffe",
@@ -21468,7 +21750,8 @@
       ],
       "image": null,
       "imageAlt": "기린",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-zebra",
@@ -21510,7 +21793,8 @@
       ],
       "image": null,
       "imageAlt": "얼룩말",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-snake",
@@ -21550,7 +21834,8 @@
       ],
       "image": null,
       "imageAlt": "뱀",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-frog",
@@ -21590,7 +21875,8 @@
       ],
       "image": null,
       "imageAlt": "개구리",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-butterfly",
@@ -21633,7 +21919,8 @@
       ],
       "image": null,
       "imageAlt": "나비",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-bee",
@@ -21674,7 +21961,8 @@
       ],
       "image": null,
       "imageAlt": "벌",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-ant",
@@ -21714,7 +22002,8 @@
       ],
       "image": null,
       "imageAlt": "개미",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-turtle",
@@ -21746,7 +22035,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "거북이",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-flower",
@@ -21812,7 +22102,8 @@
       ],
       "image": null,
       "imageAlt": "꽃",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-tree",
@@ -21872,7 +22163,8 @@
       ],
       "image": null,
       "imageAlt": "나무",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-tall",
@@ -21918,7 +22210,8 @@
       ],
       "image": null,
       "imageAlt": "키가큰",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-leaf",
@@ -21949,7 +22242,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "잎",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-green",
@@ -21980,7 +22274,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "초록",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-seed",
@@ -22011,7 +22306,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "씨앗",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-pot",
@@ -22042,7 +22338,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "화분",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-plant",
@@ -22071,7 +22368,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "식물",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-grass",
@@ -22114,7 +22412,8 @@
       ],
       "image": null,
       "imageAlt": "풀",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-garden",
@@ -22143,7 +22442,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "정원",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-root",
@@ -22183,7 +22483,8 @@
       ],
       "image": null,
       "imageAlt": "뿌리",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-branch",
@@ -22225,7 +22526,8 @@
       ],
       "image": null,
       "imageAlt": "나뭇가지",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-chair",
@@ -22256,7 +22558,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "의자",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-desk",
@@ -22290,7 +22593,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "책상",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-lamp",
@@ -22321,7 +22625,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "등",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-big",
@@ -22373,7 +22678,8 @@
       ],
       "image": null,
       "imageAlt": "큰",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-bookshelf",
@@ -22404,7 +22710,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "책장",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-mirror",
@@ -22435,7 +22742,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "거울",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-wall",
@@ -22468,7 +22776,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "벽",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-drawer",
@@ -22510,7 +22819,8 @@
       ],
       "image": null,
       "imageAlt": "서랍",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-closet",
@@ -22552,7 +22862,8 @@
       ],
       "image": null,
       "imageAlt": "옷장",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-comb",
@@ -22583,7 +22894,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "빗",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-those",
@@ -22612,7 +22924,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "저것들",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-basket",
@@ -22643,7 +22956,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "바구니",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-under",
@@ -22687,7 +23001,8 @@
       ],
       "image": null,
       "imageAlt": "~아래에",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sink",
@@ -22718,7 +23033,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "세면대",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-umbrella",
@@ -22749,7 +23065,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "우산",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-key",
@@ -22780,7 +23097,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "열쇠",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-clock",
@@ -22827,7 +23145,8 @@
       ],
       "image": null,
       "imageAlt": "시계",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-scissors",
@@ -22865,7 +23184,8 @@
       ],
       "image": null,
       "imageAlt": "가위",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-glue",
@@ -22906,7 +23226,8 @@
       ],
       "image": null,
       "imageAlt": "풀(접착제)",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-tape",
@@ -22949,7 +23270,8 @@
       ],
       "image": null,
       "imageAlt": "테이프",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-phone",
@@ -22991,7 +23313,8 @@
       ],
       "image": null,
       "imageAlt": "전화",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-pants",
@@ -23020,7 +23343,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "바지",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-dress",
@@ -23049,7 +23373,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "원피스",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-pretty",
@@ -23076,7 +23401,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "예쁜",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-boot",
@@ -23109,7 +23435,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "장화",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-wet",
@@ -23136,7 +23463,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "젖은",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-glove",
@@ -23167,7 +23495,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "장갑",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-yellow",
@@ -23223,7 +23552,8 @@
       ],
       "image": null,
       "imageAlt": "노란",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-scarf",
@@ -23254,7 +23584,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "목도리",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-skirt",
@@ -23295,7 +23626,8 @@
       ],
       "image": null,
       "imageAlt": "치마",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sweater",
@@ -23336,7 +23668,8 @@
       ],
       "image": null,
       "imageAlt": "스웨터",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-pocket",
@@ -23380,7 +23713,8 @@
       ],
       "image": null,
       "imageAlt": "주머니",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-button",
@@ -23424,7 +23758,8 @@
       ],
       "image": null,
       "imageAlt": "단추",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-car",
@@ -23456,7 +23791,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "자동차",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-four",
@@ -23483,7 +23819,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "넷",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-wheel",
@@ -23512,7 +23849,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "바퀴",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-train",
@@ -23543,7 +23881,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "기차",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-station",
@@ -23574,7 +23913,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "역",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-boat",
@@ -23605,7 +23945,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "배",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-bike",
@@ -23656,7 +23997,8 @@
       ],
       "image": null,
       "imageAlt": "자전거",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-airplane",
@@ -23687,7 +24029,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "비행기",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sky",
@@ -23720,7 +24063,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "하늘",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-truck",
@@ -23751,7 +24095,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "트럭",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-behind",
@@ -23799,7 +24144,8 @@
       ],
       "image": null,
       "imageAlt": "~뒤에",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-taxi",
@@ -23839,7 +24185,8 @@
       ],
       "image": null,
       "imageAlt": "택시",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-subway",
@@ -23881,7 +24228,8 @@
       ],
       "image": null,
       "imageAlt": "지하철",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-helmet",
@@ -23925,7 +24273,8 @@
       ],
       "image": null,
       "imageAlt": "헬멧",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-purple",
@@ -23952,7 +24301,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "보라",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-pink",
@@ -23993,7 +24343,8 @@
       ],
       "image": null,
       "imageAlt": "분홍",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-black",
@@ -24035,7 +24386,8 @@
       ],
       "image": null,
       "imageAlt": "검은",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-white",
@@ -24091,7 +24443,8 @@
       ],
       "image": null,
       "imageAlt": "흰",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-brown",
@@ -24120,7 +24473,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "갈색",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-gray",
@@ -24158,7 +24512,8 @@
       ],
       "image": null,
       "imageAlt": "회색",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-many",
@@ -24187,7 +24542,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "많은",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-three",
@@ -24221,7 +24577,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "셋",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-five",
@@ -24250,7 +24607,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "다섯",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-duck",
@@ -24281,7 +24639,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "오리",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-six",
@@ -24308,7 +24667,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "여섯",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-eight",
@@ -24337,7 +24697,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "여덟",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-crayon",
@@ -24371,7 +24732,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "크레용",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-nine",
@@ -24400,7 +24762,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "아홉",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sticker",
@@ -24431,7 +24794,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "스티커",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-count",
@@ -24464,7 +24828,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "세다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-one",
@@ -24558,7 +24923,8 @@
       ],
       "image": null,
       "imageAlt": "하나",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-zero",
@@ -24594,7 +24960,8 @@
       ],
       "image": null,
       "imageAlt": "영",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-eleven",
@@ -24633,7 +25000,8 @@
       ],
       "image": null,
       "imageAlt": "열하나",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-twelve",
@@ -24674,7 +25042,8 @@
       ],
       "image": null,
       "imageAlt": "열둘",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-round",
@@ -24718,7 +25087,8 @@
       ],
       "image": null,
       "imageAlt": "둥근",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-square",
@@ -24749,7 +25119,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "정사각형",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-triangle",
@@ -24780,7 +25151,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "삼각형",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-pencil",
@@ -24816,7 +25188,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "연필",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-short",
@@ -24845,7 +25218,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "짧은",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-stone",
@@ -24887,7 +25261,8 @@
       ],
       "image": null,
       "imageAlt": "돌",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-heavy",
@@ -24920,7 +25295,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "무거운",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-circle",
@@ -24949,7 +25325,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "원",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-shape",
@@ -24990,7 +25367,8 @@
       ],
       "image": null,
       "imageAlt": "모양",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-thin",
@@ -25031,7 +25409,8 @@
       ],
       "image": null,
       "imageAlt": "얇은",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-thick",
@@ -25072,7 +25451,8 @@
       ],
       "image": null,
       "imageAlt": "두꺼운",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-soft",
@@ -25108,7 +25488,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "부드러운",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-hard",
@@ -25146,7 +25527,8 @@
       ],
       "image": null,
       "imageAlt": "단단한",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-between",
@@ -25175,7 +25557,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "~사이에",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-near",
@@ -25214,7 +25597,8 @@
       ],
       "image": null,
       "imageAlt": "~가까이",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-above",
@@ -25253,7 +25637,8 @@
       ],
       "image": null,
       "imageAlt": "~위쪽에",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-below",
@@ -25293,7 +25678,8 @@
       ],
       "image": null,
       "imageAlt": "~아래쪽에",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-inside",
@@ -25332,7 +25718,8 @@
       ],
       "image": null,
       "imageAlt": "~안쪽에",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-outside",
@@ -25368,7 +25755,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "밖에서",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-can",
@@ -25558,7 +25946,8 @@
       ],
       "image": null,
       "imageAlt": "~할수있다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-slowly",
@@ -25587,7 +25976,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "천천히",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-park",
@@ -25654,7 +26044,8 @@
       ],
       "image": null,
       "imageAlt": "공원",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-fast",
@@ -25690,7 +26081,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "빠르게",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-together",
@@ -25728,7 +26120,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "함께",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-path",
@@ -25769,7 +26162,8 @@
       ],
       "image": null,
       "imageAlt": "길",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-step",
@@ -25809,7 +26203,8 @@
       ],
       "image": null,
       "imageAlt": "걸음",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-high",
@@ -25838,7 +26233,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "높이",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-hop",
@@ -25871,7 +26267,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "한발로뛰다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-over",
@@ -25900,7 +26297,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "~너머로",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-line",
@@ -25934,7 +26332,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "선",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-fly",
@@ -25967,7 +26366,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "날다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-once",
@@ -26005,7 +26405,8 @@
       ],
       "image": null,
       "imageAlt": "한번",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-twice",
@@ -26043,7 +26444,8 @@
       ],
       "image": null,
       "imageAlt": "두번",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-swim",
@@ -26100,7 +26502,8 @@
       ],
       "image": null,
       "imageAlt": "수영하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-kick",
@@ -26135,7 +26538,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "차다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-leg",
@@ -26166,7 +26570,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "다리",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-pool",
@@ -26208,7 +26613,8 @@
       ],
       "image": null,
       "imageAlt": "수영장",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-float",
@@ -26252,7 +26658,8 @@
       ],
       "image": null,
       "imageAlt": "뜨다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-splash",
@@ -26296,7 +26703,8 @@
       ],
       "image": null,
       "imageAlt": "첨벙거리다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-catch",
@@ -26329,7 +26737,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "잡다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-soccer",
@@ -26358,7 +26767,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "축구",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-throw",
@@ -26391,7 +26801,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "던지다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-ride",
@@ -26424,7 +26835,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "타다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-practice",
@@ -26461,7 +26873,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "연습하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-team",
@@ -26503,7 +26916,8 @@
       ],
       "image": null,
       "imageAlt": "팀",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sport",
@@ -26545,7 +26959,8 @@
       ],
       "image": null,
       "imageAlt": "운동",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-tennis",
@@ -26585,7 +27000,8 @@
       ],
       "image": null,
       "imageAlt": "테니스",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-basketball",
@@ -26625,7 +27041,8 @@
       ],
       "image": null,
       "imageAlt": "농구",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-word",
@@ -26656,7 +27073,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "단어",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-page",
@@ -26687,7 +27105,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "책장",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-picture",
@@ -26729,7 +27148,8 @@
       ],
       "image": null,
       "imageAlt": "그림",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-cover",
@@ -26772,7 +27192,8 @@
       ],
       "image": null,
       "imageAlt": "표지",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-write",
@@ -26809,7 +27230,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "쓰다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-letter",
@@ -26840,7 +27262,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "편지/글자",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-spell",
@@ -26873,7 +27296,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "철자를말하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-find",
@@ -26911,7 +27335,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "찾다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-eraser",
@@ -26942,7 +27367,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "지우개",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-notebook",
@@ -26973,7 +27399,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "공책",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sentence",
@@ -27015,7 +27442,8 @@
       ],
       "image": null,
       "imageAlt": "문장",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-number",
@@ -27056,7 +27484,8 @@
       ],
       "image": null,
       "imageAlt": "숫자",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-draw",
@@ -27098,7 +27527,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "그리다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-house",
@@ -27129,7 +27559,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "집",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-paint",
@@ -27162,7 +27593,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "색칠하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-star",
@@ -27193,7 +27625,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "별",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-art",
@@ -27232,7 +27665,8 @@
       ],
       "image": null,
       "imageAlt": "미술",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sing",
@@ -27273,7 +27707,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "노래하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-song",
@@ -27304,7 +27739,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "노래",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-softly",
@@ -27333,7 +27769,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "조용히",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-listen",
@@ -27369,7 +27806,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "듣다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-again",
@@ -27404,7 +27842,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "다시",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sound",
@@ -27434,7 +27873,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "소리",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-loud",
@@ -27472,7 +27912,8 @@
       ],
       "image": null,
       "imageAlt": "큰소리의",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-quiet",
@@ -27512,7 +27953,8 @@
       ],
       "image": null,
       "imageAlt": "조용한",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-dance",
@@ -27552,7 +27994,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "춤추다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-clap",
@@ -27598,7 +28041,8 @@
       ],
       "image": null,
       "imageAlt": "손뼉치다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-move",
@@ -27631,7 +28075,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "움직이다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-around",
@@ -27660,7 +28105,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "빙둘러",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-shake",
@@ -27704,7 +28150,8 @@
       ],
       "image": null,
       "imageAlt": "흔들다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-bend",
@@ -27748,7 +28195,8 @@
       ],
       "image": null,
       "imageAlt": "굽히다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-share",
@@ -27795,7 +28243,8 @@
       ],
       "image": null,
       "imageAlt": "함께쓰다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-hide",
@@ -27828,7 +28277,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "숨다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-game",
@@ -27862,7 +28312,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "놀이",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-swing",
@@ -27894,7 +28345,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "그네",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-slide",
@@ -27926,7 +28378,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "미끄럼틀",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-make",
@@ -27969,7 +28422,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "만들다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-thing",
@@ -28000,7 +28454,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "것",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-wait",
@@ -28055,7 +28510,8 @@
       ],
       "image": null,
       "imageAlt": "기다리다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-rain",
@@ -28086,7 +28542,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "비",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-enjoy",
@@ -28130,7 +28587,8 @@
       ],
       "image": null,
       "imageAlt": "즐기다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-cook",
@@ -28162,7 +28620,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "요리하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-bake",
@@ -28207,7 +28666,8 @@
       ],
       "image": null,
       "imageAlt": "굽다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-try",
@@ -28243,7 +28703,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "시도하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-tie",
@@ -28276,7 +28737,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "묶다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-reach",
@@ -28309,7 +28771,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "닿다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-learn",
@@ -28342,7 +28805,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "배우다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-something",
@@ -28371,7 +28835,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "무언가",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-difficult",
@@ -28413,7 +28878,8 @@
       ],
       "image": null,
       "imageAlt": "어려운",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-easy",
@@ -28455,7 +28921,8 @@
       ],
       "image": null,
       "imageAlt": "쉬운",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-ready",
@@ -28484,7 +28951,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "준비된",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-our",
@@ -28585,7 +29053,8 @@
       ],
       "image": null,
       "imageAlt": "우리의",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-classroom",
@@ -28616,7 +29085,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "교실",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-teacher",
@@ -28646,7 +29116,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "선생님",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-class",
@@ -28690,7 +29161,8 @@
       ],
       "image": null,
       "imageAlt": "수업",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-rule",
@@ -28732,7 +29204,8 @@
       ],
       "image": null,
       "imageAlt": "규칙",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-understand",
@@ -28765,7 +29238,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "이해하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-say",
@@ -28798,7 +29272,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "말하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-question",
@@ -28829,7 +29304,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "질문",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-carefully",
@@ -28883,7 +29359,8 @@
       ],
       "image": null,
       "imageAlt": "주의깊게",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-raise",
@@ -28916,7 +29393,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "올리다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-answer",
@@ -28955,7 +29433,8 @@
       ],
       "image": null,
       "imageAlt": "대답",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-would",
@@ -29006,7 +29485,8 @@
       ],
       "image": null,
       "imageAlt": "~하겠니",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-to",
@@ -29115,7 +29595,7 @@
         "p47"
       ],
       "difficulty": 6,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -29223,9 +29703,10 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-to.webp",
       "imageAlt": "~하기위해",
-      "imageUrl": null
+      "imageUrl": "/illustrations/words/v-to.webp",
+      "pictureQuizEligible": false
     },
     {
       "id": "v-join",
@@ -29258,7 +29739,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "함께하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-us",
@@ -29301,7 +29783,8 @@
       ],
       "image": null,
       "imageAlt": "우리를",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-fun",
@@ -29336,7 +29819,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "재미있는",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-which",
@@ -29369,7 +29853,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "어느",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-talk",
@@ -29413,7 +29898,8 @@
       ],
       "image": null,
       "imageAlt": "말하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-tell",
@@ -29457,7 +29943,8 @@
       ],
       "image": null,
       "imageAlt": "알려주다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-push",
@@ -29490,7 +29977,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "밀다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-gently",
@@ -29519,7 +30007,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "부드럽게",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-until",
@@ -29548,7 +30037,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "~할때까지",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-playground",
@@ -29589,7 +30079,8 @@
       ],
       "image": null,
       "imageAlt": "놀이터",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-climb",
@@ -29631,7 +30122,8 @@
       ],
       "image": null,
       "imageAlt": "오르다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-ladder",
@@ -29671,7 +30163,8 @@
       ],
       "image": null,
       "imageAlt": "사다리",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sandwich",
@@ -29716,7 +30209,8 @@
       ],
       "image": null,
       "imageAlt": "샌드위치",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-napkin",
@@ -29747,7 +30241,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "냅킨",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-cookie",
@@ -29779,7 +30274,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "쿠키",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-menu",
@@ -29823,7 +30319,8 @@
       ],
       "image": null,
       "imageAlt": "메뉴",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-restaurant",
@@ -29867,7 +30364,8 @@
       ],
       "image": null,
       "imageAlt": "식당",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-fork",
@@ -29910,7 +30408,8 @@
       ],
       "image": null,
       "imageAlt": "포크",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-knife",
@@ -29953,7 +30452,8 @@
       ],
       "image": null,
       "imageAlt": "칼",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-delicious",
@@ -29992,7 +30492,8 @@
       ],
       "image": null,
       "imageAlt": "맛있는",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-much",
@@ -30038,7 +30539,8 @@
       ],
       "image": null,
       "imageAlt": "얼마나많은",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-dollar",
@@ -30067,7 +30569,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "달러",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-buy",
@@ -30111,7 +30614,8 @@
       ],
       "image": null,
       "imageAlt": "사다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-shop",
@@ -30153,7 +30657,8 @@
       ],
       "image": null,
       "imageAlt": "가게",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-money",
@@ -30195,7 +30700,8 @@
       ],
       "image": null,
       "imageAlt": "돈",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-pay",
@@ -30241,7 +30747,8 @@
       ],
       "image": null,
       "imageAlt": "지불하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-cart",
@@ -30282,7 +30789,8 @@
       ],
       "image": null,
       "imageAlt": "카트",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-library",
@@ -30328,7 +30836,8 @@
       ],
       "image": null,
       "imageAlt": "도서관",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-straight",
@@ -30357,7 +30866,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "똑바로",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-left",
@@ -30386,7 +30896,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "왼쪽",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-corner",
@@ -30417,7 +30928,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "모퉁이",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-right",
@@ -30448,7 +30960,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "오른쪽",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-road",
@@ -30491,7 +31004,8 @@
       ],
       "image": null,
       "imageAlt": "도로",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-map",
@@ -30531,7 +31045,8 @@
       ],
       "image": null,
       "imageAlt": "지도",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-cross",
@@ -30576,7 +31091,8 @@
       ],
       "image": null,
       "imageAlt": "건너다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-lost",
@@ -30603,7 +31119,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "길을잃은",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-call",
@@ -30636,7 +31153,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "전화하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-stay",
@@ -30675,7 +31193,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "머무르다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-adult",
@@ -30717,7 +31236,8 @@
       ],
       "image": null,
       "imageAlt": "어른",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-police",
@@ -30756,7 +31276,8 @@
       ],
       "image": null,
       "imageAlt": "경찰",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-address",
@@ -30797,7 +31318,8 @@
       ],
       "image": null,
       "imageAlt": "주소",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-borrow",
@@ -30830,7 +31352,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "빌리다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-return",
@@ -30873,7 +31396,8 @@
       ],
       "image": null,
       "imageAlt": "돌려주다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-permission",
@@ -30911,7 +31435,8 @@
       ],
       "image": null,
       "imageAlt": "허락",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-who",
@@ -30938,7 +31463,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "누구",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-her",
@@ -30965,7 +31491,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "그녀의",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-his",
@@ -31004,7 +31531,8 @@
       ],
       "image": null,
       "imageAlt": "그의",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-their",
@@ -31045,7 +31573,8 @@
       ],
       "image": null,
       "imageAlt": "그들의",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-they",
@@ -31088,7 +31617,8 @@
       ],
       "image": null,
       "imageAlt": "그들",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-about",
@@ -31130,7 +31660,8 @@
       ],
       "image": null,
       "imageAlt": "~에대해",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-picnic",
@@ -31161,7 +31692,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "소풍",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-idea",
@@ -31194,7 +31726,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "생각",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-ask",
@@ -31254,7 +31787,8 @@
       ],
       "image": null,
       "imageAlt": "묻다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-plan",
@@ -31297,7 +31831,8 @@
       ],
       "image": null,
       "imageAlt": "계획",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-maybe",
@@ -31325,7 +31860,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "아마",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-rather",
@@ -31352,7 +31888,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "차라리",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-stop",
@@ -31385,7 +31922,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "멈추다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-next",
@@ -31435,7 +31973,8 @@
       ],
       "image": null,
       "imageAlt": "다음의",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-enough",
@@ -31474,7 +32013,8 @@
       ],
       "image": null,
       "imageAlt": "충분한",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-monday",
@@ -31503,7 +32043,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "월요일",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-yesterday",
@@ -31538,7 +32079,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "어제",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sunday",
@@ -31567,7 +32109,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "일요일",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-tomorrow",
@@ -31633,7 +32176,8 @@
       ],
       "image": null,
       "imageAlt": "내일",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-tuesday",
@@ -31662,7 +32206,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "화요일",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-will",
@@ -31711,7 +32256,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "~할것이다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-before",
@@ -31752,7 +32298,8 @@
       ],
       "image": null,
       "imageAlt": "~전에",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-oclock",
@@ -31779,7 +32326,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "~시",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-lunch",
@@ -31810,7 +32358,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "점심",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-noon",
@@ -31841,7 +32390,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "정오",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-evening",
@@ -31872,7 +32422,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "저녁",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-tonight",
@@ -31901,7 +32452,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "오늘밤",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-afternoon",
@@ -31932,7 +32484,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "오후",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-dinner",
@@ -31963,7 +32516,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "저녁식사",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-moon",
@@ -31994,7 +32548,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "달",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-last",
@@ -32026,7 +32581,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "지난",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-hour",
@@ -32067,7 +32623,8 @@
       ],
       "image": null,
       "imageAlt": "시간",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-minute",
@@ -32121,7 +32678,8 @@
       ],
       "image": null,
       "imageAlt": "분",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-wednesday",
@@ -32150,7 +32708,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "수요일",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-thursday",
@@ -32179,7 +32738,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "목요일",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-friday",
@@ -32210,7 +32770,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "금요일",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-saturday",
@@ -32239,7 +32800,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "토요일",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-may",
@@ -32270,7 +32832,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "5월",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-weekend",
@@ -32299,7 +32862,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "주말",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-visit",
@@ -32335,7 +32899,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "방문하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-week",
@@ -32379,7 +32944,8 @@
       ],
       "image": null,
       "imageAlt": "주",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-month",
@@ -32420,7 +32986,8 @@
       ],
       "image": null,
       "imageAlt": "달",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-date",
@@ -32461,7 +33028,8 @@
       ],
       "image": null,
       "imageAlt": "날짜",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-sunny",
@@ -32490,7 +33058,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "화창한",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-rainy",
@@ -32517,7 +33086,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "비오는",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-windy",
@@ -32546,7 +33116,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "바람부는",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-spring",
@@ -32578,7 +33149,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "봄",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-because",
@@ -32623,7 +33195,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "왜냐하면",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-snow",
@@ -32654,7 +33227,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "눈이오다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-winter",
@@ -32683,7 +33257,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "겨울",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-fall",
@@ -32714,7 +33289,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "떨어지다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-autumn",
@@ -32743,7 +33319,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "가을",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-summer",
@@ -32785,7 +33362,8 @@
       ],
       "image": null,
       "imageAlt": "여름",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-weather",
@@ -32823,7 +33401,8 @@
       ],
       "image": null,
       "imageAlt": "날씨",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-cloud",
@@ -32865,7 +33444,8 @@
       ],
       "image": null,
       "imageAlt": "구름",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-season",
@@ -32907,7 +33487,8 @@
       ],
       "image": null,
       "imageAlt": "계절",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-card",
@@ -32938,7 +33519,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "카드",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-trip",
@@ -32981,7 +33563,8 @@
       ],
       "image": null,
       "imageAlt": "여행",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-remember",
@@ -33026,7 +33609,8 @@
       ],
       "image": null,
       "imageAlt": "기억하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-homework",
@@ -33071,7 +33655,8 @@
       ],
       "image": null,
       "imageAlt": "숙제",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-dish",
@@ -33100,7 +33685,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "접시/그릇",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-baby",
@@ -33129,7 +33715,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "아기",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-busy",
@@ -33170,7 +33757,8 @@
       ],
       "image": null,
       "imageAlt": "바쁜",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-best",
@@ -33201,7 +33789,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "최선",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-soon",
@@ -33228,7 +33817,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "곧",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-forget",
@@ -33259,7 +33849,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "잊다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-promise",
@@ -33303,7 +33894,8 @@
       ],
       "image": null,
       "imageAlt": "약속하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-bring",
@@ -33337,7 +33929,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "가져오다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-lot",
@@ -33369,7 +33962,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "많음",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-why",
@@ -33396,7 +33990,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "왜",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-reason",
@@ -33436,7 +34031,8 @@
       ],
       "image": null,
       "imageAlt": "이유",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-than",
@@ -33471,7 +34067,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "~보다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-yours",
@@ -33500,7 +34097,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "너의것",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-same",
@@ -33540,7 +34138,8 @@
       ],
       "image": null,
       "imageAlt": "같은",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-different",
@@ -33580,7 +34179,8 @@
       ],
       "image": null,
       "imageAlt": "다른",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-think",
@@ -33617,7 +34217,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "생각하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-more",
@@ -33646,7 +34247,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "더많은",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-hope",
@@ -33677,7 +34279,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "바라다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-person",
@@ -33708,7 +34311,8 @@
       "contextExamples": [],
       "image": null,
       "imageAlt": "사람",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-agree",
@@ -33751,7 +34355,8 @@
       ],
       "image": null,
       "imageAlt": "동의하다",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     },
     {
       "id": "v-wonderful",
@@ -33791,7 +34396,8 @@
       ],
       "image": null,
       "imageAlt": "멋진",
-      "imageUrl": null
+      "imageUrl": null,
+      "pictureQuizEligible": true
     }
   ],
   "sentences": [
@@ -33823,7 +34429,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p01"
@@ -33834,7 +34440,7 @@
           "v-be"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s01-1.webp",
       "imageAlt": "배고파요."
     },
     {
@@ -33866,7 +34472,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p02"
@@ -33878,7 +34484,7 @@
           "v-a"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s01-2.webp",
       "imageAlt": "사과 하나 먹고 싶어요."
     },
     {
@@ -33910,7 +34516,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p02"
@@ -33922,7 +34528,7 @@
           "v-some"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s01-3.webp",
       "imageAlt": "빵을 좀 먹고 싶어요."
     },
     {
@@ -33954,7 +34560,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p03"
@@ -33966,7 +34572,7 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s01-4.webp",
       "imageAlt": "먹고 싶어요."
     },
     {
@@ -33997,7 +34603,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p05"
@@ -34008,7 +34614,7 @@
           "v-you"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s01-5.webp",
       "imageAlt": "배고프니?"
     },
     {
@@ -34039,7 +34645,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p01"
@@ -34050,7 +34656,7 @@
           "v-thirsty"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s02-1.webp",
       "imageAlt": "목말라요."
     },
     {
@@ -34082,7 +34688,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p02"
@@ -34094,7 +34700,7 @@
           "v-water"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s02-2.webp",
       "imageAlt": "물을 좀 마시고 싶어요."
     },
     {
@@ -34126,7 +34732,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p04"
@@ -34138,7 +34744,7 @@
           "v-need"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s02-3.webp",
       "imageAlt": "컵이 필요해요."
     },
     {
