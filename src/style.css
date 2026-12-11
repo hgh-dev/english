@@ -357,7 +357,6 @@ html:has(dialog[open]) {
 }
 
 @media (orientation: landscape) and (min-width: 800px) and (max-height: 760px) {
-  .unit-lesson .dialogue-side > :is(h2, p:not(.fine)) { display: none; }
   .unit-lesson .dialogue-side .fine { margin-bottom: 0; }
 }
 
@@ -387,3 +386,22 @@ html:has(dialog[open]) {
   .unit-lesson .pattern-board > :is(.hint, .fine) { line-height: 1.45; }
   .unit-lesson .pattern-board > .hint { padding-block: 6px; }
 }
+
+.dialogue-side.dialogue-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+.dialogue-side.dialogue-controls > :is(.dialogue-instruction, .toggles) {
+  grid-column: 1;
+  margin: 0;
+}
+.dialogue-side.dialogue-controls .dialogue-instruction {
+  color: var(--deep);
+  font-size: 14px;
+  font-weight: 600;
+}
+.dialogue-controls > .primary { grid-column: 1; justify-self: start; }
+.dialogue-controls .toggles { display: flex; flex-wrap: wrap; gap: 8px 14px; }
+.dialogue-controls .toggles label { flex-direction: row; font-size: 12px; }
+.dialogue-controls .toggles input { margin: 0; }
