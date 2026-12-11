@@ -26,14 +26,14 @@ export function generateQuestions(data,state,{unitId='u01',level=null,type='mixe
  if(type==='word-meaning'||type==='word-speak')items=data.vocabulary.filter(v=>state.records[v.id]?.learnedAt&&units.some(u=>v.unitIds.includes(u.id)));
  if(reviewOnly&&type==='mixed')items=[...items,...data.vocabulary.filter(v=>state.records[v.id]?.learnedAt),...data.patterns.filter(p=>state.records[p.id]?.learnedAt).map(p=>({...p,en:p.base,ko:p.meaning,patternIds:[p.id],vocabIds:p.vocabIds,reviewPattern:true}))];
  if(type==='application')items=data.applications.filter(a=>eligibleApplication(a,state)&&a.patternIds.some(pid=>units.some(u=>[...u.newPatternIds,...u.reviewPatternIds].includes(pid))));
- if(type==='picture-word')items=data.vocabulary.filter(v=>v.imageUrl&&state.records[v.id]?.learnedAt&&units.some(u=>v.unitIds.includes(u.id)));
- if(type==='listen-picture')items=data.vocabulary.filter(v=>v.imageUrl&&state.records[v.id]?.learnedAt&&units.some(u=>v.unitIds.includes(u.id)));
+ if(type==='picture-word')items=data.vocabulary.filter(v=>v.imageStatus==='ready'&&v.image&&state.records[v.id]?.learnedAt&&units.some(u=>v.unitIds.includes(u.id)));
+ if(type==='listen-picture')items=data.vocabulary.filter(v=>v.imageStatus==='ready'&&v.image&&state.records[v.id]?.learnedAt&&units.some(u=>v.unitIds.includes(u.id)));
  if(wrongOnly)items=items.filter(s=>wrong.has(s.id));if(reviewOnly)items=items.filter(s=>due.has(s.id));
  const recency=new Map(state.attempts.map(a=>[a.id,a.at]));
  items=shuffle(items,rng).sort((a,b)=>(recency.get(a.id)||0)-(recency.get(b.id)||0)).slice(0,limit);
  return items.map((s,i)=>{
   let kind=type==='mixed'?(s.pos?'word-speak':s.reviewPattern?'speak':['meaning','situation','order','blank','speak'][i%5]):type;
-  const pool=(s.pos?data.vocabulary:data.sentences).filter(x=>x.id!==s.id&&state.records[x.id]?.learnedAt&&x.ko!==s.ko&&x.en!==s.en&&(kind!=='listen-picture'||x.imageUrl));
+  const pool=(s.pos?data.vocabulary:data.sentences).filter(x=>x.id!==s.id&&state.records[x.id]?.learnedAt&&x.ko!==s.ko&&x.en!==s.en&&(kind!=='listen-picture'||x.imageStatus==='ready'&&x.image));
   let options=shuffle([s,...shuffle(pool,rng).slice(0,3)],rng);
   if(['meaning','word-meaning','situation','listen','blank','listen-picture','picture-word'].includes(kind)&&options.length<2)kind='speak';
   const dialogue=data.dialogues.find(d=>units.some(u=>u.id===d.unitId)&&d.turns.some((t,j)=>j>0&&t.sentenceId===s.id));

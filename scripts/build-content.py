@@ -83,15 +83,24 @@ for i,line in enumerate((root/'content/contexts.txt').read_text().splitlines(),1
  en,ko=line.split('|');context_examples.append(dict(id=f'context-{i:03}',en=en,ko=ko,vocabIds=refs(en),mode='receptive',essential=False))
 for v in vocab:
  v['contextExamples']=[x for x in context_examples if v['id'] in x['vocabIds']]
+# Keep legacy imageUrl for old records while assigning stable media paths.
+legacy=root/'public/illustrations'
+for folder in ['words','sentences','units','dialogues']:(legacy/folder).mkdir(parents=True,exist_ok=True)
 for v in vocab:
- if (root/'public/illustrations'/f"{v['en']}.svg").exists():
-  v['imageUrl']=f"/illustrations/{v['en']}.svg";v['imageStatus']='produced-vector'
-for v in vocab:
- if v['en']=='orange':v['senses']=[{'pos':'n','ko':'오렌지'},{'pos':'adj','ko':'주황색의'}]
- if v['en']=='light':v['senses']=[{'pos':'n','ko':'불빛'}]
- if v['en']=='cold':v['senses']=[{'pos':'adj','ko':'추운 / 차가운'}]
-data=dict(schemaVersion=1,contentVersion='2026.12.1',levels=[{'id':i+1,'title':x,'emoji':icons[i],'unitIds':[u['id'] for u in units if u['level']==i+1]} for i,x in enumerate(names)],units=units,vocabulary=vocab,sentences=sentences,patterns=patterns,applications=applications,dialogues=dialogues,chunks=chunks,mediaPolicy={'voice':'en-US device TTS; voice availability depends on device','illustrations':'Emoji are navigation cues only. Meaning-specific illustrations are not produced.','recording':False},reviewStatus='editorial-review-required')
+ old=legacy/f"{v['en']}.svg";new=legacy/'words'/f"{v['id']}.svg"
+ if old.exists() and not new.exists():new.write_bytes(old.read_bytes())
+items=[('word',vocab,'image','imageAlt','imageStatus','words'),('sentence',sentences,'image','imageAlt','imageStatus','sentences'),('unit',units,'coverImage','coverImageAlt','coverImageStatus','units'),('dialogue',dialogues,'image','imageAlt','imageStatus','dialogues')]
+assets=[]
+for kind,group,pathfield,altfield,statusfield,folder in items:
+ for x in group:
+  expected=f'/illustrations/{folder}/{x["id"]}.svg'
+  existing=next((f for ext in ['svg','png'] if (legacy/folder/f'{x["id"]}.{ext}').is_file() for f in [f'/illustrations/{folder}/{x["id"]}.{ext}']),None)
+  x[pathfield]=existing
+  x[altfield]=x.get('ko') or x.get('context') or x.get('title') or ''
+  x[statusfield]='ready' if existing else 'missing'
+  if kind=='word':x['imageUrl']=existing
+  assets.append(dict(targetId=x['id'],type=kind,en=x.get('en',x.get('title','')),ko=x.get('ko',x.get('context','')),recommendedFileName=f'{x["id"]}.svg',path=existing or expected,status=x[statusfield],priority={'word':1,'unit':2,'dialogue':3,'sentence':4}[kind],prompt=f'Child-friendly consistent soft watercolor illustration, no text or letters. Depict: {x.get("en",x.get("context",x.get("title","")))}'))
+data=dict(schemaVersion=1,contentVersion='2026.12.2',levels=[{'id':i+1,'title':x,'emoji':icons[i],'unitIds':[u['id'] for u in units if u['level']==i+1]} for i,x in enumerate(names)],units=units,vocabulary=vocab,sentences=sentences,patterns=patterns,applications=applications,dialogues=dialogues,chunks=chunks,mediaPolicy={'voice':'en-US device TTS; voice availability depends on device','illustrations':'Missing images use explicit placeholders.','recording':False},reviewStatus='editorial-review-required')
 (root/'src/content.json').write_text(json.dumps(data,ensure_ascii=False,indent=2))
-assets=[{'id':'img-'+x['id'],'targetId':x['id'],'type':kind,'status':'not-produced','prompt':f'Child-friendly consistent soft watercolor illustration, no text or letters. Depict: {x.get("en",x.get("context",x.get("title","")))}'} for kind,items in [('unit',units),('sentence',sentences),('vocabulary',[v for v in vocab if v['imageStatus']=='not-produced']),('dialogue',dialogues)] for x in items]
 (root/'public/media-manifest.json').write_text(json.dumps(assets,ensure_ascii=False,indent=2))
 print({k:len(data[k]) for k in ['levels','units','vocabulary','sentences','patterns','applications','dialogues','chunks']})
