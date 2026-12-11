@@ -514,3 +514,22 @@ html:has(dialog[open]) {
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
+
+.pattern-board > .pattern-illustration {
+  width: min(100%, 430px);
+  height: clamp(145px, 29dvh, 280px);
+}
+.expansion-list .expansion-illustration {
+  flex: none;
+  width: clamp(56px, 12vw, 155px);
+  height: clamp(48px, 10vw, 108px);
+  margin: 0;
+}
+@media (orientation: landscape) and (min-width: 800px) {
+  .unit-lesson .pattern-board > .pattern-illustration {
+    width: 100%;
+    height: clamp(95px, 20dvh, 220px);
+    margin: 0;
+  }
+  .unit-lesson .expansion-list .expansion-illustration { width: clamp(48px, 7vw, 102px); }
+}

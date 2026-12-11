@@ -58994,7 +58994,10 @@
           "v-be",
           "v-calm"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a01-1.webp",
+      "imageAlt": "마음이 차분해요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a01-2",
@@ -59021,7 +59024,10 @@
           "v-be",
           "v-warm"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a01-2.webp",
+      "imageAlt": "몸이 따뜻해요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a02-1",
@@ -59050,7 +59056,10 @@
           "v-a",
           "v-banana"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a02-1.webp",
+      "imageAlt": "바나나를 먹고 싶어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a02-2",
@@ -59079,7 +59088,10 @@
           "v-some",
           "v-milk"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a02-2.webp",
+      "imageAlt": "우유를 마시고 싶어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a03-1",
@@ -59108,7 +59120,10 @@
           "v-drink",
           "v-to"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a03-1.webp",
+      "imageAlt": "마시고 싶어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a03-2",
@@ -59141,7 +59156,10 @@
           "v-a",
           "v-to"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a03-2.webp",
+      "imageAlt": "사과를 먹고 싶어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a04-1",
@@ -59170,7 +59188,10 @@
           "v-water",
           "v-need"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a04-1.webp",
+      "imageAlt": "물이 좀 필요해요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a04-2",
@@ -59199,7 +59220,10 @@
           "v-rest",
           "v-to"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a04-2.webp",
+      "imageAlt": "쉬어야겠어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a05-1",
@@ -59226,7 +59250,10 @@
           "v-you",
           "v-excited"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a05-1.webp",
+      "imageAlt": "신나니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a05-2",
@@ -59253,7 +59280,10 @@
           "v-you",
           "v-warm"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a05-2.webp",
+      "imageAlt": "따뜻하니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a06-1",
@@ -59280,7 +59310,10 @@
           "v-hurt",
           "v-foot"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a06-1.webp",
+      "imageAlt": "발이 아파요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a06-2",
@@ -59307,7 +59340,10 @@
           "v-hand",
           "v-hurt"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a06-2.webp",
+      "imageAlt": "손이 아파요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a07-1",
@@ -59334,7 +59370,10 @@
           "v-my",
           "v-name"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a07-1.webp",
+      "imageAlt": "내 이름은 벤이에요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a07-2",
@@ -59361,7 +59400,10 @@
           "v-my",
           "v-name"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a07-2.webp",
+      "imageAlt": "내 이름은 릴리예요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a08-1",
@@ -59390,7 +59432,10 @@
           "v-my",
           "v-this"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a08-1.webp",
+      "imageAlt": "이건 내 사과예요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a08-2",
@@ -59419,7 +59464,10 @@
           "v-my",
           "v-this"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a08-2.webp",
+      "imageAlt": "이건 내 컵이에요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a09-1",
@@ -59446,7 +59494,10 @@
           "v-happy",
           "v-she"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a09-1.webp",
+      "imageAlt": "그 아이는 행복해요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a09-2",
@@ -59473,7 +59524,10 @@
           "v-tired",
           "v-he"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a09-2.webp",
+      "imageAlt": "그 아이는 피곤해요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a10-1",
@@ -59500,7 +59554,10 @@
           "v-like",
           "v-banana"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a10-1.webp",
+      "imageAlt": "나는 바나나를 좋아해요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a10-2",
@@ -59527,7 +59584,10 @@
           "v-water",
           "v-like"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a10-2.webp",
+      "imageAlt": "나는 물을 좋아해요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a11-1",
@@ -59556,7 +59616,10 @@
           "v-mom",
           "v-love"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a11-1.webp",
+      "imageAlt": "나는 엄마를 사랑해요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a11-2",
@@ -59585,7 +59648,10 @@
           "v-love",
           "v-song"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a11-2.webp",
+      "imageAlt": "나는 이 노래를 정말 좋아해요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a12-1",
@@ -59614,7 +59680,10 @@
           "v-cup",
           "v-have"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a12-1.webp",
+      "imageAlt": "나는 컵이 있어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a12-2",
@@ -59643,7 +59712,10 @@
           "v-have",
           "v-book"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a12-2.webp",
+      "imageAlt": "나는 책이 있어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a13-1",
@@ -59670,7 +59742,10 @@
           "v-what",
           "v-this"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a13-1.webp",
+      "imageAlt": "이건 무엇이니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a13-2",
@@ -59701,7 +59776,10 @@
           "v-favorite",
           "v-color"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a13-2.webp",
+      "imageAlt": "가장 좋아하는 색은 뭐니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a14-1",
@@ -59730,7 +59808,10 @@
           "v-i",
           "v-a"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a14-1.webp",
+      "imageAlt": "나는 사과를 먹어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a14-2",
@@ -59757,7 +59838,10 @@
           "v-milk",
           "v-drink"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a14-2.webp",
+      "imageAlt": "나는 우유를 마셔요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a15-1",
@@ -59786,7 +59870,10 @@
           "v-milk",
           "v-do"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a15-1.webp",
+      "imageAlt": "나는 우유를 좋아하지 않아요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a15-2",
@@ -59815,7 +59902,10 @@
           "v-do",
           "v-meat"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a15-2.webp",
+      "imageAlt": "나는 고기를 먹지 않아요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a16-1",
@@ -59844,7 +59934,10 @@
           "v-like",
           "v-do"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a16-1.webp",
+      "imageAlt": "사과를 좋아하니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a16-2",
@@ -59873,7 +59966,10 @@
           "v-do",
           "v-drink"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a16-2.webp",
+      "imageAlt": "우유를 마시니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a17-1",
@@ -59900,7 +59996,10 @@
           "v-close",
           "v-please"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a17-1.webp",
+      "imageAlt": "문을 닫아 주세요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a17-2",
@@ -59927,7 +60026,10 @@
           "v-open",
           "v-please"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a17-2.webp",
+      "imageAlt": "책을 펴 주세요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a18-1",
@@ -59952,7 +60054,10 @@
           "v-let",
           "v-read"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a18-1.webp",
+      "imageAlt": "같이 읽자.",
+      "imageStatus": "ready"
     },
     {
       "id": "a18-2",
@@ -59981,7 +60086,10 @@
           "v-drink",
           "v-let"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a18-2.webp",
+      "imageAlt": "물을 좀 마시자.",
+      "imageStatus": "ready"
     },
     {
       "id": "a19-1",
@@ -60012,7 +60120,10 @@
           "v-it",
           "v-to"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a19-1.webp",
+      "imageAlt": "먹을 시간이야.",
+      "imageStatus": "ready"
     },
     {
       "id": "a19-2",
@@ -60047,7 +60158,10 @@
           "v-it",
           "v-to"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a19-2.webp",
+      "imageAlt": "손을 씻을 시간이야.",
+      "imageStatus": "ready"
     },
     {
       "id": "a20-1",
@@ -60076,7 +60190,10 @@
           "v-that",
           "v-tree"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a20-1.webp",
+      "imageAlt": "저것은 나무예요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a20-2",
@@ -60105,7 +60222,10 @@
           "v-that",
           "v-flower"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a20-2.webp",
+      "imageAlt": "저것은 꽃이에요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a21-1",
@@ -60132,7 +60252,10 @@
           "v-it",
           "v-sweet"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a21-1.webp",
+      "imageAlt": "달콤해요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a21-2",
@@ -60159,7 +60282,10 @@
           "v-cold",
           "v-it"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a21-2.webp",
+      "imageAlt": "차가워요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a22-1",
@@ -60186,7 +60312,10 @@
           "v-be",
           "v-these"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a22-1.webp",
+      "imageAlt": "이것들은 사과예요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a22-2",
@@ -60213,7 +60342,10 @@
           "v-book",
           "v-those"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a22-2.webp",
+      "imageAlt": "저것들은 책이에요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a23-1",
@@ -60246,7 +60378,10 @@
           "v-do",
           "v-many"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a23-1.webp",
+      "imageAlt": "책이 몇 권 있니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a23-2",
@@ -60277,7 +60412,10 @@
           "v-cat",
           "v-many"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a23-2.webp",
+      "imageAlt": "고양이가 몇 마리 있니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a24-1",
@@ -60310,7 +60448,10 @@
           "v-there",
           "v-cat"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a24-1.webp",
+      "imageAlt": "침대 위에 고양이가 있어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a24-2",
@@ -60339,7 +60480,10 @@
           "v-there",
           "v-three"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a24-2.webp",
+      "imageAlt": "사과가 세 개 있어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a25-1",
@@ -60368,7 +60512,10 @@
           "v-book",
           "v-where"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a25-1.webp",
+      "imageAlt": "내 책은 어디에 있니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a25-2",
@@ -60397,7 +60544,10 @@
           "v-shoe",
           "v-where"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a25-2.webp",
+      "imageAlt": "내 신발은 어디에 있니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a26-1",
@@ -60426,7 +60576,10 @@
           "v-on",
           "v-table"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a26-1.webp",
+      "imageAlt": "책이 탁자 위에 있어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a26-2",
@@ -60455,7 +60608,10 @@
           "v-box",
           "v-ball"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a26-2.webp",
+      "imageAlt": "공이 상자 안에 있어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a27-1",
@@ -60486,7 +60642,10 @@
           "v-blue",
           "v-bag"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a27-1.webp",
+      "imageAlt": "그 아이는 파란 가방이 있어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a27-2",
@@ -60515,7 +60674,10 @@
           "v-four",
           "v-leg"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a27-2.webp",
+      "imageAlt": "다리가 네 개 있어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a28-1",
@@ -60546,7 +60708,10 @@
           "v-color",
           "v-bag"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a28-1.webp",
+      "imageAlt": "네 가방은 무슨 색이니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a28-2",
@@ -60575,7 +60740,10 @@
           "v-color",
           "v-ball"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a28-2.webp",
+      "imageAlt": "공은 무슨 색이니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a29-1",
@@ -60602,7 +60770,10 @@
           "v-can",
           "v-sing"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a29-1.webp",
+      "imageAlt": "나는 노래할 수 있어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a29-2",
@@ -60633,7 +60804,10 @@
           "v-can",
           "v-draw"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a29-2.webp",
+      "imageAlt": "나는 토끼를 그릴 수 있어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a30-1",
@@ -60662,7 +60836,10 @@
           "v-can",
           "v-reach"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a30-1.webp",
+      "imageAlt": "나는 책에 손이 닿지 않아요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a30-2",
@@ -60693,7 +60870,10 @@
           "v-can",
           "v-find"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a30-2.webp",
+      "imageAlt": "나는 모자를 찾을 수 없어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a31-1",
@@ -60724,7 +60904,10 @@
           "v-can",
           "v-draw"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a31-1.webp",
+      "imageAlt": "고양이를 그릴 수 있니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a31-2",
@@ -60753,7 +60936,10 @@
           "v-door",
           "v-can"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a31-2.webp",
+      "imageAlt": "문을 열 수 있니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a32-1",
@@ -60782,7 +60968,10 @@
           "v-water",
           "v-drink"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a32-1.webp",
+      "imageAlt": "나는 물을 마시고 있어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a32-2",
@@ -60813,7 +61002,10 @@
           "v-be",
           "v-a"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a32-2.webp",
+      "imageAlt": "나는 사과를 먹고 있어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a33-1",
@@ -60840,7 +61032,10 @@
           "v-she",
           "v-read"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a33-1.webp",
+      "imageAlt": "그 아이는 읽고 있어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a33-2",
@@ -60867,7 +61062,10 @@
           "v-he",
           "v-swim"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a33-2.webp",
+      "imageAlt": "그 아이는 수영하고 있어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a34-1",
@@ -60894,7 +61092,10 @@
           "v-like",
           "v-sing"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a34-1.webp",
+      "imageAlt": "나는 노래하기를 좋아해요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a34-2",
@@ -60923,7 +61124,10 @@
           "v-book",
           "v-read"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a34-2.webp",
+      "imageAlt": "나는 책 읽기를 좋아해요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a35-1",
@@ -60954,7 +61158,10 @@
           "v-now",
           "v-do"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a35-1.webp",
+      "imageAlt": "지금 뭐 하고 있니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a35-2",
@@ -60987,7 +61194,10 @@
           "v-at",
           "v-home"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a35-2.webp",
+      "imageAlt": "집에서 무엇을 하고 있니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a36-1",
@@ -61016,7 +61226,10 @@
           "v-door",
           "v-can"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a36-1.webp",
+      "imageAlt": "문을 열어도 될까요?",
+      "imageStatus": "ready"
     },
     {
       "id": "a36-2",
@@ -61047,7 +61260,10 @@
           "v-read",
           "v-can"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a36-2.webp",
+      "imageAlt": "이 책을 읽어도 될까요?",
+      "imageStatus": "ready"
     },
     {
       "id": "a37-1",
@@ -61078,7 +61294,10 @@
           "v-have",
           "v-can"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a37-1.webp",
+      "imageAlt": "사과 하나 주실 수 있나요?",
+      "imageStatus": "ready"
     },
     {
       "id": "a37-2",
@@ -61109,7 +61328,10 @@
           "v-have",
           "v-can"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a37-2.webp",
+      "imageAlt": "빵 좀 주실 수 있나요?",
+      "imageStatus": "ready"
     },
     {
       "id": "a38-1",
@@ -61140,7 +61362,10 @@
           "v-like",
           "v-would"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a38-1.webp",
+      "imageAlt": "물 좀 마실래?",
+      "imageStatus": "ready"
     },
     {
       "id": "a38-2",
@@ -61171,7 +61396,10 @@
           "v-like",
           "v-would"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a38-2.webp",
+      "imageAlt": "사과 하나 먹을래?",
+      "imageStatus": "ready"
     },
     {
       "id": "a39-1",
@@ -61200,7 +61428,10 @@
           "v-like",
           "v-milk"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a39-1.webp",
+      "imageAlt": "우유를 좀 마시고 싶어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a39-2",
@@ -61231,7 +61462,10 @@
           "v-like",
           "v-please"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a39-2.webp",
+      "imageAlt": "사과 하나 주세요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a40-1",
@@ -61262,7 +61496,10 @@
           "v-book",
           "v-much"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a40-1.webp",
+      "imageAlt": "이 책은 얼마예요?",
+      "imageStatus": "ready"
     },
     {
       "id": "a40-2",
@@ -61293,7 +61530,10 @@
           "v-toy",
           "v-much"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a40-2.webp",
+      "imageAlt": "이 장난감은 얼마예요?",
+      "imageStatus": "ready"
     },
     {
       "id": "a41-1",
@@ -61324,7 +61564,10 @@
           "v-do",
           "v-which"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a41-1.webp",
+      "imageAlt": "어떤 사과를 원하니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a41-2",
@@ -61355,7 +61598,10 @@
           "v-toy",
           "v-which"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a41-2.webp",
+      "imageAlt": "어떤 장난감을 원하니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a42-1",
@@ -61388,7 +61634,10 @@
           "v-to",
           "v-library"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a42-1.webp",
+      "imageAlt": "도서관에 어떻게 가나요?",
+      "imageStatus": "ready"
     },
     {
       "id": "a42-2",
@@ -61421,7 +61670,10 @@
           "v-station",
           "v-to"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a42-2.webp",
+      "imageAlt": "역에 어떻게 가나요?",
+      "imageStatus": "ready"
     },
     {
       "id": "a43-1",
@@ -61454,7 +61706,10 @@
           "v-read",
           "v-to"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a43-1.webp",
+      "imageAlt": "무엇을 읽고 싶니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a43-2",
@@ -61487,7 +61742,10 @@
           "v-make",
           "v-to"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a43-2.webp",
+      "imageAlt": "무엇을 만들고 싶니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a44-1",
@@ -61516,7 +61774,10 @@
           "v-a",
           "v-banana"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a44-1.webp",
+      "imageAlt": "나는 바나나를 먹었어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a44-2",
@@ -61547,7 +61808,10 @@
           "v-play",
           "v-with"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a44-2.webp",
+      "imageAlt": "나는 여자 형제와 놀았어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a45-1",
@@ -61576,7 +61840,10 @@
           "v-do",
           "v-breakfast"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a45-1.webp",
+      "imageAlt": "아침을 먹었니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a45-2",
@@ -61607,7 +61874,10 @@
           "v-do",
           "v-read"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a45-2.webp",
+      "imageAlt": "이 책을 읽었니?",
+      "imageStatus": "ready"
     },
     {
       "id": "a46-1",
@@ -61638,7 +61908,10 @@
           "v-drink",
           "v-will"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a46-1.webp",
+      "imageAlt": "나는 물을 좀 마실 거예요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a46-2",
@@ -61669,7 +61942,10 @@
           "v-story",
           "v-will"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a46-2.webp",
+      "imageAlt": "나는 이야기를 읽을 거예요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a47-1",
@@ -61704,7 +61980,10 @@
           "v-draw",
           "v-to"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a47-1.webp",
+      "imageAlt": "나는 고양이를 그릴 거예요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a47-2",
@@ -61739,7 +62018,10 @@
           "v-read",
           "v-to"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a47-2.webp",
+      "imageAlt": "나는 책을 읽을 거예요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a48-1",
@@ -61774,7 +62056,10 @@
           "v-one",
           "v-than"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a48-1.webp",
+      "imageAlt": "이 사과는 저것보다 커요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a48-2",
@@ -61807,7 +62092,10 @@
           "v-than",
           "v-yours"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a48-2.webp",
+      "imageAlt": "내 연필은 네 것보다 짧아요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a49-1",
@@ -61842,7 +62130,10 @@
           "v-to",
           "v-because"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a49-1.webp",
+      "imageAlt": "피곤해서 쉬고 싶어요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a49-2",
@@ -61877,7 +62168,10 @@
           "v-they",
           "v-because"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a49-2.webp",
+      "imageAlt": "사과는 달콤해서 좋아요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a50-1",
@@ -61910,7 +62204,10 @@
           "v-book",
           "v-think"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a50-1.webp",
+      "imageAlt": "이 책은 좋은 것 같아요.",
+      "imageStatus": "ready"
     },
     {
       "id": "a50-2",
@@ -61941,7 +62238,10 @@
           "v-kind",
           "v-think"
         ]
-      }
+      },
+      "image": "/illustrations/applications/a50-2.webp",
+      "imageAlt": "그 아이는 친절한 것 같아요.",
+      "imageStatus": "ready"
     }
   ],
   "dialogues": [
