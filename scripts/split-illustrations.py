@@ -11,7 +11,12 @@ parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("batch")
 parser.add_argument("source", nargs="?", type=Path)
 args = parser.parse_args()
-batches = json.loads((ROOT / "illustration-workspace/batches/level-1.json").read_text())
+batches = {}
+for manifest in sorted((ROOT / "illustration-workspace/batches").glob("level-*.json")):
+    new_batches = json.loads(manifest.read_text())
+    if duplicates := batches.keys() & new_batches.keys():
+        parser.error(f"Duplicate batch IDs in {manifest.name}: {', '.join(sorted(duplicates))}")
+    batches.update(new_batches)
 if args.batch not in batches:
     parser.error(f"Unknown batch: {args.batch}")
 batch = batches[args.batch]
