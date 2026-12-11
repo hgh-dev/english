@@ -260,3 +260,14 @@ html:has(dialog[open]) {
   margin: 16px 0 0;
   padding: 12px 14px;
 }
+
+.sentence-listening { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; }
+.sentence-listening .spoken-chunks { min-width: 0; }
+.sentence-listening .spoken-chunks > button {
+  border-radius: 8px;
+  padding: 3px 8px;
+  background: #edf1e3;
+  min-height: 44px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
