@@ -1,0 +1,397 @@
+{
+  "l3-words-01": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "wake",
+      "early",
+      "get",
+      "out",
+      "bed",
+      "open",
+      "up",
+      "do",
+      "yet",
+      "stretch",
+      "arm",
+      "face",
+      "turn",
+      "on",
+      "soap",
+      "dry"
+    ]
+  },
+  "l3-words-02": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "off",
+      "towel",
+      "brush",
+      "tooth",
+      "little",
+      "toothpaste",
+      "rinse",
+      "every",
+      "day",
+      "after",
+      "toothbrush",
+      "put",
+      "shirt",
+      "take",
+      "pajamas",
+      "sock"
+    ]
+  },
+  "l3-words-03": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "shoe",
+      "zip",
+      "jacket",
+      "wear",
+      "hat",
+      "indoors",
+      "breakfast",
+      "drink",
+      "let",
+      "we",
+      "spoon",
+      "rice",
+      "full",
+      "spicy",
+      "door",
+      "close"
+    ]
+  },
+  "l3-words-04": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "window",
+      "sofa",
+      "jump",
+      "play",
+      "at",
+      "home",
+      "live",
+      "go",
+      "school",
+      "pack",
+      "bag",
+      "leave",
+      "walk",
+      "with",
+      "bus",
+      "run"
+    ]
+  },
+  "l3-words-05": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "in",
+      "street",
+      "come",
+      "away",
+      "snack",
+      "bath",
+      "hair",
+      "warm",
+      "careful",
+      "body",
+      "clean",
+      "room",
+      "toy",
+      "box",
+      "tidy",
+      "pick"
+    ]
+  },
+  "l3-words-06": {
+    "type": "words",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "shelf",
+      "floor",
+      "read",
+      "me",
+      "story",
+      "please",
+      "well",
+      null,
+      null
+    ]
+  },
+  "l3-sentences-01": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s21-1",
+      "s21-2",
+      "s21-3",
+      "s21-4"
+    ]
+  },
+  "l3-sentences-02": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s21-5",
+      "s21-6",
+      "s21-7",
+      "s22-1"
+    ]
+  },
+  "l3-sentences-03": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s22-2",
+      "s22-3",
+      "s22-4",
+      "s22-5"
+    ]
+  },
+  "l3-sentences-04": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s22-6",
+      "s23-1",
+      "s23-2",
+      "s23-3"
+    ]
+  },
+  "l3-sentences-05": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s23-4",
+      "s23-5",
+      "s23-6",
+      "s24-1"
+    ]
+  },
+  "l3-sentences-06": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s24-2",
+      "s24-3",
+      "s24-4",
+      "s24-5"
+    ]
+  },
+  "l3-sentences-07": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s24-6",
+      "s25-1",
+      "s25-2",
+      "s25-3"
+    ]
+  },
+  "l3-sentences-08": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s25-4",
+      "s25-5",
+      "s25-6",
+      "s25-7"
+    ]
+  },
+  "l3-sentences-09": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s26-1",
+      "s26-2",
+      "s26-3",
+      "s26-4"
+    ]
+  },
+  "l3-sentences-10": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s26-5",
+      "s26-6",
+      "s27-1",
+      "s27-2"
+    ]
+  },
+  "l3-sentences-11": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s27-3",
+      "s27-4",
+      "s27-5",
+      "s27-6"
+    ]
+  },
+  "l3-sentences-12": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s28-1",
+      "s28-2",
+      "s28-3",
+      "s28-4"
+    ]
+  },
+  "l3-sentences-13": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s28-5",
+      "s28-6",
+      "s29-1",
+      "s29-2"
+    ]
+  },
+  "l3-sentences-14": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s29-3",
+      "s29-4",
+      "s29-5",
+      "s29-6"
+    ]
+  },
+  "l3-sentences-15": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s30-1",
+      "s30-2",
+      "s30-3",
+      "s30-4"
+    ]
+  },
+  "l3-sentences-16": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s30-5",
+      "s30-6",
+      "s30-7",
+      "s31-1"
+    ]
+  },
+  "l3-sentences-17": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s31-2",
+      "s31-3",
+      "s31-4",
+      "s31-5"
+    ]
+  },
+  "l3-sentences-18": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s31-6",
+      "s31-7",
+      null,
+      null
+    ]
+  },
+  "l3-units-01": {
+    "type": "units",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "u21",
+      "u22",
+      "u23",
+      "u24"
+    ]
+  },
+  "l3-units-02": {
+    "type": "units",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "u25",
+      "u26",
+      "u27",
+      "u28"
+    ]
+  },
+  "l3-units-03": {
+    "type": "units",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "u29",
+      "u30",
+      "u31",
+      null
+    ]
+  },
+  "l3-dialogues-01": {
+    "type": "dialogues",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "d21",
+      "d22",
+      "d23",
+      "d24"
+    ]
+  },
+  "l3-dialogues-02": {
+    "type": "dialogues",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "d25",
+      "d26",
+      "d27",
+      "d28"
+    ]
+  },
+  "l3-dialogues-03": {
+    "type": "dialogues",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "d29",
+      "d30",
+      "d31",
+      null
+    ]
+  }
+}

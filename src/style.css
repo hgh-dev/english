@@ -33,3 +33,50 @@
     grid-column: 1 / -1;
   }
 }
+
+dialog.modal,
+.settings-dialog {
+  margin: auto;
+  border: 1px solid #e1e7d3;
+  color: inherit;
+}
+
+dialog.modal::backdrop,
+.settings-dialog::backdrop {
+  background: #323e2b60;
+  backdrop-filter: blur(3px);
+}
+
+dialog.modal {
+  max-width: min(650px, calc(100% - 28px));
+}
+
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+.settings-dialog {
+  width: min(820px, calc(100% - 28px));
+  max-height: calc(100dvh - 32px);
+  padding: 0;
+  border-radius: 20px;
+  background: #fffdf6;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.settings-dialog-header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #fffdf6;
+  border-bottom: 1px solid #e1e7d3;
+  padding: 14px clamp(16px, 4vw, 32px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.settings-dialog-header h2 { margin: 0; }
+.settings-dialog-body { padding: 16px clamp(16px, 4vw, 32px); }
+.app-install { margin-bottom: 16px; }

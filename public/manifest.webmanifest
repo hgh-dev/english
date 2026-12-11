@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "설아의 영어 정원",
+  "short_name": "영어 정원",
+  "lang": "ko",
+  "description": "그림과 이야기로 하루에 한 걸음씩 배우는 영어",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf9f5",
+  "theme_color": "#758953",
+  "icons": [
+    { "src": "icons/apple-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/apple-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

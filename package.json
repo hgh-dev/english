@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0 --port 3000",
-    "build": "python3 scripts/package-release.py && vite build",
+    "build": "python3 scripts/package-release.py && vite build && python3 scripts/build-service-worker.py",
     "test": "node --test scripts/*.test.js",
     "validate": "node scripts/validate.js && node scripts/validate-media.js",
     "build:pages": "npm run build && python3 scripts/prepare-pages.py"
