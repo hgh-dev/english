@@ -1,0 +1,336 @@
+{
+  "l7-words-01": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "monday",
+      "yesterday",
+      "sunday",
+      "tomorrow",
+      "tuesday",
+      "will",
+      "before",
+      null,
+      "lunch",
+      "noon",
+      "evening",
+      "tonight",
+      "afternoon",
+      "dinner",
+      "moon",
+      "last"
+    ]
+  },
+  "l7-words-02": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "hour",
+      "minute",
+      "wednesday",
+      "thursday",
+      "friday",
+      "saturday",
+      "may",
+      "weekend",
+      "visit",
+      "week",
+      "month",
+      "date",
+      "sunny",
+      "rainy",
+      "windy",
+      "spring"
+    ]
+  },
+  "l7-words-03": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "because",
+      "snow",
+      "winter",
+      "fall",
+      "autumn",
+      "summer",
+      "weather",
+      "cloud",
+      "season",
+      "card",
+      "trip",
+      "remember",
+      "homework",
+      "dish",
+      "baby",
+      "busy"
+    ]
+  },
+  "l7-words-04": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "best",
+      "soon",
+      "forget",
+      "promise",
+      "bring",
+      "lot",
+      null,
+      "reason",
+      "than",
+      "yours",
+      "same",
+      "different",
+      "think",
+      "more",
+      "hope",
+      null
+    ]
+  },
+  "l7-words-05": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "agree",
+      "wonderful",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "l7-sentences-01": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s69-1",
+      "s69-2",
+      "s69-3",
+      "s69-4",
+      "s69-5",
+      "s69-6",
+      "s69-7",
+      "s70-1",
+      "s70-2"
+    ]
+  },
+  "l7-sentences-02": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s70-3",
+      "s70-4",
+      "s70-5",
+      "s70-6",
+      "s70-7",
+      "s71-1",
+      "s71-2",
+      "s71-3",
+      "s71-4"
+    ]
+  },
+  "l7-sentences-03": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s71-5",
+      "s71-6",
+      "s71-7",
+      "s72-1",
+      "s72-2",
+      "s72-3",
+      "s72-4",
+      "s72-5",
+      "s72-6"
+    ]
+  },
+  "l7-sentences-04": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s72-7",
+      "s73-1",
+      "s73-2",
+      "s73-3",
+      "s73-4",
+      "s73-5",
+      "s73-6",
+      "s73-7",
+      "s74-1"
+    ]
+  },
+  "l7-sentences-05": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s74-2",
+      "s74-3",
+      "s74-4",
+      "s74-5",
+      "s74-6",
+      "s74-7",
+      "s75-1",
+      "s75-2",
+      "s75-3"
+    ]
+  },
+  "l7-sentences-06": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s75-4",
+      "s75-5",
+      "s75-6",
+      "s75-7",
+      "s76-1",
+      "s76-2",
+      "s76-3",
+      "s76-4",
+      "s76-5"
+    ]
+  },
+  "l7-sentences-07": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s76-6",
+      "s77-1",
+      "s77-2",
+      "s77-3",
+      "s77-4",
+      "s77-5",
+      "s77-6",
+      "s77-7",
+      "s78-1"
+    ]
+  },
+  "l7-sentences-08": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s78-2",
+      "s78-3",
+      "s78-4",
+      "s78-5",
+      "s78-6",
+      "s79-1",
+      "s79-2",
+      "s79-3",
+      "s79-4"
+    ]
+  },
+  "l7-sentences-09": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s79-5",
+      "s79-6",
+      "s79-7",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "l7-units-01": {
+    "type": "units",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "u69",
+      "u70",
+      "u71",
+      "u72",
+      "u73",
+      "u74",
+      "u75",
+      "u76",
+      "u77"
+    ]
+  },
+  "l7-units-02": {
+    "type": "units",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "u78",
+      "u79",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "l7-dialogues-01": {
+    "type": "dialogues",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "d69",
+      "d70",
+      "d71",
+      "d72",
+      "d73",
+      "d74",
+      "d75",
+      "d76",
+      "d77"
+    ]
+  },
+  "l7-dialogues-02": {
+    "type": "dialogues",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "d78",
+      "d79",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "l7-words-fix": {
+    "type": "words",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "why",
+      "person",
+      "oclock",
+      null
+    ]
+  }
+}

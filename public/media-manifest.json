@@ -5946,7 +5946,7 @@
     "ko": "월요일",
     "recommendedFileName": "v-monday.webp",
     "path": "/illustrations/words/v-monday.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Monday"
   },
@@ -5957,7 +5957,7 @@
     "ko": "어제",
     "recommendedFileName": "v-yesterday.webp",
     "path": "/illustrations/words/v-yesterday.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: yesterday"
   },
@@ -5968,7 +5968,7 @@
     "ko": "일요일",
     "recommendedFileName": "v-sunday.webp",
     "path": "/illustrations/words/v-sunday.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Sunday"
   },
@@ -5979,7 +5979,7 @@
     "ko": "내일",
     "recommendedFileName": "v-tomorrow.webp",
     "path": "/illustrations/words/v-tomorrow.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: tomorrow"
   },
@@ -5990,7 +5990,7 @@
     "ko": "화요일",
     "recommendedFileName": "v-tuesday.webp",
     "path": "/illustrations/words/v-tuesday.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Tuesday"
   },
@@ -6001,7 +6001,7 @@
     "ko": "~할것이다",
     "recommendedFileName": "v-will.webp",
     "path": "/illustrations/words/v-will.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: will"
   },
@@ -6012,7 +6012,7 @@
     "ko": "~전에",
     "recommendedFileName": "v-before.webp",
     "path": "/illustrations/words/v-before.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: before"
   },
@@ -6023,7 +6023,7 @@
     "ko": "~시",
     "recommendedFileName": "v-oclock.webp",
     "path": "/illustrations/words/v-oclock.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: o'clock"
   },
@@ -6034,7 +6034,7 @@
     "ko": "점심",
     "recommendedFileName": "v-lunch.webp",
     "path": "/illustrations/words/v-lunch.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: lunch"
   },
@@ -6045,7 +6045,7 @@
     "ko": "정오",
     "recommendedFileName": "v-noon.webp",
     "path": "/illustrations/words/v-noon.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: noon"
   },
@@ -6056,7 +6056,7 @@
     "ko": "저녁",
     "recommendedFileName": "v-evening.webp",
     "path": "/illustrations/words/v-evening.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: evening"
   },
@@ -6067,7 +6067,7 @@
     "ko": "오늘밤",
     "recommendedFileName": "v-tonight.webp",
     "path": "/illustrations/words/v-tonight.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: tonight"
   },
@@ -6078,7 +6078,7 @@
     "ko": "오후",
     "recommendedFileName": "v-afternoon.webp",
     "path": "/illustrations/words/v-afternoon.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: afternoon"
   },
@@ -6089,7 +6089,7 @@
     "ko": "저녁식사",
     "recommendedFileName": "v-dinner.webp",
     "path": "/illustrations/words/v-dinner.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: dinner"
   },
@@ -6100,7 +6100,7 @@
     "ko": "달",
     "recommendedFileName": "v-moon.webp",
     "path": "/illustrations/words/v-moon.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: moon"
   },
@@ -6111,7 +6111,7 @@
     "ko": "지난",
     "recommendedFileName": "v-last.webp",
     "path": "/illustrations/words/v-last.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: last"
   },
@@ -6122,7 +6122,7 @@
     "ko": "시간",
     "recommendedFileName": "v-hour.webp",
     "path": "/illustrations/words/v-hour.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: hour"
   },
@@ -6133,7 +6133,7 @@
     "ko": "분",
     "recommendedFileName": "v-minute.webp",
     "path": "/illustrations/words/v-minute.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: minute"
   },
@@ -6144,7 +6144,7 @@
     "ko": "수요일",
     "recommendedFileName": "v-wednesday.webp",
     "path": "/illustrations/words/v-wednesday.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Wednesday"
   },
@@ -6155,7 +6155,7 @@
     "ko": "목요일",
     "recommendedFileName": "v-thursday.webp",
     "path": "/illustrations/words/v-thursday.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Thursday"
   },
@@ -6166,7 +6166,7 @@
     "ko": "금요일",
     "recommendedFileName": "v-friday.webp",
     "path": "/illustrations/words/v-friday.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Friday"
   },
@@ -6177,7 +6177,7 @@
     "ko": "토요일",
     "recommendedFileName": "v-saturday.webp",
     "path": "/illustrations/words/v-saturday.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Saturday"
   },
@@ -6188,7 +6188,7 @@
     "ko": "5월",
     "recommendedFileName": "v-may.webp",
     "path": "/illustrations/words/v-may.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: May"
   },
@@ -6199,7 +6199,7 @@
     "ko": "주말",
     "recommendedFileName": "v-weekend.webp",
     "path": "/illustrations/words/v-weekend.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: weekend"
   },
@@ -6210,7 +6210,7 @@
     "ko": "방문하다",
     "recommendedFileName": "v-visit.webp",
     "path": "/illustrations/words/v-visit.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: visit"
   },
@@ -6221,7 +6221,7 @@
     "ko": "주",
     "recommendedFileName": "v-week.webp",
     "path": "/illustrations/words/v-week.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: week"
   },
@@ -6232,7 +6232,7 @@
     "ko": "달",
     "recommendedFileName": "v-month.webp",
     "path": "/illustrations/words/v-month.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: month"
   },
@@ -6243,7 +6243,7 @@
     "ko": "날짜",
     "recommendedFileName": "v-date.webp",
     "path": "/illustrations/words/v-date.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: date"
   },
@@ -6254,7 +6254,7 @@
     "ko": "화창한",
     "recommendedFileName": "v-sunny.webp",
     "path": "/illustrations/words/v-sunny.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: sunny"
   },
@@ -6265,7 +6265,7 @@
     "ko": "비오는",
     "recommendedFileName": "v-rainy.webp",
     "path": "/illustrations/words/v-rainy.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: rainy"
   },
@@ -6276,7 +6276,7 @@
     "ko": "바람부는",
     "recommendedFileName": "v-windy.webp",
     "path": "/illustrations/words/v-windy.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: windy"
   },
@@ -6287,7 +6287,7 @@
     "ko": "봄",
     "recommendedFileName": "v-spring.webp",
     "path": "/illustrations/words/v-spring.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: spring"
   },
@@ -6298,7 +6298,7 @@
     "ko": "왜냐하면",
     "recommendedFileName": "v-because.webp",
     "path": "/illustrations/words/v-because.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: because"
   },
@@ -6309,7 +6309,7 @@
     "ko": "눈이오다",
     "recommendedFileName": "v-snow.webp",
     "path": "/illustrations/words/v-snow.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: snow"
   },
@@ -6320,7 +6320,7 @@
     "ko": "겨울",
     "recommendedFileName": "v-winter.webp",
     "path": "/illustrations/words/v-winter.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: winter"
   },
@@ -6331,7 +6331,7 @@
     "ko": "떨어지다",
     "recommendedFileName": "v-fall.webp",
     "path": "/illustrations/words/v-fall.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: fall"
   },
@@ -6342,7 +6342,7 @@
     "ko": "가을",
     "recommendedFileName": "v-autumn.webp",
     "path": "/illustrations/words/v-autumn.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: autumn"
   },
@@ -6353,7 +6353,7 @@
     "ko": "여름",
     "recommendedFileName": "v-summer.webp",
     "path": "/illustrations/words/v-summer.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: summer"
   },
@@ -6364,7 +6364,7 @@
     "ko": "날씨",
     "recommendedFileName": "v-weather.webp",
     "path": "/illustrations/words/v-weather.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: weather"
   },
@@ -6375,7 +6375,7 @@
     "ko": "구름",
     "recommendedFileName": "v-cloud.webp",
     "path": "/illustrations/words/v-cloud.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: cloud"
   },
@@ -6386,7 +6386,7 @@
     "ko": "계절",
     "recommendedFileName": "v-season.webp",
     "path": "/illustrations/words/v-season.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: season"
   },
@@ -6397,7 +6397,7 @@
     "ko": "카드",
     "recommendedFileName": "v-card.webp",
     "path": "/illustrations/words/v-card.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: card"
   },
@@ -6408,7 +6408,7 @@
     "ko": "여행",
     "recommendedFileName": "v-trip.webp",
     "path": "/illustrations/words/v-trip.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: trip"
   },
@@ -6419,7 +6419,7 @@
     "ko": "기억하다",
     "recommendedFileName": "v-remember.webp",
     "path": "/illustrations/words/v-remember.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: remember"
   },
@@ -6430,7 +6430,7 @@
     "ko": "숙제",
     "recommendedFileName": "v-homework.webp",
     "path": "/illustrations/words/v-homework.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: homework"
   },
@@ -6441,7 +6441,7 @@
     "ko": "접시/그릇",
     "recommendedFileName": "v-dish.webp",
     "path": "/illustrations/words/v-dish.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: dish"
   },
@@ -6452,7 +6452,7 @@
     "ko": "아기",
     "recommendedFileName": "v-baby.webp",
     "path": "/illustrations/words/v-baby.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: baby"
   },
@@ -6463,7 +6463,7 @@
     "ko": "바쁜",
     "recommendedFileName": "v-busy.webp",
     "path": "/illustrations/words/v-busy.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: busy"
   },
@@ -6474,7 +6474,7 @@
     "ko": "최선",
     "recommendedFileName": "v-best.webp",
     "path": "/illustrations/words/v-best.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: best"
   },
@@ -6485,7 +6485,7 @@
     "ko": "곧",
     "recommendedFileName": "v-soon.webp",
     "path": "/illustrations/words/v-soon.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: soon"
   },
@@ -6496,7 +6496,7 @@
     "ko": "잊다",
     "recommendedFileName": "v-forget.webp",
     "path": "/illustrations/words/v-forget.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: forget"
   },
@@ -6507,7 +6507,7 @@
     "ko": "약속하다",
     "recommendedFileName": "v-promise.webp",
     "path": "/illustrations/words/v-promise.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: promise"
   },
@@ -6518,7 +6518,7 @@
     "ko": "가져오다",
     "recommendedFileName": "v-bring.webp",
     "path": "/illustrations/words/v-bring.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: bring"
   },
@@ -6529,7 +6529,7 @@
     "ko": "많음",
     "recommendedFileName": "v-lot.webp",
     "path": "/illustrations/words/v-lot.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: lot"
   },
@@ -6540,7 +6540,7 @@
     "ko": "왜",
     "recommendedFileName": "v-why.webp",
     "path": "/illustrations/words/v-why.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: why"
   },
@@ -6551,7 +6551,7 @@
     "ko": "이유",
     "recommendedFileName": "v-reason.webp",
     "path": "/illustrations/words/v-reason.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: reason"
   },
@@ -6562,7 +6562,7 @@
     "ko": "~보다",
     "recommendedFileName": "v-than.webp",
     "path": "/illustrations/words/v-than.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: than"
   },
@@ -6573,7 +6573,7 @@
     "ko": "너의것",
     "recommendedFileName": "v-yours.webp",
     "path": "/illustrations/words/v-yours.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: yours"
   },
@@ -6584,7 +6584,7 @@
     "ko": "같은",
     "recommendedFileName": "v-same.webp",
     "path": "/illustrations/words/v-same.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: same"
   },
@@ -6595,7 +6595,7 @@
     "ko": "다른",
     "recommendedFileName": "v-different.webp",
     "path": "/illustrations/words/v-different.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: different"
   },
@@ -6606,7 +6606,7 @@
     "ko": "생각하다",
     "recommendedFileName": "v-think.webp",
     "path": "/illustrations/words/v-think.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: think"
   },
@@ -6617,7 +6617,7 @@
     "ko": "더많은",
     "recommendedFileName": "v-more.webp",
     "path": "/illustrations/words/v-more.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: more"
   },
@@ -6628,7 +6628,7 @@
     "ko": "바라다",
     "recommendedFileName": "v-hope.webp",
     "path": "/illustrations/words/v-hope.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: hope"
   },
@@ -6639,7 +6639,7 @@
     "ko": "사람",
     "recommendedFileName": "v-person.webp",
     "path": "/illustrations/words/v-person.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: person"
   },
@@ -6650,7 +6650,7 @@
     "ko": "동의하다",
     "recommendedFileName": "v-agree.webp",
     "path": "/illustrations/words/v-agree.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: agree"
   },
@@ -6661,7 +6661,7 @@
     "ko": "멋진",
     "recommendedFileName": "v-wonderful.webp",
     "path": "/illustrations/words/v-wonderful.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: wonderful"
   },
@@ -11347,7 +11347,7 @@
     "ko": "오늘은 월요일이에요.",
     "recommendedFileName": "s69-1.webp",
     "path": "/illustrations/sentences/s69-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Today is Monday."
   },
@@ -11358,7 +11358,7 @@
     "ko": "어제는 일요일이었어요.",
     "recommendedFileName": "s69-2.webp",
     "path": "/illustrations/sentences/s69-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Yesterday was Sunday."
   },
@@ -11369,7 +11369,7 @@
     "ko": "내일은 화요일이에요.",
     "recommendedFileName": "s69-3.webp",
     "path": "/illustrations/sentences/s69-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Tomorrow is Tuesday."
   },
@@ -11380,7 +11380,7 @@
     "ko": "나는 어제 행복했어요.",
     "recommendedFileName": "s69-4.webp",
     "path": "/illustrations/sentences/s69-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I was happy yesterday."
   },
@@ -11391,7 +11391,7 @@
     "ko": "나는 내일 놀 거예요.",
     "recommendedFileName": "s69-5.webp",
     "path": "/illustrations/sentences/s69-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I will play tomorrow."
   },
@@ -11402,7 +11402,7 @@
     "ko": "나는 어제 사과를 먹었어요.",
     "recommendedFileName": "s69-6.webp",
     "path": "/illustrations/sentences/s69-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I ate an apple yesterday."
   },
@@ -11413,7 +11413,7 @@
     "ko": "나는 오늘 학교에 갔어요.",
     "recommendedFileName": "s69-7.webp",
     "path": "/illustrations/sentences/s69-7.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I went to school today."
   },
@@ -11424,7 +11424,7 @@
     "ko": "일곱 시예요.",
     "recommendedFileName": "s70-1.webp",
     "path": "/illustrations/sentences/s70-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It's seven o'clock."
   },
@@ -11435,7 +11435,7 @@
     "ko": "나는 정오에 점심을 먹어요.",
     "recommendedFileName": "s70-2.webp",
     "path": "/illustrations/sentences/s70-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I eat lunch at noon."
   },
@@ -11446,7 +11446,7 @@
     "ko": "나는 저녁에 책을 읽어요.",
     "recommendedFileName": "s70-3.webp",
     "path": "/illustrations/sentences/s70-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I read in the evening."
   },
@@ -11457,7 +11457,7 @@
     "ko": "나는 오늘 밤 일찍 잘 거예요.",
     "recommendedFileName": "s70-4.webp",
     "path": "/illustrations/sentences/s70-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I will sleep early tonight."
   },
@@ -11468,7 +11468,7 @@
     "ko": "나는 오후에 놀았어요.",
     "recommendedFileName": "s70-5.webp",
     "path": "/illustrations/sentences/s70-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I played in the afternoon."
   },
@@ -11479,7 +11479,7 @@
     "ko": "저녁 먹을 시간이야.",
     "recommendedFileName": "s70-6.webp",
     "path": "/illustrations/sentences/s70-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It's time for dinner."
   },
@@ -11490,7 +11490,7 @@
     "ko": "나는 어젯밤 달을 봤어요.",
     "recommendedFileName": "s70-7.webp",
     "path": "/illustrations/sentences/s70-7.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I saw the moon last night."
   },
@@ -11501,7 +11501,7 @@
     "ko": "오늘은 수요일이에요.",
     "recommendedFileName": "s71-1.webp",
     "path": "/illustrations/sentences/s71-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Today is Wednesday."
   },
@@ -11512,7 +11512,7 @@
     "ko": "우리는 목요일에 음악 수업이 있어요.",
     "recommendedFileName": "s71-2.webp",
     "path": "/illustrations/sentences/s71-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: We have music class on Thursday."
   },
@@ -11523,7 +11523,7 @@
     "ko": "금요일에 만나자.",
     "recommendedFileName": "s71-3.webp",
     "path": "/illustrations/sentences/s71-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I will see you on Friday."
   },
@@ -11534,7 +11534,7 @@
     "ko": "토요일은 내가 가장 좋아하는 날이에요.",
     "recommendedFileName": "s71-4.webp",
     "path": "/illustrations/sentences/s71-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Saturday is my favorite day."
   },
@@ -11545,7 +11545,7 @@
     "ko": "내 생일은 5월이에요.",
     "recommendedFileName": "s71-5.webp",
     "path": "/illustrations/sentences/s71-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My birthday is in May."
   },
@@ -11556,7 +11556,7 @@
     "ko": "오늘은 무슨 요일이니?",
     "recommendedFileName": "s71-6.webp",
     "path": "/illustrations/sentences/s71-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What day is it today?"
   },
@@ -11567,7 +11567,7 @@
     "ko": "우리는 이번 주말에 할머니 댁에 갈 거예요.",
     "recommendedFileName": "s71-7.webp",
     "path": "/illustrations/sentences/s71-7.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: We will visit Grandma this weekend."
   },
@@ -11578,7 +11578,7 @@
     "ko": "오늘은 화창해요.",
     "recommendedFileName": "s72-1.webp",
     "path": "/illustrations/sentences/s72-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It's sunny today."
   },
@@ -11589,7 +11589,7 @@
     "ko": "어제는 비가 왔어요.",
     "recommendedFileName": "s72-2.webp",
     "path": "/illustrations/sentences/s72-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It was rainy yesterday."
   },
@@ -11600,7 +11600,7 @@
     "ko": "밖에 바람이 불어요.",
     "recommendedFileName": "s72-3.webp",
     "path": "/illustrations/sentences/s72-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It's windy outside."
   },
@@ -11611,7 +11611,7 @@
     "ko": "봄은 따뜻해서 좋아요.",
     "recommendedFileName": "s72-4.webp",
     "path": "/illustrations/sentences/s72-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I like spring because it's warm."
   },
@@ -11622,7 +11622,7 @@
     "ko": "겨울에는 눈이 와요.",
     "recommendedFileName": "s72-5.webp",
     "path": "/illustrations/sentences/s72-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It snows in winter."
   },
@@ -11633,7 +11633,7 @@
     "ko": "나는 내일 장화를 신을 거예요.",
     "recommendedFileName": "s72-6.webp",
     "path": "/illustrations/sentences/s72-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I will wear my boots tomorrow."
   },
@@ -11644,7 +11644,7 @@
     "ko": "가을에는 잎이 떨어져요.",
     "recommendedFileName": "s72-7.webp",
     "path": "/illustrations/sentences/s72-7.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The leaves fall in autumn."
   },
@@ -11655,7 +11655,7 @@
     "ko": "나는 어제 공원에 갔어요.",
     "recommendedFileName": "s73-1.webp",
     "path": "/illustrations/sentences/s73-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I went to the park yesterday."
   },
@@ -11666,7 +11666,7 @@
     "ko": "나는 사과를 먹었어요.",
     "recommendedFileName": "s73-2.webp",
     "path": "/illustrations/sentences/s73-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I ate an apple."
   },
@@ -11677,7 +11677,7 @@
     "ko": "학교에 갔니?",
     "recommendedFileName": "s73-3.webp",
     "path": "/illustrations/sentences/s73-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Did you go to school?"
   },
@@ -11688,7 +11688,7 @@
     "ko": "네, 갔어요.",
     "recommendedFileName": "s73-4.webp",
     "path": "/illustrations/sentences/s73-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Yes, I did."
   },
@@ -11699,7 +11699,7 @@
     "ko": "나는 토끼를 봤어요.",
     "recommendedFileName": "s73-5.webp",
     "path": "/illustrations/sentences/s73-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I saw a rabbit."
   },
@@ -11710,7 +11710,7 @@
     "ko": "나는 물을 좀 마셨어요.",
     "recommendedFileName": "s73-6.webp",
     "path": "/illustrations/sentences/s73-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I drank some water."
   },
@@ -11721,7 +11721,7 @@
     "ko": "나는 엄마에게 드릴 카드를 만들었어요.",
     "recommendedFileName": "s73-7.webp",
     "path": "/illustrations/sentences/s73-7.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I made a card for Mom."
   },
@@ -11732,7 +11732,7 @@
     "ko": "나는 지금 숙제를 하고 있어요.",
     "recommendedFileName": "s74-1.webp",
     "path": "/illustrations/sentences/s74-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm doing my homework now."
   },
@@ -11743,7 +11743,7 @@
     "ko": "엄마는 저녁을 만들고 계세요.",
     "recommendedFileName": "s74-2.webp",
     "path": "/illustrations/sentences/s74-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Mom is cooking dinner."
   },
@@ -11754,7 +11754,7 @@
     "ko": "아빠는 설거지하고 계세요.",
     "recommendedFileName": "s74-3.webp",
     "path": "/illustrations/sentences/s74-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Dad is washing the dishes."
   },
@@ -11765,7 +11765,7 @@
     "ko": "나는 친구를 기다리고 있어요.",
     "recommendedFileName": "s74-4.webp",
     "path": "/illustrations/sentences/s74-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm waiting for my friend."
   },
@@ -11776,7 +11776,7 @@
     "ko": "아기는 자고 있어요.",
     "recommendedFileName": "s74-5.webp",
     "path": "/illustrations/sentences/s74-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The baby is sleeping."
   },
@@ -11787,7 +11787,7 @@
     "ko": "우리는 나갈 준비를 하고 있어요.",
     "recommendedFileName": "s74-6.webp",
     "path": "/illustrations/sentences/s74-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: We're getting ready to leave."
   },
@@ -11798,7 +11798,7 @@
     "ko": "나는 목이 말라서 물을 마시고 있어요.",
     "recommendedFileName": "s74-7.webp",
     "path": "/illustrations/sentences/s74-7.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm drinking water because I'm thirsty."
   },
@@ -11809,7 +11809,7 @@
     "ko": "내가 도와줄게.",
     "recommendedFileName": "s75-1.webp",
     "path": "/illustrations/sentences/s75-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I will help you."
   },
@@ -11820,7 +11820,7 @@
     "ko": "나는 방을 청소할 거예요.",
     "recommendedFileName": "s75-2.webp",
     "path": "/illustrations/sentences/s75-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I will clean my room."
   },
@@ -11831,7 +11831,7 @@
     "ko": "나는 내일 이 책을 읽을 거예요.",
     "recommendedFileName": "s75-3.webp",
     "path": "/illustrations/sentences/s75-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I will read this book tomorrow."
   },
@@ -11842,7 +11842,7 @@
     "ko": "나와 같이 놀래?",
     "recommendedFileName": "s75-4.webp",
     "path": "/illustrations/sentences/s75-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Will you play with me?"
   },
@@ -11853,7 +11853,7 @@
     "ko": "최선을 다할 거예요.",
     "recommendedFileName": "s75-5.webp",
     "path": "/illustrations/sentences/s75-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I will try my best."
   },
@@ -11864,7 +11864,7 @@
     "ko": "우리는 곧 집에 갈 거예요.",
     "recommendedFileName": "s75-6.webp",
     "path": "/illustrations/sentences/s75-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: We will go home soon."
   },
@@ -11875,7 +11875,7 @@
     "ko": "나는 가방을 잊지 않을 거예요.",
     "recommendedFileName": "s75-7.webp",
     "path": "/illustrations/sentences/s75-7.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I won't forget my bag."
   },
@@ -11886,7 +11886,7 @@
     "ko": "나는 할머니 댁에 갈 거예요.",
     "recommendedFileName": "s76-1.webp",
     "path": "/illustrations/sentences/s76-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm going to visit my grandma."
   },
@@ -11897,7 +11897,7 @@
     "ko": "나는 케이크를 만들 거예요.",
     "recommendedFileName": "s76-2.webp",
     "path": "/illustrations/sentences/s76-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm going to make a cake."
   },
@@ -11908,7 +11908,7 @@
     "ko": "우리는 소풍 갈 거예요.",
     "recommendedFileName": "s76-3.webp",
     "path": "/illustrations/sentences/s76-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: We're going to have a picnic."
   },
@@ -11919,7 +11919,7 @@
     "ko": "나는 물을 좀 가져갈 거예요.",
     "recommendedFileName": "s76-4.webp",
     "path": "/illustrations/sentences/s76-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm going to bring some water."
   },
@@ -11930,7 +11930,7 @@
     "ko": "무엇을 할 계획이니?",
     "recommendedFileName": "s76-5.webp",
     "path": "/illustrations/sentences/s76-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What are you going to do?"
   },
@@ -11941,7 +11941,7 @@
     "ko": "나는 매일 연습할 거예요.",
     "recommendedFileName": "s76-6.webp",
     "path": "/illustrations/sentences/s76-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm going to practice every day."
   },
@@ -11952,7 +11952,7 @@
     "ko": "재미있어서 좋아요.",
     "recommendedFileName": "s77-1.webp",
     "path": "/illustrations/sentences/s77-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I like it because it's fun."
   },
@@ -11963,7 +11963,7 @@
     "ko": "많이 달려서 피곤해요.",
     "recommendedFileName": "s77-2.webp",
     "path": "/illustrations/sentences/s77-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm tired because I ran a lot."
   },
@@ -11974,7 +11974,7 @@
     "ko": "추워서 외투가 필요해요.",
     "recommendedFileName": "s77-3.webp",
     "path": "/illustrations/sentences/s77-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need a coat because it's cold."
   },
@@ -11985,7 +11985,7 @@
     "ko": "네가 여기 있어서 행복해.",
     "recommendedFileName": "s77-4.webp",
     "path": "/illustrations/sentences/s77-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm happy because you're here."
   },
@@ -11996,7 +11996,7 @@
     "ko": "몸이 아파서 집에 있었어요.",
     "recommendedFileName": "s77-5.webp",
     "path": "/illustrations/sentences/s77-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I stayed home because I was sick."
   },
@@ -12007,7 +12007,7 @@
     "ko": "왜 슬프니?",
     "recommendedFileName": "s77-6.webp",
     "path": "/illustrations/sentences/s77-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Why are you sad?"
   },
@@ -12018,7 +12018,7 @@
     "ko": "목이 말라서 물을 마시고 싶어요.",
     "recommendedFileName": "s77-7.webp",
     "path": "/illustrations/sentences/s77-7.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want water because I'm thirsty."
   },
@@ -12029,7 +12029,7 @@
     "ko": "이것이 저것보다 커요.",
     "recommendedFileName": "s78-1.webp",
     "path": "/illustrations/sentences/s78-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This is bigger than that."
   },
@@ -12040,7 +12040,7 @@
     "ko": "내 가방이 네 것보다 작아요.",
     "recommendedFileName": "s78-2.webp",
     "path": "/illustrations/sentences/s78-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My bag is smaller than yours."
   },
@@ -12051,7 +12051,7 @@
     "ko": "토끼는 거북이보다 빨라요.",
     "recommendedFileName": "s78-3.webp",
     "path": "/illustrations/sentences/s78-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: A rabbit is faster than a turtle."
   },
@@ -12062,7 +12062,7 @@
     "ko": "이 책은 저 책보다 무거워요.",
     "recommendedFileName": "s78-4.webp",
     "path": "/illustrations/sentences/s78-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This book is heavier than that one."
   },
@@ -12073,7 +12073,7 @@
     "ko": "나는 작년보다 키가 컸어요.",
     "recommendedFileName": "s78-5.webp",
     "path": "/illustrations/sentences/s78-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm taller than I was last year."
   },
@@ -12084,7 +12084,7 @@
     "ko": "이 베개는 저 베개보다 부드러워요.",
     "recommendedFileName": "s78-6.webp",
     "path": "/illustrations/sentences/s78-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This pillow is softer than that one."
   },
@@ -12095,7 +12095,7 @@
     "ko": "좋은 생각인 것 같아요.",
     "recommendedFileName": "s79-1.webp",
     "path": "/illustrations/sentences/s79-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I think it's a good idea."
   },
@@ -12106,7 +12106,7 @@
     "ko": "이 이야기는 재미있는 것 같아요.",
     "recommendedFileName": "s79-2.webp",
     "path": "/illustrations/sentences/s79-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I think this story is funny."
   },
@@ -12117,7 +12117,7 @@
     "ko": "우리에게 시간이 더 필요한 것 같아요.",
     "recommendedFileName": "s79-3.webp",
     "path": "/illustrations/sentences/s79-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I think we need more time."
   },
@@ -12128,7 +12128,7 @@
     "ko": "네가 괜찮아지면 좋겠어.",
     "recommendedFileName": "s79-4.webp",
     "path": "/illustrations/sentences/s79-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I hope you feel better."
   },
@@ -12139,7 +12139,7 @@
     "ko": "우리가 함께 할 수 있을 것 같아요.",
     "recommendedFileName": "s79-5.webp",
     "path": "/illustrations/sentences/s79-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I think we can do it together."
   },
@@ -12150,7 +12150,7 @@
     "ko": "나는 친절한 사람이 되고 싶어요.",
     "recommendedFileName": "s79-6.webp",
     "path": "/illustrations/sentences/s79-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want to be a kind person."
   },
@@ -12161,7 +12161,7 @@
     "ko": "내일은 재미있을 것 같아요.",
     "recommendedFileName": "s79-7.webp",
     "path": "/illustrations/sentences/s79-7.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I think tomorrow will be fun."
   },
@@ -12920,7 +12920,7 @@
     "ko": "어제와 오늘, 내일을 구분해요.",
     "recommendedFileName": "u69.webp",
     "path": "/illustrations/units/u69.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 어제와 오늘, 내일을 구분해요."
   },
@@ -12931,7 +12931,7 @@
     "ko": "하루 중 언제 하는 일인지 말해요.",
     "recommendedFileName": "u70.webp",
     "path": "/illustrations/units/u70.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 하루 중 언제 하는 일인지 말해요."
   },
@@ -12942,7 +12942,7 @@
     "ko": "요일과 특별한 날을 알아봐요.",
     "recommendedFileName": "u71.webp",
     "path": "/illustrations/units/u71.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 요일과 특별한 날을 알아봐요."
   },
@@ -12953,7 +12953,7 @@
     "ko": "창밖의 날씨와 계절을 말해요.",
     "recommendedFileName": "u72.webp",
     "path": "/illustrations/units/u72.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 창밖의 날씨와 계절을 말해요."
   },
@@ -12964,7 +12964,7 @@
     "ko": "어제 있었던 일을 이야기해요.",
     "recommendedFileName": "u73.webp",
     "path": "/illustrations/units/u73.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 어제 있었던 일을 이야기해요."
   },
@@ -12975,7 +12975,7 @@
     "ko": "지금 하는 일을 이어서 말해요.",
     "recommendedFileName": "u74.webp",
     "path": "/illustrations/units/u74.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 지금 하는 일을 이어서 말해요."
   },
@@ -12986,7 +12986,7 @@
     "ko": "앞으로 하고 싶은 일을 말해요.",
     "recommendedFileName": "u75.webp",
     "path": "/illustrations/units/u75.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 앞으로 하고 싶은 일을 말해요."
   },
@@ -12997,7 +12997,7 @@
     "ko": "다가올 즐거운 일을 계획해요.",
     "recommendedFileName": "u76.webp",
     "path": "/illustrations/units/u76.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 다가올 즐거운 일을 계획해요."
   },
@@ -13008,7 +13008,7 @@
     "ko": "왜 그런지 이유를 덧붙여요.",
     "recommendedFileName": "u77.webp",
     "path": "/illustrations/units/u77.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 왜 그런지 이유를 덧붙여요."
   },
@@ -13019,7 +13019,7 @@
     "ko": "두 가지를 나란히 놓고 비교해요.",
     "recommendedFileName": "u78.webp",
     "path": "/illustrations/units/u78.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 두 가지를 나란히 놓고 비교해요."
   },
@@ -13030,7 +13030,7 @@
     "ko": "내 생각을 짧은 이야기로 전해요.",
     "recommendedFileName": "u79.webp",
     "path": "/illustrations/units/u79.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 내 생각을 짧은 이야기로 전해요."
   },
@@ -13789,7 +13789,7 @@
     "ko": "",
     "recommendedFileName": "d69.webp",
     "path": "/illustrations/dialogues/d69.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 오늘, 어제, 내일"
   },
@@ -13800,7 +13800,7 @@
     "ko": "",
     "recommendedFileName": "d70.webp",
     "path": "/illustrations/dialogues/d70.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 하루의 시간"
   },
@@ -13811,7 +13811,7 @@
     "ko": "",
     "recommendedFileName": "d71.webp",
     "path": "/illustrations/dialogues/d71.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 날짜와 요일"
   },
@@ -13822,7 +13822,7 @@
     "ko": "",
     "recommendedFileName": "d72.webp",
     "path": "/illustrations/dialogues/d72.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 날씨와 계절"
   },
@@ -13833,7 +13833,7 @@
     "ko": "",
     "recommendedFileName": "d73.webp",
     "path": "/illustrations/dialogues/d73.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 과거에 있었던 일"
   },
@@ -13844,7 +13844,7 @@
     "ko": "",
     "recommendedFileName": "d74.webp",
     "path": "/illustrations/dialogues/d74.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 지금 하고 있는 일"
   },
@@ -13855,7 +13855,7 @@
     "ko": "",
     "recommendedFileName": "d75.webp",
     "path": "/illustrations/dialogues/d75.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 앞으로 할 일"
   },
@@ -13866,7 +13866,7 @@
     "ko": "",
     "recommendedFileName": "d76.webp",
     "path": "/illustrations/dialogues/d76.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 계획 표현하기"
   },
@@ -13877,7 +13877,7 @@
     "ko": "",
     "recommendedFileName": "d77.webp",
     "path": "/illustrations/dialogues/d77.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 이유 설명하기"
   },
@@ -13888,7 +13888,7 @@
     "ko": "",
     "recommendedFileName": "d78.webp",
     "path": "/illustrations/dialogues/d78.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 비교하기"
   },
@@ -13899,7 +13899,7 @@
     "ko": "",
     "recommendedFileName": "d79.webp",
     "path": "/illustrations/dialogues/d79.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 자신의 생각 표현하기"
   }

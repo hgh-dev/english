@@ -311,7 +311,7 @@ html:has(dialog[open]) {
   .unit-lesson .scene-copy h2 { margin-block: 8px; }
   .unit-lesson .scene-caption { margin-top: 6px; }
   .unit-lesson .learning-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 8px 16px; align-content: center; padding-inline: 48px; max-width: none; }
-  .unit-lesson .learning-card > .badge { grid-column: 1 / -1; justify-self: center; }
+  .unit-lesson .learning-card > .learning-card-heading { grid-column: 1 / -1; justify-self: center; }
   .unit-lesson .learning-card > .illustration { width: 100%; height: clamp(160px, 47dvh, 440px); }
   .unit-lesson .learning-copy { display: grid; justify-items: center; align-content: center; gap: clamp(8px, 1.7dvh, 20px); min-width: 0; }
   .unit-lesson .learning-copy :is(.english, .word-en) { font-size: clamp(22px, 3.3vw, 37px); }
@@ -504,4 +504,13 @@ html:has(dialog[open]) {
   .unit-list-actions { justify-content: end; }
   .history > div { flex-wrap: wrap; padding: 12px; gap: 8px; }
   .history > div > button { padding-inline: 8px; }
+}
+
+.learning-card-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; }
+.learning-card-counter {
+  color: var(--deep);
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
