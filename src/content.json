@@ -19273,16 +19273,16 @@
         "p22"
       ],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-strawberry.webp",
       "imageAlt": "딸기",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-strawberry.webp",
       "pictureQuizEligible": true
     },
     {
@@ -19303,16 +19303,16 @@
       ],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-lemon.webp",
       "imageAlt": "레몬",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-lemon.webp",
       "pictureQuizEligible": true
     },
     {
@@ -19331,16 +19331,16 @@
       ],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-sour.webp",
       "imageAlt": "신",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-sour.webp",
       "pictureQuizEligible": true
     },
     {
@@ -19361,7 +19361,7 @@
         "p10"
       ],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -19394,9 +19394,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-sweet.webp",
       "imageAlt": "달콤한",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-sweet.webp",
       "pictureQuizEligible": true
     },
     {
@@ -19419,16 +19419,16 @@
         "p10"
       ],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-grape.webp",
       "imageAlt": "포도",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-grape.webp",
       "pictureQuizEligible": true
     },
     {
@@ -19466,7 +19466,7 @@
         "p24"
       ],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -19553,9 +19553,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-there.webp",
       "imageAlt": "거기에",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-there.webp",
       "pictureQuizEligible": true
     },
     {
@@ -19578,7 +19578,7 @@
         "p24"
       ],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -19601,9 +19601,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-plate.webp",
       "imageAlt": "접시",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-plate.webp",
       "pictureQuizEligible": true
     },
     {
@@ -19628,7 +19628,7 @@
         "p39"
       ],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -19653,9 +19653,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-soup.webp",
       "imageAlt": "수프",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-soup.webp",
       "pictureQuizEligible": true
     },
     {
@@ -19679,16 +19679,16 @@
         "p38"
       ],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-fruit.webp",
       "imageAlt": "과일",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-fruit.webp",
       "pictureQuizEligible": true
     },
     {
@@ -19714,16 +19714,16 @@
         "p08"
       ],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-orange.webp",
       "imageAlt": "오렌지",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-orange.webp",
       "pictureQuizEligible": true
     },
     {
@@ -19742,7 +19742,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -19762,9 +19762,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-pear.webp",
       "imageAlt": "배",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-pear.webp",
       "pictureQuizEligible": true
     },
     {
@@ -19783,7 +19783,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -19806,9 +19806,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-peach.webp",
       "imageAlt": "복숭아",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-peach.webp",
       "pictureQuizEligible": true
     },
     {
@@ -19827,7 +19827,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -19850,9 +19850,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-cherry.webp",
       "imageAlt": "체리",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-cherry.webp",
       "pictureQuizEligible": true
     },
     {
@@ -19871,7 +19871,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -19892,9 +19892,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-watermelon.webp",
       "imageAlt": "수박",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-watermelon.webp",
       "pictureQuizEligible": true
     },
     {
@@ -19913,7 +19913,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -19936,9 +19936,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-cheese.webp",
       "imageAlt": "치즈",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-cheese.webp",
       "pictureQuizEligible": true
     },
     {
@@ -19960,7 +19960,7 @@
       ],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -19983,9 +19983,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-egg.webp",
       "imageAlt": "달걀",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-egg.webp",
       "pictureQuizEligible": true
     },
     {
@@ -20004,7 +20004,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -20029,9 +20029,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-potato.webp",
       "imageAlt": "감자",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-potato.webp",
       "pictureQuizEligible": true
     },
     {
@@ -20050,7 +20050,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -20075,9 +20075,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-carrot.webp",
       "imageAlt": "당근",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-carrot.webp",
       "pictureQuizEligible": true
     },
     {
@@ -20096,7 +20096,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -20117,9 +20117,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-tomato.webp",
       "imageAlt": "토마토",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-tomato.webp",
       "pictureQuizEligible": true
     },
     {
@@ -20138,7 +20138,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -20162,9 +20162,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-chicken.webp",
       "imageAlt": "닭고기",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-chicken.webp",
       "pictureQuizEligible": true
     },
     {
@@ -20181,7 +20181,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -20205,9 +20205,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-meat.webp",
       "imageAlt": "고기",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-meat.webp",
       "pictureQuizEligible": true
     },
     {
@@ -20226,7 +20226,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -20249,9 +20249,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-noodle.webp",
       "imageAlt": "국수",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-noodle.webp",
       "pictureQuizEligible": true
     },
     {
@@ -20268,7 +20268,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -20290,9 +20290,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-yogurt.webp",
       "imageAlt": "요구르트",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-yogurt.webp",
       "pictureQuizEligible": true
     },
     {
@@ -20316,16 +20316,16 @@
         "p38"
       ],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-juice.webp",
       "imageAlt": "주스",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-juice.webp",
       "pictureQuizEligible": true
     },
     {
@@ -20348,16 +20348,16 @@
         "p26"
       ],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-glass.webp",
       "imageAlt": "유리컵",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-glass.webp",
       "pictureQuizEligible": true
     },
     {
@@ -20380,16 +20380,16 @@
         "p24"
       ],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-bottle.webp",
       "imageAlt": "병",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-bottle.webp",
       "pictureQuizEligible": true
     },
     {
@@ -20417,16 +20417,16 @@
         "p26"
       ],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-table.webp",
       "imageAlt": "탁자",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-table.webp",
       "pictureQuizEligible": true
     },
     {
@@ -20445,16 +20445,16 @@
       ],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-empty.webp",
       "imageAlt": "빈",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-empty.webp",
       "pictureQuizEligible": true
     },
     {
@@ -20477,16 +20477,16 @@
         "p12"
       ],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
         "recorded": false
       },
       "contextExamples": [],
-      "image": null,
+      "image": "/illustrations/words/v-straw.webp",
       "imageAlt": "빨대",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-straw.webp",
       "pictureQuizEligible": true
     },
     {
@@ -20503,7 +20503,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -20524,9 +20524,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-tea.webp",
       "imageAlt": "차",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-tea.webp",
       "pictureQuizEligible": true
     },
     {
@@ -20543,7 +20543,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -20565,9 +20565,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-lemonade.webp",
       "imageAlt": "레모네이드",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-lemonade.webp",
       "pictureQuizEligible": true
     },
     {
@@ -20586,7 +20586,7 @@
       "sentenceIds": [],
       "patternIds": [],
       "difficulty": 4,
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "pronunciation": {
         "engine": "browser-tts",
         "lang": "en-US",
@@ -20607,9 +20607,9 @@
           "essential": false
         }
       ],
-      "image": null,
+      "image": "/illustrations/words/v-chocolate.webp",
       "imageAlt": "초콜릿",
-      "imageUrl": null,
+      "imageUrl": "/illustrations/words/v-chocolate.webp",
       "pictureQuizEligible": true
     },
     {
