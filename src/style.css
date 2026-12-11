@@ -271,3 +271,7 @@ html:has(dialog[open]) {
   max-width: 100%;
   overflow-wrap: anywhere;
 }
+.sentence-listening .spoken-chunks > button:is(:active, .is-playing) {
+  background: #465e38;
+  color: #fff;
+}
