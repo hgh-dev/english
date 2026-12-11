@@ -20,20 +20,40 @@ export function finishSession(state,{unitId,correct,total,kind='memory'},now=Dat
 export const dueItems=(state,now=Date.now())=>Object.entries(state.records).filter(([,r])=>r.learnedAt&&r.dueAt<=now).map(([id])=>id);
 export function materialize(text,profile){return text.replaceAll('{name}',profile.name).replaceAll('{nameKo}',profile.nameKo).replaceAll('{age}',String(profile.age));}
 export const eligibleApplication=(a,state)=>a.prerequisites.vocabIds.every(id=>state.records[id]?.learnedAt)&&a.prerequisites.patternIds.every(id=>state.records[id]?.learnedAt);
+export function latestMistakes(state) {
+ const latest=new Map();
+ for(const attempt of state.attempts)latest.set(attempt.id,attempt);
+ return [...latest.values()].filter(attempt=>!attempt.correct).sort((a,b)=>b.at-a.at);
+}
 export function generateQuestions(data,state,{unitId='u01',level=null,type='mixed',scope='unit',limit=10,wrongOnly=false,reviewOnly=false},rng=Math.random){
- const units=data.units.filter(u=>scope==='level'?u.level<=Number(level):u.id===unitId);const allowed=new Set(units.flatMap(u=>u.productiveSentenceIds));const wrong=new Set(state.attempts.filter(a=>!a.correct).map(a=>a.id));const due=new Set(dueItems(state));
- let items=data.sentences.filter(s=>allowed.has(s.id)&&state.records[s.id]?.learnedAt);
- if(type==='word-meaning'||type==='word-speak')items=data.vocabulary.filter(v=>state.records[v.id]?.learnedAt&&units.some(u=>v.unitIds.includes(u.id)));
- if(reviewOnly&&type==='mixed')items=[...items,...data.vocabulary.filter(v=>state.records[v.id]?.learnedAt),...data.patterns.filter(p=>state.records[p.id]?.learnedAt).map(p=>({...p,en:p.base,ko:p.meaning,patternIds:[p.id],vocabIds:p.vocabIds,reviewPattern:true}))];
- if(type==='application')items=data.applications.filter(a=>eligibleApplication(a,state)&&a.patternIds.some(pid=>units.some(u=>[...u.newPatternIds,...u.reviewPatternIds].includes(pid))));
- if(type==='picture-word')items=data.vocabulary.filter(v=>v.imageStatus==='ready'&&v.image&&v.pictureQuizEligible!==false&&state.records[v.id]?.learnedAt&&units.some(u=>v.unitIds.includes(u.id)));
- if(type==='listen-picture')items=data.vocabulary.filter(v=>v.imageStatus==='ready'&&v.image&&v.pictureQuizEligible!==false&&state.records[v.id]?.learnedAt&&units.some(u=>v.unitIds.includes(u.id)));
- if(wrongOnly)items=items.filter(s=>wrong.has(s.id));if(reviewOnly)items=items.filter(s=>due.has(s.id));
+ const units=data.units.filter(u=>scope==='all'||(scope==='level'?u.level<=Number(level):u.id===unitId));
+ const sentenceIds=new Set(units.flatMap(u=>u.sentenceIds));
+ const vocabIds=new Set(units.flatMap(u=>[...u.newVocabIds,...u.reviewVocabIds]));
+ const patternIds=new Set(units.flatMap(u=>[...u.newPatternIds,...u.reviewPatternIds]));
+ const sentences=data.sentences.filter(s=>sentenceIds.has(s.id));
+ const vocabulary=data.vocabulary.filter(v=>vocabIds.has(v.id));
+ const pictureReady=v=>v.imageStatus==='ready'&&v.image&&v.pictureQuizEligible!==false;
+ let items=sentences;
+ if(type==='mixed')items=[...sentences,...vocabulary];
+ if(type==='word-meaning'||type==='word-speak')items=vocabulary;
+ if(type==='picture-word'||type==='listen-picture')items=vocabulary.filter(pictureReady);
+ if(type==='application')items=data.applications.filter(a=>eligibleApplication(a,state)&&a.patternIds.some(id=>patternIds.has(id)));
+ if(reviewOnly&&type==='mixed'){
+  items=[...items,...data.patterns.filter(p=>patternIds.has(p.id)).map(p=>({...p,en:p.base,ko:p.meaning,patternIds:[p.id],vocabIds:p.vocabIds,reviewPattern:true}))];
+ }
+ if(wrongOnly){
+  const wrong=new Set(latestMistakes(state).map(attempt=>attempt.id));
+  items=items.filter(item=>wrong.has(item.id));
+ }
+ if(reviewOnly){
+  const due=new Set(dueItems(state));
+  items=items.filter(item=>due.has(item.id));
+ }
  const recency=new Map(state.attempts.map(a=>[a.id,a.at]));
  items=shuffle(items,rng).sort((a,b)=>(recency.get(a.id)||0)-(recency.get(b.id)||0)).slice(0,limit);
  return items.map((s,i)=>{
   let kind=type==='mixed'?(s.pos?'word-speak':s.reviewPattern?'speak':['meaning','situation','order','blank','speak'][i%5]):type;
-  const pool=(s.pos?data.vocabulary:data.sentences).filter(x=>x.id!==s.id&&state.records[x.id]?.learnedAt&&x.ko!==s.ko&&x.en!==s.en&&(kind!=='listen-picture'||x.imageStatus==='ready'&&x.image&&x.pictureQuizEligible!==false));
+  const pool=(s.pos?vocabulary:sentences).filter(x=>x.id!==s.id&&x.ko!==s.ko&&x.en!==s.en&&(kind!=='listen-picture'||pictureReady(x)));
   let options=shuffle([s,...shuffle(pool,rng).slice(0,3)],rng);
   if(['meaning','word-meaning','situation','listen','blank','listen-picture','picture-word'].includes(kind)&&options.length<2)kind='speak';
   const dialogue=data.dialogues.find(d=>units.some(u=>u.id===d.unitId)&&d.turns.some((t,j)=>j>0&&t.sentenceId===s.id));

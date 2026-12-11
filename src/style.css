@@ -179,3 +179,25 @@ html:has(dialog[open]) {
   .lesson-view .quiz-options { gap: 8px; margin-block: 10px; }
   .lesson-view .quiz-options button { min-height: 44px; padding: 8px; }
 }
+.dialogue-layout > .dialogue-hero {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: clamp(150px, 28dvh, 340px);
+  margin: 0;
+}
+.dialogue-layout > .dialogue-hero:has(.illustration-fallback) {
+  height: 90px;
+}
+.mistake-panel ul {
+  padding: 0;
+  margin: 14px 0 0;
+  list-style: none;
+}
+.mistake-panel li {
+  padding: 8px 0;
+  border-bottom: 1px solid #e5e8da;
+}
+.mistake-panel li > span {
+  margin-inline-start: 6px;
+  color: #69765c;
+}

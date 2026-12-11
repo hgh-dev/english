@@ -9,11 +9,33 @@ test('viewing/learning does not grant recognition or mastery',()=>{const s=learn
 test('single correct choice only reaches recognition',()=>{const s=recordAnswer(initialState(),{id:'s01-1',correct:true},1000);assert.equal(s.records['s01-1'].stage,2);assert.equal(s.records['s01-1'].dueAt,1000+DAY);});
 test('mastery requires recall, application and delayed reviews',()=>{let s=initialState();for(const mode of ['recall','recall','application','application'])s=recordAnswer(s,{id:'s01-1',correct:true,mode,scoring:'self'},1000);assert.equal(s.records['s01-1'].stage,4);s=recordAnswer(s,{id:'s01-1',correct:true,review:true},1000+14*DAY);assert.equal(s.records['s01-1'].stage,4);s=recordAnswer(s,{id:'s01-1',correct:true,review:true},1000+44*DAY);assert.equal(s.records['s01-1'].stage,5);});
 test('incorrect answers schedule near review and preserve evidence',()=>{let s=recordAnswer(initialState(),{id:'s01-1',correct:true},1000);s=recordAnswer(s,{id:'s01-1',correct:false},2000);assert.equal(s.records['s01-1'].dueAt,602000);assert.equal(s.records['s01-1'].interval,0);assert.equal(s.attempts.length,2);});
-test('unlearned and receptive material excluded from memory tests',()=>{assert.equal(generateQuestions(data,initialState(),{}).length,0);let s=initialState();for(const x of data.sentences)s=learnItem(s,x.id);const u=data.units.find(u=>u.receptiveSentenceIds.length);const q=generateQuestions(data,s,{unitId:u.id,limit:100});assert.ok(q.every(x=>u.productiveSentenceIds.includes(x.id)));});
+test('fresh profiles can be tested on all words and sentences in the selected unit',()=>{
+ const unit=data.units.find(u=>u.receptiveSentenceIds.length);
+ const expected=new Set([...unit.sentenceIds,...unit.newVocabIds,...unit.reviewVocabIds]);
+ const questions=generateQuestions(data,initialState(),{unitId:unit.id,limit:1000});
+ assert.deepEqual(new Set(questions.map(q=>q.id)),expected);
+});
 test('application requires every known vocabulary and pattern prerequisite',()=>{const a=data.applications[0];let s=initialState();assert.equal(eligibleApplication(a,s),false);for(const id of a.prerequisites.vocabIds)s=learnItem(s,id);assert.equal(eligibleApplication(a,s),false);for(const id of a.prerequisites.patternIds)s=learnItem(s,id);assert.equal(eligibleApplication(a,s),true);});
-test('small pools shrink naturally and never invent distractors',()=>{const s=learnItem(initialState(),'s01-1');const q=generateQuestions(data,s,{type:'meaning'});assert.equal(q.length,1);assert.equal(q[0].type,'speak');});
-test('cumulative tests include earlier levels and only learned content',()=>{let s=initialState();for(const x of data.sentences)s=learnItem(s,x.id);const q=generateQuestions(data,s,{scope:'level',level:2,limit:1000});assert.ok(q.some(x=>x.item.level===1));assert.ok(q.some(x=>x.item.level===2));assert.ok(q.every(x=>x.item.level<=2));});
+test('small pools shrink without using distractors from other units',()=>{
+ const one={...data,units:[{...data.units[0],sentenceIds:['s01-1']}]};
+ const q=generateQuestions(one,initialState(),{type:'meaning'});
+ assert.equal(q.length,1);assert.equal(q[0].type,'speak');
+});
+test('cumulative tests include earlier levels without learning registration',()=>{const s=initialState();const q=generateQuestions(data,s,{scope:'level',level:2,limit:1000});assert.ok(q.some(x=>x.item.level===1));assert.ok(q.some(x=>x.item.level===2));assert.ok(q.every(x=>x.item.level<=2));});
 test('spaced review includes word and pattern records',()=>{let s=initialState();for(const id of ['v-apple','p01','s01-1'])s=learnItem(s,id,1000);const q=generateQuestions(data,s,{scope:'level',level:7,reviewOnly:true});assert.deepEqual(new Set(q.map(x=>x.id)),new Set(['v-apple','p01','s01-1']));});
-test('image tests exclude unavailable illustrations',()=>{let s=initialState();for(const x of data.sentences)s=learnItem(s,x.id);assert.equal(generateQuestions(data,s,{type:'listen-picture'}).length,0);s=learnItem(s,'v-apple');s=learnItem(s,'v-bread');const q=generateQuestions(data,s,{type:'listen-picture'});assert.equal(q.length,2);assert.ok(q.every(x=>x.item.imageUrl&&x.options.every(o=>o.imageUrl))); });
+test('image tests work before study registration and use only ready illustrations',()=>{
+ const q=generateQuestions(data,initialState(),{type:'listen-picture'});
+ assert.ok(q.length>=2);
+ assert.ok(q.every(x=>x.type==='listen-picture'&&x.options.every(o=>o.imageStatus==='ready'&&o.image)));
+});
 test('profile values, safe storage loading and completion threshold',()=>{assert.equal(materialize("I'm {age}. My name is {name}.",{age:6,name:'Lily'}),"I'm 6. My name is Lily.");assert.equal(loadState({getItem:()=>'{broken'}).schemaVersion,1);let s=finishSession(initialState(),{unitId:'u01',correct:8,total:10});assert.equal(s.sessions[0].basicComplete,true);s=finishSession(initialState(),{unitId:'u01',correct:8,total:10,kind:'application'});assert.equal(s.sessions[0].basicComplete,false);});
 test('fresh randomized order tokens preserve repeated words',()=>{let s=learnItem(initialState(),'s01-2');const q=generateQuestions(data,s,{type:'order'})[0];assert.equal(new Set(q.tokens.map(x=>x.key)).size,q.tokens.length);assert.deepEqual(q.tokens.slice().sort((a,b)=>a.key-b.key).map(x=>x.text),q.item.en.replace(/[.!?]$/,'').split(' '));});
+test('mistake practice draws from all units and removes an item after a correct answer',()=>{
+ const wrongWord='v-apple', wrongSentence='s21-1', resolved='s01-1';
+ let state=initialState();
+ for(const id of [wrongWord,wrongSentence,resolved])state=recordAnswer(state,{id,correct:false});
+ state=recordAnswer(state,{id:resolved,correct:true});
+ assert.deepEqual(new Set(generateQuestions(data,state,{scope:'all',wrongOnly:true}).map(q=>q.id)),new Set([wrongWord,wrongSentence]));
+ const unitOnly=generateQuestions(data,state,{unitId:'u01',wrongOnly:true});
+ assert.deepEqual(unitOnly.map(q=>q.id),[wrongWord]);
+});
