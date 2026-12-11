@@ -16,6 +16,7 @@ I need to | pee.
 I need to | use the bathroom.
 I need | some toilet paper.
 I want to | wash my hands.
+I need | help.
 I need | a tissue.
 I want | my mom.
 I want to | smile.
@@ -30,6 +31,7 @@ I want to | feel calm.
 I need | my dad.
 I want | a light.
 I want to | hold your hand.
+I'm safe | here.
 I need | a blanket.
 I want | some ice.
 I need | my coat.
@@ -42,6 +44,7 @@ This is | my brother.
 I love | my family.
 I have | a grandma and a grandpa.
 She is | my friend.
+This is | Ben.
 I have | a new friend.
 I like | my friends.
 I'm fine, | thank you.
@@ -57,8 +60,11 @@ My mouth is | small.
 I have | two feet.
 This is | my birthday cake.
 I have | seven candles.
+I like | apples.
+I love | music.
 I like | this book.
 What's your favorite | food?
+I like | milk.
 My favorite color is | blue.
 I wake up | early.
 I get out | of bed.
@@ -91,6 +97,7 @@ I don't like | spicy food.
 I sit | on the sofa.
 I don't jump | on the bed.
 Let's play | at home.
+Do you live | here?
 I go | to school.
 I pack | my bag.
 It's time to | leave.
@@ -112,11 +119,13 @@ Do you need | help cleaning?
 I don't leave toys | on the floor.
 It's time to | go to bed.
 I put on | my pajamas.
+Read me a story, | please.
 Turn off | the light.
 I close | my eyes.
 See you | in the morning.
 This is | an apple.
 That is | a banana.
+These are | strawberries.
 The lemon is | sour.
 I like | sweet grapes.
 There is | some bread | on the plate.
@@ -154,6 +163,7 @@ The sofa is | big.
 Where is | the bookshelf?
 The mirror is | on the wall.
 This is | a comb.
+Those are | towels.
 The basket is | under the sink.
 I have | an umbrella.
 Where is | my key?
@@ -195,14 +205,19 @@ Where is | my bag?
 The cat is | behind the door.
 The shoes are | next to the bed.
 The toy is | between the boxes.
+I can | run.
 I can | walk slowly.
 I'm running | in the park.
 Can you | run fast?
+Let's walk | together.
 I can't | run that fast.
 I can | jump high.
 Can you | hop on one foot?
 I'm jumping | over a line.
+I can't | fly.
 Let's jump | three times.
+I can | swim.
+Can you | swim?
 I'm swimming | with my dad.
 I can | kick my legs.
 I can't | swim alone.
@@ -210,6 +225,7 @@ I can | kick a ball.
 Can you | catch the ball?
 She is throwing | a ball.
 I like | riding my bike.
+Let's practice | together.
 I'm reading | a book.
 I can | read this word.
 Can you | read to me?
@@ -222,6 +238,7 @@ I can't | find my pencil.
 He is using | an eraser.
 I like | writing in my notebook.
 I'm drawing | a cat.
+I like | drawing.
 I can | draw a house.
 She is painting | a flower.
 Can you | draw a star?
@@ -230,15 +247,19 @@ I can | sing this song.
 I like | singing with you.
 Can you | sing softly?
 I'm listening | to music.
+Let's sing | again.
 I can | clap my hands.
 I'm moving | my feet.
 Can you | turn around?
 I like | dancing to music.
+Let's dance | together.
+Let's play | together.
 I'm playing | with my friends.
 I can | share my toys.
 She is hiding | behind the tree.
 Can you | find me?
 I like | taking turns.
+I like | swimming.
 I like | playing outside.
 I like | making things.
 I don't like | waiting.
@@ -285,6 +306,7 @@ We need | some eggs.
 How do I get to | the park?
 Where is | the library?
 Turn left | at the corner.
+Turn right | here.
 Can you help me | open this?
 I need | some help, please.
 Please call | my mom.
@@ -311,22 +333,30 @@ I'd rather | stay here.
 I don't like | that.
 That's okay. | Maybe next time.
 No, | I don't want a hug.
+Today is | Monday.
+Yesterday was | Sunday.
+Tomorrow is | Tuesday.
 I was happy | yesterday.
 I will play | tomorrow.
 I ate an apple | yesterday.
 I went to school | today.
+It's | seven o'clock.
 I eat lunch | at noon.
 I read | in the evening.
 I will sleep early | tonight.
 I played | in the afternoon.
 It's time for | dinner.
 I saw the moon | last night.
+Today is | Wednesday.
 We have music class | on Thursday.
 I will see you | on Friday.
 Saturday is | my favorite day.
 My birthday is | in May.
+What day is it | today?
 We will visit Grandma | this weekend.
+It's sunny | today.
 It was rainy | yesterday.
+It's windy | outside.
 I like spring | because it's warm.
 It snows | in winter.
 I will wear my boots | tomorrow.
