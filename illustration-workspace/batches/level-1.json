@@ -18,5 +18,11 @@
   "sentences-12": {"type":"sentences","rows":2,"cols":2,"cells":["s09-3","s09-4","s09-5","s09-6"]},
   "sentences-13": {"type":"sentences","rows":2,"cols":2,"cells":["s10-1","s10-2","s10-3","s10-4"]},
   "sentences-14": {"type":"sentences","rows":2,"cols":2,"cells":["s10-5","s10-6","s11-1","s11-2"]},
-  "sentences-15": {"type":"sentences","rows":2,"cols":2,"cells":["s11-3","s11-4","s11-5","s11-6"]}
+  "sentences-15": {"type":"sentences","rows":2,"cols":2,"cells":["s11-3","s11-4","s11-5","s11-6"]},
+  "units-01": {"type":"units","rows":2,"cols":2,"cells":["u01","u02","u03","u04"]},
+  "units-02": {"type":"units","rows":2,"cols":2,"cells":["u05","u06","u07","u08"]},
+  "units-03": {"type":"units","rows":2,"cols":2,"cells":["u09","u10","u11",null]},
+  "dialogues-01": {"type":"dialogues","rows":2,"cols":2,"cells":["d01","d02","d03","d04"]},
+  "dialogues-02": {"type":"dialogues","rows":2,"cols":2,"cells":["d05","d06","d07","d08"]},
+  "dialogues-03": {"type":"dialogues","rows":2,"cols":2,"cells":["d09","d10","d11",null]}
 }

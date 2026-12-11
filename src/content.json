@@ -180,9 +180,9 @@
         "s01-4",
         "s01-5"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u01.webp",
       "coverImageAlt": "배가 고파 간식을 먹고 싶어요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u02",
@@ -235,9 +235,9 @@
         "s02-4",
         "s02-5"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u02.webp",
       "coverImageAlt": "놀고 나니 목이 말라요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u03",
@@ -291,9 +291,9 @@
         "s03-4",
         "s03-5"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u03.webp",
       "coverImageAlt": "눈이 스르르 감겨요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u04",
@@ -346,9 +346,9 @@
         "s04-4",
         "s04-5"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u04.webp",
       "coverImageAlt": "많이 놀아서 잠깐 쉬고 싶어요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u05",
@@ -401,9 +401,9 @@
         "s05-4",
         "s05-5"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u05.webp",
       "coverImageAlt": "화장실에 가고 싶다고 알려요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u06",
@@ -457,9 +457,9 @@
         "s06-4",
         "s06-5"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u06.webp",
       "coverImageAlt": "어디가 아픈지 어른에게 알려요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u07",
@@ -514,9 +514,9 @@
         "s07-5",
         "s07-6"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u07.webp",
       "coverImageAlt": "기분 좋은 일을 함께 나눠요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u08",
@@ -573,9 +573,9 @@
         "s08-5",
         "s08-6"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u08.webp",
       "coverImageAlt": "슬픈 마음을 말해도 괜찮아요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u09",
@@ -631,9 +631,9 @@
         "s09-5",
         "s09-6"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u09.webp",
       "coverImageAlt": "화가 나면 잠깐 쉬어 가요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u10",
@@ -693,9 +693,9 @@
         "s10-5",
         "s10-6"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u10.webp",
       "coverImageAlt": "무서울 때 믿을 수 있는 어른에게 말해요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u11",
@@ -751,9 +751,9 @@
         "s11-5",
         "s11-6"
       ],
-      "coverImage": null,
+      "coverImage": "/illustrations/units/u11.webp",
       "coverImageAlt": "날씨에 맞게 필요한 것을 말해요.",
-      "coverImageStatus": "missing"
+      "coverImageStatus": "ready"
     },
     {
       "id": "u12",
@@ -61815,8 +61815,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d01.webp",
       "imageAlt": "배고플 때"
     },
     {
@@ -61857,8 +61857,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d02.webp",
       "imageAlt": "목마를 때"
     },
     {
@@ -61883,8 +61883,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d03.webp",
       "imageAlt": "졸릴 때"
     },
     {
@@ -61909,8 +61909,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d04.webp",
       "imageAlt": "피곤할 때"
     },
     {
@@ -61935,8 +61935,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d05.webp",
       "imageAlt": "화장실에 가고 싶을 때"
     },
     {
@@ -61961,8 +61961,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d06.webp",
       "imageAlt": "몸이 아플 때"
     },
     {
@@ -61987,8 +61987,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d07.webp",
       "imageAlt": "기쁠 때"
     },
     {
@@ -62029,8 +62029,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d08.webp",
       "imageAlt": "슬플 때"
     },
     {
@@ -62055,8 +62055,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d09.webp",
       "imageAlt": "화가 날 때"
     },
     {
@@ -62081,8 +62081,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d10.webp",
       "imageAlt": "무서울 때"
     },
     {
@@ -62107,8 +62107,8 @@
           "alternatives": []
         }
       ],
-      "imageStatus": "missing",
-      "image": null,
+      "imageStatus": "ready",
+      "image": "/illustrations/dialogues/d11.webp",
       "imageAlt": "덥거나 추울 때"
     },
     {
