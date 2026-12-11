@@ -34775,7 +34775,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p05"
@@ -34786,7 +34786,7 @@
           "v-thirsty"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s02-4.webp",
       "imageAlt": "목마르니?"
     },
     {
@@ -34814,7 +34814,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [],
         "vocabIds": [
@@ -34823,7 +34823,7 @@
           "v-yes"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s02-5.webp",
       "imageAlt": "네, 그래요."
     },
     {
@@ -34854,7 +34854,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p01"
@@ -34865,7 +34865,7 @@
           "v-sleepy"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s03-1.webp",
       "imageAlt": "졸려요."
     },
     {
@@ -34897,7 +34897,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p03"
@@ -34909,7 +34909,7 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s03-2.webp",
       "imageAlt": "자고 싶어요."
     },
     {
@@ -34941,7 +34941,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p04"
@@ -34953,7 +34953,7 @@
           "v-pillow"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s03-3.webp",
       "imageAlt": "베개가 필요해요."
     },
     {
@@ -34985,7 +34985,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p02"
@@ -34997,7 +34997,7 @@
           "v-my"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s03-4.webp",
       "imageAlt": "내 곰 인형을 갖고 싶어요."
     },
     {
@@ -35028,7 +35028,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p05"
@@ -35039,7 +35039,7 @@
           "v-sleepy"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s03-5.webp",
       "imageAlt": "졸리니?"
     },
     {
@@ -35070,7 +35070,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p01"
@@ -35081,7 +35081,7 @@
           "v-tired"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s04-1.webp",
       "imageAlt": "피곤해요."
     },
     {
@@ -35113,7 +35113,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p03"
@@ -35125,7 +35125,7 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s04-2.webp",
       "imageAlt": "쉬고 싶어요."
     },
     {
@@ -35157,7 +35157,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p04"
@@ -35169,7 +35169,7 @@
           "v-break"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s04-3.webp",
       "imageAlt": "잠깐 쉬어야겠어요."
     },
     {
@@ -35202,7 +35202,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p03"
@@ -35215,7 +35215,7 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s04-4.webp",
       "imageAlt": "앉고 싶어요."
     },
     {
@@ -35246,7 +35246,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p05"
@@ -35257,7 +35257,7 @@
           "v-tired"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s04-5.webp",
       "imageAlt": "피곤하니?"
     },
     {
@@ -35289,7 +35289,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p04"
@@ -35301,7 +35301,7 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s05-1.webp",
       "imageAlt": "소변이 마려워요."
     },
     {
@@ -35334,7 +35334,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p04"
@@ -35347,7 +35347,7 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s05-2.webp",
       "imageAlt": "화장실에 가야 해요."
     },
     {
@@ -35380,7 +35380,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p04"
@@ -35393,7 +35393,7 @@
           "v-paper"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s05-3.webp",
       "imageAlt": "휴지가 필요해요."
     },
     {
@@ -35427,7 +35427,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p03"
@@ -35441,7 +35441,7 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s05-4.webp",
       "imageAlt": "손을 씻고 싶어요."
     },
     {
@@ -35472,7 +35472,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p04"
@@ -35483,7 +35483,7 @@
           "v-help"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s05-5.webp",
       "imageAlt": "도움이 필요해요."
     },
     {
@@ -35513,7 +35513,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p06"
@@ -35524,7 +35524,7 @@
           "v-hurt"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s06-1.webp",
       "imageAlt": "머리가 아파요."
     },
     {
@@ -35554,7 +35554,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p06"
@@ -35565,7 +35565,7 @@
           "v-hurt"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s06-2.webp",
       "imageAlt": "배가 아파요."
     },
     {
@@ -35596,7 +35596,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p01"
@@ -35607,7 +35607,7 @@
           "v-sick"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s06-3.webp",
       "imageAlt": "몸이 아파요."
     },
     {
@@ -35639,7 +35639,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p04"
@@ -35651,7 +35651,7 @@
           "v-tissue"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s06-4.webp",
       "imageAlt": "티슈가 필요해요."
     },
     {
@@ -35683,7 +35683,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p02"
@@ -35695,7 +35695,7 @@
           "v-mom"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s06-5.webp",
       "imageAlt": "엄마가 보고 싶어요."
     },
     {
@@ -35726,7 +35726,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p01"
@@ -35737,7 +35737,7 @@
           "v-happy"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s07-1.webp",
       "imageAlt": "행복해요."
     },
     {
@@ -35768,7 +35768,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p01"
@@ -35779,7 +35779,7 @@
           "v-excited"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s07-2.webp",
       "imageAlt": "신나요."
     },
     {
@@ -35811,7 +35811,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p03"
@@ -35823,7 +35823,7 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s07-3.webp",
       "imageAlt": "웃고 싶어요."
     },
     {
@@ -35855,7 +35855,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p02"
@@ -35867,7 +35867,7 @@
           "v-hug"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s07-4.webp",
       "imageAlt": "안아 줬으면 좋겠어요."
     },
     {
@@ -35898,7 +35898,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p05"
@@ -35909,7 +35909,7 @@
           "v-happy"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s07-5.webp",
       "imageAlt": "행복하니?"
     },
     {
@@ -35942,7 +35942,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p01"
@@ -35955,7 +35955,7 @@
           "v-today"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s07-6.webp",
       "imageAlt": "오늘 정말 행복해요."
     },
     {
@@ -35986,7 +35986,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p01"
@@ -35997,7 +35997,7 @@
           "v-sad"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s08-1.webp",
       "imageAlt": "슬퍼요."
     },
     {
@@ -36029,7 +36029,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p03"
@@ -36041,7 +36041,7 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s08-2.webp",
       "imageAlt": "울고 싶어요."
     },
     {
@@ -36073,7 +36073,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p04"
@@ -36085,7 +36085,7 @@
           "v-mom"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s08-3.webp",
       "imageAlt": "엄마가 필요해요."
     },
     {
@@ -36116,7 +36116,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p05"
@@ -36127,7 +36127,7 @@
           "v-sad"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s08-4.webp",
       "imageAlt": "슬프니?"
     },
     {
@@ -36157,7 +36157,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [],
         "vocabIds": [
@@ -36167,7 +36167,7 @@
           "v-not"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s08-5.webp",
       "imageAlt": "아니요, 그렇지 않아요."
     },
     {
@@ -36199,7 +36199,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p04"
@@ -36211,7 +36211,7 @@
           "v-hug"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s08-6.webp",
       "imageAlt": "안아 주세요."
     },
     {
@@ -36242,7 +36242,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p01"
@@ -36253,7 +36253,7 @@
           "v-angry"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s09-1.webp",
       "imageAlt": "화가 나요."
     },
     {
@@ -36284,7 +36284,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p01"
@@ -36295,7 +36295,7 @@
           "v-upset"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s09-2.webp",
       "imageAlt": "속상해요."
     },
     {
@@ -36327,7 +36327,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p04"
@@ -36339,7 +36339,7 @@
           "v-time"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s09-3.webp",
       "imageAlt": "시간이 좀 필요해요."
     },
     {
@@ -36372,7 +36372,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p03"
@@ -36385,7 +36385,7 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s09-4.webp",
       "imageAlt": "혼자 있고 싶어요."
     },
     {
@@ -36416,7 +36416,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p05"
@@ -36427,7 +36427,7 @@
           "v-angry"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s09-5.webp",
       "imageAlt": "화가 났니?"
     },
     {
@@ -36460,7 +36460,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p03"
@@ -36473,7 +36473,7 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s09-6.webp",
       "imageAlt": "마음을 진정시키고 싶어요."
     },
     {
@@ -36504,7 +36504,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p01"
@@ -36515,7 +36515,7 @@
           "v-scared"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s10-1.webp",
       "imageAlt": "무서워요."
     },
     {
@@ -36547,7 +36547,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p04"
@@ -36559,7 +36559,7 @@
           "v-dad"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s10-2.webp",
       "imageAlt": "아빠가 필요해요."
     },
     {
@@ -36591,7 +36591,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p02"
@@ -36603,7 +36603,7 @@
           "v-light"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s10-3.webp",
       "imageAlt": "불을 켜 줬으면 좋겠어요."
     },
     {
@@ -36634,7 +36634,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p05"
@@ -36645,7 +36645,7 @@
           "v-scared"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s10-4.webp",
       "imageAlt": "무섭니?"
     },
     {
@@ -36679,7 +36679,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p03"
@@ -36693,7 +36693,7 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s10-5.webp",
       "imageAlt": "손을 잡고 싶어요."
     },
     {
@@ -36725,7 +36725,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p01"
@@ -36737,7 +36737,7 @@
           "v-here"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s10-6.webp",
       "imageAlt": "여기서는 안전해요."
     },
     {
@@ -36768,7 +36768,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p01"
@@ -36779,7 +36779,7 @@
           "v-cold"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s11-1.webp",
       "imageAlt": "추워요."
     },
     {
@@ -36810,7 +36810,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p01"
@@ -36821,7 +36821,7 @@
           "v-hot"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s11-2.webp",
       "imageAlt": "더워요."
     },
     {
@@ -36853,7 +36853,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p04"
@@ -36865,7 +36865,7 @@
           "v-blanket"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s11-3.webp",
       "imageAlt": "담요가 필요해요."
     },
     {
@@ -36897,7 +36897,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p02"
@@ -36909,7 +36909,7 @@
           "v-ice"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s11-4.webp",
       "imageAlt": "얼음이 좀 필요해요."
     },
     {
@@ -36940,7 +36940,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p05"
@@ -36951,7 +36951,7 @@
           "v-cold"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s11-5.webp",
       "imageAlt": "춥니?"
     },
     {
@@ -36983,7 +36983,7 @@
         "engine": "browser-tts",
         "lang": "en-US"
       },
-      "imageStatus": "missing",
+      "imageStatus": "ready",
       "prerequisites": {
         "patternIds": [
           "p04"
@@ -36995,7 +36995,7 @@
           "v-coat"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s11-6.webp",
       "imageAlt": "내 외투가 필요해요."
     },
     {

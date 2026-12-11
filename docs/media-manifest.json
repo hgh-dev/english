@@ -6760,7 +6760,7 @@
     "ko": "목마르니?",
     "recommendedFileName": "s02-4.webp",
     "path": "/illustrations/sentences/s02-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Are you thirsty?"
   },
@@ -6771,7 +6771,7 @@
     "ko": "네, 그래요.",
     "recommendedFileName": "s02-5.webp",
     "path": "/illustrations/sentences/s02-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Yes, I am."
   },
@@ -6782,7 +6782,7 @@
     "ko": "졸려요.",
     "recommendedFileName": "s03-1.webp",
     "path": "/illustrations/sentences/s03-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm sleepy."
   },
@@ -6793,7 +6793,7 @@
     "ko": "자고 싶어요.",
     "recommendedFileName": "s03-2.webp",
     "path": "/illustrations/sentences/s03-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want to sleep."
   },
@@ -6804,7 +6804,7 @@
     "ko": "베개가 필요해요.",
     "recommendedFileName": "s03-3.webp",
     "path": "/illustrations/sentences/s03-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need a pillow."
   },
@@ -6815,7 +6815,7 @@
     "ko": "내 곰 인형을 갖고 싶어요.",
     "recommendedFileName": "s03-4.webp",
     "path": "/illustrations/sentences/s03-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want my teddy bear."
   },
@@ -6826,7 +6826,7 @@
     "ko": "졸리니?",
     "recommendedFileName": "s03-5.webp",
     "path": "/illustrations/sentences/s03-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Are you sleepy?"
   },
@@ -6837,7 +6837,7 @@
     "ko": "피곤해요.",
     "recommendedFileName": "s04-1.webp",
     "path": "/illustrations/sentences/s04-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm tired."
   },
@@ -6848,7 +6848,7 @@
     "ko": "쉬고 싶어요.",
     "recommendedFileName": "s04-2.webp",
     "path": "/illustrations/sentences/s04-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want to rest."
   },
@@ -6859,7 +6859,7 @@
     "ko": "잠깐 쉬어야겠어요.",
     "recommendedFileName": "s04-3.webp",
     "path": "/illustrations/sentences/s04-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need a break."
   },
@@ -6870,7 +6870,7 @@
     "ko": "앉고 싶어요.",
     "recommendedFileName": "s04-4.webp",
     "path": "/illustrations/sentences/s04-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want to sit down."
   },
@@ -6881,7 +6881,7 @@
     "ko": "피곤하니?",
     "recommendedFileName": "s04-5.webp",
     "path": "/illustrations/sentences/s04-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Are you tired?"
   },
@@ -6892,7 +6892,7 @@
     "ko": "소변이 마려워요.",
     "recommendedFileName": "s05-1.webp",
     "path": "/illustrations/sentences/s05-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need to pee."
   },
@@ -6903,7 +6903,7 @@
     "ko": "화장실에 가야 해요.",
     "recommendedFileName": "s05-2.webp",
     "path": "/illustrations/sentences/s05-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need to use the bathroom."
   },
@@ -6914,7 +6914,7 @@
     "ko": "휴지가 필요해요.",
     "recommendedFileName": "s05-3.webp",
     "path": "/illustrations/sentences/s05-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need some toilet paper."
   },
@@ -6925,7 +6925,7 @@
     "ko": "손을 씻고 싶어요.",
     "recommendedFileName": "s05-4.webp",
     "path": "/illustrations/sentences/s05-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want to wash my hands."
   },
@@ -6936,7 +6936,7 @@
     "ko": "도움이 필요해요.",
     "recommendedFileName": "s05-5.webp",
     "path": "/illustrations/sentences/s05-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need help."
   },
@@ -6947,7 +6947,7 @@
     "ko": "머리가 아파요.",
     "recommendedFileName": "s06-1.webp",
     "path": "/illustrations/sentences/s06-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My head hurts."
   },
@@ -6958,7 +6958,7 @@
     "ko": "배가 아파요.",
     "recommendedFileName": "s06-2.webp",
     "path": "/illustrations/sentences/s06-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My stomach hurts."
   },
@@ -6969,7 +6969,7 @@
     "ko": "몸이 아파요.",
     "recommendedFileName": "s06-3.webp",
     "path": "/illustrations/sentences/s06-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm sick."
   },
@@ -6980,7 +6980,7 @@
     "ko": "티슈가 필요해요.",
     "recommendedFileName": "s06-4.webp",
     "path": "/illustrations/sentences/s06-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need a tissue."
   },
@@ -6991,7 +6991,7 @@
     "ko": "엄마가 보고 싶어요.",
     "recommendedFileName": "s06-5.webp",
     "path": "/illustrations/sentences/s06-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want my mom."
   },
@@ -7002,7 +7002,7 @@
     "ko": "행복해요.",
     "recommendedFileName": "s07-1.webp",
     "path": "/illustrations/sentences/s07-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm happy."
   },
@@ -7013,7 +7013,7 @@
     "ko": "신나요.",
     "recommendedFileName": "s07-2.webp",
     "path": "/illustrations/sentences/s07-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm excited."
   },
@@ -7024,7 +7024,7 @@
     "ko": "웃고 싶어요.",
     "recommendedFileName": "s07-3.webp",
     "path": "/illustrations/sentences/s07-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want to smile."
   },
@@ -7035,7 +7035,7 @@
     "ko": "안아 줬으면 좋겠어요.",
     "recommendedFileName": "s07-4.webp",
     "path": "/illustrations/sentences/s07-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want a hug."
   },
@@ -7046,7 +7046,7 @@
     "ko": "행복하니?",
     "recommendedFileName": "s07-5.webp",
     "path": "/illustrations/sentences/s07-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Are you happy?"
   },
@@ -7057,7 +7057,7 @@
     "ko": "오늘 정말 행복해요.",
     "recommendedFileName": "s07-6.webp",
     "path": "/illustrations/sentences/s07-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm so happy today."
   },
@@ -7068,7 +7068,7 @@
     "ko": "슬퍼요.",
     "recommendedFileName": "s08-1.webp",
     "path": "/illustrations/sentences/s08-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm sad."
   },
@@ -7079,7 +7079,7 @@
     "ko": "울고 싶어요.",
     "recommendedFileName": "s08-2.webp",
     "path": "/illustrations/sentences/s08-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want to cry."
   },
@@ -7090,7 +7090,7 @@
     "ko": "엄마가 필요해요.",
     "recommendedFileName": "s08-3.webp",
     "path": "/illustrations/sentences/s08-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need my mom."
   },
@@ -7101,7 +7101,7 @@
     "ko": "슬프니?",
     "recommendedFileName": "s08-4.webp",
     "path": "/illustrations/sentences/s08-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Are you sad?"
   },
@@ -7112,7 +7112,7 @@
     "ko": "아니요, 그렇지 않아요.",
     "recommendedFileName": "s08-5.webp",
     "path": "/illustrations/sentences/s08-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: No, I'm not."
   },
@@ -7123,7 +7123,7 @@
     "ko": "안아 주세요.",
     "recommendedFileName": "s08-6.webp",
     "path": "/illustrations/sentences/s08-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need a hug."
   },
@@ -7134,7 +7134,7 @@
     "ko": "화가 나요.",
     "recommendedFileName": "s09-1.webp",
     "path": "/illustrations/sentences/s09-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm angry."
   },
@@ -7145,7 +7145,7 @@
     "ko": "속상해요.",
     "recommendedFileName": "s09-2.webp",
     "path": "/illustrations/sentences/s09-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm upset."
   },
@@ -7156,7 +7156,7 @@
     "ko": "시간이 좀 필요해요.",
     "recommendedFileName": "s09-3.webp",
     "path": "/illustrations/sentences/s09-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need some time."
   },
@@ -7167,7 +7167,7 @@
     "ko": "혼자 있고 싶어요.",
     "recommendedFileName": "s09-4.webp",
     "path": "/illustrations/sentences/s09-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want to be alone."
   },
@@ -7178,7 +7178,7 @@
     "ko": "화가 났니?",
     "recommendedFileName": "s09-5.webp",
     "path": "/illustrations/sentences/s09-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Are you angry?"
   },
@@ -7189,7 +7189,7 @@
     "ko": "마음을 진정시키고 싶어요.",
     "recommendedFileName": "s09-6.webp",
     "path": "/illustrations/sentences/s09-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want to feel calm."
   },
@@ -7200,7 +7200,7 @@
     "ko": "무서워요.",
     "recommendedFileName": "s10-1.webp",
     "path": "/illustrations/sentences/s10-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm scared."
   },
@@ -7211,7 +7211,7 @@
     "ko": "아빠가 필요해요.",
     "recommendedFileName": "s10-2.webp",
     "path": "/illustrations/sentences/s10-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need my dad."
   },
@@ -7222,7 +7222,7 @@
     "ko": "불을 켜 줬으면 좋겠어요.",
     "recommendedFileName": "s10-3.webp",
     "path": "/illustrations/sentences/s10-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want a light."
   },
@@ -7233,7 +7233,7 @@
     "ko": "무섭니?",
     "recommendedFileName": "s10-4.webp",
     "path": "/illustrations/sentences/s10-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Are you scared?"
   },
@@ -7244,7 +7244,7 @@
     "ko": "손을 잡고 싶어요.",
     "recommendedFileName": "s10-5.webp",
     "path": "/illustrations/sentences/s10-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want to hold your hand."
   },
@@ -7255,7 +7255,7 @@
     "ko": "여기서는 안전해요.",
     "recommendedFileName": "s10-6.webp",
     "path": "/illustrations/sentences/s10-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm safe here."
   },
@@ -7266,7 +7266,7 @@
     "ko": "추워요.",
     "recommendedFileName": "s11-1.webp",
     "path": "/illustrations/sentences/s11-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm cold."
   },
@@ -7277,7 +7277,7 @@
     "ko": "더워요.",
     "recommendedFileName": "s11-2.webp",
     "path": "/illustrations/sentences/s11-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm hot."
   },
@@ -7288,7 +7288,7 @@
     "ko": "담요가 필요해요.",
     "recommendedFileName": "s11-3.webp",
     "path": "/illustrations/sentences/s11-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need a blanket."
   },
@@ -7299,7 +7299,7 @@
     "ko": "얼음이 좀 필요해요.",
     "recommendedFileName": "s11-4.webp",
     "path": "/illustrations/sentences/s11-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want some ice."
   },
@@ -7310,7 +7310,7 @@
     "ko": "춥니?",
     "recommendedFileName": "s11-5.webp",
     "path": "/illustrations/sentences/s11-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Are you cold?"
   },
@@ -7321,7 +7321,7 @@
     "ko": "내 외투가 필요해요.",
     "recommendedFileName": "s11-6.webp",
     "path": "/illustrations/sentences/s11-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need my coat."
   },

@@ -5,5 +5,18 @@
   "words-04": {"type":"words","rows":4,"cols":4,"cells":["need","yes","no","not","a","some","down","break","pee","help","use","feel","here","so","today","to"]},
   "words-05": {"type":"words","rows":3,"cols":3,"cells":["apple","bread","water","cup","be","bear",null,null,null]},
   "sentences-01": {"type":"sentences","rows":2,"cols":2,"cells":["s01-1","s01-2","s01-3","s01-4"]},
-  "sentences-02": {"type":"sentences","rows":2,"cols":2,"cells":["s01-5","s02-1","s02-2","s02-3"]}
+  "sentences-02": {"type":"sentences","rows":2,"cols":2,"cells":["s01-5","s02-1","s02-2","s02-3"]},
+  "sentences-03": {"type":"sentences","rows":2,"cols":2,"cells":["s02-4","s02-5","s03-1","s03-2"]},
+  "sentences-04": {"type":"sentences","rows":2,"cols":2,"cells":["s03-3","s03-4","s03-5","s04-1"]},
+  "sentences-05": {"type":"sentences","rows":2,"cols":2,"cells":["s04-2","s04-3","s04-4","s04-5"]},
+  "sentences-06": {"type":"sentences","rows":2,"cols":2,"cells":["s05-1","s05-2","s05-3","s05-4"]},
+  "sentences-07": {"type":"sentences","rows":2,"cols":2,"cells":["s05-5","s06-1","s06-2","s06-3"]},
+  "sentences-08": {"type":"sentences","rows":2,"cols":2,"cells":["s06-4","s06-5","s07-1","s07-2"]},
+  "sentences-09": {"type":"sentences","rows":2,"cols":2,"cells":["s07-3","s07-4","s07-5","s07-6"]},
+  "sentences-10": {"type":"sentences","rows":2,"cols":2,"cells":["s08-1","s08-2","s08-3","s08-4"]},
+  "sentences-11": {"type":"sentences","rows":2,"cols":2,"cells":["s08-5","s08-6","s09-1","s09-2"]},
+  "sentences-12": {"type":"sentences","rows":2,"cols":2,"cells":["s09-3","s09-4","s09-5","s09-6"]},
+  "sentences-13": {"type":"sentences","rows":2,"cols":2,"cells":["s10-1","s10-2","s10-3","s10-4"]},
+  "sentences-14": {"type":"sentences","rows":2,"cols":2,"cells":["s10-5","s10-6","s11-1","s11-2"]},
+  "sentences-15": {"type":"sentences","rows":2,"cols":2,"cells":["s11-3","s11-4","s11-5","s11-6"]}
 }
