@@ -20,6 +20,7 @@ I need | a tissue.
 I want | my mom.
 I want to | smile.
 I want | a hug.
+I'm so happy | today.
 I want to | cry.
 I need | my mom.
 I need | a hug.
@@ -32,63 +33,136 @@ I want to | hold your hand.
 I need | a blanket.
 I want | some ice.
 I need | my coat.
+My name is | {name}.
 This is | my name tag.
 This is | my mom.
+He is | my dad.
+She is | my sister.
 This is | my brother.
+I love | my family.
 I have | a grandma and a grandpa.
+She is | my friend.
 I have | a new friend.
 I like | my friends.
+I'm fine, | thank you.
+Thank you | for your help.
+I love | this gift.
+I'm sorry | I'm late.
+I feel better | now.
+I have | two eyes.
 This is | my nose.
+I have | ten fingers.
 These are | my ears.
+My mouth is | small.
+I have | two feet.
 This is | my birthday cake.
+I have | seven candles.
 I like | this book.
+What's your favorite | food?
 My favorite color is | blue.
+I wake up | early.
+I get out | of bed.
+I open | my eyes.
 It's time to | get up.
+Do you | wake up early?
 I don't want to | get up yet.
+I stretch | my arms.
+I wash | my face.
+Turn on | the water.
+I use | some soap.
+I dry | my face.
+Turn off | the water.
 Do you need | a towel?
+I brush | my teeth.
+This is | my toothbrush.
+I use | a little toothpaste.
+I rinse | my mouth.
 Do you brush your teeth | every day?
 I don't eat | after brushing.
+I put on | my shirt.
+I take off | my pajamas.
+These are | my socks.
+I need | my shoes.
+Zip up | your jacket.
 I don't wear a hat | indoors.
+I use | a spoon.
 Do you want | some rice?
 I don't like | spicy food.
+I sit | on the sofa.
 I don't jump | on the bed.
 Let's play | at home.
+I go | to school.
+I pack | my bag.
+It's time to | leave.
+I walk | with my mom.
+Do you | take the bus?
 I don't run | in the street.
+I take off | my shoes.
+I want | a snack.
+I take | a bath.
+I wash | my hair.
+The water is | warm.
 I don't like | cold water.
 I dry my body | with a towel.
+I clean | my room.
 Put the toys | in the box.
+I pick up | my books.
+This is | my shelf.
+Do you need | help cleaning?
 I don't leave toys | on the floor.
 It's time to | go to bed.
+I put on | my pajamas.
+Turn off | the light.
+I close | my eyes.
 See you | in the morning.
 This is | an apple.
 That is | a banana.
+The lemon is | sour.
 I like | sweet grapes.
 There is | some bread | on the plate.
+This soup is | hot.
 This is | orange juice.
 The water is | in the glass.
+The milk is | cold.
 There is | a bottle | on the table.
+This cup is | empty.
+I have | a straw.
 This is | my teddy bear.
 That is | a robot.
 These are | my blocks.
 I have | a red ball.
+Where is | my doll?
 The kite is | in the box.
 There are | two puzzles | on the shelf.
 That is | a rabbit.
+It has | long ears.
+There are | two cats.
+The dog is | small.
 A bird has | two wings.
 The fish is | in the water.
 The elephant has | a long trunk.
 This is | a flower.
+The tree is | tall.
+These leaves are | green.
 There is | a seed | in the pot.
+The plant needs | water.
 I see grass | in the garden.
 This is | my bed.
 The chair is | next to the desk.
 There is | a lamp | on the table.
+The sofa is | big.
+Where is | the bookshelf?
 The mirror is | on the wall.
 This is | a comb.
 The basket is | under the sink.
+I have | an umbrella.
+Where is | my key?
 The clock is | on the wall.
 This is | my red hat.
 These are | my blue pants.
+The dress is | pretty.
+My boots are | wet.
+Where are | my gloves?
 She has | a yellow scarf.
 That is | a bus.
 The car has | four wheels.
@@ -97,57 +171,97 @@ The boat is | on the water.
 This is | my bike.
 The airplane is | in the sky.
 The truck is | behind the car.
+My bag is | purple.
+The sky is | blue.
+This flower is | pink.
 The cat is | black and white.
 I like | the brown bear.
 How many apples | do you have?
+I have | three apples.
+There are | five ducks.
+I see | six birds.
 There are | eight crayons | in the box.
+I have | nine stickers.
+Let's count | to ten.
 This is | a square.
 That is | a triangle.
+The box is | big.
+The pencil is | short.
+This stone is | heavy.
+The circle is | orange.
 The ball is | under the table.
 There is | a book | on the desk.
+Where is | my bag?
 The cat is | behind the door.
 The shoes are | next to the bed.
 The toy is | between the boxes.
+I can | walk slowly.
 I'm running | in the park.
 Can you | run fast?
 I can't | run that fast.
+I can | jump high.
 Can you | hop on one foot?
 I'm jumping | over a line.
 Let's jump | three times.
 I'm swimming | with my dad.
 I can | kick my legs.
+I can't | swim alone.
 I can | kick a ball.
 Can you | catch the ball?
+She is throwing | a ball.
 I like | riding my bike.
+I'm reading | a book.
 I can | read this word.
 Can you | read to me?
 I like | reading stories.
+She is turning | the page.
 I can | write my name.
+I'm writing | a letter.
 Can you | spell your name?
 I can't | find my pencil.
+He is using | an eraser.
 I like | writing in my notebook.
+I'm drawing | a cat.
 I can | draw a house.
+She is painting | a flower.
 Can you | draw a star?
+I'm using | a green crayon.
 I can | sing this song.
 I like | singing with you.
+Can you | sing softly?
+I'm listening | to music.
 I can | clap my hands.
+I'm moving | my feet.
+Can you | turn around?
 I like | dancing to music.
 I'm playing | with my friends.
 I can | share my toys.
 She is hiding | behind the tree.
+Can you | find me?
 I like | taking turns.
 I like | playing outside.
 I like | making things.
 I don't like | waiting.
+Do you like | dancing?
 I like | helping my mom.
 I like | walking in the rain.
+I can | do it.
 I can't | do it yet.
+Can you | help me?
+I can | try again.
 I can | tie my shoes.
 I can't | reach the shelf.
 I can | learn something new.
+Can I | come in?
+I'm ready | for school.
 This is | our classroom.
+Can I | sit here?
+Please wait | for me.
 Can I | use your pencil?
+Please say | that again.
+I have | a question.
 Can I | open the window?
+Please raise | your hand.
 What do you want to | play?
 I'd like to | play a game.
 Would you like to | join us?
@@ -155,6 +269,7 @@ Which game | do you want?
 What do you want to | draw?
 Can I | play with you?
 Can I | go on the slide?
+Please push me | gently.
 Would you like | a turn?
 Let's go | to the swings.
 Wait | until I get down.
@@ -163,46 +278,73 @@ Can I have | some milk?
 Would you like | some juice?
 Can I have | a napkin?
 Can I have | some water?
+I'd like | two apples.
 Which color | do you want?
 Can I have | a bag?
+We need | some eggs.
 How do I get to | the park?
+Where is | the library?
 Turn left | at the corner.
 Can you help me | open this?
 I need | some help, please.
+Please call | my mom.
 I can't | find my bag.
 Thank you | for helping me.
+Please stay | with me.
+Can I | go outside?
 Can I | use the bathroom?
 Can I have | a cookie?
 Can I | borrow this book?
 What do you want to | eat?
+I'd like | some soup.
 Which book | do you want?
 I want | this one.
+Who is | your teacher?
 Her name is | Ms. Lee.
 What do you want to | drink?
+Let's make | a puzzle.
 Would you like to | read a book?
+How about | a picnic?
 Would you like | some fruit?
 I don't want to, | thank you.
+I'd rather | stay here.
+I don't like | that.
 That's okay. | Maybe next time.
 No, | I don't want a hug.
+I was happy | yesterday.
+I will play | tomorrow.
 I ate an apple | yesterday.
 I went to school | today.
 I eat lunch | at noon.
 I read | in the evening.
 I will sleep early | tonight.
 I played | in the afternoon.
+It's time for | dinner.
 I saw the moon | last night.
 We have music class | on Thursday.
 I will see you | on Friday.
+Saturday is | my favorite day.
+My birthday is | in May.
 We will visit Grandma | this weekend.
+It was rainy | yesterday.
 I like spring | because it's warm.
+It snows | in winter.
 I will wear my boots | tomorrow.
 The leaves fall | in autumn.
 I went to the park | yesterday.
+I ate | an apple.
 Did you | go to school?
+I saw | a rabbit.
+I drank | some water.
 I made a card | for Mom.
 I'm doing my homework | now.
+Mom is cooking | dinner.
+Dad is washing | the dishes.
 I'm waiting | for my friend.
+The baby | is sleeping.
+We're getting ready | to leave.
 I'm drinking water | because I'm thirsty.
+I will | help you.
 I will | clean my room.
 I will | read this book | tomorrow.
 Will you | play with me?

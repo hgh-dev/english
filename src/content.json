@@ -35904,7 +35904,8 @@
       "en": "I'm so happy today.",
       "ko": "오늘 정말 행복해요.",
       "chunks": [
-        "I'm so happy today."
+        "I'm so happy",
+        "today."
       ],
       "vocabIds": [
         "v-i",
@@ -36977,7 +36978,8 @@
       "en": "My name is {name}.",
       "ko": "내 이름은 {nameKo}예요.",
       "chunks": [
-        "My name is {name}."
+        "My name is",
+        "{name}."
       ],
       "vocabIds": [
         "v-be",
@@ -37266,7 +37268,8 @@
       "en": "He is my dad.",
       "ko": "그분은 우리 아빠예요.",
       "chunks": [
-        "He is my dad."
+        "He is",
+        "my dad."
       ],
       "vocabIds": [
         "v-be",
@@ -37309,7 +37312,8 @@
       "en": "She is my sister.",
       "ko": "그 아이는 내 여자 형제예요.",
       "chunks": [
-        "She is my sister."
+        "She is",
+        "my sister."
       ],
       "vocabIds": [
         "v-be",
@@ -37396,7 +37400,8 @@
       "en": "I love my family.",
       "ko": "나는 우리 가족을 사랑해요.",
       "chunks": [
-        "I love my family."
+        "I love",
+        "my family."
       ],
       "vocabIds": [
         "v-i",
@@ -37487,7 +37492,8 @@
       "en": "She is my friend.",
       "ko": "그 아이는 내 친구예요.",
       "chunks": [
-        "She is my friend."
+        "She is",
+        "my friend."
       ],
       "vocabIds": [
         "v-be",
@@ -37846,7 +37852,8 @@
       "en": "I'm fine, thank you.",
       "ko": "잘 지내요, 고마워요.",
       "chunks": [
-        "I'm fine, thank you."
+        "I'm fine,",
+        "thank you."
       ],
       "vocabIds": [
         "v-i",
@@ -38064,7 +38071,8 @@
       "en": "Thank you for your help.",
       "ko": "도와줘서 고마워요.",
       "chunks": [
-        "Thank you for your help."
+        "Thank you",
+        "for your help."
       ],
       "vocabIds": [
         "v-you",
@@ -38148,7 +38156,8 @@
       "en": "I love this gift.",
       "ko": "이 선물이 정말 좋아요.",
       "chunks": [
-        "I love this gift."
+        "I love",
+        "this gift."
       ],
       "vocabIds": [
         "v-i",
@@ -38349,7 +38358,8 @@
       "en": "I'm sorry I'm late.",
       "ko": "늦어서 미안해요.",
       "chunks": [
-        "I'm sorry I'm late."
+        "I'm sorry",
+        "I'm late."
       ],
       "vocabIds": [
         "v-i",
@@ -38427,7 +38437,8 @@
       "en": "I feel better now.",
       "ko": "이제 기분이 나아졌어요.",
       "chunks": [
-        "I feel better now."
+        "I feel better",
+        "now."
       ],
       "vocabIds": [
         "v-i",
@@ -38466,7 +38477,8 @@
       "en": "I have two eyes.",
       "ko": "눈이 두 개 있어요.",
       "chunks": [
-        "I have two eyes."
+        "I have",
+        "two eyes."
       ],
       "vocabIds": [
         "v-i",
@@ -38553,7 +38565,8 @@
       "en": "I have ten fingers.",
       "ko": "손가락이 열 개 있어요.",
       "chunks": [
-        "I have ten fingers."
+        "I have",
+        "ten fingers."
       ],
       "vocabIds": [
         "v-i",
@@ -38640,7 +38653,8 @@
       "en": "My mouth is small.",
       "ko": "내 입은 작아요.",
       "chunks": [
-        "My mouth is small."
+        "My mouth is",
+        "small."
       ],
       "vocabIds": [
         "v-be",
@@ -38679,7 +38693,8 @@
       "en": "I have two feet.",
       "ko": "발이 두 개 있어요.",
       "chunks": [
-        "I have two feet."
+        "I have",
+        "two feet."
       ],
       "vocabIds": [
         "v-i",
@@ -38920,7 +38935,8 @@
       "en": "I have seven candles.",
       "ko": "초가 일곱 개 있어요.",
       "chunks": [
-        "I have seven candles."
+        "I have",
+        "seven candles."
       ],
       "vocabIds": [
         "v-i",
@@ -39089,7 +39105,8 @@
       "en": "What's your favorite food?",
       "ko": "가장 좋아하는 음식이 뭐니?",
       "chunks": [
-        "What's your favorite food?"
+        "What's your favorite",
+        "food?"
       ],
       "vocabIds": [
         "v-food",
@@ -39215,7 +39232,8 @@
       "en": "I wake up early.",
       "ko": "나는 일찍 일어나요.",
       "chunks": [
-        "I wake up early."
+        "I wake up",
+        "early."
       ],
       "vocabIds": [
         "v-i",
@@ -39258,7 +39276,8 @@
       "en": "I get out of bed.",
       "ko": "나는 침대에서 나와요.",
       "chunks": [
-        "I get out of bed."
+        "I get out",
+        "of bed."
       ],
       "vocabIds": [
         "v-i",
@@ -39299,7 +39318,8 @@
       "en": "I open my eyes.",
       "ko": "나는 눈을 떠요.",
       "chunks": [
-        "I open my eyes."
+        "I open",
+        "my eyes."
       ],
       "vocabIds": [
         "v-i",
@@ -39390,7 +39410,8 @@
       "en": "Do you wake up early?",
       "ko": "너는 일찍 일어나니?",
       "chunks": [
-        "Do you wake up early?"
+        "Do you",
+        "wake up early?"
       ],
       "vocabIds": [
         "v-you",
@@ -39485,7 +39506,8 @@
       "en": "I stretch my arms.",
       "ko": "나는 팔을 쭉 펴요.",
       "chunks": [
-        "I stretch my arms."
+        "I stretch",
+        "my arms."
       ],
       "vocabIds": [
         "v-i",
@@ -39528,7 +39550,8 @@
       "en": "I wash my face.",
       "ko": "나는 세수를 해요.",
       "chunks": [
-        "I wash my face."
+        "I wash",
+        "my face."
       ],
       "vocabIds": [
         "v-i",
@@ -39571,7 +39594,8 @@
       "en": "Turn on the water.",
       "ko": "물을 틀어 줘.",
       "chunks": [
-        "Turn on the water."
+        "Turn on",
+        "the water."
       ],
       "vocabIds": [
         "v-water",
@@ -39612,7 +39636,8 @@
       "en": "I use some soap.",
       "ko": "나는 비누를 써요.",
       "chunks": [
-        "I use some soap."
+        "I use",
+        "some soap."
       ],
       "vocabIds": [
         "v-i",
@@ -39655,7 +39680,8 @@
       "en": "I dry my face.",
       "ko": "나는 얼굴의 물기를 닦아요.",
       "chunks": [
-        "I dry my face."
+        "I dry",
+        "my face."
       ],
       "vocabIds": [
         "v-i",
@@ -39698,7 +39724,8 @@
       "en": "Turn off the water.",
       "ko": "물을 잠가 줘.",
       "chunks": [
-        "Turn off the water."
+        "Turn off",
+        "the water."
       ],
       "vocabIds": [
         "v-water",
@@ -39785,7 +39812,8 @@
       "en": "I brush my teeth.",
       "ko": "나는 이를 닦아요.",
       "chunks": [
-        "I brush my teeth."
+        "I brush",
+        "my teeth."
       ],
       "vocabIds": [
         "v-i",
@@ -39828,7 +39856,8 @@
       "en": "This is my toothbrush.",
       "ko": "이건 내 칫솔이에요.",
       "chunks": [
-        "This is my toothbrush."
+        "This is",
+        "my toothbrush."
       ],
       "vocabIds": [
         "v-be",
@@ -39871,7 +39900,8 @@
       "en": "I use a little toothpaste.",
       "ko": "치약을 조금 써요.",
       "chunks": [
-        "I use a little toothpaste."
+        "I use",
+        "a little toothpaste."
       ],
       "vocabIds": [
         "v-i",
@@ -39916,7 +39946,8 @@
       "en": "I rinse my mouth.",
       "ko": "입을 헹궈요.",
       "chunks": [
-        "I rinse my mouth."
+        "I rinse",
+        "my mouth."
       ],
       "vocabIds": [
         "v-i",
@@ -40055,7 +40086,8 @@
       "en": "I put on my shirt.",
       "ko": "나는 셔츠를 입어요.",
       "chunks": [
-        "I put on my shirt."
+        "I put on",
+        "my shirt."
       ],
       "vocabIds": [
         "v-i",
@@ -40100,7 +40132,8 @@
       "en": "I take off my pajamas.",
       "ko": "나는 잠옷을 벗어요.",
       "chunks": [
-        "I take off my pajamas."
+        "I take off",
+        "my pajamas."
       ],
       "vocabIds": [
         "v-i",
@@ -40145,7 +40178,8 @@
       "en": "These are my socks.",
       "ko": "이건 내 양말이에요.",
       "chunks": [
-        "These are my socks."
+        "These are",
+        "my socks."
       ],
       "vocabIds": [
         "v-be",
@@ -40188,7 +40222,8 @@
       "en": "I need my shoes.",
       "ko": "내 신발이 필요해요.",
       "chunks": [
-        "I need my shoes."
+        "I need",
+        "my shoes."
       ],
       "vocabIds": [
         "v-i",
@@ -40231,7 +40266,8 @@
       "en": "Zip up your jacket.",
       "ko": "재킷 지퍼를 올려.",
       "chunks": [
-        "Zip up your jacket."
+        "Zip up",
+        "your jacket."
       ],
       "vocabIds": [
         "v-your",
@@ -40443,7 +40479,8 @@
       "en": "I use a spoon.",
       "ko": "나는 숟가락을 써요.",
       "chunks": [
-        "I use a spoon."
+        "I use",
+        "a spoon."
       ],
       "vocabIds": [
         "v-i",
@@ -40697,7 +40734,8 @@
       "en": "I sit on the sofa.",
       "ko": "나는 소파에 앉아요.",
       "chunks": [
-        "I sit on the sofa."
+        "I sit",
+        "on the sofa."
       ],
       "vocabIds": [
         "v-i",
@@ -40873,7 +40911,8 @@
       "en": "I go to school.",
       "ko": "나는 학교에 가요.",
       "chunks": [
-        "I go to school."
+        "I go",
+        "to school."
       ],
       "vocabIds": [
         "v-i",
@@ -40916,7 +40955,8 @@
       "en": "I pack my bag.",
       "ko": "나는 가방을 챙겨요.",
       "chunks": [
-        "I pack my bag."
+        "I pack",
+        "my bag."
       ],
       "vocabIds": [
         "v-i",
@@ -40959,7 +40999,8 @@
       "en": "It's time to leave.",
       "ko": "나갈 시간이야.",
       "chunks": [
-        "It's time to leave."
+        "It's time to",
+        "leave."
       ],
       "vocabIds": [
         "v-be",
@@ -41004,7 +41045,8 @@
       "en": "I walk with my mom.",
       "ko": "나는 엄마와 함께 걸어요.",
       "chunks": [
-        "I walk with my mom."
+        "I walk",
+        "with my mom."
       ],
       "vocabIds": [
         "v-i",
@@ -41049,7 +41091,8 @@
       "en": "Do you take the bus?",
       "ko": "버스를 타니?",
       "chunks": [
-        "Do you take the bus?"
+        "Do you",
+        "take the bus?"
       ],
       "vocabIds": [
         "v-you",
@@ -41179,7 +41222,8 @@
       "en": "I take off my shoes.",
       "ko": "나는 신발을 벗어요.",
       "chunks": [
-        "I take off my shoes."
+        "I take off",
+        "my shoes."
       ],
       "vocabIds": [
         "v-i",
@@ -41347,7 +41391,8 @@
       "en": "I want a snack.",
       "ko": "간식을 먹고 싶어요.",
       "chunks": [
-        "I want a snack."
+        "I want",
+        "a snack."
       ],
       "vocabIds": [
         "v-want",
@@ -41390,7 +41435,8 @@
       "en": "I take a bath.",
       "ko": "나는 목욕을 해요.",
       "chunks": [
-        "I take a bath."
+        "I take",
+        "a bath."
       ],
       "vocabIds": [
         "v-i",
@@ -41433,7 +41479,8 @@
       "en": "I wash my hair.",
       "ko": "나는 머리를 감아요.",
       "chunks": [
-        "I wash my hair."
+        "I wash",
+        "my hair."
       ],
       "vocabIds": [
         "v-i",
@@ -41476,7 +41523,8 @@
       "en": "The water is warm.",
       "ko": "물이 따뜻해요.",
       "chunks": [
-        "The water is warm."
+        "The water is",
+        "warm."
       ],
       "vocabIds": [
         "v-be",
@@ -41648,7 +41696,8 @@
       "en": "I clean my room.",
       "ko": "나는 방을 청소해요.",
       "chunks": [
-        "I clean my room."
+        "I clean",
+        "my room."
       ],
       "vocabIds": [
         "v-i",
@@ -41776,7 +41825,8 @@
       "en": "I pick up my books.",
       "ko": "나는 책들을 집어 들어요.",
       "chunks": [
-        "I pick up my books."
+        "I pick up",
+        "my books."
       ],
       "vocabIds": [
         "v-i",
@@ -41821,7 +41871,8 @@
       "en": "This is my shelf.",
       "ko": "이건 내 선반이에요.",
       "chunks": [
-        "This is my shelf."
+        "This is",
+        "my shelf."
       ],
       "vocabIds": [
         "v-be",
@@ -41864,7 +41915,8 @@
       "en": "Do you need help cleaning?",
       "ko": "청소하는 데 도움이 필요하니?",
       "chunks": [
-        "Do you need help cleaning?"
+        "Do you need",
+        "help cleaning?"
       ],
       "vocabIds": [
         "v-you",
@@ -42005,7 +42057,8 @@
       "en": "I put on my pajamas.",
       "ko": "나는 잠옷을 입어요.",
       "chunks": [
-        "I put on my pajamas."
+        "I put on",
+        "my pajamas."
       ],
       "vocabIds": [
         "v-i",
@@ -42095,7 +42148,8 @@
       "en": "Turn off the light.",
       "ko": "불을 꺼 줘.",
       "chunks": [
-        "Turn off the light."
+        "Turn off",
+        "the light."
       ],
       "vocabIds": [
         "v-light",
@@ -42175,7 +42229,8 @@
       "en": "I close my eyes.",
       "ko": "나는 눈을 감아요.",
       "chunks": [
-        "I close my eyes."
+        "I close",
+        "my eyes."
       ],
       "vocabIds": [
         "v-i",
@@ -42387,7 +42442,8 @@
       "en": "The lemon is sour.",
       "ko": "레몬은 셔요.",
       "chunks": [
-        "The lemon is sour."
+        "The lemon is",
+        "sour."
       ],
       "vocabIds": [
         "v-be",
@@ -42517,7 +42573,8 @@
       "en": "This soup is hot.",
       "ko": "이 수프는 뜨거워요.",
       "chunks": [
-        "This soup is hot."
+        "This soup is",
+        "hot."
       ],
       "vocabIds": [
         "v-be",
@@ -42644,7 +42701,8 @@
       "en": "The milk is cold.",
       "ko": "우유가 차가워요.",
       "chunks": [
-        "The milk is cold."
+        "The milk is",
+        "cold."
       ],
       "vocabIds": [
         "v-be",
@@ -42730,7 +42788,8 @@
       "en": "This cup is empty.",
       "ko": "이 컵은 비어 있어요.",
       "chunks": [
-        "This cup is empty."
+        "This cup is",
+        "empty."
       ],
       "vocabIds": [
         "v-be",
@@ -42769,7 +42828,8 @@
       "en": "I have a straw.",
       "ko": "빨대가 있어요.",
       "chunks": [
-        "I have a straw."
+        "I have",
+        "a straw."
       ],
       "vocabIds": [
         "v-i",
@@ -42990,7 +43050,8 @@
       "en": "Where is my doll?",
       "ko": "내 인형은 어디에 있나요?",
       "chunks": [
-        "Where is my doll?"
+        "Where is",
+        "my doll?"
       ],
       "vocabIds": [
         "v-be",
@@ -43170,7 +43231,8 @@
       "en": "It has long ears.",
       "ko": "귀가 길어요.",
       "chunks": [
-        "It has long ears."
+        "It has",
+        "long ears."
       ],
       "vocabIds": [
         "v-have",
@@ -43213,7 +43275,8 @@
       "en": "There are two cats.",
       "ko": "고양이 두 마리가 있어요.",
       "chunks": [
-        "There are two cats."
+        "There are",
+        "two cats."
       ],
       "vocabIds": [
         "v-be",
@@ -43256,7 +43319,8 @@
       "en": "The dog is small.",
       "ko": "강아지가 작아요.",
       "chunks": [
-        "The dog is small."
+        "The dog is",
+        "small."
       ],
       "vocabIds": [
         "v-be",
@@ -43465,7 +43529,8 @@
       "en": "The tree is tall.",
       "ko": "나무가 커요.",
       "chunks": [
-        "The tree is tall."
+        "The tree is",
+        "tall."
       ],
       "vocabIds": [
         "v-be",
@@ -43502,7 +43567,8 @@
       "en": "These leaves are green.",
       "ko": "이 잎들은 초록색이에요.",
       "chunks": [
-        "These leaves are green."
+        "These leaves are",
+        "green."
       ],
       "vocabIds": [
         "v-be",
@@ -43592,7 +43658,8 @@
       "en": "The plant needs water.",
       "ko": "식물은 물이 필요해요.",
       "chunks": [
-        "The plant needs water."
+        "The plant needs",
+        "water."
       ],
       "vocabIds": [
         "v-water",
@@ -43810,7 +43877,8 @@
       "en": "The sofa is big.",
       "ko": "소파가 커요.",
       "chunks": [
-        "The sofa is big."
+        "The sofa is",
+        "big."
       ],
       "vocabIds": [
         "v-be",
@@ -43847,7 +43915,8 @@
       "en": "Where is the bookshelf?",
       "ko": "책장은 어디에 있나요?",
       "chunks": [
-        "Where is the bookshelf?"
+        "Where is",
+        "the bookshelf?"
       ],
       "vocabIds": [
         "v-be",
@@ -44061,7 +44130,8 @@
       "en": "I have an umbrella.",
       "ko": "우산이 있어요.",
       "chunks": [
-        "I have an umbrella."
+        "I have",
+        "an umbrella."
       ],
       "vocabIds": [
         "v-i",
@@ -44104,7 +44174,8 @@
       "en": "Where is my key?",
       "ko": "내 열쇠는 어디에 있나요?",
       "chunks": [
-        "Where is my key?"
+        "Where is",
+        "my key?"
       ],
       "vocabIds": [
         "v-be",
@@ -44283,7 +44354,8 @@
       "en": "The dress is pretty.",
       "ko": "원피스가 예뻐요.",
       "chunks": [
-        "The dress is pretty."
+        "The dress is",
+        "pretty."
       ],
       "vocabIds": [
         "v-be",
@@ -44320,7 +44392,8 @@
       "en": "My boots are wet.",
       "ko": "내 장화가 젖었어요.",
       "chunks": [
-        "My boots are wet."
+        "My boots are",
+        "wet."
       ],
       "vocabIds": [
         "v-be",
@@ -44359,7 +44432,8 @@
       "en": "Where are my gloves?",
       "ko": "내 장갑은 어디에 있나요?",
       "chunks": [
-        "Where are my gloves?"
+        "Where are",
+        "my gloves?"
       ],
       "vocabIds": [
         "v-be",
@@ -44841,7 +44915,8 @@
       "en": "My bag is purple.",
       "ko": "내 가방은 보라색이에요.",
       "chunks": [
-        "My bag is purple."
+        "My bag is",
+        "purple."
       ],
       "vocabIds": [
         "v-be",
@@ -44880,7 +44955,8 @@
       "en": "The sky is blue.",
       "ko": "하늘은 파란색이에요.",
       "chunks": [
-        "The sky is blue."
+        "The sky is",
+        "blue."
       ],
       "vocabIds": [
         "v-be",
@@ -44917,7 +44993,8 @@
       "en": "This flower is pink.",
       "ko": "이 꽃은 분홍색이에요.",
       "chunks": [
-        "This flower is pink."
+        "This flower is",
+        "pink."
       ],
       "vocabIds": [
         "v-be",
@@ -45090,7 +45167,8 @@
       "en": "I have three apples.",
       "ko": "사과 세 개가 있어요.",
       "chunks": [
-        "I have three apples."
+        "I have",
+        "three apples."
       ],
       "vocabIds": [
         "v-apple",
@@ -45133,7 +45211,8 @@
       "en": "There are five ducks.",
       "ko": "오리 다섯 마리가 있어요.",
       "chunks": [
-        "There are five ducks."
+        "There are",
+        "five ducks."
       ],
       "vocabIds": [
         "v-be",
@@ -45176,7 +45255,8 @@
       "en": "I see six birds.",
       "ko": "새 여섯 마리가 보여요.",
       "chunks": [
-        "I see six birds."
+        "I see",
+        "six birds."
       ],
       "vocabIds": [
         "v-i",
@@ -45264,7 +45344,8 @@
       "en": "I have nine stickers.",
       "ko": "스티커 아홉 개가 있어요.",
       "chunks": [
-        "I have nine stickers."
+        "I have",
+        "nine stickers."
       ],
       "vocabIds": [
         "v-i",
@@ -45307,7 +45388,8 @@
       "en": "Let's count to ten.",
       "ko": "열까지 세어 보자.",
       "chunks": [
-        "Let's count to ten."
+        "Let's count",
+        "to ten."
       ],
       "vocabIds": [
         "v-ten",
@@ -45483,7 +45565,8 @@
       "en": "The box is big.",
       "ko": "상자가 커요.",
       "chunks": [
-        "The box is big."
+        "The box is",
+        "big."
       ],
       "vocabIds": [
         "v-be",
@@ -45520,7 +45603,8 @@
       "en": "The pencil is short.",
       "ko": "연필이 짧아요.",
       "chunks": [
-        "The pencil is short."
+        "The pencil is",
+        "short."
       ],
       "vocabIds": [
         "v-be",
@@ -45557,7 +45641,8 @@
       "en": "This stone is heavy.",
       "ko": "이 돌은 무거워요.",
       "chunks": [
-        "This stone is heavy."
+        "This stone is",
+        "heavy."
       ],
       "vocabIds": [
         "v-be",
@@ -45596,7 +45681,8 @@
       "en": "The circle is orange.",
       "ko": "동그라미는 주황색이에요.",
       "chunks": [
-        "The circle is orange."
+        "The circle is",
+        "orange."
       ],
       "vocabIds": [
         "v-be",
@@ -45726,7 +45812,8 @@
       "en": "Where is my bag?",
       "ko": "내 가방은 어디에 있나요?",
       "chunks": [
-        "Where is my bag?"
+        "Where is",
+        "my bag?"
       ],
       "vocabIds": [
         "v-be",
@@ -45944,7 +46031,8 @@
       "en": "I can walk slowly.",
       "ko": "나는 천천히 걸을 수 있어요.",
       "chunks": [
-        "I can walk slowly."
+        "I can",
+        "walk slowly."
       ],
       "vocabIds": [
         "v-i",
@@ -46164,7 +46252,8 @@
       "en": "I can jump high.",
       "ko": "나는 높이 뛸 수 있어요.",
       "chunks": [
-        "I can jump high."
+        "I can",
+        "jump high."
       ],
       "vocabIds": [
         "v-i",
@@ -46679,7 +46768,8 @@
       "en": "I can't swim alone.",
       "ko": "나는 혼자 수영할 수 없어요.",
       "chunks": [
-        "I can't swim alone."
+        "I can't",
+        "swim alone."
       ],
       "vocabIds": [
         "v-i",
@@ -46855,7 +46945,8 @@
       "en": "She is throwing a ball.",
       "ko": "그 아이는 공을 던지고 있어요.",
       "chunks": [
-        "She is throwing a ball."
+        "She is throwing",
+        "a ball."
       ],
       "vocabIds": [
         "v-be",
@@ -46987,7 +47078,8 @@
       "en": "I'm reading a book.",
       "ko": "나는 책을 읽고 있어요.",
       "chunks": [
-        "I'm reading a book."
+        "I'm reading",
+        "a book."
       ],
       "vocabIds": [
         "v-i",
@@ -47211,7 +47303,8 @@
       "en": "She is turning the page.",
       "ko": "그 아이는 책장을 넘기고 있어요.",
       "chunks": [
-        "She is turning the page."
+        "She is turning",
+        "the page."
       ],
       "vocabIds": [
         "v-be",
@@ -47300,7 +47393,8 @@
       "en": "I'm writing a letter.",
       "ko": "나는 편지를 쓰고 있어요.",
       "chunks": [
-        "I'm writing a letter."
+        "I'm writing",
+        "a letter."
       ],
       "vocabIds": [
         "v-i",
@@ -47437,7 +47531,8 @@
       "en": "He is using an eraser.",
       "ko": "그 아이는 지우개를 쓰고 있어요.",
       "chunks": [
-        "He is using an eraser."
+        "He is using",
+        "an eraser."
       ],
       "vocabIds": [
         "v-be",
@@ -47530,7 +47625,8 @@
       "en": "I'm drawing a cat.",
       "ko": "나는 고양이를 그리고 있어요.",
       "chunks": [
-        "I'm drawing a cat."
+        "I'm drawing",
+        "a cat."
       ],
       "vocabIds": [
         "v-i",
@@ -47662,7 +47758,8 @@
       "en": "She is painting a flower.",
       "ko": "그 아이는 꽃 그림에 색을 칠하고 있어요.",
       "chunks": [
-        "She is painting a flower."
+        "She is painting",
+        "a flower."
       ],
       "vocabIds": [
         "v-be",
@@ -47753,7 +47850,8 @@
       "en": "I'm using a green crayon.",
       "ko": "나는 초록 크레용을 쓰고 있어요.",
       "chunks": [
-        "I'm using a green crayon."
+        "I'm using",
+        "a green crayon."
       ],
       "vocabIds": [
         "v-i",
@@ -47933,7 +48031,8 @@
       "en": "Can you sing softly?",
       "ko": "조용히 노래할 수 있니?",
       "chunks": [
-        "Can you sing softly?"
+        "Can you",
+        "sing softly?"
       ],
       "vocabIds": [
         "v-you",
@@ -47978,7 +48077,8 @@
       "en": "I'm listening to music.",
       "ko": "나는 음악을 듣고 있어요.",
       "chunks": [
-        "I'm listening to music."
+        "I'm listening",
+        "to music."
       ],
       "vocabIds": [
         "v-i",
@@ -48151,7 +48251,8 @@
       "en": "I'm moving my feet.",
       "ko": "나는 발을 움직이고 있어요.",
       "chunks": [
-        "I'm moving my feet."
+        "I'm moving",
+        "my feet."
       ],
       "vocabIds": [
         "v-i",
@@ -48196,7 +48297,8 @@
       "en": "Can you turn around?",
       "ko": "한 바퀴 돌 수 있니?",
       "chunks": [
-        "Can you turn around?"
+        "Can you",
+        "turn around?"
       ],
       "vocabIds": [
         "v-you",
@@ -48507,7 +48609,8 @@
       "en": "Can you find me?",
       "ko": "나를 찾을 수 있니?",
       "chunks": [
-        "Can you find me?"
+        "Can you",
+        "find me?"
       ],
       "vocabIds": [
         "v-you",
@@ -48767,7 +48870,8 @@
       "en": "Do you like dancing?",
       "ko": "춤추는 걸 좋아하니?",
       "chunks": [
-        "Do you like dancing?"
+        "Do you like",
+        "dancing?"
       ],
       "vocabIds": [
         "v-you",
@@ -48902,7 +49006,8 @@
       "en": "I can do it.",
       "ko": "나는 할 수 있어요.",
       "chunks": [
-        "I can do it."
+        "I can",
+        "do it."
       ],
       "vocabIds": [
         "v-i",
@@ -48991,7 +49096,8 @@
       "en": "Can you help me?",
       "ko": "도와줄 수 있니?",
       "chunks": [
-        "Can you help me?"
+        "Can you",
+        "help me?"
       ],
       "vocabIds": [
         "v-you",
@@ -49034,7 +49140,8 @@
       "en": "I can try again.",
       "ko": "나는 다시 해 볼 수 있어요.",
       "chunks": [
-        "I can try again."
+        "I can",
+        "try again."
       ],
       "vocabIds": [
         "v-i",
@@ -49213,7 +49320,8 @@
       "en": "Can I come in?",
       "ko": "들어가도 될까요?",
       "chunks": [
-        "Can I come in?"
+        "Can I",
+        "come in?"
       ],
       "vocabIds": [
         "v-i",
@@ -49256,7 +49364,8 @@
       "en": "I'm ready for school.",
       "ko": "학교 갈 준비가 됐어요.",
       "chunks": [
-        "I'm ready for school."
+        "I'm ready",
+        "for school."
       ],
       "vocabIds": [
         "v-i",
@@ -49380,7 +49489,8 @@
       "en": "Can I sit here?",
       "ko": "여기 앉아도 될까요?",
       "chunks": [
-        "Can I sit here?"
+        "Can I",
+        "sit here?"
       ],
       "vocabIds": [
         "v-i",
@@ -49464,7 +49574,8 @@
       "en": "Please wait for me.",
       "ko": "나를 기다려 줘.",
       "chunks": [
-        "Please wait for me."
+        "Please wait",
+        "for me."
       ],
       "vocabIds": [
         "v-for",
@@ -49594,7 +49705,8 @@
       "en": "Please say that again.",
       "ko": "다시 말해 주세요.",
       "chunks": [
-        "Please say that again."
+        "Please say",
+        "that again."
       ],
       "vocabIds": [
         "v-that",
@@ -49637,7 +49749,8 @@
       "en": "I have a question.",
       "ko": "질문이 있어요.",
       "chunks": [
-        "I have a question."
+        "I have",
+        "a question."
       ],
       "vocabIds": [
         "v-i",
@@ -49763,7 +49876,8 @@
       "en": "Please raise your hand.",
       "ko": "손을 들어 주세요.",
       "chunks": [
-        "Please raise your hand."
+        "Please raise",
+        "your hand."
       ],
       "vocabIds": [
         "v-hand",
@@ -50214,7 +50328,8 @@
       "en": "Please push me gently.",
       "ko": "살살 밀어 주세요.",
       "chunks": [
-        "Please push me gently."
+        "Please push me",
+        "gently."
       ],
       "vocabIds": [
         "v-me",
@@ -50738,7 +50853,8 @@
       "en": "I'd like two apples.",
       "ko": "사과 두 개 주세요.",
       "chunks": [
-        "I'd like two apples."
+        "I'd like",
+        "two apples."
       ],
       "vocabIds": [
         "v-apple",
@@ -50949,7 +51065,8 @@
       "en": "We need some eggs.",
       "ko": "우리는 달걀이 좀 필요해요.",
       "chunks": [
-        "We need some eggs."
+        "We need",
+        "some eggs."
       ],
       "vocabIds": [
         "v-some",
@@ -51036,7 +51153,8 @@
       "en": "Where is the library?",
       "ko": "도서관은 어디에 있나요?",
       "chunks": [
-        "Where is the library?"
+        "Where is",
+        "the library?"
       ],
       "vocabIds": [
         "v-be",
@@ -51373,7 +51491,8 @@
       "en": "Please call my mom.",
       "ko": "우리 엄마에게 전화해 주세요.",
       "chunks": [
-        "Please call my mom."
+        "Please call",
+        "my mom."
       ],
       "vocabIds": [
         "v-my",
@@ -51504,7 +51623,8 @@
       "en": "Please stay with me.",
       "ko": "나와 함께 있어 주세요.",
       "chunks": [
-        "Please stay with me."
+        "Please stay",
+        "with me."
       ],
       "vocabIds": [
         "v-with",
@@ -51547,7 +51667,8 @@
       "en": "Can I go outside?",
       "ko": "밖에 나가도 될까요?",
       "chunks": [
-        "Can I go outside?"
+        "Can I",
+        "go outside?"
       ],
       "vocabIds": [
         "v-i",
@@ -51848,7 +51969,8 @@
       "en": "I'd like some soup.",
       "ko": "수프를 좀 먹고 싶어요.",
       "chunks": [
-        "I'd like some soup."
+        "I'd like",
+        "some soup."
       ],
       "vocabIds": [
         "v-i",
@@ -51981,7 +52103,8 @@
       "en": "Who is your teacher?",
       "ko": "선생님이 누구시니?",
       "chunks": [
-        "Who is your teacher?"
+        "Who is",
+        "your teacher?"
       ],
       "vocabIds": [
         "v-be",
@@ -52106,7 +52229,8 @@
       "en": "Let's make a puzzle.",
       "ko": "퍼즐을 만들어 보자.",
       "chunks": [
-        "Let's make a puzzle."
+        "Let's make",
+        "a puzzle."
       ],
       "vocabIds": [
         "v-a",
@@ -52199,7 +52323,8 @@
       "en": "How about a picnic?",
       "ko": "소풍은 어때?",
       "chunks": [
-        "How about a picnic?"
+        "How about",
+        "a picnic?"
       ],
       "vocabIds": [
         "v-a",
@@ -52449,7 +52574,8 @@
       "en": "I'd rather stay here.",
       "ko": "나는 여기 있고 싶어.",
       "chunks": [
-        "I'd rather stay here."
+        "I'd rather",
+        "stay here."
       ],
       "vocabIds": [
         "v-i",
@@ -52527,7 +52653,8 @@
       "en": "I don't like that.",
       "ko": "나는 그게 싫어.",
       "chunks": [
-        "I don't like that."
+        "I don't like",
+        "that."
       ],
       "vocabIds": [
         "v-i",
@@ -52769,7 +52896,8 @@
       "en": "I was happy yesterday.",
       "ko": "나는 어제 행복했어요.",
       "chunks": [
-        "I was happy yesterday."
+        "I was happy",
+        "yesterday."
       ],
       "vocabIds": [
         "v-i",
@@ -52808,7 +52936,8 @@
       "en": "I will play tomorrow.",
       "ko": "나는 내일 놀 거예요.",
       "chunks": [
-        "I will play tomorrow."
+        "I will play",
+        "tomorrow."
       ],
       "vocabIds": [
         "v-i",
@@ -53164,7 +53293,8 @@
       "en": "It's time for dinner.",
       "ko": "저녁 먹을 시간이야.",
       "chunks": [
-        "It's time for dinner."
+        "It's time for",
+        "dinner."
       ],
       "vocabIds": [
         "v-be",
@@ -53380,7 +53510,8 @@
       "en": "Saturday is my favorite day.",
       "ko": "토요일은 내가 가장 좋아하는 날이에요.",
       "chunks": [
-        "Saturday is my favorite day."
+        "Saturday is",
+        "my favorite day."
       ],
       "vocabIds": [
         "v-be",
@@ -53421,7 +53552,8 @@
       "en": "My birthday is in May.",
       "ko": "내 생일은 5월이에요.",
       "chunks": [
-        "My birthday is in May."
+        "My birthday is",
+        "in May."
       ],
       "vocabIds": [
         "v-be",
@@ -53594,7 +53726,8 @@
       "en": "It was rainy yesterday.",
       "ko": "어제는 비가 왔어요.",
       "chunks": [
-        "It was rainy yesterday."
+        "It was rainy",
+        "yesterday."
       ],
       "vocabIds": [
         "v-be",
@@ -53728,7 +53861,8 @@
       "en": "It snows in winter.",
       "ko": "겨울에는 눈이 와요.",
       "chunks": [
-        "It snows in winter."
+        "It snows",
+        "in winter."
       ],
       "vocabIds": [
         "v-it",
@@ -53903,7 +54037,8 @@
       "en": "I ate an apple.",
       "ko": "나는 사과를 먹었어요.",
       "chunks": [
-        "I ate an apple."
+        "I ate",
+        "an apple."
       ],
       "vocabIds": [
         "v-apple",
@@ -54029,7 +54164,8 @@
       "en": "I saw a rabbit.",
       "ko": "나는 토끼를 봤어요.",
       "chunks": [
-        "I saw a rabbit."
+        "I saw",
+        "a rabbit."
       ],
       "vocabIds": [
         "v-i",
@@ -54072,7 +54208,8 @@
       "en": "I drank some water.",
       "ko": "나는 물을 좀 마셨어요.",
       "chunks": [
-        "I drank some water."
+        "I drank",
+        "some water."
       ],
       "vocabIds": [
         "v-i",
@@ -54211,7 +54348,8 @@
       "en": "Mom is cooking dinner.",
       "ko": "엄마는 저녁을 만들고 계세요.",
       "chunks": [
-        "Mom is cooking dinner."
+        "Mom is cooking",
+        "dinner."
       ],
       "vocabIds": [
         "v-be",
@@ -54250,7 +54388,8 @@
       "en": "Dad is washing the dishes.",
       "ko": "아빠는 설거지하고 계세요.",
       "chunks": [
-        "Dad is washing the dishes."
+        "Dad is washing",
+        "the dishes."
       ],
       "vocabIds": [
         "v-be",
@@ -54337,7 +54476,8 @@
       "en": "The baby is sleeping.",
       "ko": "아기는 자고 있어요.",
       "chunks": [
-        "The baby is sleeping."
+        "The baby",
+        "is sleeping."
       ],
       "vocabIds": [
         "v-be",
@@ -54374,7 +54514,8 @@
       "en": "We're getting ready to leave.",
       "ko": "우리는 나갈 준비를 하고 있어요.",
       "chunks": [
-        "We're getting ready to leave."
+        "We're getting ready",
+        "to leave."
       ],
       "vocabIds": [
         "v-be",
@@ -54467,7 +54608,8 @@
       "en": "I will help you.",
       "ko": "내가 도와줄게.",
       "chunks": [
-        "I will help you."
+        "I will",
+        "help you."
       ],
       "vocabIds": [
         "v-i",
