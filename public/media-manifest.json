@@ -2811,7 +2811,7 @@
     "ko": "로봇",
     "recommendedFileName": "v-robot.webp",
     "path": "/illustrations/words/v-robot.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: robot"
   },
@@ -2822,7 +2822,7 @@
     "ko": "블록",
     "recommendedFileName": "v-block.webp",
     "path": "/illustrations/words/v-block.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: block"
   },
@@ -2833,7 +2833,7 @@
     "ko": "빨간",
     "recommendedFileName": "v-red.webp",
     "path": "/illustrations/words/v-red.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: red"
   },
@@ -2844,7 +2844,7 @@
     "ko": "공",
     "recommendedFileName": "v-ball.webp",
     "path": "/illustrations/words/v-ball.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: ball"
   },
@@ -2855,7 +2855,7 @@
     "ko": "어디",
     "recommendedFileName": "v-where.webp",
     "path": "/illustrations/words/v-where.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: where"
   },
@@ -2866,7 +2866,7 @@
     "ko": "인형",
     "recommendedFileName": "v-doll.webp",
     "path": "/illustrations/words/v-doll.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: doll"
   },
@@ -2877,7 +2877,7 @@
     "ko": "연",
     "recommendedFileName": "v-kite.webp",
     "path": "/illustrations/words/v-kite.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: kite"
   },
@@ -2888,7 +2888,7 @@
     "ko": "퍼즐",
     "recommendedFileName": "v-puzzle.webp",
     "path": "/illustrations/words/v-puzzle.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: puzzle"
   },
@@ -2899,7 +2899,7 @@
     "ko": "구슬",
     "recommendedFileName": "v-marble.webp",
     "path": "/illustrations/words/v-marble.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: marble"
   },
@@ -2910,7 +2910,7 @@
     "ko": "풍선",
     "recommendedFileName": "v-balloon.webp",
     "path": "/illustrations/words/v-balloon.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: balloon"
   },
@@ -2921,7 +2921,7 @@
     "ko": "토끼",
     "recommendedFileName": "v-rabbit.webp",
     "path": "/illustrations/words/v-rabbit.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: rabbit"
   },
@@ -2932,7 +2932,7 @@
     "ko": "긴",
     "recommendedFileName": "v-long.webp",
     "path": "/illustrations/words/v-long.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: long"
   },
@@ -2943,7 +2943,7 @@
     "ko": "고양이",
     "recommendedFileName": "v-cat.webp",
     "path": "/illustrations/words/v-cat.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: cat"
   },
@@ -2954,7 +2954,7 @@
     "ko": "개",
     "recommendedFileName": "v-dog.webp",
     "path": "/illustrations/words/v-dog.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: dog"
   },
@@ -2965,7 +2965,7 @@
     "ko": "새",
     "recommendedFileName": "v-bird.webp",
     "path": "/illustrations/words/v-bird.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: bird"
   },
@@ -2976,7 +2976,7 @@
     "ko": "날개",
     "recommendedFileName": "v-wing.webp",
     "path": "/illustrations/words/v-wing.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: wing"
   },
@@ -2987,7 +2987,7 @@
     "ko": "물고기",
     "recommendedFileName": "v-fish.webp",
     "path": "/illustrations/words/v-fish.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: fish"
   },
@@ -2998,7 +2998,7 @@
     "ko": "코끼리",
     "recommendedFileName": "v-elephant.webp",
     "path": "/illustrations/words/v-elephant.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: elephant"
   },
@@ -3009,7 +3009,7 @@
     "ko": "코끼리코",
     "recommendedFileName": "v-trunk.webp",
     "path": "/illustrations/words/v-trunk.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: trunk"
   },
@@ -3020,7 +3020,7 @@
     "ko": "말",
     "recommendedFileName": "v-horse.webp",
     "path": "/illustrations/words/v-horse.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: horse"
   },
@@ -3031,7 +3031,7 @@
     "ko": "소",
     "recommendedFileName": "v-cow.webp",
     "path": "/illustrations/words/v-cow.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: cow"
   },
@@ -3042,7 +3042,7 @@
     "ko": "돼지",
     "recommendedFileName": "v-pig.webp",
     "path": "/illustrations/words/v-pig.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: pig"
   },
@@ -3053,7 +3053,7 @@
     "ko": "양",
     "recommendedFileName": "v-sheep.webp",
     "path": "/illustrations/words/v-sheep.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: sheep"
   },
@@ -3064,7 +3064,7 @@
     "ko": "염소",
     "recommendedFileName": "v-goat.webp",
     "path": "/illustrations/words/v-goat.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: goat"
   },
@@ -3075,7 +3075,7 @@
     "ko": "사자",
     "recommendedFileName": "v-lion.webp",
     "path": "/illustrations/words/v-lion.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: lion"
   },
@@ -3086,7 +3086,7 @@
     "ko": "호랑이",
     "recommendedFileName": "v-tiger.webp",
     "path": "/illustrations/words/v-tiger.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: tiger"
   },
@@ -3097,7 +3097,7 @@
     "ko": "원숭이",
     "recommendedFileName": "v-monkey.webp",
     "path": "/illustrations/words/v-monkey.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: monkey"
   },
@@ -3108,7 +3108,7 @@
     "ko": "기린",
     "recommendedFileName": "v-giraffe.webp",
     "path": "/illustrations/words/v-giraffe.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: giraffe"
   },
@@ -3119,7 +3119,7 @@
     "ko": "얼룩말",
     "recommendedFileName": "v-zebra.webp",
     "path": "/illustrations/words/v-zebra.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: zebra"
   },
@@ -3130,7 +3130,7 @@
     "ko": "뱀",
     "recommendedFileName": "v-snake.webp",
     "path": "/illustrations/words/v-snake.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: snake"
   },
@@ -3141,7 +3141,7 @@
     "ko": "개구리",
     "recommendedFileName": "v-frog.webp",
     "path": "/illustrations/words/v-frog.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: frog"
   },
@@ -3152,7 +3152,7 @@
     "ko": "나비",
     "recommendedFileName": "v-butterfly.webp",
     "path": "/illustrations/words/v-butterfly.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: butterfly"
   },
@@ -3163,7 +3163,7 @@
     "ko": "벌",
     "recommendedFileName": "v-bee.webp",
     "path": "/illustrations/words/v-bee.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: bee"
   },
@@ -3174,7 +3174,7 @@
     "ko": "개미",
     "recommendedFileName": "v-ant.webp",
     "path": "/illustrations/words/v-ant.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: ant"
   },
@@ -3185,7 +3185,7 @@
     "ko": "거북이",
     "recommendedFileName": "v-turtle.webp",
     "path": "/illustrations/words/v-turtle.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: turtle"
   },
@@ -3196,7 +3196,7 @@
     "ko": "꽃",
     "recommendedFileName": "v-flower.webp",
     "path": "/illustrations/words/v-flower.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: flower"
   },
@@ -3207,7 +3207,7 @@
     "ko": "나무",
     "recommendedFileName": "v-tree.webp",
     "path": "/illustrations/words/v-tree.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: tree"
   },
@@ -3218,7 +3218,7 @@
     "ko": "키가큰",
     "recommendedFileName": "v-tall.webp",
     "path": "/illustrations/words/v-tall.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: tall"
   },
@@ -3229,7 +3229,7 @@
     "ko": "잎",
     "recommendedFileName": "v-leaf.webp",
     "path": "/illustrations/words/v-leaf.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: leaf"
   },
@@ -3240,7 +3240,7 @@
     "ko": "초록",
     "recommendedFileName": "v-green.webp",
     "path": "/illustrations/words/v-green.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: green"
   },
@@ -3251,7 +3251,7 @@
     "ko": "씨앗",
     "recommendedFileName": "v-seed.webp",
     "path": "/illustrations/words/v-seed.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: seed"
   },
@@ -3262,7 +3262,7 @@
     "ko": "화분",
     "recommendedFileName": "v-pot.webp",
     "path": "/illustrations/words/v-pot.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: pot"
   },
@@ -3273,7 +3273,7 @@
     "ko": "식물",
     "recommendedFileName": "v-plant.webp",
     "path": "/illustrations/words/v-plant.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: plant"
   },
@@ -3284,7 +3284,7 @@
     "ko": "풀",
     "recommendedFileName": "v-grass.webp",
     "path": "/illustrations/words/v-grass.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: grass"
   },
@@ -3295,7 +3295,7 @@
     "ko": "정원",
     "recommendedFileName": "v-garden.webp",
     "path": "/illustrations/words/v-garden.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: garden"
   },
@@ -3306,7 +3306,7 @@
     "ko": "뿌리",
     "recommendedFileName": "v-root.webp",
     "path": "/illustrations/words/v-root.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: root"
   },
@@ -3317,7 +3317,7 @@
     "ko": "나뭇가지",
     "recommendedFileName": "v-branch.webp",
     "path": "/illustrations/words/v-branch.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: branch"
   },
@@ -3328,7 +3328,7 @@
     "ko": "의자",
     "recommendedFileName": "v-chair.webp",
     "path": "/illustrations/words/v-chair.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: chair"
   },
@@ -3339,7 +3339,7 @@
     "ko": "책상",
     "recommendedFileName": "v-desk.webp",
     "path": "/illustrations/words/v-desk.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: desk"
   },
@@ -3350,7 +3350,7 @@
     "ko": "등",
     "recommendedFileName": "v-lamp.webp",
     "path": "/illustrations/words/v-lamp.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: lamp"
   },
@@ -3361,7 +3361,7 @@
     "ko": "큰",
     "recommendedFileName": "v-big.webp",
     "path": "/illustrations/words/v-big.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: big"
   },
@@ -3372,7 +3372,7 @@
     "ko": "책장",
     "recommendedFileName": "v-bookshelf.webp",
     "path": "/illustrations/words/v-bookshelf.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: bookshelf"
   },
@@ -3383,7 +3383,7 @@
     "ko": "거울",
     "recommendedFileName": "v-mirror.webp",
     "path": "/illustrations/words/v-mirror.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: mirror"
   },
@@ -3394,7 +3394,7 @@
     "ko": "벽",
     "recommendedFileName": "v-wall.webp",
     "path": "/illustrations/words/v-wall.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: wall"
   },
@@ -3405,7 +3405,7 @@
     "ko": "서랍",
     "recommendedFileName": "v-drawer.webp",
     "path": "/illustrations/words/v-drawer.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: drawer"
   },
@@ -3416,7 +3416,7 @@
     "ko": "옷장",
     "recommendedFileName": "v-closet.webp",
     "path": "/illustrations/words/v-closet.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: closet"
   },
@@ -3427,7 +3427,7 @@
     "ko": "빗",
     "recommendedFileName": "v-comb.webp",
     "path": "/illustrations/words/v-comb.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: comb"
   },
@@ -3438,7 +3438,7 @@
     "ko": "저것들",
     "recommendedFileName": "v-those.webp",
     "path": "/illustrations/words/v-those.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: those"
   },
@@ -3449,7 +3449,7 @@
     "ko": "바구니",
     "recommendedFileName": "v-basket.webp",
     "path": "/illustrations/words/v-basket.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: basket"
   },
@@ -3460,7 +3460,7 @@
     "ko": "~아래에",
     "recommendedFileName": "v-under.webp",
     "path": "/illustrations/words/v-under.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: under"
   },
@@ -3471,7 +3471,7 @@
     "ko": "세면대",
     "recommendedFileName": "v-sink.webp",
     "path": "/illustrations/words/v-sink.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: sink"
   },
@@ -3482,7 +3482,7 @@
     "ko": "우산",
     "recommendedFileName": "v-umbrella.webp",
     "path": "/illustrations/words/v-umbrella.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: umbrella"
   },
@@ -3493,7 +3493,7 @@
     "ko": "열쇠",
     "recommendedFileName": "v-key.webp",
     "path": "/illustrations/words/v-key.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: key"
   },
@@ -3504,7 +3504,7 @@
     "ko": "시계",
     "recommendedFileName": "v-clock.webp",
     "path": "/illustrations/words/v-clock.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: clock"
   },
@@ -3515,7 +3515,7 @@
     "ko": "가위",
     "recommendedFileName": "v-scissors.webp",
     "path": "/illustrations/words/v-scissors.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: scissors"
   },
@@ -3526,7 +3526,7 @@
     "ko": "풀(접착제)",
     "recommendedFileName": "v-glue.webp",
     "path": "/illustrations/words/v-glue.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: glue"
   },
@@ -3537,7 +3537,7 @@
     "ko": "테이프",
     "recommendedFileName": "v-tape.webp",
     "path": "/illustrations/words/v-tape.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: tape"
   },
@@ -3548,7 +3548,7 @@
     "ko": "전화",
     "recommendedFileName": "v-phone.webp",
     "path": "/illustrations/words/v-phone.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: phone"
   },
@@ -3559,7 +3559,7 @@
     "ko": "바지",
     "recommendedFileName": "v-pants.webp",
     "path": "/illustrations/words/v-pants.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: pants"
   },
@@ -3570,7 +3570,7 @@
     "ko": "원피스",
     "recommendedFileName": "v-dress.webp",
     "path": "/illustrations/words/v-dress.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: dress"
   },
@@ -3581,7 +3581,7 @@
     "ko": "예쁜",
     "recommendedFileName": "v-pretty.webp",
     "path": "/illustrations/words/v-pretty.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: pretty"
   },
@@ -3592,7 +3592,7 @@
     "ko": "장화",
     "recommendedFileName": "v-boot.webp",
     "path": "/illustrations/words/v-boot.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: boot"
   },
@@ -3603,7 +3603,7 @@
     "ko": "젖은",
     "recommendedFileName": "v-wet.webp",
     "path": "/illustrations/words/v-wet.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: wet"
   },
@@ -3614,7 +3614,7 @@
     "ko": "장갑",
     "recommendedFileName": "v-glove.webp",
     "path": "/illustrations/words/v-glove.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: glove"
   },
@@ -3625,7 +3625,7 @@
     "ko": "노란",
     "recommendedFileName": "v-yellow.webp",
     "path": "/illustrations/words/v-yellow.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: yellow"
   },
@@ -3636,7 +3636,7 @@
     "ko": "목도리",
     "recommendedFileName": "v-scarf.webp",
     "path": "/illustrations/words/v-scarf.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: scarf"
   },
@@ -3647,7 +3647,7 @@
     "ko": "치마",
     "recommendedFileName": "v-skirt.webp",
     "path": "/illustrations/words/v-skirt.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: skirt"
   },
@@ -3658,7 +3658,7 @@
     "ko": "스웨터",
     "recommendedFileName": "v-sweater.webp",
     "path": "/illustrations/words/v-sweater.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: sweater"
   },
@@ -3669,7 +3669,7 @@
     "ko": "주머니",
     "recommendedFileName": "v-pocket.webp",
     "path": "/illustrations/words/v-pocket.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: pocket"
   },
@@ -3680,7 +3680,7 @@
     "ko": "단추",
     "recommendedFileName": "v-button.webp",
     "path": "/illustrations/words/v-button.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: button"
   },
@@ -3691,7 +3691,7 @@
     "ko": "자동차",
     "recommendedFileName": "v-car.webp",
     "path": "/illustrations/words/v-car.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: car"
   },
@@ -3702,7 +3702,7 @@
     "ko": "넷",
     "recommendedFileName": "v-four.webp",
     "path": "/illustrations/words/v-four.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: four"
   },
@@ -3713,7 +3713,7 @@
     "ko": "바퀴",
     "recommendedFileName": "v-wheel.webp",
     "path": "/illustrations/words/v-wheel.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: wheel"
   },
@@ -3724,7 +3724,7 @@
     "ko": "기차",
     "recommendedFileName": "v-train.webp",
     "path": "/illustrations/words/v-train.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: train"
   },
@@ -3735,7 +3735,7 @@
     "ko": "역",
     "recommendedFileName": "v-station.webp",
     "path": "/illustrations/words/v-station.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: station"
   },
@@ -3746,7 +3746,7 @@
     "ko": "배",
     "recommendedFileName": "v-boat.webp",
     "path": "/illustrations/words/v-boat.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: boat"
   },
@@ -3757,7 +3757,7 @@
     "ko": "자전거",
     "recommendedFileName": "v-bike.webp",
     "path": "/illustrations/words/v-bike.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: bike"
   },
@@ -3768,7 +3768,7 @@
     "ko": "비행기",
     "recommendedFileName": "v-airplane.webp",
     "path": "/illustrations/words/v-airplane.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: airplane"
   },
@@ -3779,7 +3779,7 @@
     "ko": "하늘",
     "recommendedFileName": "v-sky.webp",
     "path": "/illustrations/words/v-sky.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: sky"
   },
@@ -3790,7 +3790,7 @@
     "ko": "트럭",
     "recommendedFileName": "v-truck.webp",
     "path": "/illustrations/words/v-truck.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: truck"
   },
@@ -3801,7 +3801,7 @@
     "ko": "~뒤에",
     "recommendedFileName": "v-behind.webp",
     "path": "/illustrations/words/v-behind.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: behind"
   },
@@ -3812,7 +3812,7 @@
     "ko": "택시",
     "recommendedFileName": "v-taxi.webp",
     "path": "/illustrations/words/v-taxi.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: taxi"
   },
@@ -3823,7 +3823,7 @@
     "ko": "지하철",
     "recommendedFileName": "v-subway.webp",
     "path": "/illustrations/words/v-subway.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: subway"
   },
@@ -3834,7 +3834,7 @@
     "ko": "헬멧",
     "recommendedFileName": "v-helmet.webp",
     "path": "/illustrations/words/v-helmet.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: helmet"
   },
@@ -3845,7 +3845,7 @@
     "ko": "보라",
     "recommendedFileName": "v-purple.webp",
     "path": "/illustrations/words/v-purple.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: purple"
   },
@@ -3856,7 +3856,7 @@
     "ko": "분홍",
     "recommendedFileName": "v-pink.webp",
     "path": "/illustrations/words/v-pink.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: pink"
   },
@@ -3867,7 +3867,7 @@
     "ko": "검은",
     "recommendedFileName": "v-black.webp",
     "path": "/illustrations/words/v-black.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: black"
   },
@@ -3878,7 +3878,7 @@
     "ko": "흰",
     "recommendedFileName": "v-white.webp",
     "path": "/illustrations/words/v-white.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: white"
   },
@@ -3889,7 +3889,7 @@
     "ko": "갈색",
     "recommendedFileName": "v-brown.webp",
     "path": "/illustrations/words/v-brown.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: brown"
   },
@@ -3900,7 +3900,7 @@
     "ko": "회색",
     "recommendedFileName": "v-gray.webp",
     "path": "/illustrations/words/v-gray.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: gray"
   },
@@ -3911,7 +3911,7 @@
     "ko": "많은",
     "recommendedFileName": "v-many.webp",
     "path": "/illustrations/words/v-many.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: many"
   },
@@ -3922,7 +3922,7 @@
     "ko": "셋",
     "recommendedFileName": "v-three.webp",
     "path": "/illustrations/words/v-three.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: three"
   },
@@ -3933,7 +3933,7 @@
     "ko": "다섯",
     "recommendedFileName": "v-five.webp",
     "path": "/illustrations/words/v-five.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: five"
   },
@@ -3944,7 +3944,7 @@
     "ko": "오리",
     "recommendedFileName": "v-duck.webp",
     "path": "/illustrations/words/v-duck.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: duck"
   },
@@ -3955,7 +3955,7 @@
     "ko": "여섯",
     "recommendedFileName": "v-six.webp",
     "path": "/illustrations/words/v-six.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: six"
   },
@@ -3966,7 +3966,7 @@
     "ko": "여덟",
     "recommendedFileName": "v-eight.webp",
     "path": "/illustrations/words/v-eight.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: eight"
   },
@@ -3977,7 +3977,7 @@
     "ko": "크레용",
     "recommendedFileName": "v-crayon.webp",
     "path": "/illustrations/words/v-crayon.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: crayon"
   },
@@ -3988,7 +3988,7 @@
     "ko": "아홉",
     "recommendedFileName": "v-nine.webp",
     "path": "/illustrations/words/v-nine.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: nine"
   },
@@ -3999,7 +3999,7 @@
     "ko": "스티커",
     "recommendedFileName": "v-sticker.webp",
     "path": "/illustrations/words/v-sticker.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: sticker"
   },
@@ -4010,7 +4010,7 @@
     "ko": "세다",
     "recommendedFileName": "v-count.webp",
     "path": "/illustrations/words/v-count.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: count"
   },
@@ -4021,7 +4021,7 @@
     "ko": "하나",
     "recommendedFileName": "v-one.webp",
     "path": "/illustrations/words/v-one.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: one"
   },
@@ -4032,7 +4032,7 @@
     "ko": "영",
     "recommendedFileName": "v-zero.webp",
     "path": "/illustrations/words/v-zero.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: zero"
   },
@@ -4043,7 +4043,7 @@
     "ko": "열하나",
     "recommendedFileName": "v-eleven.webp",
     "path": "/illustrations/words/v-eleven.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: eleven"
   },
@@ -4054,7 +4054,7 @@
     "ko": "열둘",
     "recommendedFileName": "v-twelve.webp",
     "path": "/illustrations/words/v-twelve.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: twelve"
   },
@@ -4065,7 +4065,7 @@
     "ko": "둥근",
     "recommendedFileName": "v-round.webp",
     "path": "/illustrations/words/v-round.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: round"
   },
@@ -4076,7 +4076,7 @@
     "ko": "정사각형",
     "recommendedFileName": "v-square.webp",
     "path": "/illustrations/words/v-square.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: square"
   },
@@ -4087,7 +4087,7 @@
     "ko": "삼각형",
     "recommendedFileName": "v-triangle.webp",
     "path": "/illustrations/words/v-triangle.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: triangle"
   },
@@ -4098,7 +4098,7 @@
     "ko": "연필",
     "recommendedFileName": "v-pencil.webp",
     "path": "/illustrations/words/v-pencil.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: pencil"
   },
@@ -4109,7 +4109,7 @@
     "ko": "짧은",
     "recommendedFileName": "v-short.webp",
     "path": "/illustrations/words/v-short.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: short"
   },
@@ -4120,7 +4120,7 @@
     "ko": "돌",
     "recommendedFileName": "v-stone.webp",
     "path": "/illustrations/words/v-stone.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: stone"
   },
@@ -4131,7 +4131,7 @@
     "ko": "무거운",
     "recommendedFileName": "v-heavy.webp",
     "path": "/illustrations/words/v-heavy.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: heavy"
   },
@@ -4142,7 +4142,7 @@
     "ko": "원",
     "recommendedFileName": "v-circle.webp",
     "path": "/illustrations/words/v-circle.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: circle"
   },
@@ -4153,7 +4153,7 @@
     "ko": "모양",
     "recommendedFileName": "v-shape.webp",
     "path": "/illustrations/words/v-shape.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: shape"
   },
@@ -4164,7 +4164,7 @@
     "ko": "얇은",
     "recommendedFileName": "v-thin.webp",
     "path": "/illustrations/words/v-thin.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: thin"
   },
@@ -4175,7 +4175,7 @@
     "ko": "두꺼운",
     "recommendedFileName": "v-thick.webp",
     "path": "/illustrations/words/v-thick.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: thick"
   },
@@ -4186,7 +4186,7 @@
     "ko": "부드러운",
     "recommendedFileName": "v-soft.webp",
     "path": "/illustrations/words/v-soft.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: soft"
   },
@@ -4197,7 +4197,7 @@
     "ko": "단단한",
     "recommendedFileName": "v-hard.webp",
     "path": "/illustrations/words/v-hard.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: hard"
   },
@@ -4208,7 +4208,7 @@
     "ko": "~사이에",
     "recommendedFileName": "v-between.webp",
     "path": "/illustrations/words/v-between.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: between"
   },
@@ -4219,7 +4219,7 @@
     "ko": "~가까이",
     "recommendedFileName": "v-near.webp",
     "path": "/illustrations/words/v-near.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: near"
   },
@@ -4230,7 +4230,7 @@
     "ko": "~위쪽에",
     "recommendedFileName": "v-above.webp",
     "path": "/illustrations/words/v-above.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: above"
   },
@@ -4241,7 +4241,7 @@
     "ko": "~아래쪽에",
     "recommendedFileName": "v-below.webp",
     "path": "/illustrations/words/v-below.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: below"
   },
@@ -4252,7 +4252,7 @@
     "ko": "~안쪽에",
     "recommendedFileName": "v-inside.webp",
     "path": "/illustrations/words/v-inside.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: inside"
   },
@@ -4263,7 +4263,7 @@
     "ko": "밖에서",
     "recommendedFileName": "v-outside.webp",
     "path": "/illustrations/words/v-outside.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: outside"
   },
@@ -5924,7 +5924,7 @@
     "ko": "다음의",
     "recommendedFileName": "v-next.webp",
     "path": "/illustrations/words/v-next.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 1,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: next"
   },
@@ -8707,7 +8707,7 @@
     "ko": "이건 사과예요.",
     "recommendedFileName": "s32-1.webp",
     "path": "/illustrations/sentences/s32-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This is an apple."
   },
@@ -8718,7 +8718,7 @@
     "ko": "저건 바나나예요.",
     "recommendedFileName": "s32-2.webp",
     "path": "/illustrations/sentences/s32-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: That is a banana."
   },
@@ -8729,7 +8729,7 @@
     "ko": "이것들은 딸기예요.",
     "recommendedFileName": "s32-3.webp",
     "path": "/illustrations/sentences/s32-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: These are strawberries."
   },
@@ -8740,7 +8740,7 @@
     "ko": "레몬은 셔요.",
     "recommendedFileName": "s32-4.webp",
     "path": "/illustrations/sentences/s32-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The lemon is sour."
   },
@@ -8751,7 +8751,7 @@
     "ko": "나는 달콤한 포도를 좋아해요.",
     "recommendedFileName": "s32-5.webp",
     "path": "/illustrations/sentences/s32-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I like sweet grapes."
   },
@@ -8762,7 +8762,7 @@
     "ko": "접시에 빵이 좀 있어요.",
     "recommendedFileName": "s32-6.webp",
     "path": "/illustrations/sentences/s32-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: There is some bread on the plate."
   },
@@ -8773,7 +8773,7 @@
     "ko": "이 수프는 뜨거워요.",
     "recommendedFileName": "s32-7.webp",
     "path": "/illustrations/sentences/s32-7.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This soup is hot."
   },
@@ -8784,7 +8784,7 @@
     "ko": "이건 오렌지 주스예요.",
     "recommendedFileName": "s33-1.webp",
     "path": "/illustrations/sentences/s33-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This is orange juice."
   },
@@ -8795,7 +8795,7 @@
     "ko": "물이 유리컵 안에 있어요.",
     "recommendedFileName": "s33-2.webp",
     "path": "/illustrations/sentences/s33-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The water is in the glass."
   },
@@ -8806,7 +8806,7 @@
     "ko": "우유가 차가워요.",
     "recommendedFileName": "s33-3.webp",
     "path": "/illustrations/sentences/s33-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The milk is cold."
   },
@@ -8817,7 +8817,7 @@
     "ko": "탁자 위에 병이 있어요.",
     "recommendedFileName": "s33-4.webp",
     "path": "/illustrations/sentences/s33-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: There is a bottle on the table."
   },
@@ -8828,7 +8828,7 @@
     "ko": "이 컵은 비어 있어요.",
     "recommendedFileName": "s33-5.webp",
     "path": "/illustrations/sentences/s33-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This cup is empty."
   },
@@ -8839,7 +8839,7 @@
     "ko": "빨대가 있어요.",
     "recommendedFileName": "s33-6.webp",
     "path": "/illustrations/sentences/s33-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I have a straw."
   },
@@ -8850,7 +8850,7 @@
     "ko": "이건 내 곰 인형이에요.",
     "recommendedFileName": "s34-1.webp",
     "path": "/illustrations/sentences/s34-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This is my teddy bear."
   },
@@ -8861,7 +8861,7 @@
     "ko": "저건 로봇이에요.",
     "recommendedFileName": "s34-2.webp",
     "path": "/illustrations/sentences/s34-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: That is a robot."
   },
@@ -8872,7 +8872,7 @@
     "ko": "이것들은 내 블록이에요.",
     "recommendedFileName": "s34-3.webp",
     "path": "/illustrations/sentences/s34-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: These are my blocks."
   },
@@ -8883,7 +8883,7 @@
     "ko": "빨간 공이 있어요.",
     "recommendedFileName": "s34-4.webp",
     "path": "/illustrations/sentences/s34-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I have a red ball."
   },
@@ -8894,7 +8894,7 @@
     "ko": "내 인형은 어디에 있나요?",
     "recommendedFileName": "s34-5.webp",
     "path": "/illustrations/sentences/s34-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Where is my doll?"
   },
@@ -8905,7 +8905,7 @@
     "ko": "연이 상자 안에 있어요.",
     "recommendedFileName": "s34-6.webp",
     "path": "/illustrations/sentences/s34-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The kite is in the box."
   },
@@ -8916,7 +8916,7 @@
     "ko": "선반 위에 퍼즐 두 개가 있어요.",
     "recommendedFileName": "s34-7.webp",
     "path": "/illustrations/sentences/s34-7.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: There are two puzzles on the shelf."
   },
@@ -8927,7 +8927,7 @@
     "ko": "저건 토끼예요.",
     "recommendedFileName": "s35-1.webp",
     "path": "/illustrations/sentences/s35-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: That is a rabbit."
   },
@@ -8938,7 +8938,7 @@
     "ko": "귀가 길어요.",
     "recommendedFileName": "s35-2.webp",
     "path": "/illustrations/sentences/s35-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It has long ears."
   },
@@ -8949,7 +8949,7 @@
     "ko": "고양이 두 마리가 있어요.",
     "recommendedFileName": "s35-3.webp",
     "path": "/illustrations/sentences/s35-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: There are two cats."
   },
@@ -8960,7 +8960,7 @@
     "ko": "강아지가 작아요.",
     "recommendedFileName": "s35-4.webp",
     "path": "/illustrations/sentences/s35-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The dog is small."
   },
@@ -8971,7 +8971,7 @@
     "ko": "새는 날개가 두 개 있어요.",
     "recommendedFileName": "s35-5.webp",
     "path": "/illustrations/sentences/s35-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: A bird has two wings."
   },
@@ -8982,7 +8982,7 @@
     "ko": "물고기는 물속에 있어요.",
     "recommendedFileName": "s35-6.webp",
     "path": "/illustrations/sentences/s35-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The fish is in the water."
   },
@@ -8993,7 +8993,7 @@
     "ko": "코끼리는 코가 길어요.",
     "recommendedFileName": "s35-7.webp",
     "path": "/illustrations/sentences/s35-7.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The elephant has a long trunk."
   },
@@ -9004,7 +9004,7 @@
     "ko": "이건 꽃이에요.",
     "recommendedFileName": "s36-1.webp",
     "path": "/illustrations/sentences/s36-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This is a flower."
   },
@@ -9015,7 +9015,7 @@
     "ko": "나무가 커요.",
     "recommendedFileName": "s36-2.webp",
     "path": "/illustrations/sentences/s36-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The tree is tall."
   },
@@ -9026,7 +9026,7 @@
     "ko": "이 잎들은 초록색이에요.",
     "recommendedFileName": "s36-3.webp",
     "path": "/illustrations/sentences/s36-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: These leaves are green."
   },
@@ -9037,7 +9037,7 @@
     "ko": "화분 안에 씨앗이 있어요.",
     "recommendedFileName": "s36-4.webp",
     "path": "/illustrations/sentences/s36-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: There is a seed in the pot."
   },
@@ -9048,7 +9048,7 @@
     "ko": "식물은 물이 필요해요.",
     "recommendedFileName": "s36-5.webp",
     "path": "/illustrations/sentences/s36-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The plant needs water."
   },
@@ -9059,7 +9059,7 @@
     "ko": "정원에 풀이 보여요.",
     "recommendedFileName": "s36-6.webp",
     "path": "/illustrations/sentences/s36-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I see grass in the garden."
   },
@@ -9070,7 +9070,7 @@
     "ko": "이건 내 침대예요.",
     "recommendedFileName": "s37-1.webp",
     "path": "/illustrations/sentences/s37-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This is my bed."
   },
@@ -9081,7 +9081,7 @@
     "ko": "의자는 책상 옆에 있어요.",
     "recommendedFileName": "s37-2.webp",
     "path": "/illustrations/sentences/s37-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The chair is next to the desk."
   },
@@ -9092,7 +9092,7 @@
     "ko": "탁자 위에 등이 있어요.",
     "recommendedFileName": "s37-3.webp",
     "path": "/illustrations/sentences/s37-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: There is a lamp on the table."
   },
@@ -9103,7 +9103,7 @@
     "ko": "소파가 커요.",
     "recommendedFileName": "s37-4.webp",
     "path": "/illustrations/sentences/s37-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The sofa is big."
   },
@@ -9114,7 +9114,7 @@
     "ko": "책장은 어디에 있나요?",
     "recommendedFileName": "s37-5.webp",
     "path": "/illustrations/sentences/s37-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Where is the bookshelf?"
   },
@@ -9125,7 +9125,7 @@
     "ko": "거울은 벽에 있어요.",
     "recommendedFileName": "s37-6.webp",
     "path": "/illustrations/sentences/s37-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The mirror is on the wall."
   },
@@ -9136,7 +9136,7 @@
     "ko": "이건 빗이에요.",
     "recommendedFileName": "s38-1.webp",
     "path": "/illustrations/sentences/s38-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This is a comb."
   },
@@ -9147,7 +9147,7 @@
     "ko": "저것들은 수건이에요.",
     "recommendedFileName": "s38-2.webp",
     "path": "/illustrations/sentences/s38-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Those are towels."
   },
@@ -9158,7 +9158,7 @@
     "ko": "바구니는 세면대 아래에 있어요.",
     "recommendedFileName": "s38-3.webp",
     "path": "/illustrations/sentences/s38-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The basket is under the sink."
   },
@@ -9169,7 +9169,7 @@
     "ko": "우산이 있어요.",
     "recommendedFileName": "s38-4.webp",
     "path": "/illustrations/sentences/s38-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I have an umbrella."
   },
@@ -9180,7 +9180,7 @@
     "ko": "내 열쇠는 어디에 있나요?",
     "recommendedFileName": "s38-5.webp",
     "path": "/illustrations/sentences/s38-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Where is my key?"
   },
@@ -9191,7 +9191,7 @@
     "ko": "시계가 벽에 있어요.",
     "recommendedFileName": "s38-6.webp",
     "path": "/illustrations/sentences/s38-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The clock is on the wall."
   },
@@ -9202,7 +9202,7 @@
     "ko": "이건 내 빨간 모자예요.",
     "recommendedFileName": "s39-1.webp",
     "path": "/illustrations/sentences/s39-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This is my red hat."
   },
@@ -9213,7 +9213,7 @@
     "ko": "이건 내 파란 바지예요.",
     "recommendedFileName": "s39-2.webp",
     "path": "/illustrations/sentences/s39-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: These are my blue pants."
   },
@@ -9224,7 +9224,7 @@
     "ko": "원피스가 예뻐요.",
     "recommendedFileName": "s39-3.webp",
     "path": "/illustrations/sentences/s39-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The dress is pretty."
   },
@@ -9235,7 +9235,7 @@
     "ko": "내 장화가 젖었어요.",
     "recommendedFileName": "s39-4.webp",
     "path": "/illustrations/sentences/s39-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My boots are wet."
   },
@@ -9246,7 +9246,7 @@
     "ko": "내 장갑은 어디에 있나요?",
     "recommendedFileName": "s39-5.webp",
     "path": "/illustrations/sentences/s39-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Where are my gloves?"
   },
@@ -9257,7 +9257,7 @@
     "ko": "그 아이는 노란 목도리가 있어요.",
     "recommendedFileName": "s39-6.webp",
     "path": "/illustrations/sentences/s39-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: She has a yellow scarf."
   },
@@ -9268,7 +9268,7 @@
     "ko": "저건 버스예요.",
     "recommendedFileName": "s40-1.webp",
     "path": "/illustrations/sentences/s40-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: That is a bus."
   },
@@ -9279,7 +9279,7 @@
     "ko": "자동차는 바퀴가 네 개예요.",
     "recommendedFileName": "s40-2.webp",
     "path": "/illustrations/sentences/s40-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The car has four wheels."
   },
@@ -9290,7 +9290,7 @@
     "ko": "역에 기차가 있어요.",
     "recommendedFileName": "s40-3.webp",
     "path": "/illustrations/sentences/s40-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: There is a train at the station."
   },
@@ -9301,7 +9301,7 @@
     "ko": "배는 물 위에 있어요.",
     "recommendedFileName": "s40-4.webp",
     "path": "/illustrations/sentences/s40-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The boat is on the water."
   },
@@ -9312,7 +9312,7 @@
     "ko": "이건 내 자전거예요.",
     "recommendedFileName": "s40-5.webp",
     "path": "/illustrations/sentences/s40-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This is my bike."
   },
@@ -9323,7 +9323,7 @@
     "ko": "비행기가 하늘에 있어요.",
     "recommendedFileName": "s40-6.webp",
     "path": "/illustrations/sentences/s40-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The airplane is in the sky."
   },
@@ -9334,7 +9334,7 @@
     "ko": "트럭이 자동차 뒤에 있어요.",
     "recommendedFileName": "s40-7.webp",
     "path": "/illustrations/sentences/s40-7.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The truck is behind the car."
   },
@@ -9345,7 +9345,7 @@
     "ko": "무슨 색이니?",
     "recommendedFileName": "s41-1.webp",
     "path": "/illustrations/sentences/s41-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What color is it?"
   },
@@ -9356,7 +9356,7 @@
     "ko": "빨간색이에요.",
     "recommendedFileName": "s41-2.webp",
     "path": "/illustrations/sentences/s41-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It's red."
   },
@@ -9367,7 +9367,7 @@
     "ko": "내 가방은 보라색이에요.",
     "recommendedFileName": "s41-3.webp",
     "path": "/illustrations/sentences/s41-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My bag is purple."
   },
@@ -9378,7 +9378,7 @@
     "ko": "하늘은 파란색이에요.",
     "recommendedFileName": "s41-4.webp",
     "path": "/illustrations/sentences/s41-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The sky is blue."
   },
@@ -9389,7 +9389,7 @@
     "ko": "이 꽃은 분홍색이에요.",
     "recommendedFileName": "s41-5.webp",
     "path": "/illustrations/sentences/s41-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This flower is pink."
   },
@@ -9400,7 +9400,7 @@
     "ko": "고양이는 검은색과 흰색이에요.",
     "recommendedFileName": "s41-6.webp",
     "path": "/illustrations/sentences/s41-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The cat is black and white."
   },
@@ -9411,7 +9411,7 @@
     "ko": "나는 갈색 곰이 좋아요.",
     "recommendedFileName": "s41-7.webp",
     "path": "/illustrations/sentences/s41-7.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I like the brown bear."
   },
@@ -9422,7 +9422,7 @@
     "ko": "사과가 몇 개 있니?",
     "recommendedFileName": "s42-1.webp",
     "path": "/illustrations/sentences/s42-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: How many apples do you have?"
   },
@@ -9433,7 +9433,7 @@
     "ko": "사과 세 개가 있어요.",
     "recommendedFileName": "s42-2.webp",
     "path": "/illustrations/sentences/s42-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I have three apples."
   },
@@ -9444,7 +9444,7 @@
     "ko": "오리 다섯 마리가 있어요.",
     "recommendedFileName": "s42-3.webp",
     "path": "/illustrations/sentences/s42-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: There are five ducks."
   },
@@ -9455,7 +9455,7 @@
     "ko": "새 여섯 마리가 보여요.",
     "recommendedFileName": "s42-4.webp",
     "path": "/illustrations/sentences/s42-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I see six birds."
   },
@@ -9466,7 +9466,7 @@
     "ko": "상자에 크레용 여덟 개가 있어요.",
     "recommendedFileName": "s42-5.webp",
     "path": "/illustrations/sentences/s42-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: There are eight crayons in the box."
   },
@@ -9477,7 +9477,7 @@
     "ko": "스티커 아홉 개가 있어요.",
     "recommendedFileName": "s42-6.webp",
     "path": "/illustrations/sentences/s42-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I have nine stickers."
   },
@@ -9488,7 +9488,7 @@
     "ko": "열까지 세어 보자.",
     "recommendedFileName": "s42-7.webp",
     "path": "/illustrations/sentences/s42-7.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Let's count to ten."
   },
@@ -9499,7 +9499,7 @@
     "ko": "작고 둥글어요.",
     "recommendedFileName": "s43-1.webp",
     "path": "/illustrations/sentences/s43-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It's small and round."
   },
@@ -9510,7 +9510,7 @@
     "ko": "이건 정사각형이에요.",
     "recommendedFileName": "s43-2.webp",
     "path": "/illustrations/sentences/s43-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This is a square."
   },
@@ -9521,7 +9521,7 @@
     "ko": "저건 삼각형이에요.",
     "recommendedFileName": "s43-3.webp",
     "path": "/illustrations/sentences/s43-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: That is a triangle."
   },
@@ -9532,7 +9532,7 @@
     "ko": "상자가 커요.",
     "recommendedFileName": "s43-4.webp",
     "path": "/illustrations/sentences/s43-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The box is big."
   },
@@ -9543,7 +9543,7 @@
     "ko": "연필이 짧아요.",
     "recommendedFileName": "s43-5.webp",
     "path": "/illustrations/sentences/s43-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The pencil is short."
   },
@@ -9554,7 +9554,7 @@
     "ko": "이 돌은 무거워요.",
     "recommendedFileName": "s43-6.webp",
     "path": "/illustrations/sentences/s43-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This stone is heavy."
   },
@@ -9565,7 +9565,7 @@
     "ko": "동그라미는 주황색이에요.",
     "recommendedFileName": "s43-7.webp",
     "path": "/illustrations/sentences/s43-7.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The circle is orange."
   },
@@ -9576,7 +9576,7 @@
     "ko": "공이 탁자 아래에 있어요.",
     "recommendedFileName": "s44-1.webp",
     "path": "/illustrations/sentences/s44-1.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The ball is under the table."
   },
@@ -9587,7 +9587,7 @@
     "ko": "책상 위에 책이 있어요.",
     "recommendedFileName": "s44-2.webp",
     "path": "/illustrations/sentences/s44-2.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: There is a book on the desk."
   },
@@ -9598,7 +9598,7 @@
     "ko": "내 가방은 어디에 있나요?",
     "recommendedFileName": "s44-3.webp",
     "path": "/illustrations/sentences/s44-3.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Where is my bag?"
   },
@@ -9609,7 +9609,7 @@
     "ko": "고양이가 문 뒤에 있어요.",
     "recommendedFileName": "s44-4.webp",
     "path": "/illustrations/sentences/s44-4.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The cat is behind the door."
   },
@@ -9620,7 +9620,7 @@
     "ko": "신발은 침대 옆에 있어요.",
     "recommendedFileName": "s44-5.webp",
     "path": "/illustrations/sentences/s44-5.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The shoes are next to the bed."
   },
@@ -9631,7 +9631,7 @@
     "ko": "장난감이 상자들 사이에 있어요.",
     "recommendedFileName": "s44-6.webp",
     "path": "/illustrations/sentences/s44-6.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 4,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The toy is between the boxes."
   },
@@ -12513,7 +12513,7 @@
     "ko": "여러 가지 음식과 과일을 알아봐요.",
     "recommendedFileName": "u32.webp",
     "path": "/illustrations/units/u32.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 여러 가지 음식과 과일을 알아봐요."
   },
@@ -12524,7 +12524,7 @@
     "ko": "컵에 담긴 음료를 살펴봐요.",
     "recommendedFileName": "u33.webp",
     "path": "/illustrations/units/u33.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 컵에 담긴 음료를 살펴봐요."
   },
@@ -12535,7 +12535,7 @@
     "ko": "좋아하는 장난감을 찾아요.",
     "recommendedFileName": "u34.webp",
     "path": "/illustrations/units/u34.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 좋아하는 장난감을 찾아요."
   },
@@ -12546,7 +12546,7 @@
     "ko": "동물의 생김새를 살펴봐요.",
     "recommendedFileName": "u35.webp",
     "path": "/illustrations/units/u35.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 동물의 생김새를 살펴봐요."
   },
@@ -12557,7 +12557,7 @@
     "ko": "작은 씨앗과 꽃을 관찰해요.",
     "recommendedFileName": "u36.webp",
     "path": "/illustrations/units/u36.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 작은 씨앗과 꽃을 관찰해요."
   },
@@ -12568,7 +12568,7 @@
     "ko": "집 안의 가구와 위치를 말해요.",
     "recommendedFileName": "u37.webp",
     "path": "/illustrations/units/u37.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 집 안의 가구와 위치를 말해요."
   },
@@ -12579,7 +12579,7 @@
     "ko": "매일 사용하는 물건을 알아봐요.",
     "recommendedFileName": "u38.webp",
     "path": "/illustrations/units/u38.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 매일 사용하는 물건을 알아봐요."
   },
@@ -12590,7 +12590,7 @@
     "ko": "옷의 색과 모양을 말해요.",
     "recommendedFileName": "u39.webp",
     "path": "/illustrations/units/u39.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 옷의 색과 모양을 말해요."
   },
@@ -12601,7 +12601,7 @@
     "ko": "길에서 만나는 탈것을 알아봐요.",
     "recommendedFileName": "u40.webp",
     "path": "/illustrations/units/u40.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 길에서 만나는 탈것을 알아봐요."
   },
@@ -12612,7 +12612,7 @@
     "ko": "주변의 여러 색깔을 찾아봐요.",
     "recommendedFileName": "u41.webp",
     "path": "/illustrations/units/u41.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 주변의 여러 색깔을 찾아봐요."
   },
@@ -12623,7 +12623,7 @@
     "ko": "물건이 몇 개인지 세어 봐요.",
     "recommendedFileName": "u42.webp",
     "path": "/illustrations/units/u42.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 물건이 몇 개인지 세어 봐요."
   },
@@ -12634,7 +12634,7 @@
     "ko": "크기와 모양을 비교하며 살펴봐요.",
     "recommendedFileName": "u43.webp",
     "path": "/illustrations/units/u43.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 크기와 모양을 비교하며 살펴봐요."
   },
@@ -12645,7 +12645,7 @@
     "ko": "숨은 물건의 위치를 찾아요.",
     "recommendedFileName": "u44.webp",
     "path": "/illustrations/units/u44.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 2,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 숨은 물건의 위치를 찾아요."
   },
@@ -13382,7 +13382,7 @@
     "ko": "",
     "recommendedFileName": "d32.webp",
     "path": "/illustrations/dialogues/d32.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 음식과 과일"
   },
@@ -13393,7 +13393,7 @@
     "ko": "",
     "recommendedFileName": "d33.webp",
     "path": "/illustrations/dialogues/d33.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 음료"
   },
@@ -13404,7 +13404,7 @@
     "ko": "",
     "recommendedFileName": "d34.webp",
     "path": "/illustrations/dialogues/d34.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 장난감"
   },
@@ -13415,7 +13415,7 @@
     "ko": "",
     "recommendedFileName": "d35.webp",
     "path": "/illustrations/dialogues/d35.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 동물"
   },
@@ -13426,7 +13426,7 @@
     "ko": "",
     "recommendedFileName": "d36.webp",
     "path": "/illustrations/dialogues/d36.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 식물"
   },
@@ -13437,7 +13437,7 @@
     "ko": "",
     "recommendedFileName": "d37.webp",
     "path": "/illustrations/dialogues/d37.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 가구"
   },
@@ -13448,7 +13448,7 @@
     "ko": "",
     "recommendedFileName": "d38.webp",
     "path": "/illustrations/dialogues/d38.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 생활용품"
   },
@@ -13459,7 +13459,7 @@
     "ko": "",
     "recommendedFileName": "d39.webp",
     "path": "/illustrations/dialogues/d39.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 옷"
   },
@@ -13470,7 +13470,7 @@
     "ko": "",
     "recommendedFileName": "d40.webp",
     "path": "/illustrations/dialogues/d40.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 교통수단"
   },
@@ -13481,7 +13481,7 @@
     "ko": "",
     "recommendedFileName": "d41.webp",
     "path": "/illustrations/dialogues/d41.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 색깔"
   },
@@ -13492,7 +13492,7 @@
     "ko": "",
     "recommendedFileName": "d42.webp",
     "path": "/illustrations/dialogues/d42.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 숫자와 수량"
   },
@@ -13503,7 +13503,7 @@
     "ko": "",
     "recommendedFileName": "d43.webp",
     "path": "/illustrations/dialogues/d43.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 크기와 모양"
   },
@@ -13514,7 +13514,7 @@
     "ko": "",
     "recommendedFileName": "d44.webp",
     "path": "/illustrations/dialogues/d44.webp",
-    "status": "missing",
+    "status": "ready",
     "priority": 3,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: 사물의 위치"
   },

@@ -44,5 +44,458 @@
       "lemonade",
       "chocolate"
     ]
+  },
+  "l4-words-03": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "robot",
+      "block",
+      "red",
+      "ball",
+      null,
+      "doll",
+      "kite",
+      "puzzle",
+      "marble",
+      "balloon",
+      "rabbit",
+      "long",
+      "cat",
+      "dog",
+      "bird",
+      "wing"
+    ]
+  },
+  "l4-words-04": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "fish",
+      "elephant",
+      "trunk",
+      "horse",
+      "cow",
+      "pig",
+      "sheep",
+      "goat",
+      "lion",
+      "tiger",
+      "monkey",
+      "giraffe",
+      "zebra",
+      "snake",
+      "frog",
+      "butterfly"
+    ]
+  },
+  "l4-words-05": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "bee",
+      "ant",
+      "turtle",
+      "flower",
+      "tree",
+      "tall",
+      "leaf",
+      "green",
+      "seed",
+      "pot",
+      "plant",
+      "grass",
+      "garden",
+      "root",
+      "branch",
+      "chair"
+    ]
+  },
+  "l4-words-06": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "desk",
+      "lamp",
+      "big",
+      "bookshelf",
+      "mirror",
+      "wall",
+      "drawer",
+      "closet",
+      "comb",
+      "those",
+      "basket",
+      "under",
+      "sink",
+      "umbrella",
+      "key",
+      "clock"
+    ]
+  },
+  "l4-words-07": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "scissors",
+      "glue",
+      "tape",
+      "phone",
+      "pants",
+      "dress",
+      "pretty",
+      "boot",
+      "wet",
+      "glove",
+      "yellow",
+      "scarf",
+      "skirt",
+      "sweater",
+      "pocket",
+      "button"
+    ]
+  },
+  "l4-words-08": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "car",
+      null,
+      "wheel",
+      "train",
+      "station",
+      "boat",
+      "bike",
+      "airplane",
+      "sky",
+      "truck",
+      "behind",
+      "taxi",
+      "subway",
+      "helmet",
+      "purple",
+      "pink"
+    ]
+  },
+  "l4-words-09": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "black",
+      "white",
+      "brown",
+      "gray",
+      "many",
+      "three",
+      "five",
+      "duck",
+      "six",
+      "eight",
+      "crayon",
+      "nine",
+      "sticker",
+      "count",
+      null,
+      "zero"
+    ]
+  },
+  "l4-words-10": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "eleven",
+      "twelve",
+      "round",
+      "square",
+      "triangle",
+      "pencil",
+      "short",
+      "stone",
+      "heavy",
+      "circle",
+      "shape",
+      "thin",
+      "thick",
+      "soft",
+      "hard",
+      "between"
+    ]
+  },
+  "l4-words-11": {
+    "type": "words",
+    "rows": 4,
+    "cols": 4,
+    "cells": [
+      "near",
+      "above",
+      null,
+      "inside",
+      "outside",
+      "next",
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "l4-sentences-01": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s32-1",
+      "s32-2",
+      "s32-3",
+      "s32-4",
+      "s32-5",
+      "s32-6",
+      "s32-7",
+      "s33-1",
+      "s33-2"
+    ]
+  },
+  "l4-sentences-02": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s33-3",
+      "s33-4",
+      "s33-5",
+      "s33-6",
+      "s34-1",
+      "s34-2",
+      "s34-3",
+      "s34-4",
+      null
+    ]
+  },
+  "l4-sentences-03": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s34-6",
+      "s34-7",
+      "s35-1",
+      "s35-2",
+      "s35-3",
+      "s35-4",
+      "s35-5",
+      "s35-6",
+      "s35-7"
+    ]
+  },
+  "l4-sentences-04": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s36-1",
+      "s36-2",
+      "s36-3",
+      "s36-4",
+      "s36-5",
+      "s36-6",
+      "s37-1",
+      "s37-2",
+      "s37-3"
+    ]
+  },
+  "l4-sentences-05": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s37-4",
+      "s37-5",
+      "s37-6",
+      "s38-1",
+      "s38-2",
+      "s38-3",
+      "s38-4",
+      null,
+      "s38-6"
+    ]
+  },
+  "l4-sentences-06": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s39-1",
+      "s39-2",
+      "s39-3",
+      "s39-4",
+      "s39-5",
+      "s39-6",
+      "s40-1",
+      null,
+      "s40-3"
+    ]
+  },
+  "l4-sentences-07": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s40-4",
+      "s40-5",
+      "s40-6",
+      "s40-7",
+      "s41-1",
+      "s41-2",
+      "s41-3",
+      "s41-4",
+      "s41-5"
+    ]
+  },
+  "l4-sentences-08": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s41-6",
+      "s41-7",
+      "s42-1",
+      "s42-2",
+      "s42-3",
+      "s42-4",
+      "s42-5",
+      "s42-6",
+      "s42-7"
+    ]
+  },
+  "l4-sentences-09": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "s43-1",
+      "s43-2",
+      "s43-3",
+      "s43-4",
+      "s43-5",
+      "s43-6",
+      "s43-7",
+      "s44-1",
+      "s44-2"
+    ]
+  },
+  "l4-sentences-10": {
+    "type": "sentences",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      null,
+      "s44-4",
+      "s44-5",
+      "s44-6",
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "l4-units-01": {
+    "type": "units",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "u32",
+      "u33",
+      "u34",
+      "u35",
+      "u36",
+      "u37",
+      "u38",
+      "u39",
+      "u40"
+    ]
+  },
+  "l4-units-02": {
+    "type": "units",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "u41",
+      "u42",
+      "u43",
+      "u44",
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "l4-dialogues-01": {
+    "type": "dialogues",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "d32",
+      "d33",
+      "d34",
+      "d35",
+      "d36",
+      "d37",
+      "d38",
+      "d39",
+      "d40"
+    ]
+  },
+  "l4-dialogues-02": {
+    "type": "dialogues",
+    "rows": 3,
+    "cols": 3,
+    "cells": [
+      "d41",
+      "d42",
+      "d43",
+      "d44",
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "l4-words-corrections": {
+    "type": "words",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "where",
+      "four",
+      "one",
+      "below"
+    ]
+  },
+  "l4-sentences-corrections": {
+    "type": "sentences",
+    "rows": 2,
+    "cols": 2,
+    "cells": [
+      "s34-5",
+      "s40-2",
+      "s38-5",
+      "s44-3"
+    ]
   }
 }
