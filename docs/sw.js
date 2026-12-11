@@ -1,7 +1,7 @@
 const cachePrefix = 'english-garden-shell-';
-const cacheName = cachePrefix + '14032790d60d2489';
+const cacheName = cachePrefix + '967153c7bd214775';
 const root = self.registration.scope;
-const shellUrls = new Set(["./", "./index.html", "./manifest.webmanifest", "./assets/index-BEp4rVb4.css", "./assets/index-COD44sR6.js", "./icons/apple-192.png", "./icons/apple-512.png"].map(path => new URL(path, root).href));
+const shellUrls = new Set(["./", "./index.html", "./manifest.webmanifest", "./assets/index-Bc8zzwY1.css", "./assets/index-gOCbBo6W.js", "./icons/apple-192.png", "./icons/apple-512.png"].map(path => new URL(path, root).href));
 
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache =>
