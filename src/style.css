@@ -133,7 +133,7 @@ html:has(dialog[open]) {
   .learning-card { padding-inline: 49px; }
 }
 @media (orientation: portrait) and (min-width: 600px) {
-  main:has(.lesson-view) { padding-block: 12px; }
+  main:has(.lesson-view, .dialogue-layout) { padding-block: 12px; }
   main:has(.lesson-view) > footer { display: none; }
   .lesson-view .steps { margin: 10px 0 12px; }
   .lesson-view .steps button { gap: 4px; padding: 6px 1px; }
@@ -149,14 +149,14 @@ html:has(dialog[open]) {
 .spoken-option { display: flex; justify-content: space-between; align-items: center; gap: 6px; background: #fffdf8; border: 1px solid #e5e8db; border-radius: 12px; padding-inline: 8px; }
 .spoken-option > button.spoken-english { background: transparent; padding: 8px 3px; }
 @media (orientation: portrait) and (min-width: 600px) {
-  .lesson-view .dialogue-layout { grid-template-columns: minmax(145px, .75fr) minmax(0, 1.5fr); gap: 12px; margin-bottom: 0; align-items: start; }
-  .lesson-view .dialogue-side { display: block; padding: 12px; position: static; min-width: 0; }
-  .lesson-view .dialogue-side h2 { margin: 5px 0; }
-  .lesson-view .bubbles { gap: 6px; }
-  .lesson-view .bubble { width: 96%; padding: 6px 10px; }
-  .lesson-view .bubble p { margin-top: 2px; }
-  .lesson-view .role-card { margin-top: 8px; padding: 10px; }
-  .lesson-view .role-card h3 { margin: 5px 0; }
+  .dialogue-layout { grid-template-columns: minmax(145px, .75fr) minmax(0, 1.5fr); gap: 12px; margin-bottom: 0; align-items: start; }
+  .dialogue-layout .dialogue-side { display: block; padding: 12px; position: static; min-width: 0; }
+  .dialogue-layout .dialogue-side h2 { margin: 5px 0; }
+  .dialogue-layout .bubbles { gap: 6px; }
+  .dialogue-layout .bubble { width: 96%; padding: 6px 10px; }
+  .dialogue-layout .bubble p { margin-top: 2px; }
+  .dialogue-layout .role-card { margin-top: 8px; padding: 10px; }
+  .dialogue-layout .role-card h3 { margin: 5px 0; }
 }
 .unit-card-open { display: block; width: 100%; padding: 0; text-align: inherit; }
 .unit-preview { padding: 0 14px 12px; }
