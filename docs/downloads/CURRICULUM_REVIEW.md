@@ -25,7 +25,7 @@
 ## 전체 단원 및 신규·복습 어휘
 ### u01 · 배고플 때
 배가 고파 간식을 먹고 싶어요.
-- 신규 어휘: hungry, food, apple, bread, eat, want, I, be, a, some, you, to
+- 신규 어휘: hungry, food, apple, bread, eat, want, I, a, some, you
 - 복습 어휘: 
 - 새 패턴: p01, p02, p03, p05
 - 듣기로 먼저 노출: 없음

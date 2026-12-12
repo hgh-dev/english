@@ -155,11 +155,9 @@
         "v-eat",
         "v-want",
         "v-i",
-        "v-be",
         "v-a",
         "v-some",
-        "v-you",
-        "v-to"
+        "v-you"
       ],
       "reviewVocabIds": [],
       "newPatternIds": [
@@ -7590,14 +7588,6 @@
           "essential": false
         }
       ],
-      "lessonUsage": {
-        "u01": {
-          "en": "I'm hungry.",
-          "ko": "배고파요.",
-          "note": "I'm은 I am을 줄인 말이에요. am은 be가 I와 함께 쓰일 때의 모양이에요.",
-          "sentenceId": "s01-1"
-        }
-      },
       "image": "/illustrations/words/v-be.webp",
       "imageAlt": "이다/있다",
       "imageUrl": "/illustrations/words/v-be.webp",
@@ -29711,14 +29701,6 @@
           "essential": false
         }
       ],
-      "lessonUsage": {
-        "u01": {
-          "en": "I want to eat.",
-          "ko": "먹고 싶어요.",
-          "note": "want to 뒤에 하고 싶은 행동을 붙여요. want to eat은 ‘먹고 싶다’예요.",
-          "sentenceId": "s01-4"
-        }
-      },
       "image": "/illustrations/words/v-to.webp",
       "imageAlt": "~하기위해",
       "imageUrl": "/illustrations/words/v-to.webp",
