@@ -158,7 +158,28 @@ expansion_art={example['id']:example for example in expansion_examples}
 for pattern in patterns:
  for mode,examples in pattern['expansions'].items():
   pattern['expansions'][mode]=[expansion_art[f'{pattern["id"]}-{mode}-{i}'] for i in range(1,len(examples)+1)]
-data=dict(schemaVersion=1,contentVersion='2026.12.2',levels=[{'id':i+1,'title':x,'emoji':icons[i],'unitIds':[u['id'] for u in units if u['level']==i+1]} for i,x in enumerate(names)],units=units,vocabulary=vocab,sentences=sentences,patterns=patterns,applications=applications,dialogues=dialogues,chunks=chunks,mediaPolicy={'voice':'en-US device TTS; voice availability depends on device','illustrations':'Missing images use explicit placeholders.','recording':False},reviewStatus='editorial-review-required')
+# A function word is shown only with an explicitly selected sense and example.
+contextual_vocabulary=[]
+context_ids=set()
+units_by_id={unit['id']:unit for unit in units}
+sentences_by_id={sentence['id']:sentence for sentence in sentences}
+vocab_by_id={word['id']:word for word in vocab}
+for line in (root/'content/contextual-vocabulary.txt').read_text().splitlines():
+ if not line.strip() or line.startswith('#'):continue
+ unit_id,word_id,meaning,sentence_id,*example=line.split('|')
+ word=vocab_by_id[word_id]
+ sentence=sentences_by_id[sentence_id]
+ entry_id=f'{unit_id}-{word_id}'
+ if entry_id in context_ids or sentence_id not in units_by_id[unit_id]['sentenceIds'] or len(example) not in {0,2}:
+  raise ValueError(f'Invalid contextual vocabulary entry: {line}')
+ en,ko=example or (sentence['en'],sentence['ko'])
+ if not re.search(r'\b'+re.escape(word['en'])+r'\b',en,re.IGNORECASE):
+  raise ValueError(f'Context example is missing its headword: {line}')
+ context_ids.add(entry_id)
+ contextual_vocabulary.append(dict(id=entry_id,baseId=word_id,firstUnit=unit_id,level=units_by_id[unit_id]['level'],
+  en=word['en'],ko=meaning,forms=[],exampleEn=en,exampleKo=ko,image=sentence['image'],
+  imageAlt=sentence['imageAlt'],imageStatus=sentence['imageStatus']))
+data=dict(schemaVersion=1,contentVersion='2026.12.2',levels=[{'id':i+1,'title':x,'emoji':icons[i],'unitIds':[u['id'] for u in units if u['level']==i+1]} for i,x in enumerate(names)],units=units,vocabulary=vocab,contextualVocabulary=contextual_vocabulary,sentences=sentences,patterns=patterns,applications=applications,dialogues=dialogues,chunks=chunks,mediaPolicy={'voice':'en-US device TTS; voice availability depends on device','illustrations':'Missing images use explicit placeholders.','recording':False},reviewStatus='editorial-review-required')
 (root/'src/content.json').write_text(json.dumps(data,ensure_ascii=False,indent=2))
 (root/'public/media-manifest.json').write_text(json.dumps(assets,ensure_ascii=False,indent=2))
 print({k:len(data[k]) for k in ['levels','units','vocabulary','sentences','patterns','applications','dialogues','chunks']})

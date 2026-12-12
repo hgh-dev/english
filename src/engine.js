@@ -77,6 +77,15 @@ export function validateContent(data){
  if(errors.length)return errors;
  const ids=new Set();for(const k of groups)for(const item of data[k]){if(!item||typeof item.id!=='string'&&k!=='levels'){errors.push(`${k}: ID가 없습니다.`);continue;}if(ids.has(item.id))errors.push(`중복 ID: ${item.id}`);ids.add(item.id);}
  const sets=Object.fromEntries(groups.map(k=>[k,new Set(data[k].map(x=>x.id))]));
+ if(data.contextualVocabulary!==undefined){
+  if(!Array.isArray(data.contextualVocabulary))errors.push('contextualVocabulary: 배열이 필요합니다.');
+  else for(const word of data.contextualVocabulary){
+   if(!word||typeof word.id!=='string'||ids.has(word.id)||!sets.vocabulary.has(word.baseId)||!sets.units.has(word.firstUnit)||
+      !Array.isArray(word.forms)||['en','ko','exampleEn','exampleKo'].some(key=>typeof word[key]!=='string'||!word[key].trim())){
+    errors.push('문장 속 단어: 기본형, 단원 또는 예문 오류');
+   }else ids.add(word.id);
+  }
+ }
  const check=(id,list,key)=>{if(!Array.isArray(list)){errors.push(`${id}: ${key} 목록 오류`);return;}for(const ref of list)if(!sets[key].has(ref))errors.push(`${id}: ${key} 참조 ${ref} 없음`);};
  for(const s of [...data.sentences,...data.applications]){if(!s.en?.trim()||!s.ko?.trim())errors.push(`${s.id}: 영어/번역 누락`);check(s.id,s.vocabIds,'vocabulary');check(s.id,s.patternIds,'patterns');if(!sets.units.has(s.firstUnit))errors.push(`${s.id}: 최초 단원 오류`);if(!s.prerequisites||!Array.isArray(s.prerequisites.vocabIds)||!Array.isArray(s.prerequisites.patternIds))errors.push(`${s.id}: 선행 학습 누락`);else {check(s.id,s.prerequisites.vocabIds,'vocabulary');check(s.id,s.prerequisites.patternIds,'patterns');}}
  for(const u of data.units){if(!u.title||!u.context||!sets.levels.has(u.level))errors.push(`${u.id}: 단원 정보 오류`);for(const [field,key] of [['sentenceIds','sentences'],['productiveSentenceIds','sentences'],['receptiveSentenceIds','sentences'],['newVocabIds','vocabulary'],['reviewVocabIds','vocabulary'],['newPatternIds','patterns'],['reviewPatternIds','patterns'],['prerequisiteUnitIds','units']])check(u.id,u[field],key);if(!sets.dialogues.has(u.dialogueId))errors.push(`${u.id}: 대화 누락`);}
