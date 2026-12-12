@@ -47,7 +47,17 @@ test('learning chunks preserve the original text and reviewed meaning boundaries
   }
   const chunksByText = new Map(data.sentences.map(({en, chunks}) => [en, chunks]));
   assert.deepEqual(chunksByText.get("I'm hungry."), ["I'm hungry."]);
-  assert.deepEqual(chunksByText.get('I want to eat.'), ['I want to', 'eat.']);
+  assert.deepEqual(chunksByText.get('I want to eat.'), ['I want', 'to eat.']);
+  assert.deepEqual(chunksByText.get('I want an apple.'), ['I want', 'an apple.']);
+  assert.deepEqual(chunksByText.get('I need to pee.'), ['I need', 'to pee.']);
+  assert.deepEqual(chunksByText.get('I need a cup.'), ['I need', 'a cup.']);
+  assert.deepEqual(chunksByText.get('Would you like to join us?'), ['Would you like', 'to join us?']);
+  assert.deepEqual(chunksByText.get("It's time to get up."), ["It's time", 'to get up.']);
+  assert.deepEqual(chunksByText.get("It's time for dinner."), ["It's time", 'for dinner.']);
+  assert.deepEqual(chunksByText.get('How do I get to the park?'), ['How do I get', 'to the park?']);
+  assert.deepEqual(chunksByText.get('I get out of bed.'), ['I get out of bed.']);
+  assert.deepEqual(chunksByText.get('I will see you on Friday.'), ['I will', 'see you', 'on Friday.']);
+  assert.deepEqual(chunksByText.get("I'm going to make a cake."), ["I'm going to", 'make a cake.']);
   assert.deepEqual(chunksByText.get("I don't like spicy food."), ["I don't like", 'spicy food.']);
   assert.deepEqual(chunksByText.get("I'm drinking water because I'm thirsty."), [
     "I'm drinking water", "because I'm thirsty.",

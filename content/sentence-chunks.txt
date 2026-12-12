@@ -3,34 +3,34 @@
 # 이유 절과 시간·장소 구절은 내부를 자르지 않는다. 여기 없는 문장은 통째로 읽는다.
 I want | an apple.
 I want | some bread.
-I want to | eat.
+I want | to eat.
 I want | some water.
 I need | a cup.
-I want to | sleep.
+I want | to sleep.
 I need | a pillow.
 I want | my teddy bear.
-I want to | rest.
+I want | to rest.
 I need | a break.
-I want to | sit down.
-I need to | pee.
-I need to | use the bathroom.
+I want | to sit down.
+I need | to pee.
+I need | to use the bathroom.
 I need | some toilet paper.
-I want to | wash my hands.
+I want | to wash my hands.
 I need | help.
 I need | a tissue.
 I want | my mom.
-I want to | smile.
+I want | to smile.
 I want | a hug.
 I'm so happy | today.
-I want to | cry.
+I want | to cry.
 I need | my mom.
 I need | a hug.
 I need | some time.
-I want to | be alone.
-I want to | feel calm.
+I want | to be alone.
+I want | to feel calm.
 I need | my dad.
 I want | a light.
-I want to | hold your hand.
+I want | to hold your hand.
 I'm safe | here.
 I need | a blanket.
 I want | some ice.
@@ -67,11 +67,10 @@ What's your favorite | food?
 I like | milk.
 My favorite color is | blue.
 I wake up | early.
-I get out | of bed.
 I open | my eyes.
-It's time to | get up.
+It's time | to get up.
 Do you | wake up early?
-I don't want to | get up yet.
+I don't want | to get up yet.
 I stretch | my arms.
 I wash | my face.
 Turn on | the water.
@@ -100,7 +99,7 @@ Let's play | at home.
 Do you live | here?
 I go | to school.
 I pack | my bag.
-It's time to | leave.
+It's time | to leave.
 I walk | with my mom.
 Do you | take the bus?
 I don't run | in the street.
@@ -117,7 +116,7 @@ I pick up | my books.
 This is | my shelf.
 Do you need | help cleaning?
 I don't leave toys | on the floor.
-It's time to | go to bed.
+It's time | to go to bed.
 I put on | my pajamas.
 Read me a story, | please.
 Turn off | the light.
@@ -279,15 +278,15 @@ This is | our classroom.
 Can I | sit here?
 Please wait | for me.
 Can I | use your pencil?
-Please say | that again.
+Please say that | again.
 I have | a question.
 Can I | open the window?
 Please raise | your hand.
-What do you want to | play?
-I'd like to | play a game.
-Would you like to | join us?
+What do you want | to play?
+I'd like | to play a game.
+Would you like | to join us?
 Which game | do you want?
-What do you want to | draw?
+What do you want | to draw?
 Can I | play with you?
 Can I | go on the slide?
 Please push me | gently.
@@ -303,11 +302,11 @@ I'd like | two apples.
 Which color | do you want?
 Can I have | a bag?
 We need | some eggs.
-How do I get to | the park?
+How do I get | to the park?
 Where is | the library?
 Turn left | at the corner.
 Turn right | here.
-Can you help me | open this?
+Can you | help me open this?
 I need | some help, please.
 Please call | my mom.
 I can't | find my bag.
@@ -317,15 +316,15 @@ Can I | go outside?
 Can I | use the bathroom?
 Can I have | a cookie?
 Can I | borrow this book?
-What do you want to | eat?
+What do you want | to eat?
 I'd like | some soup.
 Which book | do you want?
 I want | this one.
 Who is | your teacher?
 Her name is | Ms. Lee.
-What do you want to | drink?
+What do you want | to drink?
 Let's make | a puzzle.
-Would you like to | read a book?
+Would you like | to read a book?
 How about | a picnic?
 Would you like | some fruit?
 I don't want to, | thank you.
@@ -337,29 +336,29 @@ Today is | Monday.
 Yesterday was | Sunday.
 Tomorrow is | Tuesday.
 I was happy | yesterday.
-I will play | tomorrow.
+I will | play tomorrow.
 I ate an apple | yesterday.
 I went to school | today.
 It's | seven o'clock.
 I eat lunch | at noon.
 I read | in the evening.
-I will sleep early | tonight.
+I will | sleep early tonight.
 I played | in the afternoon.
-It's time for | dinner.
+It's time | for dinner.
 I saw the moon | last night.
 Today is | Wednesday.
 We have music class | on Thursday.
-I will see you | on Friday.
+I will | see you | on Friday.
 Saturday is | my favorite day.
 My birthday is | in May.
 What day is it | today?
-We will visit Grandma | this weekend.
+We will | visit Grandma | this weekend.
 It's sunny | today.
 It was rainy | yesterday.
 It's windy | outside.
 I like spring | because it's warm.
 It snows | in winter.
-I will wear my boots | tomorrow.
+I will | wear my boots | tomorrow.
 The leaves fall | in autumn.
 I went to the park | yesterday.
 I ate | an apple.
@@ -371,7 +370,6 @@ I'm doing my homework | now.
 Mom is cooking | dinner.
 Dad is washing | the dishes.
 I'm waiting | for my friend.
-The baby | is sleeping.
 We're getting ready | to leave.
 I'm drinking water | because I'm thirsty.
 I will | help you.
@@ -404,5 +402,5 @@ I think | this story is funny.
 I think | we need more time.
 I hope | you feel better.
 I think | we can do it together.
-I want to | be a kind person.
+I want | to be a kind person.
 I think | tomorrow will be fun.
