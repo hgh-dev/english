@@ -113,6 +113,15 @@ for i,line in enumerate((root/'content/contexts.txt').read_text().splitlines(),1
  en,ko=line.split('|');context_examples.append(dict(id=f'context-{i:03}',en=en,ko=ko,vocabIds=refs(en),mode='receptive',essential=False))
 for v in vocab:
  v['contextExamples']=[x for x in context_examples if v['id'] in x['vocabIds']]
+# Teach function words in the form and sense used by the opening lesson.
+first_lesson_usage={
+ 'v-be':dict(en="I'm hungry.",ko='배고파요.',note="I'm은 I am을 줄인 말이에요. am은 be가 I와 함께 쓰일 때의 모양이에요.",sentenceId='s01-1'),
+ 'v-to':dict(en='I want to eat.',ko='먹고 싶어요.',note='want to 뒤에 하고 싶은 행동을 붙여요. want to eat은 ‘먹고 싶다’예요.',sentenceId='s01-4'),
+}
+assert all(any(s['id']==usage['sentenceId'] and s['en']==usage['en'] for s in sentences) for usage in first_lesson_usage.values())
+for word in vocab:
+ if word['id'] in first_lesson_usage:
+  word['lessonUsage']={'u01':first_lesson_usage[word['id']]}
 # Keep legacy imageUrl for old records while assigning stable media paths.
 legacy=root/'public/illustrations'
 for folder in ['words','sentences','units','dialogues','applications']:(legacy/folder).mkdir(parents=True,exist_ok=True)
