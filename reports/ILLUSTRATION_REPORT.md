@@ -8,9 +8,10 @@
 | sentence | 500 | 0 |
 | unit | 79 | 0 |
 | dialogue | 79 | 0 |
-| application | 100 | 203 |
+| application | 303 | 0 |
+| expansion | 263 | 0 |
 
-미등록 합계: 203
+미등록 합계: 0
 
 ## 오류
 없음

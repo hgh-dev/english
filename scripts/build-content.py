@@ -123,11 +123,26 @@ for v in vocab:
  old=legacy/f"{v['en']}.svg";new=legacy/'words'/f"{v['id']}.svg"
  if old.exists() and not new.exists():new.write_bytes(old.read_bytes())
 items=[('word',vocab,'image','imageAlt','imageStatus','words'),('sentence',sentences,'image','imageAlt','imageStatus','sentences'),('unit',units,'coverImage','coverImageAlt','coverImageStatus','units'),('dialogue',dialogues,'image','imageAlt','imageStatus','dialogues'),('application',applications,'image','imageAlt','imageStatus','applications')]
+expansion_examples=[
+ dict(example,id=f'{pattern["id"]}-{mode}-{index}')
+ for pattern in patterns
+ for mode,examples in pattern['expansions'].items()
+ for index,example in enumerate(examples,1)
+]
+items.append(('expansion',expansion_examples,'image','imageAlt','imageStatus','playground'))
+def illustration_key(en):
+ return norm(en).rstrip('.!?')
+generated_playground=json.loads((root/'content/playground-illustrations.json').read_text())
+sentence_art={}
 assets=[]
 for kind,group,pathfield,altfield,statusfield,folder in items:
  for x in group:
   expected=f'/illustrations/{folder}/{x["id"]}.webp'
   existing=next((f for ext in ['webp','svg','png'] if (legacy/folder/f'{x["id"]}.{ext}').is_file() for f in [f'/illustrations/{folder}/{x["id"]}.{ext}']),None)
+  if kind in {'sentence','application','expansion'}:
+   key=illustration_key(x['en'])
+   existing=existing or sentence_art.get(key) or generated_playground.get(key)
+   if existing:sentence_art.setdefault(key,existing)
   x[pathfield]=existing
   x[altfield]=x.get('ko') or x.get('context') or x.get('title') or ''
   x[statusfield]='ready' if existing else 'missing'
@@ -138,7 +153,11 @@ for kind,group,pathfield,altfield,statusfield,folder in items:
    # Calendar and time vocabulary use context illustrations that cannot identify the word on their own.
    if x['id'] in {'v-monday','v-tuesday','v-wednesday','v-thursday','v-friday','v-saturday','v-sunday','v-yesterday','v-tomorrow','v-may','v-weekend','v-week','v-month','v-date','v-hour','v-minute','v-oclock','v-last','v-will','v-before','v-because','v-soon','v-why','v-reason','v-than','v-yours'}:
     x['pictureQuizEligible']=False
-  assets.append(dict(targetId=x['id'],type=kind,en=x.get('en',x.get('title','')),ko=x.get('ko',x.get('context','')),recommendedFileName=f'{x["id"]}.webp',path=existing or expected,status=x[statusfield],priority={'word':1,'unit':2,'dialogue':3,'sentence':4,'application':5}[kind],prompt=f'Child-friendly consistent soft watercolor illustration, no text or letters. Depict: {x.get("en",x.get("context",x.get("title","")))}'))
+  assets.append(dict(targetId=x['id'],type=kind,en=x.get('en',x.get('title','')),ko=x.get('ko',x.get('context','')),recommendedFileName=f'{x["id"]}.webp',path=existing or expected,status=x[statusfield],priority={'word':1,'unit':2,'dialogue':3,'sentence':4,'application':5,'expansion':5}[kind],prompt=f'Child-friendly consistent soft watercolor illustration, no text or letters. Depict: {x.get("en",x.get("context",x.get("title","")))}'))
+expansion_art={example['id']:example for example in expansion_examples}
+for pattern in patterns:
+ for mode,examples in pattern['expansions'].items():
+  pattern['expansions'][mode]=[expansion_art[f'{pattern["id"]}-{mode}-{i}'] for i in range(1,len(examples)+1)]
 data=dict(schemaVersion=1,contentVersion='2026.12.2',levels=[{'id':i+1,'title':x,'emoji':icons[i],'unitIds':[u['id'] for u in units if u['level']==i+1]} for i,x in enumerate(names)],units=units,vocabulary=vocab,sentences=sentences,patterns=patterns,applications=applications,dialogues=dialogues,chunks=chunks,mediaPolicy={'voice':'en-US device TTS; voice availability depends on device','illustrations':'Missing images use explicit placeholders.','recording':False},reviewStatus='editorial-review-required')
 (root/'src/content.json').write_text(json.dumps(data,ensure_ascii=False,indent=2))
 (root/'public/media-manifest.json').write_text(json.dumps(assets,ensure_ascii=False,indent=2))

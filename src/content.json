@@ -56301,29 +56301,53 @@
         "vertical": [
           {
             "en": "I'm happy.",
-            "ko": "기뻐요."
+            "ko": "기뻐요.",
+            "id": "p01-vertical-1",
+            "image": "/illustrations/sentences/s07-1.webp",
+            "imageAlt": "기뻐요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I'm happy today.",
-            "ko": "오늘 기뻐요."
+            "ko": "오늘 기뻐요.",
+            "id": "p01-vertical-2",
+            "image": "/illustrations/playground/pgx-193.webp",
+            "imageAlt": "오늘 기뻐요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I'm happy today because you're here.",
-            "ko": "네가 여기 있어서 오늘 기뻐요."
+            "ko": "네가 여기 있어서 오늘 기뻐요.",
+            "id": "p01-vertical-3",
+            "image": "/illustrations/playground/pgx-194.webp",
+            "imageAlt": "네가 여기 있어서 오늘 기뻐요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I'm happy.",
-            "ko": "기뻐요."
+            "ko": "기뻐요.",
+            "id": "p01-structural-1",
+            "image": "/illustrations/sentences/s07-1.webp",
+            "imageAlt": "기뻐요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I'm not happy.",
-            "ko": "기쁘지 않아요."
+            "ko": "기쁘지 않아요.",
+            "id": "p01-structural-2",
+            "image": "/illustrations/playground/pgx-195.webp",
+            "imageAlt": "기쁘지 않아요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Are you happy?",
-            "ko": "기쁘니?"
+            "ko": "기쁘니?",
+            "id": "p01-structural-3",
+            "image": "/illustrations/sentences/s07-5.webp",
+            "imageAlt": "기쁘니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -56397,25 +56421,45 @@
         "vertical": [
           {
             "en": "I want a cup.",
-            "ko": "컵을 원해요."
+            "ko": "컵을 원해요.",
+            "id": "p02-vertical-1",
+            "image": "/illustrations/playground/pgx-196.webp",
+            "imageAlt": "컵을 원해요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I want a blue cup.",
-            "ko": "파란 컵을 원해요."
+            "ko": "파란 컵을 원해요.",
+            "id": "p02-vertical-2",
+            "image": "/illustrations/playground/pgx-197.webp",
+            "imageAlt": "파란 컵을 원해요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I want a cup.",
-            "ko": "컵을 원해요."
+            "ko": "컵을 원해요.",
+            "id": "p02-structural-1",
+            "image": "/illustrations/playground/pgx-196.webp",
+            "imageAlt": "컵을 원해요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I don't want a cup.",
-            "ko": "컵을 원하지 않아요."
+            "ko": "컵을 원하지 않아요.",
+            "id": "p02-structural-2",
+            "image": "/illustrations/playground/pgx-198.webp",
+            "imageAlt": "컵을 원하지 않아요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Do you want a cup?",
-            "ko": "컵을 원하니?"
+            "ko": "컵을 원하니?",
+            "id": "p02-structural-3",
+            "image": "/illustrations/playground/pgx-199.webp",
+            "imageAlt": "컵을 원하니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -56491,29 +56535,53 @@
         "vertical": [
           {
             "en": "I want to read.",
-            "ko": "읽고 싶어요."
+            "ko": "읽고 싶어요.",
+            "id": "p03-vertical-1",
+            "image": "/illustrations/playground/pgx-009.webp",
+            "imageAlt": "읽고 싶어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I want to read a story.",
-            "ko": "이야기를 읽고 싶어요."
+            "ko": "이야기를 읽고 싶어요.",
+            "id": "p03-vertical-2",
+            "image": "/illustrations/playground/pgx-200.webp",
+            "imageAlt": "이야기를 읽고 싶어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I want to read a story with Mom.",
-            "ko": "엄마와 이야기를 읽고 싶어요."
+            "ko": "엄마와 이야기를 읽고 싶어요.",
+            "id": "p03-vertical-3",
+            "image": "/illustrations/playground/pgx-201.webp",
+            "imageAlt": "엄마와 이야기를 읽고 싶어요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I want to read.",
-            "ko": "읽고 싶어요."
+            "ko": "읽고 싶어요.",
+            "id": "p03-structural-1",
+            "image": "/illustrations/playground/pgx-009.webp",
+            "imageAlt": "읽고 싶어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I don't want to read.",
-            "ko": "읽고 싶지 않아요."
+            "ko": "읽고 싶지 않아요.",
+            "id": "p03-structural-2",
+            "image": "/illustrations/playground/pgx-202.webp",
+            "imageAlt": "읽고 싶지 않아요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Do you want to read?",
-            "ko": "읽고 싶니?"
+            "ko": "읽고 싶니?",
+            "id": "p03-structural-3",
+            "image": "/illustrations/playground/pgx-203.webp",
+            "imageAlt": "읽고 싶니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -56604,25 +56672,45 @@
         "vertical": [
           {
             "en": "I need a towel.",
-            "ko": "수건이 필요해요."
+            "ko": "수건이 필요해요.",
+            "id": "p04-vertical-1",
+            "image": "/illustrations/playground/pgx-013.webp",
+            "imageAlt": "수건이 필요해요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I need a dry towel.",
-            "ko": "마른 수건이 필요해요."
+            "ko": "마른 수건이 필요해요.",
+            "id": "p04-vertical-2",
+            "image": "/illustrations/playground/pgx-204.webp",
+            "imageAlt": "마른 수건이 필요해요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I need a towel.",
-            "ko": "수건이 필요해요."
+            "ko": "수건이 필요해요.",
+            "id": "p04-structural-1",
+            "image": "/illustrations/playground/pgx-013.webp",
+            "imageAlt": "수건이 필요해요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I don't need a towel.",
-            "ko": "수건은 필요 없어요."
+            "ko": "수건은 필요 없어요.",
+            "id": "p04-structural-2",
+            "image": "/illustrations/playground/pgx-205.webp",
+            "imageAlt": "수건은 필요 없어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Do you need a towel?",
-            "ko": "수건이 필요하니?"
+            "ko": "수건이 필요하니?",
+            "id": "p04-structural-3",
+            "image": "/illustrations/sentences/s22-6.webp",
+            "imageAlt": "수건이 필요하니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -56688,25 +56776,45 @@
         "vertical": [
           {
             "en": "Are you ready?",
-            "ko": "준비됐니?"
+            "ko": "준비됐니?",
+            "id": "p05-vertical-1",
+            "image": "/illustrations/playground/pgx-018.webp",
+            "imageAlt": "준비됐니?",
+            "imageStatus": "ready"
           },
           {
             "en": "Are you ready for school?",
-            "ko": "학교 갈 준비가 됐니?"
+            "ko": "학교 갈 준비가 됐니?",
+            "id": "p05-vertical-2",
+            "image": "/illustrations/playground/pgx-206.webp",
+            "imageAlt": "학교 갈 준비가 됐니?",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "Are you ready?",
-            "ko": "준비됐니?"
+            "ko": "준비됐니?",
+            "id": "p05-structural-1",
+            "image": "/illustrations/playground/pgx-018.webp",
+            "imageAlt": "준비됐니?",
+            "imageStatus": "ready"
           },
           {
             "en": "Yes, I am.",
-            "ko": "네, 준비됐어요."
+            "ko": "네, 준비됐어요.",
+            "id": "p05-structural-2",
+            "image": "/illustrations/sentences/s02-5.webp",
+            "imageAlt": "네, 준비됐어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "No, I'm not.",
-            "ko": "아니요, 아직이에요."
+            "ko": "아니요, 아직이에요.",
+            "id": "p05-structural-3",
+            "image": "/illustrations/sentences/s08-5.webp",
+            "imageAlt": "아니요, 아직이에요.",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -56747,25 +56855,45 @@
         "vertical": [
           {
             "en": "My knee hurts.",
-            "ko": "무릎이 아파요."
+            "ko": "무릎이 아파요.",
+            "id": "p06-vertical-1",
+            "image": "/illustrations/playground/pgx-022.webp",
+            "imageAlt": "무릎이 아파요.",
+            "imageStatus": "ready"
           },
           {
             "en": "My left knee hurts.",
-            "ko": "왼쪽 무릎이 아파요."
+            "ko": "왼쪽 무릎이 아파요.",
+            "id": "p06-vertical-2",
+            "image": "/illustrations/playground/pgx-207.webp",
+            "imageAlt": "왼쪽 무릎이 아파요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "My knee hurts.",
-            "ko": "무릎이 아파요."
+            "ko": "무릎이 아파요.",
+            "id": "p06-structural-1",
+            "image": "/illustrations/playground/pgx-022.webp",
+            "imageAlt": "무릎이 아파요.",
+            "imageStatus": "ready"
           },
           {
             "en": "My knees hurt.",
-            "ko": "두 무릎이 아파요."
+            "ko": "두 무릎이 아파요.",
+            "id": "p06-structural-2",
+            "image": "/illustrations/playground/pgx-208.webp",
+            "imageAlt": "두 무릎이 아파요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Does your knee hurt?",
-            "ko": "무릎이 아프니?"
+            "ko": "무릎이 아프니?",
+            "id": "p06-structural-3",
+            "image": "/illustrations/playground/pgx-209.webp",
+            "imageAlt": "무릎이 아프니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -56804,25 +56932,45 @@
         "vertical": [
           {
             "en": "My name is Mina.",
-            "ko": "내 이름은 미나예요."
+            "ko": "내 이름은 미나예요.",
+            "id": "p07-vertical-1",
+            "image": "/illustrations/playground/pgx-025.webp",
+            "imageAlt": "내 이름은 미나예요.",
+            "imageStatus": "ready"
           },
           {
             "en": "My name is Mina, and I'm seven.",
-            "ko": "내 이름은 미나이고 일곱 살이에요."
+            "ko": "내 이름은 미나이고 일곱 살이에요.",
+            "id": "p07-vertical-2",
+            "image": "/illustrations/playground/pgx-210.webp",
+            "imageAlt": "내 이름은 미나이고 일곱 살이에요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "My name is Mina.",
-            "ko": "내 이름은 미나예요."
+            "ko": "내 이름은 미나예요.",
+            "id": "p07-structural-1",
+            "image": "/illustrations/playground/pgx-025.webp",
+            "imageAlt": "내 이름은 미나예요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Her name is Mina.",
-            "ko": "그 아이의 이름은 미나예요."
+            "ko": "그 아이의 이름은 미나예요.",
+            "id": "p07-structural-2",
+            "image": "/illustrations/playground/pgx-211.webp",
+            "imageAlt": "그 아이의 이름은 미나예요.",
+            "imageStatus": "ready"
           },
           {
             "en": "What's your name?",
-            "ko": "이름이 뭐니?"
+            "ko": "이름이 뭐니?",
+            "id": "p07-structural-3",
+            "image": "/illustrations/sentences/s12-2.webp",
+            "imageAlt": "이름이 뭐니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -56926,25 +57074,45 @@
         "vertical": [
           {
             "en": "This is my bag.",
-            "ko": "이건 내 가방이에요."
+            "ko": "이건 내 가방이에요.",
+            "id": "p08-vertical-1",
+            "image": "/illustrations/playground/pgx-030.webp",
+            "imageAlt": "이건 내 가방이에요.",
+            "imageStatus": "ready"
           },
           {
             "en": "This is my blue bag.",
-            "ko": "이건 내 파란 가방이에요."
+            "ko": "이건 내 파란 가방이에요.",
+            "id": "p08-vertical-2",
+            "image": "/illustrations/playground/pgx-212.webp",
+            "imageAlt": "이건 내 파란 가방이에요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "This is my bag.",
-            "ko": "이건 내 가방이에요."
+            "ko": "이건 내 가방이에요.",
+            "id": "p08-structural-1",
+            "image": "/illustrations/playground/pgx-030.webp",
+            "imageAlt": "이건 내 가방이에요.",
+            "imageStatus": "ready"
           },
           {
             "en": "This isn't my bag.",
-            "ko": "이건 내 가방이 아니에요."
+            "ko": "이건 내 가방이 아니에요.",
+            "id": "p08-structural-2",
+            "image": "/illustrations/playground/pgx-213.webp",
+            "imageAlt": "이건 내 가방이 아니에요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Is this your bag?",
-            "ko": "이게 네 가방이니?"
+            "ko": "이게 네 가방이니?",
+            "id": "p08-structural-3",
+            "image": "/illustrations/playground/pgx-214.webp",
+            "imageAlt": "이게 네 가방이니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -56994,25 +57162,45 @@
         "vertical": [
           {
             "en": "He is my friend.",
-            "ko": "이 아이는 내 친구예요."
+            "ko": "이 아이는 내 친구예요.",
+            "id": "p09-vertical-1",
+            "image": "/illustrations/playground/pgx-035.webp",
+            "imageAlt": "이 아이는 내 친구예요.",
+            "imageStatus": "ready"
           },
           {
             "en": "He is my friend from school.",
-            "ko": "이 아이는 내 학교 친구예요."
+            "ko": "이 아이는 내 학교 친구예요.",
+            "id": "p09-vertical-2",
+            "image": "/illustrations/playground/pgx-215.webp",
+            "imageAlt": "이 아이는 내 학교 친구예요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "He is my friend.",
-            "ko": "이 아이는 내 친구예요."
+            "ko": "이 아이는 내 친구예요.",
+            "id": "p09-structural-1",
+            "image": "/illustrations/playground/pgx-035.webp",
+            "imageAlt": "이 아이는 내 친구예요.",
+            "imageStatus": "ready"
           },
           {
             "en": "She is my friend.",
-            "ko": "이 아이는 내 친구예요."
+            "ko": "이 아이는 내 친구예요.",
+            "id": "p09-structural-2",
+            "image": "/illustrations/sentences/s14-1.webp",
+            "imageAlt": "이 아이는 내 친구예요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Is he your friend?",
-            "ko": "그 아이는 네 친구니?"
+            "ko": "그 아이는 네 친구니?",
+            "id": "p09-structural-3",
+            "image": "/illustrations/playground/pgx-216.webp",
+            "imageAlt": "그 아이는 네 친구니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -57074,25 +57262,45 @@
         "vertical": [
           {
             "en": "I like soup.",
-            "ko": "수프를 좋아해요."
+            "ko": "수프를 좋아해요.",
+            "id": "p10-vertical-1",
+            "image": "/illustrations/playground/pgx-038.webp",
+            "imageAlt": "수프를 좋아해요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I like hot soup.",
-            "ko": "뜨거운 수프를 좋아해요."
+            "ko": "뜨거운 수프를 좋아해요.",
+            "id": "p10-vertical-2",
+            "image": "/illustrations/playground/pgx-217.webp",
+            "imageAlt": "뜨거운 수프를 좋아해요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I like soup.",
-            "ko": "수프를 좋아해요."
+            "ko": "수프를 좋아해요.",
+            "id": "p10-structural-1",
+            "image": "/illustrations/playground/pgx-038.webp",
+            "imageAlt": "수프를 좋아해요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I don't like soup.",
-            "ko": "수프를 좋아하지 않아요."
+            "ko": "수프를 좋아하지 않아요.",
+            "id": "p10-structural-2",
+            "image": "/illustrations/playground/pgx-218.webp",
+            "imageAlt": "수프를 좋아하지 않아요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Do you like soup?",
-            "ko": "수프를 좋아하니?"
+            "ko": "수프를 좋아하니?",
+            "id": "p10-structural-3",
+            "image": "/illustrations/playground/pgx-219.webp",
+            "imageAlt": "수프를 좋아하니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -57139,25 +57347,45 @@
         "vertical": [
           {
             "en": "I love stories.",
-            "ko": "이야기를 정말 좋아해요."
+            "ko": "이야기를 정말 좋아해요.",
+            "id": "p11-vertical-1",
+            "image": "/illustrations/playground/pgx-042.webp",
+            "imageAlt": "이야기를 정말 좋아해요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I love funny stories.",
-            "ko": "재미있는 이야기를 정말 좋아해요."
+            "ko": "재미있는 이야기를 정말 좋아해요.",
+            "id": "p11-vertical-2",
+            "image": "/illustrations/playground/pgx-220.webp",
+            "imageAlt": "재미있는 이야기를 정말 좋아해요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I love stories.",
-            "ko": "이야기를 정말 좋아해요."
+            "ko": "이야기를 정말 좋아해요.",
+            "id": "p11-structural-1",
+            "image": "/illustrations/playground/pgx-042.webp",
+            "imageAlt": "이야기를 정말 좋아해요.",
+            "imageStatus": "ready"
           },
           {
             "en": "She loves stories.",
-            "ko": "그 아이는 이야기를 정말 좋아해요."
+            "ko": "그 아이는 이야기를 정말 좋아해요.",
+            "id": "p11-structural-2",
+            "image": "/illustrations/playground/pgx-221.webp",
+            "imageAlt": "그 아이는 이야기를 정말 좋아해요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Do you love stories?",
-            "ko": "이야기를 정말 좋아하니?"
+            "ko": "이야기를 정말 좋아하니?",
+            "id": "p11-structural-3",
+            "image": "/illustrations/playground/pgx-222.webp",
+            "imageAlt": "이야기를 정말 좋아하니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -57236,25 +57464,45 @@
         "vertical": [
           {
             "en": "I have a pencil.",
-            "ko": "연필이 있어요."
+            "ko": "연필이 있어요.",
+            "id": "p12-vertical-1",
+            "image": "/illustrations/playground/pgx-045.webp",
+            "imageAlt": "연필이 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I have a yellow pencil.",
-            "ko": "노란 연필이 있어요."
+            "ko": "노란 연필이 있어요.",
+            "id": "p12-vertical-2",
+            "image": "/illustrations/playground/pgx-223.webp",
+            "imageAlt": "노란 연필이 있어요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I have a pencil.",
-            "ko": "연필이 있어요."
+            "ko": "연필이 있어요.",
+            "id": "p12-structural-1",
+            "image": "/illustrations/playground/pgx-045.webp",
+            "imageAlt": "연필이 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I don't have a pencil.",
-            "ko": "연필이 없어요."
+            "ko": "연필이 없어요.",
+            "id": "p12-structural-2",
+            "image": "/illustrations/playground/pgx-224.webp",
+            "imageAlt": "연필이 없어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Do you have a pencil?",
-            "ko": "연필이 있니?"
+            "ko": "연필이 있니?",
+            "id": "p12-structural-3",
+            "image": "/illustrations/playground/pgx-225.webp",
+            "imageAlt": "연필이 있니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -57297,21 +57545,37 @@
         "vertical": [
           {
             "en": "What is that?",
-            "ko": "저건 무엇이니?"
+            "ko": "저건 무엇이니?",
+            "id": "p13-vertical-1",
+            "image": "/illustrations/playground/pgx-049.webp",
+            "imageAlt": "저건 무엇이니?",
+            "imageStatus": "ready"
           },
           {
             "en": "What is that on the shelf?",
-            "ko": "선반 위에 있는 저건 무엇이니?"
+            "ko": "선반 위에 있는 저건 무엇이니?",
+            "id": "p13-vertical-2",
+            "image": "/illustrations/playground/pgx-226.webp",
+            "imageAlt": "선반 위에 있는 저건 무엇이니?",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "What is this?",
-            "ko": "이건 무엇이니?"
+            "ko": "이건 무엇이니?",
+            "id": "p13-structural-1",
+            "image": "/illustrations/applications/a13-1.webp",
+            "imageAlt": "이건 무엇이니?",
+            "imageStatus": "ready"
           },
           {
             "en": "What are these?",
-            "ko": "이것들은 무엇이니?"
+            "ko": "이것들은 무엇이니?",
+            "id": "p13-structural-2",
+            "image": "/illustrations/playground/pgx-227.webp",
+            "imageAlt": "이것들은 무엇이니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -57449,25 +57713,45 @@
         "vertical": [
           {
             "en": "I brush my hair.",
-            "ko": "머리를 빗어요."
+            "ko": "머리를 빗어요.",
+            "id": "p14-vertical-1",
+            "image": "/illustrations/playground/pgx-053.webp",
+            "imageAlt": "머리를 빗어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I brush my hair every morning.",
-            "ko": "아침마다 머리를 빗어요."
+            "ko": "아침마다 머리를 빗어요.",
+            "id": "p14-vertical-2",
+            "image": "/illustrations/playground/pgx-228.webp",
+            "imageAlt": "아침마다 머리를 빗어요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I brush my hair.",
-            "ko": "머리를 빗어요."
+            "ko": "머리를 빗어요.",
+            "id": "p14-structural-1",
+            "image": "/illustrations/playground/pgx-053.webp",
+            "imageAlt": "머리를 빗어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "She brushes her hair.",
-            "ko": "그 아이는 머리를 빗어요."
+            "ko": "그 아이는 머리를 빗어요.",
+            "id": "p14-structural-2",
+            "image": "/illustrations/playground/pgx-229.webp",
+            "imageAlt": "그 아이는 머리를 빗어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Do you brush your hair?",
-            "ko": "머리를 빗니?"
+            "ko": "머리를 빗니?",
+            "id": "p14-structural-3",
+            "image": "/illustrations/playground/pgx-230.webp",
+            "imageAlt": "머리를 빗니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -57557,25 +57841,45 @@
         "vertical": [
           {
             "en": "I don't play soccer.",
-            "ko": "축구를 하지 않아요."
+            "ko": "축구를 하지 않아요.",
+            "id": "p15-vertical-1",
+            "image": "/illustrations/playground/pgx-058.webp",
+            "imageAlt": "축구를 하지 않아요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I don't play soccer after school.",
-            "ko": "방과 후에는 축구를 하지 않아요."
+            "ko": "방과 후에는 축구를 하지 않아요.",
+            "id": "p15-vertical-2",
+            "image": "/illustrations/playground/pgx-231.webp",
+            "imageAlt": "방과 후에는 축구를 하지 않아요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I play soccer.",
-            "ko": "축구를 해요."
+            "ko": "축구를 해요.",
+            "id": "p15-structural-1",
+            "image": "/illustrations/playground/pgx-232.webp",
+            "imageAlt": "축구를 해요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I don't play soccer.",
-            "ko": "축구를 하지 않아요."
+            "ko": "축구를 하지 않아요.",
+            "id": "p15-structural-2",
+            "image": "/illustrations/playground/pgx-058.webp",
+            "imageAlt": "축구를 하지 않아요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Does she play soccer?",
-            "ko": "그 아이는 축구를 하니?"
+            "ko": "그 아이는 축구를 하니?",
+            "id": "p15-structural-3",
+            "image": "/illustrations/playground/pgx-233.webp",
+            "imageAlt": "그 아이는 축구를 하니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -57649,29 +57953,53 @@
         "vertical": [
           {
             "en": "Do you read?",
-            "ko": "책을 읽니?"
+            "ko": "책을 읽니?",
+            "id": "p16-vertical-1",
+            "image": "/illustrations/playground/pgx-234.webp",
+            "imageAlt": "책을 읽니?",
+            "imageStatus": "ready"
           },
           {
             "en": "Do you read at night?",
-            "ko": "밤에 책을 읽니?"
+            "ko": "밤에 책을 읽니?",
+            "id": "p16-vertical-2",
+            "image": "/illustrations/playground/pgx-062.webp",
+            "imageAlt": "밤에 책을 읽니?",
+            "imageStatus": "ready"
           },
           {
             "en": "Do you read at night before bed?",
-            "ko": "밤에 자기 전에 책을 읽니?"
+            "ko": "밤에 자기 전에 책을 읽니?",
+            "id": "p16-vertical-3",
+            "image": "/illustrations/playground/pgx-235.webp",
+            "imageAlt": "밤에 자기 전에 책을 읽니?",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "Do you read?",
-            "ko": "책을 읽니?"
+            "ko": "책을 읽니?",
+            "id": "p16-structural-1",
+            "image": "/illustrations/playground/pgx-234.webp",
+            "imageAlt": "책을 읽니?",
+            "imageStatus": "ready"
           },
           {
             "en": "Yes, I do.",
-            "ko": "네, 읽어요."
+            "ko": "네, 읽어요.",
+            "id": "p16-structural-2",
+            "image": "/illustrations/playground/pgx-236.webp",
+            "imageAlt": "네, 읽어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "No, I don't.",
-            "ko": "아니요, 읽지 않아요."
+            "ko": "아니요, 읽지 않아요.",
+            "id": "p16-structural-3",
+            "image": "/illustrations/playground/pgx-237.webp",
+            "imageAlt": "아니요, 읽지 않아요.",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -57796,25 +58124,45 @@
         "vertical": [
           {
             "en": "Open the window, please.",
-            "ko": "창문을 열어 주세요."
+            "ko": "창문을 열어 주세요.",
+            "id": "p17-vertical-1",
+            "image": "/illustrations/playground/pgx-068.webp",
+            "imageAlt": "창문을 열어 주세요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Open the kitchen window, please.",
-            "ko": "부엌 창문을 열어 주세요."
+            "ko": "부엌 창문을 열어 주세요.",
+            "id": "p17-vertical-2",
+            "image": "/illustrations/playground/pgx-238.webp",
+            "imageAlt": "부엌 창문을 열어 주세요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "Open the window.",
-            "ko": "창문을 열어."
+            "ko": "창문을 열어.",
+            "id": "p17-structural-1",
+            "image": "/illustrations/playground/pgx-239.webp",
+            "imageAlt": "창문을 열어.",
+            "imageStatus": "ready"
           },
           {
             "en": "Open the window, please.",
-            "ko": "창문을 열어 주세요."
+            "ko": "창문을 열어 주세요.",
+            "id": "p17-structural-2",
+            "image": "/illustrations/playground/pgx-068.webp",
+            "imageAlt": "창문을 열어 주세요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Can you open the window?",
-            "ko": "창문을 열어 줄래?"
+            "ko": "창문을 열어 줄래?",
+            "id": "p17-structural-3",
+            "image": "/illustrations/playground/pgx-240.webp",
+            "imageAlt": "창문을 열어 줄래?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -57906,29 +58254,53 @@
         "vertical": [
           {
             "en": "Let's read.",
-            "ko": "같이 읽자."
+            "ko": "같이 읽자.",
+            "id": "p18-vertical-1",
+            "image": "/illustrations/applications/a18-1.webp",
+            "imageAlt": "같이 읽자.",
+            "imageStatus": "ready"
           },
           {
             "en": "Let's read a book.",
-            "ko": "같이 책을 읽자."
+            "ko": "같이 책을 읽자.",
+            "id": "p18-vertical-2",
+            "image": "/illustrations/playground/pgx-241.webp",
+            "imageAlt": "같이 책을 읽자.",
+            "imageStatus": "ready"
           },
           {
             "en": "Let's read a book under the tree.",
-            "ko": "나무 아래에서 같이 책을 읽자."
+            "ko": "나무 아래에서 같이 책을 읽자.",
+            "id": "p18-vertical-3",
+            "image": "/illustrations/playground/pgx-242.webp",
+            "imageAlt": "나무 아래에서 같이 책을 읽자.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "Let's read.",
-            "ko": "같이 읽자."
+            "ko": "같이 읽자.",
+            "id": "p18-structural-1",
+            "image": "/illustrations/applications/a18-1.webp",
+            "imageAlt": "같이 읽자.",
+            "imageStatus": "ready"
           },
           {
             "en": "Let's not read yet.",
-            "ko": "아직 읽지 말자."
+            "ko": "아직 읽지 말자.",
+            "id": "p18-structural-2",
+            "image": "/illustrations/playground/pgx-243.webp",
+            "imageAlt": "아직 읽지 말자.",
+            "imageStatus": "ready"
           },
           {
             "en": "Shall we read?",
-            "ko": "같이 읽을까?"
+            "ko": "같이 읽을까?",
+            "id": "p18-structural-3",
+            "image": "/illustrations/playground/pgx-244.webp",
+            "imageAlt": "같이 읽을까?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -57977,25 +58349,45 @@
         "vertical": [
           {
             "en": "It's time to read.",
-            "ko": "읽을 시간이야."
+            "ko": "읽을 시간이야.",
+            "id": "p19-vertical-1",
+            "image": "/illustrations/playground/pgx-073.webp",
+            "imageAlt": "읽을 시간이야.",
+            "imageStatus": "ready"
           },
           {
             "en": "It's time to read a story.",
-            "ko": "이야기를 읽을 시간이야."
+            "ko": "이야기를 읽을 시간이야.",
+            "id": "p19-vertical-2",
+            "image": "/illustrations/playground/pgx-245.webp",
+            "imageAlt": "이야기를 읽을 시간이야.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "It's time to read.",
-            "ko": "읽을 시간이야."
+            "ko": "읽을 시간이야.",
+            "id": "p19-structural-1",
+            "image": "/illustrations/playground/pgx-073.webp",
+            "imageAlt": "읽을 시간이야.",
+            "imageStatus": "ready"
           },
           {
             "en": "Is it time to read?",
-            "ko": "읽을 시간이야?"
+            "ko": "읽을 시간이야?",
+            "id": "p19-structural-2",
+            "image": "/illustrations/playground/pgx-246.webp",
+            "imageAlt": "읽을 시간이야?",
+            "imageStatus": "ready"
           },
           {
             "en": "It's not time to read yet.",
-            "ko": "아직 읽을 시간이 아니야."
+            "ko": "아직 읽을 시간이 아니야.",
+            "id": "p19-structural-3",
+            "image": "/illustrations/playground/pgx-247.webp",
+            "imageAlt": "아직 읽을 시간이 아니야.",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -58047,25 +58439,45 @@
         "vertical": [
           {
             "en": "That is a bird.",
-            "ko": "저것은 새예요."
+            "ko": "저것은 새예요.",
+            "id": "p20-vertical-1",
+            "image": "/illustrations/playground/pgx-077.webp",
+            "imageAlt": "저것은 새예요.",
+            "imageStatus": "ready"
           },
           {
             "en": "That is a small bird.",
-            "ko": "저것은 작은 새예요."
+            "ko": "저것은 작은 새예요.",
+            "id": "p20-vertical-2",
+            "image": "/illustrations/playground/pgx-248.webp",
+            "imageAlt": "저것은 작은 새예요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "That is a bird.",
-            "ko": "저것은 새예요."
+            "ko": "저것은 새예요.",
+            "id": "p20-structural-1",
+            "image": "/illustrations/playground/pgx-077.webp",
+            "imageAlt": "저것은 새예요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Those are birds.",
-            "ko": "저것들은 새예요."
+            "ko": "저것들은 새예요.",
+            "id": "p20-structural-2",
+            "image": "/illustrations/playground/pgx-249.webp",
+            "imageAlt": "저것들은 새예요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Is that a bird?",
-            "ko": "저것은 새니?"
+            "ko": "저것은 새니?",
+            "id": "p20-structural-3",
+            "image": "/illustrations/playground/pgx-250.webp",
+            "imageAlt": "저것은 새니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -58117,29 +58529,53 @@
         "vertical": [
           {
             "en": "It's soft.",
-            "ko": "부드러워요."
+            "ko": "부드러워요.",
+            "id": "p21-vertical-1",
+            "image": "/illustrations/playground/pgx-082.webp",
+            "imageAlt": "부드러워요.",
+            "imageStatus": "ready"
           },
           {
             "en": "It's very soft.",
-            "ko": "아주 부드러워요."
+            "ko": "아주 부드러워요.",
+            "id": "p21-vertical-2",
+            "image": "/illustrations/playground/pgx-251.webp",
+            "imageAlt": "아주 부드러워요.",
+            "imageStatus": "ready"
           },
           {
             "en": "It's very soft and warm.",
-            "ko": "아주 부드럽고 따뜻해요."
+            "ko": "아주 부드럽고 따뜻해요.",
+            "id": "p21-vertical-3",
+            "image": "/illustrations/playground/pgx-252.webp",
+            "imageAlt": "아주 부드럽고 따뜻해요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "It's soft.",
-            "ko": "부드러워요."
+            "ko": "부드러워요.",
+            "id": "p21-structural-1",
+            "image": "/illustrations/playground/pgx-082.webp",
+            "imageAlt": "부드러워요.",
+            "imageStatus": "ready"
           },
           {
             "en": "It isn't soft.",
-            "ko": "부드럽지 않아요."
+            "ko": "부드럽지 않아요.",
+            "id": "p21-structural-2",
+            "image": "/illustrations/playground/pgx-253.webp",
+            "imageAlt": "부드럽지 않아요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Is it soft?",
-            "ko": "부드럽니?"
+            "ko": "부드럽니?",
+            "id": "p21-structural-3",
+            "image": "/illustrations/playground/pgx-254.webp",
+            "imageAlt": "부드럽니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -58196,25 +58632,45 @@
         "vertical": [
           {
             "en": "These are my pencils.",
-            "ko": "이것들은 내 연필이에요."
+            "ko": "이것들은 내 연필이에요.",
+            "id": "p22-vertical-1",
+            "image": "/illustrations/playground/pgx-085.webp",
+            "imageAlt": "이것들은 내 연필이에요.",
+            "imageStatus": "ready"
           },
           {
             "en": "These are my yellow pencils.",
-            "ko": "이것들은 내 노란 연필이에요."
+            "ko": "이것들은 내 노란 연필이에요.",
+            "id": "p22-vertical-2",
+            "image": "/illustrations/playground/pgx-255.webp",
+            "imageAlt": "이것들은 내 노란 연필이에요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "This is my pencil.",
-            "ko": "이것은 내 연필이에요."
+            "ko": "이것은 내 연필이에요.",
+            "id": "p22-structural-1",
+            "image": "/illustrations/playground/pgx-029.webp",
+            "imageAlt": "이것은 내 연필이에요.",
+            "imageStatus": "ready"
           },
           {
             "en": "These are my pencils.",
-            "ko": "이것들은 내 연필이에요."
+            "ko": "이것들은 내 연필이에요.",
+            "id": "p22-structural-2",
+            "image": "/illustrations/playground/pgx-085.webp",
+            "imageAlt": "이것들은 내 연필이에요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Those are my pencils.",
-            "ko": "저것들은 내 연필이에요."
+            "ko": "저것들은 내 연필이에요.",
+            "id": "p22-structural-3",
+            "image": "/illustrations/playground/pgx-256.webp",
+            "imageAlt": "저것들은 내 연필이에요.",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -58256,25 +58712,45 @@
         "vertical": [
           {
             "en": "How many birds can you see?",
-            "ko": "새가 몇 마리 보이니?"
+            "ko": "새가 몇 마리 보이니?",
+            "id": "p23-vertical-1",
+            "image": "/illustrations/playground/pgx-090.webp",
+            "imageAlt": "새가 몇 마리 보이니?",
+            "imageStatus": "ready"
           },
           {
             "en": "How many birds can you see in the tree?",
-            "ko": "나무에 새가 몇 마리 보이니?"
+            "ko": "나무에 새가 몇 마리 보이니?",
+            "id": "p23-vertical-2",
+            "image": "/illustrations/playground/pgx-257.webp",
+            "imageAlt": "나무에 새가 몇 마리 보이니?",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "How many birds can you see?",
-            "ko": "새가 몇 마리 보이니?"
+            "ko": "새가 몇 마리 보이니?",
+            "id": "p23-structural-1",
+            "image": "/illustrations/playground/pgx-090.webp",
+            "imageAlt": "새가 몇 마리 보이니?",
+            "imageStatus": "ready"
           },
           {
             "en": "I can see one bird.",
-            "ko": "새 한 마리가 보여요."
+            "ko": "새 한 마리가 보여요.",
+            "id": "p23-structural-2",
+            "image": "/illustrations/playground/pgx-258.webp",
+            "imageAlt": "새 한 마리가 보여요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I can see two birds.",
-            "ko": "새 두 마리가 보여요."
+            "ko": "새 두 마리가 보여요.",
+            "id": "p23-structural-3",
+            "image": "/illustrations/playground/pgx-259.webp",
+            "imageAlt": "새 두 마리가 보여요.",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -58354,25 +58830,45 @@
         "vertical": [
           {
             "en": "There is a dog.",
-            "ko": "강아지가 한 마리 있어요."
+            "ko": "강아지가 한 마리 있어요.",
+            "id": "p24-vertical-1",
+            "image": "/illustrations/playground/pgx-260.webp",
+            "imageAlt": "강아지가 한 마리 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "There is a dog by the door.",
-            "ko": "문 옆에 강아지가 한 마리 있어요."
+            "ko": "문 옆에 강아지가 한 마리 있어요.",
+            "id": "p24-vertical-2",
+            "image": "/illustrations/playground/pgx-093.webp",
+            "imageAlt": "문 옆에 강아지가 한 마리 있어요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "There is one dog.",
-            "ko": "강아지가 한 마리 있어요."
+            "ko": "강아지가 한 마리 있어요.",
+            "id": "p24-structural-1",
+            "image": "/illustrations/playground/pgx-261.webp",
+            "imageAlt": "강아지가 한 마리 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "There are two dogs.",
-            "ko": "강아지가 두 마리 있어요."
+            "ko": "강아지가 두 마리 있어요.",
+            "id": "p24-structural-2",
+            "image": "/illustrations/playground/pgx-262.webp",
+            "imageAlt": "강아지가 두 마리 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Is there a dog?",
-            "ko": "강아지가 있니?"
+            "ko": "강아지가 있니?",
+            "id": "p24-structural-3",
+            "image": "/illustrations/playground/pgx-263.webp",
+            "imageAlt": "강아지가 있니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -58427,21 +58923,37 @@
         "vertical": [
           {
             "en": "Where are the books?",
-            "ko": "책들은 어디에 있니?"
+            "ko": "책들은 어디에 있니?",
+            "id": "p25-vertical-1",
+            "image": "/illustrations/playground/pgx-100.webp",
+            "imageAlt": "책들은 어디에 있니?",
+            "imageStatus": "ready"
           },
           {
             "en": "Where are the books about animals?",
-            "ko": "동물에 관한 책들은 어디에 있니?"
+            "ko": "동물에 관한 책들은 어디에 있니?",
+            "id": "p25-vertical-2",
+            "image": "/illustrations/playground/pgx-264.webp",
+            "imageAlt": "동물에 관한 책들은 어디에 있니?",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "Where is the book?",
-            "ko": "책은 어디에 있니?"
+            "ko": "책은 어디에 있니?",
+            "id": "p25-structural-1",
+            "image": "/illustrations/playground/pgx-265.webp",
+            "imageAlt": "책은 어디에 있니?",
+            "imageStatus": "ready"
           },
           {
             "en": "Where are the books?",
-            "ko": "책들은 어디에 있니?"
+            "ko": "책들은 어디에 있니?",
+            "id": "p25-structural-2",
+            "image": "/illustrations/playground/pgx-100.webp",
+            "imageAlt": "책들은 어디에 있니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -58533,25 +59045,45 @@
         "vertical": [
           {
             "en": "The cup is on the table.",
-            "ko": "컵이 탁자 위에 있어요."
+            "ko": "컵이 탁자 위에 있어요.",
+            "id": "p26-vertical-1",
+            "image": "/illustrations/playground/pgx-266.webp",
+            "imageAlt": "컵이 탁자 위에 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "The blue cup is on the kitchen table.",
-            "ko": "파란 컵이 부엌 탁자 위에 있어요."
+            "ko": "파란 컵이 부엌 탁자 위에 있어요.",
+            "id": "p26-vertical-2",
+            "image": "/illustrations/playground/pgx-267.webp",
+            "imageAlt": "파란 컵이 부엌 탁자 위에 있어요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "The cup is on the table.",
-            "ko": "컵이 탁자 위에 있어요."
+            "ko": "컵이 탁자 위에 있어요.",
+            "id": "p26-structural-1",
+            "image": "/illustrations/playground/pgx-266.webp",
+            "imageAlt": "컵이 탁자 위에 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "The cups are on the table.",
-            "ko": "컵들이 탁자 위에 있어요."
+            "ko": "컵들이 탁자 위에 있어요.",
+            "id": "p26-structural-2",
+            "image": "/illustrations/playground/pgx-268.webp",
+            "imageAlt": "컵들이 탁자 위에 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Is the cup on the table?",
-            "ko": "컵이 탁자 위에 있니?"
+            "ko": "컵이 탁자 위에 있니?",
+            "id": "p26-structural-3",
+            "image": "/illustrations/playground/pgx-269.webp",
+            "imageAlt": "컵이 탁자 위에 있니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -58597,25 +59129,45 @@
         "vertical": [
           {
             "en": "She has a hat.",
-            "ko": "그 아이는 모자가 있어요."
+            "ko": "그 아이는 모자가 있어요.",
+            "id": "p27-vertical-1",
+            "image": "/illustrations/playground/pgx-270.webp",
+            "imageAlt": "그 아이는 모자가 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "She has a pink hat.",
-            "ko": "그 아이는 분홍 모자가 있어요."
+            "ko": "그 아이는 분홍 모자가 있어요.",
+            "id": "p27-vertical-2",
+            "image": "/illustrations/playground/pgx-105.webp",
+            "imageAlt": "그 아이는 분홍 모자가 있어요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "She has a hat.",
-            "ko": "그 아이는 모자가 있어요."
+            "ko": "그 아이는 모자가 있어요.",
+            "id": "p27-structural-1",
+            "image": "/illustrations/playground/pgx-270.webp",
+            "imageAlt": "그 아이는 모자가 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "She doesn't have a hat.",
-            "ko": "그 아이는 모자가 없어요."
+            "ko": "그 아이는 모자가 없어요.",
+            "id": "p27-structural-2",
+            "image": "/illustrations/playground/pgx-271.webp",
+            "imageAlt": "그 아이는 모자가 없어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Does she have a hat?",
-            "ko": "그 아이는 모자가 있니?"
+            "ko": "그 아이는 모자가 있니?",
+            "id": "p27-structural-3",
+            "image": "/illustrations/playground/pgx-272.webp",
+            "imageAlt": "그 아이는 모자가 있니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -58655,25 +59207,45 @@
         "vertical": [
           {
             "en": "What color is the car?",
-            "ko": "자동차는 무슨 색이니?"
+            "ko": "자동차는 무슨 색이니?",
+            "id": "p28-vertical-1",
+            "image": "/illustrations/playground/pgx-111.webp",
+            "imageAlt": "자동차는 무슨 색이니?",
+            "imageStatus": "ready"
           },
           {
             "en": "What color is the car next to the tree?",
-            "ko": "나무 옆에 있는 자동차는 무슨 색이니?"
+            "ko": "나무 옆에 있는 자동차는 무슨 색이니?",
+            "id": "p28-vertical-2",
+            "image": "/illustrations/playground/pgx-273.webp",
+            "imageAlt": "나무 옆에 있는 자동차는 무슨 색이니?",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "What color is the car?",
-            "ko": "자동차는 무슨 색이니?"
+            "ko": "자동차는 무슨 색이니?",
+            "id": "p28-structural-1",
+            "image": "/illustrations/playground/pgx-111.webp",
+            "imageAlt": "자동차는 무슨 색이니?",
+            "imageStatus": "ready"
           },
           {
             "en": "It's blue.",
-            "ko": "파란색이에요."
+            "ko": "파란색이에요.",
+            "id": "p28-structural-2",
+            "image": "/illustrations/playground/pgx-274.webp",
+            "imageAlt": "파란색이에요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Is it blue?",
-            "ko": "파란색이니?"
+            "ko": "파란색이니?",
+            "id": "p28-structural-3",
+            "image": "/illustrations/playground/pgx-275.webp",
+            "imageAlt": "파란색이니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -58772,29 +59344,53 @@
         "vertical": [
           {
             "en": "I can swim.",
-            "ko": "수영할 수 있어요."
+            "ko": "수영할 수 있어요.",
+            "id": "p29-vertical-1",
+            "image": "/illustrations/sentences/s47-1.webp",
+            "imageAlt": "수영할 수 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I can swim with Dad.",
-            "ko": "아빠와 수영할 수 있어요."
+            "ko": "아빠와 수영할 수 있어요.",
+            "id": "p29-vertical-2",
+            "image": "/illustrations/playground/pgx-276.webp",
+            "imageAlt": "아빠와 수영할 수 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I can swim with Dad on Saturday.",
-            "ko": "토요일에 아빠와 수영할 수 있어요."
+            "ko": "토요일에 아빠와 수영할 수 있어요.",
+            "id": "p29-vertical-3",
+            "image": "/illustrations/playground/pgx-277.webp",
+            "imageAlt": "토요일에 아빠와 수영할 수 있어요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I can swim.",
-            "ko": "수영할 수 있어요."
+            "ko": "수영할 수 있어요.",
+            "id": "p29-structural-1",
+            "image": "/illustrations/sentences/s47-1.webp",
+            "imageAlt": "수영할 수 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I can't swim.",
-            "ko": "수영할 수 없어요."
+            "ko": "수영할 수 없어요.",
+            "id": "p29-structural-2",
+            "image": "/illustrations/playground/pgx-278.webp",
+            "imageAlt": "수영할 수 없어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Can you swim?",
-            "ko": "수영할 수 있니?"
+            "ko": "수영할 수 있니?",
+            "id": "p29-structural-3",
+            "image": "/illustrations/sentences/s47-2.webp",
+            "imageAlt": "수영할 수 있니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -58858,29 +59454,53 @@
         "vertical": [
           {
             "en": "I can't open it.",
-            "ko": "그걸 열 수 없어요."
+            "ko": "그걸 열 수 없어요.",
+            "id": "p30-vertical-1",
+            "image": "/illustrations/playground/pgx-279.webp",
+            "imageAlt": "그걸 열 수 없어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I can't open this bottle.",
-            "ko": "이 병을 열 수 없어요."
+            "ko": "이 병을 열 수 없어요.",
+            "id": "p30-vertical-2",
+            "image": "/illustrations/playground/pgx-120.webp",
+            "imageAlt": "이 병을 열 수 없어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I can't open this bottle by myself.",
-            "ko": "이 병은 혼자서 열 수 없어요."
+            "ko": "이 병은 혼자서 열 수 없어요.",
+            "id": "p30-vertical-3",
+            "image": "/illustrations/playground/pgx-280.webp",
+            "imageAlt": "이 병은 혼자서 열 수 없어요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I can't open it.",
-            "ko": "그걸 열 수 없어요."
+            "ko": "그걸 열 수 없어요.",
+            "id": "p30-structural-1",
+            "image": "/illustrations/playground/pgx-279.webp",
+            "imageAlt": "그걸 열 수 없어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I can open it.",
-            "ko": "그걸 열 수 있어요."
+            "ko": "그걸 열 수 있어요.",
+            "id": "p30-structural-2",
+            "image": "/illustrations/playground/pgx-281.webp",
+            "imageAlt": "그걸 열 수 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Can you open it?",
-            "ko": "그걸 열 수 있니?"
+            "ko": "그걸 열 수 있니?",
+            "id": "p30-structural-3",
+            "image": "/illustrations/playground/pgx-282.webp",
+            "imageAlt": "그걸 열 수 있니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -58967,29 +59587,53 @@
         "vertical": [
           {
             "en": "Can you catch it?",
-            "ko": "그걸 잡을 수 있니?"
+            "ko": "그걸 잡을 수 있니?",
+            "id": "p31-vertical-1",
+            "image": "/illustrations/playground/pgx-283.webp",
+            "imageAlt": "그걸 잡을 수 있니?",
+            "imageStatus": "ready"
           },
           {
             "en": "Can you catch the ball?",
-            "ko": "공을 잡을 수 있니?"
+            "ko": "공을 잡을 수 있니?",
+            "id": "p31-vertical-2",
+            "image": "/illustrations/sentences/s48-2.webp",
+            "imageAlt": "공을 잡을 수 있니?",
+            "imageStatus": "ready"
           },
           {
             "en": "Can you catch the ball with one hand?",
-            "ko": "한 손으로 공을 잡을 수 있니?"
+            "ko": "한 손으로 공을 잡을 수 있니?",
+            "id": "p31-vertical-3",
+            "image": "/illustrations/playground/pgx-284.webp",
+            "imageAlt": "한 손으로 공을 잡을 수 있니?",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "Can you catch the ball?",
-            "ko": "공을 잡을 수 있니?"
+            "ko": "공을 잡을 수 있니?",
+            "id": "p31-structural-1",
+            "image": "/illustrations/sentences/s48-2.webp",
+            "imageAlt": "공을 잡을 수 있니?",
+            "imageStatus": "ready"
           },
           {
             "en": "Yes, I can.",
-            "ko": "네, 할 수 있어요."
+            "ko": "네, 할 수 있어요.",
+            "id": "p31-structural-2",
+            "image": "/illustrations/sentences/s47-3.webp",
+            "imageAlt": "네, 할 수 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "No, I can't.",
-            "ko": "아니요, 할 수 없어요."
+            "ko": "아니요, 할 수 없어요.",
+            "id": "p31-structural-3",
+            "image": "/illustrations/sentences/s47-4.webp",
+            "imageAlt": "아니요, 할 수 없어요.",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -59102,29 +59746,53 @@
         "vertical": [
           {
             "en": "I'm drawing.",
-            "ko": "그림을 그리고 있어요."
+            "ko": "그림을 그리고 있어요.",
+            "id": "p32-vertical-1",
+            "image": "/illustrations/playground/pgx-285.webp",
+            "imageAlt": "그림을 그리고 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I'm drawing a flower.",
-            "ko": "꽃을 그리고 있어요."
+            "ko": "꽃을 그리고 있어요.",
+            "id": "p32-vertical-2",
+            "image": "/illustrations/playground/pgx-125.webp",
+            "imageAlt": "꽃을 그리고 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I'm drawing a flower for Mom.",
-            "ko": "엄마에게 줄 꽃 그림을 그리고 있어요."
+            "ko": "엄마에게 줄 꽃 그림을 그리고 있어요.",
+            "id": "p32-vertical-3",
+            "image": "/illustrations/playground/pgx-286.webp",
+            "imageAlt": "엄마에게 줄 꽃 그림을 그리고 있어요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I'm drawing.",
-            "ko": "그림을 그리고 있어요."
+            "ko": "그림을 그리고 있어요.",
+            "id": "p32-structural-1",
+            "image": "/illustrations/playground/pgx-285.webp",
+            "imageAlt": "그림을 그리고 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I'm not drawing.",
-            "ko": "그림을 그리고 있지 않아요."
+            "ko": "그림을 그리고 있지 않아요.",
+            "id": "p32-structural-2",
+            "image": "/illustrations/playground/pgx-287.webp",
+            "imageAlt": "그림을 그리고 있지 않아요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Are you drawing?",
-            "ko": "그림을 그리고 있니?"
+            "ko": "그림을 그리고 있니?",
+            "id": "p32-structural-3",
+            "image": "/illustrations/playground/pgx-288.webp",
+            "imageAlt": "그림을 그리고 있니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -59192,25 +59860,45 @@
         "vertical": [
           {
             "en": "He is riding a bike.",
-            "ko": "그 아이는 자전거를 타고 있어요."
+            "ko": "그 아이는 자전거를 타고 있어요.",
+            "id": "p33-vertical-1",
+            "image": "/illustrations/playground/pgx-130.webp",
+            "imageAlt": "그 아이는 자전거를 타고 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "He is riding a bike in the park.",
-            "ko": "공원에서 자전거를 타고 있어요."
+            "ko": "공원에서 자전거를 타고 있어요.",
+            "id": "p33-vertical-2",
+            "image": "/illustrations/playground/pgx-289.webp",
+            "imageAlt": "공원에서 자전거를 타고 있어요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "He is riding a bike.",
-            "ko": "그 아이는 자전거를 타고 있어요."
+            "ko": "그 아이는 자전거를 타고 있어요.",
+            "id": "p33-structural-1",
+            "image": "/illustrations/playground/pgx-130.webp",
+            "imageAlt": "그 아이는 자전거를 타고 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "She is riding a bike.",
-            "ko": "그 아이는 자전거를 타고 있어요."
+            "ko": "그 아이는 자전거를 타고 있어요.",
+            "id": "p33-structural-2",
+            "image": "/illustrations/playground/pgx-290.webp",
+            "imageAlt": "그 아이는 자전거를 타고 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Is he riding a bike?",
-            "ko": "그 아이가 자전거를 타고 있니?"
+            "ko": "그 아이가 자전거를 타고 있니?",
+            "id": "p33-structural-3",
+            "image": "/illustrations/playground/pgx-291.webp",
+            "imageAlt": "그 아이가 자전거를 타고 있니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -59299,25 +59987,45 @@
         "vertical": [
           {
             "en": "I like dancing.",
-            "ko": "춤추는 걸 좋아해요."
+            "ko": "춤추는 걸 좋아해요.",
+            "id": "p34-vertical-1",
+            "image": "/illustrations/playground/pgx-133.webp",
+            "imageAlt": "춤추는 걸 좋아해요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I like dancing with my friends.",
-            "ko": "친구들과 춤추는 걸 좋아해요."
+            "ko": "친구들과 춤추는 걸 좋아해요.",
+            "id": "p34-vertical-2",
+            "image": "/illustrations/playground/pgx-292.webp",
+            "imageAlt": "친구들과 춤추는 걸 좋아해요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I like dancing.",
-            "ko": "춤추는 걸 좋아해요."
+            "ko": "춤추는 걸 좋아해요.",
+            "id": "p34-structural-1",
+            "image": "/illustrations/playground/pgx-133.webp",
+            "imageAlt": "춤추는 걸 좋아해요.",
+            "imageStatus": "ready"
           },
           {
             "en": "She likes dancing.",
-            "ko": "그 아이는 춤추는 걸 좋아해요."
+            "ko": "그 아이는 춤추는 걸 좋아해요.",
+            "id": "p34-structural-2",
+            "image": "/illustrations/playground/pgx-293.webp",
+            "imageAlt": "그 아이는 춤추는 걸 좋아해요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Do you like dancing?",
-            "ko": "춤추는 걸 좋아하니?"
+            "ko": "춤추는 걸 좋아하니?",
+            "id": "p34-structural-3",
+            "image": "/illustrations/sentences/s55-5.webp",
+            "imageAlt": "춤추는 걸 좋아하니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -59357,25 +60065,45 @@
         "vertical": [
           {
             "en": "What are you doing?",
-            "ko": "뭐 하고 있니?"
+            "ko": "뭐 하고 있니?",
+            "id": "p35-vertical-1",
+            "image": "/illustrations/sentences/s49-5.webp",
+            "imageAlt": "뭐 하고 있니?",
+            "imageStatus": "ready"
           },
           {
             "en": "What are you doing in the kitchen?",
-            "ko": "부엌에서 뭐 하고 있니?"
+            "ko": "부엌에서 뭐 하고 있니?",
+            "id": "p35-vertical-2",
+            "image": "/illustrations/playground/pgx-138.webp",
+            "imageAlt": "부엌에서 뭐 하고 있니?",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "What are you doing?",
-            "ko": "뭐 하고 있니?"
+            "ko": "뭐 하고 있니?",
+            "id": "p35-structural-1",
+            "image": "/illustrations/sentences/s49-5.webp",
+            "imageAlt": "뭐 하고 있니?",
+            "imageStatus": "ready"
           },
           {
             "en": "I'm making lunch.",
-            "ko": "점심을 만들고 있어요."
+            "ko": "점심을 만들고 있어요.",
+            "id": "p35-structural-2",
+            "image": "/illustrations/playground/pgx-294.webp",
+            "imageAlt": "점심을 만들고 있어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "What are they doing?",
-            "ko": "그 사람들은 뭐 하고 있니?"
+            "ko": "그 사람들은 뭐 하고 있니?",
+            "id": "p35-structural-3",
+            "image": "/illustrations/playground/pgx-137.webp",
+            "imageAlt": "그 사람들은 뭐 하고 있니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -59444,29 +60172,53 @@
         "vertical": [
           {
             "en": "Can I read?",
-            "ko": "읽어도 될까요?"
+            "ko": "읽어도 될까요?",
+            "id": "p36-vertical-1",
+            "image": "/illustrations/playground/pgx-295.webp",
+            "imageAlt": "읽어도 될까요?",
+            "imageStatus": "ready"
           },
           {
             "en": "Can I read this book?",
-            "ko": "이 책을 읽어도 될까요?"
+            "ko": "이 책을 읽어도 될까요?",
+            "id": "p36-vertical-2",
+            "image": "/illustrations/applications/a36-2.webp",
+            "imageAlt": "이 책을 읽어도 될까요?",
+            "imageStatus": "ready"
           },
           {
             "en": "Can I read this book here?",
-            "ko": "이 책을 여기에서 읽어도 될까요?"
+            "ko": "이 책을 여기에서 읽어도 될까요?",
+            "id": "p36-vertical-3",
+            "image": "/illustrations/playground/pgx-296.webp",
+            "imageAlt": "이 책을 여기에서 읽어도 될까요?",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "Can I read this book?",
-            "ko": "이 책을 읽어도 될까요?"
+            "ko": "이 책을 읽어도 될까요?",
+            "id": "p36-structural-1",
+            "image": "/illustrations/applications/a36-2.webp",
+            "imageAlt": "이 책을 읽어도 될까요?",
+            "imageStatus": "ready"
           },
           {
             "en": "Yes, you can.",
-            "ko": "응, 읽어도 돼."
+            "ko": "응, 읽어도 돼.",
+            "id": "p36-structural-2",
+            "image": "/illustrations/sentences/s65-4.webp",
+            "imageAlt": "응, 읽어도 돼.",
+            "imageStatus": "ready"
           },
           {
             "en": "No, you can't.",
-            "ko": "아니, 읽으면 안 돼."
+            "ko": "아니, 읽으면 안 돼.",
+            "id": "p36-structural-3",
+            "image": "/illustrations/playground/pgx-297.webp",
+            "imageAlt": "아니, 읽으면 안 돼.",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -59518,25 +60270,45 @@
         "vertical": [
           {
             "en": "Can I have a spoon?",
-            "ko": "숟가락을 주실 수 있나요?"
+            "ko": "숟가락을 주실 수 있나요?",
+            "id": "p37-vertical-1",
+            "image": "/illustrations/playground/pgx-141.webp",
+            "imageAlt": "숟가락을 주실 수 있나요?",
+            "imageStatus": "ready"
           },
           {
             "en": "Can I have a clean spoon?",
-            "ko": "깨끗한 숟가락을 주실 수 있나요?"
+            "ko": "깨끗한 숟가락을 주실 수 있나요?",
+            "id": "p37-vertical-2",
+            "image": "/illustrations/playground/pgx-298.webp",
+            "imageAlt": "깨끗한 숟가락을 주실 수 있나요?",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "Can I have a spoon?",
-            "ko": "숟가락을 주실 수 있나요?"
+            "ko": "숟가락을 주실 수 있나요?",
+            "id": "p37-structural-1",
+            "image": "/illustrations/playground/pgx-141.webp",
+            "imageAlt": "숟가락을 주실 수 있나요?",
+            "imageStatus": "ready"
           },
           {
             "en": "Can we have two spoons?",
-            "ko": "저희에게 숟가락 두 개를 주실 수 있나요?"
+            "ko": "저희에게 숟가락 두 개를 주실 수 있나요?",
+            "id": "p37-structural-2",
+            "image": "/illustrations/playground/pgx-299.webp",
+            "imageAlt": "저희에게 숟가락 두 개를 주실 수 있나요?",
+            "imageStatus": "ready"
           },
           {
             "en": "Here you are.",
-            "ko": "여기 있어요."
+            "ko": "여기 있어요.",
+            "id": "p37-structural-3",
+            "image": "/illustrations/sentences/s62-6.webp",
+            "imageAlt": "여기 있어요.",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -59592,29 +60364,53 @@
         "vertical": [
           {
             "en": "Would you like to play?",
-            "ko": "놀래?"
+            "ko": "놀래?",
+            "id": "p38-vertical-1",
+            "image": "/illustrations/playground/pgx-300.webp",
+            "imageAlt": "놀래?",
+            "imageStatus": "ready"
           },
           {
             "en": "Would you like to play a game?",
-            "ko": "게임할래?"
+            "ko": "게임할래?",
+            "id": "p38-vertical-2",
+            "image": "/illustrations/playground/pgx-147.webp",
+            "imageAlt": "게임할래?",
+            "imageStatus": "ready"
           },
           {
             "en": "Would you like to play a game with us?",
-            "ko": "우리와 게임할래?"
+            "ko": "우리와 게임할래?",
+            "id": "p38-vertical-3",
+            "image": "/illustrations/playground/pgx-301.webp",
+            "imageAlt": "우리와 게임할래?",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "Would you like a cookie?",
-            "ko": "쿠키 먹을래?"
+            "ko": "쿠키 먹을래?",
+            "id": "p38-structural-1",
+            "image": "/illustrations/playground/pgx-145.webp",
+            "imageAlt": "쿠키 먹을래?",
+            "imageStatus": "ready"
           },
           {
             "en": "Yes, please.",
-            "ko": "네, 주세요."
+            "ko": "네, 주세요.",
+            "id": "p38-structural-2",
+            "image": "/illustrations/sentences/s61-4.webp",
+            "imageAlt": "네, 주세요.",
+            "imageStatus": "ready"
           },
           {
             "en": "No, thank you.",
-            "ko": "아니요, 괜찮아요."
+            "ko": "아니요, 괜찮아요.",
+            "id": "p38-structural-3",
+            "image": "/illustrations/sentences/s61-5.webp",
+            "imageAlt": "아니요, 괜찮아요.",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -59668,25 +60464,45 @@
         "vertical": [
           {
             "en": "I'd like a sandwich.",
-            "ko": "샌드위치를 먹고 싶어요."
+            "ko": "샌드위치를 먹고 싶어요.",
+            "id": "p39-vertical-1",
+            "image": "/illustrations/playground/pgx-302.webp",
+            "imageAlt": "샌드위치를 먹고 싶어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I'd like a cheese sandwich, please.",
-            "ko": "치즈 샌드위치 하나 주세요."
+            "ko": "치즈 샌드위치 하나 주세요.",
+            "id": "p39-vertical-2",
+            "image": "/illustrations/playground/pgx-303.webp",
+            "imageAlt": "치즈 샌드위치 하나 주세요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I'd like a sandwich.",
-            "ko": "샌드위치를 먹고 싶어요."
+            "ko": "샌드위치를 먹고 싶어요.",
+            "id": "p39-structural-1",
+            "image": "/illustrations/playground/pgx-302.webp",
+            "imageAlt": "샌드위치를 먹고 싶어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "No, thank you.",
-            "ko": "아니요, 괜찮아요."
+            "ko": "아니요, 괜찮아요.",
+            "id": "p39-structural-2",
+            "image": "/illustrations/sentences/s61-5.webp",
+            "imageAlt": "아니요, 괜찮아요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Would you like a sandwich?",
-            "ko": "샌드위치 먹을래?"
+            "ko": "샌드위치 먹을래?",
+            "id": "p39-structural-3",
+            "image": "/illustrations/playground/pgx-304.webp",
+            "imageAlt": "샌드위치 먹을래?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -59726,25 +60542,45 @@
         "vertical": [
           {
             "en": "How much is this bag?",
-            "ko": "이 가방은 얼마예요?"
+            "ko": "이 가방은 얼마예요?",
+            "id": "p40-vertical-1",
+            "image": "/illustrations/playground/pgx-305.webp",
+            "imageAlt": "이 가방은 얼마예요?",
+            "imageStatus": "ready"
           },
           {
             "en": "How much is this blue bag?",
-            "ko": "이 파란 가방은 얼마예요?"
+            "ko": "이 파란 가방은 얼마예요?",
+            "id": "p40-vertical-2",
+            "image": "/illustrations/playground/pgx-306.webp",
+            "imageAlt": "이 파란 가방은 얼마예요?",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "How much is this bag?",
-            "ko": "이 가방은 얼마예요?"
+            "ko": "이 가방은 얼마예요?",
+            "id": "p40-structural-1",
+            "image": "/illustrations/playground/pgx-305.webp",
+            "imageAlt": "이 가방은 얼마예요?",
+            "imageStatus": "ready"
           },
           {
             "en": "How much are these bags?",
-            "ko": "이 가방들은 얼마예요?"
+            "ko": "이 가방들은 얼마예요?",
+            "id": "p40-structural-2",
+            "image": "/illustrations/playground/pgx-307.webp",
+            "imageAlt": "이 가방들은 얼마예요?",
+            "imageStatus": "ready"
           },
           {
             "en": "This bag is ten dollars.",
-            "ko": "이 가방은 10달러예요."
+            "ko": "이 가방은 10달러예요.",
+            "id": "p40-structural-3",
+            "image": "/illustrations/playground/pgx-308.webp",
+            "imageAlt": "이 가방은 10달러예요.",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -59791,25 +60627,45 @@
         "vertical": [
           {
             "en": "Which hat do you want?",
-            "ko": "어떤 모자를 원하니?"
+            "ko": "어떤 모자를 원하니?",
+            "id": "p41-vertical-1",
+            "image": "/illustrations/playground/pgx-156.webp",
+            "imageAlt": "어떤 모자를 원하니?",
+            "imageStatus": "ready"
           },
           {
             "en": "Which hat do you want to wear today?",
-            "ko": "오늘 어떤 모자를 쓰고 싶니?"
+            "ko": "오늘 어떤 모자를 쓰고 싶니?",
+            "id": "p41-vertical-2",
+            "image": "/illustrations/playground/pgx-309.webp",
+            "imageAlt": "오늘 어떤 모자를 쓰고 싶니?",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "Which hat do you want?",
-            "ko": "어떤 모자를 원하니?"
+            "ko": "어떤 모자를 원하니?",
+            "id": "p41-structural-1",
+            "image": "/illustrations/playground/pgx-156.webp",
+            "imageAlt": "어떤 모자를 원하니?",
+            "imageStatus": "ready"
           },
           {
             "en": "I want the blue hat.",
-            "ko": "파란 모자를 원해요."
+            "ko": "파란 모자를 원해요.",
+            "id": "p41-structural-2",
+            "image": "/illustrations/playground/pgx-310.webp",
+            "imageAlt": "파란 모자를 원해요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Which hat does she want?",
-            "ko": "그 아이는 어떤 모자를 원하니?"
+            "ko": "그 아이는 어떤 모자를 원하니?",
+            "id": "p41-structural-3",
+            "image": "/illustrations/playground/pgx-311.webp",
+            "imageAlt": "그 아이는 어떤 모자를 원하니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -59851,25 +60707,45 @@
         "vertical": [
           {
             "en": "How do I get to the library?",
-            "ko": "도서관에 어떻게 가나요?"
+            "ko": "도서관에 어떻게 가나요?",
+            "id": "p42-vertical-1",
+            "image": "/illustrations/applications/a42-1.webp",
+            "imageAlt": "도서관에 어떻게 가나요?",
+            "imageStatus": "ready"
           },
           {
             "en": "How do I get to the library from here?",
-            "ko": "여기서 도서관에 어떻게 가나요?"
+            "ko": "여기서 도서관에 어떻게 가나요?",
+            "id": "p42-vertical-2",
+            "image": "/illustrations/playground/pgx-312.webp",
+            "imageAlt": "여기서 도서관에 어떻게 가나요?",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "How do I get to the library?",
-            "ko": "도서관에 어떻게 가나요?"
+            "ko": "도서관에 어떻게 가나요?",
+            "id": "p42-structural-1",
+            "image": "/illustrations/applications/a42-1.webp",
+            "imageAlt": "도서관에 어떻게 가나요?",
+            "imageStatus": "ready"
           },
           {
             "en": "How do we get to the library?",
-            "ko": "우리는 도서관에 어떻게 가나요?"
+            "ko": "우리는 도서관에 어떻게 가나요?",
+            "id": "p42-structural-2",
+            "image": "/illustrations/playground/pgx-313.webp",
+            "imageAlt": "우리는 도서관에 어떻게 가나요?",
+            "imageStatus": "ready"
           },
           {
             "en": "Go straight.",
-            "ko": "곧장 가세요."
+            "ko": "곧장 가세요.",
+            "id": "p42-structural-3",
+            "image": "/illustrations/sentences/s63-3.webp",
+            "imageAlt": "곧장 가세요.",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -59918,25 +60794,45 @@
         "vertical": [
           {
             "en": "What do you want to draw?",
-            "ko": "무엇을 그리고 싶니?"
+            "ko": "무엇을 그리고 싶니?",
+            "id": "p43-vertical-1",
+            "image": "/illustrations/sentences/s59-7.webp",
+            "imageAlt": "무엇을 그리고 싶니?",
+            "imageStatus": "ready"
           },
           {
             "en": "What do you want to draw today?",
-            "ko": "오늘 무엇을 그리고 싶니?"
+            "ko": "오늘 무엇을 그리고 싶니?",
+            "id": "p43-vertical-2",
+            "image": "/illustrations/playground/pgx-314.webp",
+            "imageAlt": "오늘 무엇을 그리고 싶니?",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "What do you want to draw?",
-            "ko": "무엇을 그리고 싶니?"
+            "ko": "무엇을 그리고 싶니?",
+            "id": "p43-structural-1",
+            "image": "/illustrations/sentences/s59-7.webp",
+            "imageAlt": "무엇을 그리고 싶니?",
+            "imageStatus": "ready"
           },
           {
             "en": "I want to draw a bird.",
-            "ko": "새를 그리고 싶어요."
+            "ko": "새를 그리고 싶어요.",
+            "id": "p43-structural-2",
+            "image": "/illustrations/playground/pgx-315.webp",
+            "imageAlt": "새를 그리고 싶어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "What does he want to draw?",
-            "ko": "그 아이는 무엇을 그리고 싶니?"
+            "ko": "그 아이는 무엇을 그리고 싶니?",
+            "id": "p43-structural-3",
+            "image": "/illustrations/playground/pgx-316.webp",
+            "imageAlt": "그 아이는 무엇을 그리고 싶니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -60014,29 +60910,53 @@
         "vertical": [
           {
             "en": "I saw a bird.",
-            "ko": "새를 봤어요."
+            "ko": "새를 봤어요.",
+            "id": "p44-vertical-1",
+            "image": "/illustrations/playground/pgx-317.webp",
+            "imageAlt": "새를 봤어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I saw a bird this morning.",
-            "ko": "오늘 아침에 새를 봤어요."
+            "ko": "오늘 아침에 새를 봤어요.",
+            "id": "p44-vertical-2",
+            "image": "/illustrations/playground/pgx-165.webp",
+            "imageAlt": "오늘 아침에 새를 봤어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I saw a bird in the park this morning.",
-            "ko": "오늘 아침 공원에서 새를 봤어요."
+            "ko": "오늘 아침 공원에서 새를 봤어요.",
+            "id": "p44-vertical-3",
+            "image": "/illustrations/playground/pgx-318.webp",
+            "imageAlt": "오늘 아침 공원에서 새를 봤어요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I see a bird.",
-            "ko": "새가 보여요."
+            "ko": "새가 보여요.",
+            "id": "p44-structural-1",
+            "image": "/illustrations/playground/pgx-319.webp",
+            "imageAlt": "새가 보여요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I saw a bird.",
-            "ko": "새를 봤어요."
+            "ko": "새를 봤어요.",
+            "id": "p44-structural-2",
+            "image": "/illustrations/playground/pgx-317.webp",
+            "imageAlt": "새를 봤어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Did you see a bird?",
-            "ko": "새를 봤니?"
+            "ko": "새를 봤니?",
+            "id": "p44-structural-3",
+            "image": "/illustrations/playground/pgx-320.webp",
+            "imageAlt": "새를 봤니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -60077,29 +60997,53 @@
         "vertical": [
           {
             "en": "Did you play?",
-            "ko": "놀았니?"
+            "ko": "놀았니?",
+            "id": "p45-vertical-1",
+            "image": "/illustrations/playground/pgx-321.webp",
+            "imageAlt": "놀았니?",
+            "imageStatus": "ready"
           },
           {
             "en": "Did you play outside?",
-            "ko": "밖에서 놀았니?"
+            "ko": "밖에서 놀았니?",
+            "id": "p45-vertical-2",
+            "image": "/illustrations/playground/pgx-172.webp",
+            "imageAlt": "밖에서 놀았니?",
+            "imageStatus": "ready"
           },
           {
             "en": "Did you play outside after school?",
-            "ko": "방과 후에 밖에서 놀았니?"
+            "ko": "방과 후에 밖에서 놀았니?",
+            "id": "p45-vertical-3",
+            "image": "/illustrations/playground/pgx-322.webp",
+            "imageAlt": "방과 후에 밖에서 놀았니?",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "Did you play outside?",
-            "ko": "밖에서 놀았니?"
+            "ko": "밖에서 놀았니?",
+            "id": "p45-structural-1",
+            "image": "/illustrations/playground/pgx-172.webp",
+            "imageAlt": "밖에서 놀았니?",
+            "imageStatus": "ready"
           },
           {
             "en": "Yes, I did.",
-            "ko": "네, 놀았어요."
+            "ko": "네, 놀았어요.",
+            "id": "p45-structural-2",
+            "image": "/illustrations/sentences/s73-4.webp",
+            "imageAlt": "네, 놀았어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "No, I didn't.",
-            "ko": "아니요, 놀지 않았어요."
+            "ko": "아니요, 놀지 않았어요.",
+            "id": "p45-structural-3",
+            "image": "/illustrations/playground/pgx-323.webp",
+            "imageAlt": "아니요, 놀지 않았어요.",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -60169,25 +61113,45 @@
         "vertical": [
           {
             "en": "I will call Grandma.",
-            "ko": "할머니께 전화할 거예요."
+            "ko": "할머니께 전화할 거예요.",
+            "id": "p46-vertical-1",
+            "image": "/illustrations/playground/pgx-173.webp",
+            "imageAlt": "할머니께 전화할 거예요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I will call Grandma after dinner.",
-            "ko": "저녁을 먹고 할머니께 전화할 거예요."
+            "ko": "저녁을 먹고 할머니께 전화할 거예요.",
+            "id": "p46-vertical-2",
+            "image": "/illustrations/playground/pgx-324.webp",
+            "imageAlt": "저녁을 먹고 할머니께 전화할 거예요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I will call Grandma.",
-            "ko": "할머니께 전화할 거예요."
+            "ko": "할머니께 전화할 거예요.",
+            "id": "p46-structural-1",
+            "image": "/illustrations/playground/pgx-173.webp",
+            "imageAlt": "할머니께 전화할 거예요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I won't call Grandma today.",
-            "ko": "오늘은 할머니께 전화하지 않을 거예요."
+            "ko": "오늘은 할머니께 전화하지 않을 거예요.",
+            "id": "p46-structural-2",
+            "image": "/illustrations/playground/pgx-325.webp",
+            "imageAlt": "오늘은 할머니께 전화하지 않을 거예요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Will you call Grandma?",
-            "ko": "할머니께 전화할 거니?"
+            "ko": "할머니께 전화할 거니?",
+            "id": "p46-structural-3",
+            "image": "/illustrations/playground/pgx-326.webp",
+            "imageAlt": "할머니께 전화할 거니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -60242,29 +61206,53 @@
         "vertical": [
           {
             "en": "I'm going to bake.",
-            "ko": "빵이나 과자를 구울 거예요."
+            "ko": "빵이나 과자를 구울 거예요.",
+            "id": "p47-vertical-1",
+            "image": "/illustrations/playground/pgx-327.webp",
+            "imageAlt": "빵이나 과자를 구울 거예요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I'm going to bake cookies.",
-            "ko": "쿠키를 구울 거예요."
+            "ko": "쿠키를 구울 거예요.",
+            "id": "p47-vertical-2",
+            "image": "/illustrations/playground/pgx-178.webp",
+            "imageAlt": "쿠키를 구울 거예요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I'm going to bake cookies with Mom.",
-            "ko": "엄마와 쿠키를 구울 거예요."
+            "ko": "엄마와 쿠키를 구울 거예요.",
+            "id": "p47-vertical-3",
+            "image": "/illustrations/playground/pgx-328.webp",
+            "imageAlt": "엄마와 쿠키를 구울 거예요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I'm going to bake cookies.",
-            "ko": "쿠키를 구울 거예요."
+            "ko": "쿠키를 구울 거예요.",
+            "id": "p47-structural-1",
+            "image": "/illustrations/playground/pgx-178.webp",
+            "imageAlt": "쿠키를 구울 거예요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I'm not going to bake cookies.",
-            "ko": "쿠키를 굽지 않을 거예요."
+            "ko": "쿠키를 굽지 않을 거예요.",
+            "id": "p47-structural-2",
+            "image": "/illustrations/playground/pgx-329.webp",
+            "imageAlt": "쿠키를 굽지 않을 거예요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Are you going to bake cookies?",
-            "ko": "쿠키를 구울 거니?"
+            "ko": "쿠키를 구울 거니?",
+            "id": "p47-structural-3",
+            "image": "/illustrations/playground/pgx-330.webp",
+            "imageAlt": "쿠키를 구울 거니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -60327,29 +61315,53 @@
         "vertical": [
           {
             "en": "My bag is heavy.",
-            "ko": "내 가방은 무거워요."
+            "ko": "내 가방은 무거워요.",
+            "id": "p48-vertical-1",
+            "image": "/illustrations/playground/pgx-331.webp",
+            "imageAlt": "내 가방은 무거워요.",
+            "imageStatus": "ready"
           },
           {
             "en": "My bag is heavier than yours.",
-            "ko": "내 가방은 네 가방보다 무거워요."
+            "ko": "내 가방은 네 가방보다 무거워요.",
+            "id": "p48-vertical-2",
+            "image": "/illustrations/playground/pgx-181.webp",
+            "imageAlt": "내 가방은 네 가방보다 무거워요.",
+            "imageStatus": "ready"
           },
           {
             "en": "My school bag is heavier than yours today.",
-            "ko": "오늘은 내 책가방이 네 책가방보다 무거워요."
+            "ko": "오늘은 내 책가방이 네 책가방보다 무거워요.",
+            "id": "p48-vertical-3",
+            "image": "/illustrations/playground/pgx-332.webp",
+            "imageAlt": "오늘은 내 책가방이 네 책가방보다 무거워요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "My bag is heavy.",
-            "ko": "내 가방은 무거워요."
+            "ko": "내 가방은 무거워요.",
+            "id": "p48-structural-1",
+            "image": "/illustrations/playground/pgx-331.webp",
+            "imageAlt": "내 가방은 무거워요.",
+            "imageStatus": "ready"
           },
           {
             "en": "My bag is heavier than yours.",
-            "ko": "내 가방은 네 가방보다 무거워요."
+            "ko": "내 가방은 네 가방보다 무거워요.",
+            "id": "p48-structural-2",
+            "image": "/illustrations/playground/pgx-181.webp",
+            "imageAlt": "내 가방은 네 가방보다 무거워요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Is your bag heavier than mine?",
-            "ko": "네 가방이 내 가방보다 무겁니?"
+            "ko": "네 가방이 내 가방보다 무겁니?",
+            "id": "p48-structural-3",
+            "image": "/illustrations/playground/pgx-333.webp",
+            "imageAlt": "네 가방이 내 가방보다 무겁니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -60419,25 +61431,45 @@
         "vertical": [
           {
             "en": "I wore boots.",
-            "ko": "장화를 신었어요."
+            "ko": "장화를 신었어요.",
+            "id": "p49-vertical-1",
+            "image": "/illustrations/playground/pgx-334.webp",
+            "imageAlt": "장화를 신었어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I wore boots because it was raining.",
-            "ko": "비가 와서 장화를 신었어요."
+            "ko": "비가 와서 장화를 신었어요.",
+            "id": "p49-vertical-2",
+            "image": "/illustrations/playground/pgx-185.webp",
+            "imageAlt": "비가 와서 장화를 신었어요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "It was raining.",
-            "ko": "비가 왔어요."
+            "ko": "비가 왔어요.",
+            "id": "p49-structural-1",
+            "image": "/illustrations/playground/pgx-335.webp",
+            "imageAlt": "비가 왔어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I wore boots because it was raining.",
-            "ko": "비가 와서 장화를 신었어요."
+            "ko": "비가 와서 장화를 신었어요.",
+            "id": "p49-structural-2",
+            "image": "/illustrations/playground/pgx-185.webp",
+            "imageAlt": "비가 와서 장화를 신었어요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Why did you wear boots?",
-            "ko": "왜 장화를 신었니?"
+            "ko": "왜 장화를 신었니?",
+            "id": "p49-structural-3",
+            "image": "/illustrations/playground/pgx-336.webp",
+            "imageAlt": "왜 장화를 신었니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -60497,25 +61529,45 @@
         "vertical": [
           {
             "en": "I think it's a bird.",
-            "ko": "새인 것 같아요."
+            "ko": "새인 것 같아요.",
+            "id": "p50-vertical-1",
+            "image": "/illustrations/playground/pgx-189.webp",
+            "imageAlt": "새인 것 같아요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I think it's a bird in the tree.",
-            "ko": "나무에 있는 건 새인 것 같아요."
+            "ko": "나무에 있는 건 새인 것 같아요.",
+            "id": "p50-vertical-2",
+            "image": "/illustrations/playground/pgx-337.webp",
+            "imageAlt": "나무에 있는 건 새인 것 같아요.",
+            "imageStatus": "ready"
           }
         ],
         "structural": [
           {
             "en": "I think Dad is home.",
-            "ko": "아빠가 집에 계신 것 같아요."
+            "ko": "아빠가 집에 계신 것 같아요.",
+            "id": "p50-structural-1",
+            "image": "/illustrations/playground/pgx-192.webp",
+            "imageAlt": "아빠가 집에 계신 것 같아요.",
+            "imageStatus": "ready"
           },
           {
             "en": "I don't think Dad is home.",
-            "ko": "아빠는 집에 안 계신 것 같아요."
+            "ko": "아빠는 집에 안 계신 것 같아요.",
+            "id": "p50-structural-2",
+            "image": "/illustrations/playground/pgx-338.webp",
+            "imageAlt": "아빠는 집에 안 계신 것 같아요.",
+            "imageStatus": "ready"
           },
           {
             "en": "Do you think Dad is home?",
-            "ko": "아빠가 집에 계신 것 같니?"
+            "ko": "아빠가 집에 계신 것 같니?",
+            "id": "p50-structural-3",
+            "image": "/illustrations/playground/pgx-339.webp",
+            "imageAlt": "아빠가 집에 계신 것 같니?",
+            "imageStatus": "ready"
           }
         ]
       }
@@ -60606,9 +61658,9 @@
           "v-be"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-001.webp",
       "imageAlt": "자랑스러워요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a01-4",
@@ -60634,9 +61686,9 @@
           "v-be"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-002.webp",
       "imageAlt": "놀랐어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a01-5",
@@ -60662,9 +61714,9 @@
           "v-be"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-003.webp",
       "imageAlt": "걱정돼요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a01-6",
@@ -60690,9 +61742,9 @@
           "v-be"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-004.webp",
       "imageAlt": "마음이 편안해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a02-1",
@@ -60786,9 +61838,9 @@
           "v-orange"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-005.webp",
       "imageAlt": "오렌지를 먹고 싶어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a02-4",
@@ -60818,9 +61870,9 @@
           "v-sandwich"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-006.webp",
       "imageAlt": "샌드위치를 먹고 싶어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a02-5",
@@ -60850,9 +61902,9 @@
           "v-book"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-007.webp",
       "imageAlt": "책을 갖고 싶어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a02-6",
@@ -60882,9 +61934,9 @@
           "v-balloon"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-008.webp",
       "imageAlt": "풍선을 갖고 싶어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a03-1",
@@ -60982,9 +62034,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-009.webp",
       "imageAlt": "책을 읽고 싶어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a03-4",
@@ -61014,9 +62066,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-010.webp",
       "imageAlt": "그림을 그리고 싶어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a03-5",
@@ -61046,9 +62098,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-011.webp",
       "imageAlt": "노래하고 싶어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a03-6",
@@ -61080,9 +62132,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-012.webp",
       "imageAlt": "밖에 나가고 싶어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a04-1",
@@ -61176,9 +62228,9 @@
           "v-towel"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-013.webp",
       "imageAlt": "수건이 필요해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a04-4",
@@ -61208,9 +62260,9 @@
           "v-spoon"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-014.webp",
       "imageAlt": "숟가락이 필요해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a04-5",
@@ -61244,9 +62296,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-015.webp",
       "imageAlt": "손을 씻어야 해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a04-6",
@@ -61278,9 +62330,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-016.webp",
       "imageAlt": "집에 가야 해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a05-1",
@@ -61366,9 +62418,9 @@
           "v-you"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-017.webp",
       "imageAlt": "심심하니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a05-4",
@@ -61396,9 +62448,9 @@
           "v-ready"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-018.webp",
       "imageAlt": "준비됐니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a05-5",
@@ -61424,9 +62476,9 @@
           "v-you"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-019.webp",
       "imageAlt": "놀랐니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a05-6",
@@ -61452,9 +62504,9 @@
           "v-you"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-020.webp",
       "imageAlt": "걱정되니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a06-1",
@@ -61542,9 +62594,9 @@
           "v-arm"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-021.webp",
       "imageAlt": "팔이 아파요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a06-4",
@@ -61570,9 +62622,9 @@
           "v-hurt"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-022.webp",
       "imageAlt": "무릎이 아파요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a06-5",
@@ -61600,9 +62652,9 @@
           "v-tooth"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-023.webp",
       "imageAlt": "이가 아파요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a06-6",
@@ -61628,9 +62680,9 @@
           "v-hurt"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-024.webp",
       "imageAlt": "등이 아파요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a07-1",
@@ -61718,9 +62770,9 @@
           "v-name"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-025.webp",
       "imageAlt": "내 이름은 미나예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a07-4",
@@ -61748,9 +62800,9 @@
           "v-name"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-026.webp",
       "imageAlt": "내 이름은 샘이에요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a07-5",
@@ -61778,9 +62830,9 @@
           "v-name"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-027.webp",
       "imageAlt": "내 이름은 엠마예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a07-6",
@@ -61808,9 +62860,9 @@
           "v-name"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-028.webp",
       "imageAlt": "내 이름은 레오예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a08-1",
@@ -61904,9 +62956,9 @@
           "v-pencil"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-029.webp",
       "imageAlt": "이건 내 연필이에요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a08-4",
@@ -61936,9 +62988,9 @@
           "v-bag"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-030.webp",
       "imageAlt": "이건 내 가방이에요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a08-5",
@@ -61968,9 +63020,9 @@
           "v-chair"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-031.webp",
       "imageAlt": "이건 내 의자예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a08-6",
@@ -62000,9 +63052,9 @@
           "v-dog"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-032.webp",
       "imageAlt": "이 아이는 내 강아지예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a09-1",
@@ -62092,9 +63144,9 @@
           "v-grandpa"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-033.webp",
       "imageAlt": "이분은 우리 할아버지예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a09-4",
@@ -62124,9 +63176,9 @@
           "v-teacher"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-034.webp",
       "imageAlt": "이분은 우리 선생님이에요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a09-5",
@@ -62156,9 +63208,9 @@
           "v-friend"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-035.webp",
       "imageAlt": "이 아이는 내 친구예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a09-6",
@@ -62186,9 +63238,9 @@
           "v-kind"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-036.webp",
       "imageAlt": "그 아이는 친절해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a10-1",
@@ -62276,9 +63328,9 @@
           "v-grape"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-037.webp",
       "imageAlt": "포도를 좋아해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a10-4",
@@ -62306,9 +63358,9 @@
           "v-soup"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-038.webp",
       "imageAlt": "수프를 좋아해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a10-5",
@@ -62338,9 +63390,9 @@
           "v-game"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-039.webp",
       "imageAlt": "이 게임을 좋아해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a10-6",
@@ -62368,9 +63420,9 @@
           "v-dog"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-040.webp",
       "imageAlt": "강아지를 좋아해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a11-1",
@@ -62464,9 +63516,9 @@
           "v-love"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-041.webp",
       "imageAlt": "나는 아빠를 사랑해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a11-4",
@@ -62494,9 +63546,9 @@
           "v-story"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-042.webp",
       "imageAlt": "나는 이야기를 정말 좋아해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a11-5",
@@ -62526,9 +63578,9 @@
           "v-book"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-043.webp",
       "imageAlt": "나는 이 책을 정말 좋아해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a11-6",
@@ -62554,9 +63606,9 @@
           "v-love"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-044.webp",
       "imageAlt": "나는 바닷가를 정말 좋아해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a12-1",
@@ -62650,9 +63702,9 @@
           "v-pencil"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-045.webp",
       "imageAlt": "연필이 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a12-4",
@@ -62684,9 +63736,9 @@
           "v-red"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-046.webp",
       "imageAlt": "빨간 모자가 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a12-5",
@@ -62716,9 +63768,9 @@
           "v-have"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-047.webp",
       "imageAlt": "빵이 좀 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a12-6",
@@ -62750,9 +63802,9 @@
           "v-car"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-048.webp",
       "imageAlt": "장난감 자동차가 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a13-1",
@@ -62844,9 +63896,9 @@
           "v-that"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-049.webp",
       "imageAlt": "저건 무엇이니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a13-4",
@@ -62876,9 +63928,9 @@
           "v-box"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-050.webp",
       "imageAlt": "상자 안에 뭐가 있니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a13-5",
@@ -62908,9 +63960,9 @@
           "v-table"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-051.webp",
       "imageAlt": "탁자 위에 뭐가 있니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a13-6",
@@ -62940,9 +63992,9 @@
           "v-favorite"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-052.webp",
       "imageAlt": "가장 좋아하는 동물은 뭐니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a14-1",
@@ -63034,9 +64086,9 @@
           "v-hair"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-053.webp",
       "imageAlt": "머리를 빗어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a14-4",
@@ -63064,9 +64116,9 @@
           "v-dog"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-054.webp",
       "imageAlt": "강아지에게 밥을 줘요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a14-5",
@@ -63094,9 +64146,9 @@
           "v-close"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-055.webp",
       "imageAlt": "문을 닫아요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a14-6",
@@ -63124,9 +64176,9 @@
           "v-bag"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-056.webp",
       "imageAlt": "가방을 들고 가요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a15-1",
@@ -63218,9 +64270,9 @@
           "v-drink"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-057.webp",
       "imageAlt": "커피를 마시지 않아요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a15-4",
@@ -63250,9 +64302,9 @@
           "v-soccer"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-058.webp",
       "imageAlt": "축구를 하지 않아요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a15-5",
@@ -63284,9 +64336,9 @@
           "v-inside"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-059.webp",
       "imageAlt": "실내에서는 신발을 신지 않아요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a15-6",
@@ -63318,9 +64370,9 @@
           "v-loud"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-060.webp",
       "imageAlt": "시끄러운 음악을 좋아하지 않아요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a16-1",
@@ -63414,9 +64466,9 @@
           "v-breakfast"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-061.webp",
       "imageAlt": "아침을 먹니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a16-4",
@@ -63448,9 +64500,9 @@
           "v-read"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-062.webp",
       "imageAlt": "밤에 책을 읽니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a16-5",
@@ -63480,9 +64532,9 @@
           "v-soccer"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-063.webp",
       "imageAlt": "축구를 하니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a16-6",
@@ -63514,9 +64566,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-064.webp",
       "imageAlt": "학교에 걸어가니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a17-1",
@@ -63604,9 +64656,9 @@
           "v-please"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-065.webp",
       "imageAlt": "컵을 건네주세요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a17-4",
@@ -63636,9 +64688,9 @@
           "v-please"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-066.webp",
       "imageAlt": "책을 여기에 놓아 주세요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a17-5",
@@ -63664,9 +64716,9 @@
           "v-slowly"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-067.webp",
       "imageAlt": "천천히 말해 주세요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a17-6",
@@ -63694,9 +64746,9 @@
           "v-please"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-068.webp",
       "imageAlt": "창문을 열어 주세요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a18-1",
@@ -63786,9 +64838,9 @@
           "v-make"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-069.webp",
       "imageAlt": "케이크를 만들자.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a18-4",
@@ -63816,9 +64868,9 @@
           "v-box"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-070.webp",
       "imageAlt": "상자를 열어 보자.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a18-5",
@@ -63846,9 +64898,9 @@
           "v-go"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-071.webp",
       "imageAlt": "집에 가자.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a18-6",
@@ -63874,9 +64926,9 @@
           "v-duck"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-072.webp",
       "imageAlt": "오리에게 먹이를 주자.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a19-1",
@@ -63980,9 +65032,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-073.webp",
       "imageAlt": "책을 읽을 시간이야.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a19-4",
@@ -64014,9 +65066,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-074.webp",
       "imageAlt": "옷을 입을 시간이야.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a19-5",
@@ -64050,9 +65102,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-075.webp",
       "imageAlt": "집에 갈 시간이야.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a19-6",
@@ -64086,9 +65138,9 @@
           "v-stop"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-076.webp",
       "imageAlt": "놀이를 그만할 시간이야.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a20-1",
@@ -64182,9 +65234,9 @@
           "v-bird"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-077.webp",
       "imageAlt": "저것은 새예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a20-4",
@@ -64214,9 +65266,9 @@
           "v-train"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-078.webp",
       "imageAlt": "저것은 기차예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a20-5",
@@ -64246,9 +65298,9 @@
           "v-duck"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-079.webp",
       "imageAlt": "저것은 오리예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a20-6",
@@ -64278,9 +65330,9 @@
           "v-kite"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-080.webp",
       "imageAlt": "저것은 연이에요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a21-1",
@@ -64368,9 +65420,9 @@
           "v-round"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-081.webp",
       "imageAlt": "둥글어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a21-4",
@@ -64398,9 +65450,9 @@
           "v-soft"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-082.webp",
       "imageAlt": "부드러워요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a21-5",
@@ -64428,9 +65480,9 @@
           "v-heavy"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-083.webp",
       "imageAlt": "무거워요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a21-6",
@@ -64458,9 +65510,9 @@
           "v-yellow"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-084.webp",
       "imageAlt": "노란색이에요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a22-1",
@@ -64550,9 +65602,9 @@
           "v-pencil"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-085.webp",
       "imageAlt": "이것들은 내 연필이에요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a22-4",
@@ -64580,9 +65632,9 @@
           "v-carrot"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-086.webp",
       "imageAlt": "이것들은 당근이에요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a22-5",
@@ -64610,9 +65662,9 @@
           "v-duck"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-087.webp",
       "imageAlt": "저것들은 오리예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a22-6",
@@ -64640,9 +65692,9 @@
           "v-those"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-088.webp",
       "imageAlt": "저것들은 의자예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a23-1",
@@ -64746,9 +65798,9 @@
           "v-pencil"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-089.webp",
       "imageAlt": "연필이 몇 자루 있니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a23-4",
@@ -64782,9 +65834,9 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-090.webp",
       "imageAlt": "새가 몇 마리 보이니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a23-5",
@@ -64818,9 +65870,9 @@
           "v-many"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-091.webp",
       "imageAlt": "탁자 위에 컵이 몇 개 있니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a23-6",
@@ -64854,9 +65906,9 @@
           "v-leg"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-092.webp",
       "imageAlt": "다리가 몇 개니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a24-1",
@@ -64956,9 +66008,9 @@
           "v-dog"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-093.webp",
       "imageAlt": "문 옆에 강아지가 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a24-4",
@@ -64992,9 +66044,9 @@
           "v-orange"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-094.webp",
       "imageAlt": "가방 안에 오렌지가 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a24-5",
@@ -65026,9 +66078,9 @@
           "v-duck"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-095.webp",
       "imageAlt": "연못에 오리 두 마리가 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a24-6",
@@ -65062,9 +66114,9 @@
           "v-four"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-096.webp",
       "imageAlt": "탁자 위에 컵 네 개가 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a25-1",
@@ -65158,9 +66210,9 @@
           "v-where"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-097.webp",
       "imageAlt": "내 모자는 어디에 있니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a25-4",
@@ -65188,9 +66240,9 @@
           "v-where"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-098.webp",
       "imageAlt": "공은 어디에 있니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a25-5",
@@ -65220,9 +66272,9 @@
           "v-pencil"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-099.webp",
       "imageAlt": "내 연필들은 어디에 있니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a25-6",
@@ -65250,9 +66302,9 @@
           "v-where"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-100.webp",
       "imageAlt": "책들은 어디에 있니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a26-1",
@@ -65346,9 +66398,9 @@
           "v-under"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-101.webp",
       "imageAlt": "가방이 의자 아래에 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a26-4",
@@ -65380,9 +66432,9 @@
           "v-next"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-102.webp",
       "imageAlt": "컵이 접시 옆에 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a26-5",
@@ -65410,9 +66462,9 @@
           "v-door"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-103.webp",
       "imageAlt": "신발이 문 옆에 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a26-6",
@@ -65442,9 +66494,9 @@
           "v-behind"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-104.webp",
       "imageAlt": "장난감이 의자 뒤에 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a27-1",
@@ -65542,9 +66594,9 @@
           "v-pink"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-105.webp",
       "imageAlt": "그 아이는 분홍색 모자가 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a27-4",
@@ -65574,9 +66626,9 @@
           "v-pencil"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-106.webp",
       "imageAlt": "그 아이는 연필이 두 자루 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a27-5",
@@ -65606,9 +66658,9 @@
           "v-long"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-107.webp",
       "imageAlt": "꼬리가 길어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a27-6",
@@ -65638,9 +66690,9 @@
           "v-wing"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-108.webp",
       "imageAlt": "날개가 두 개 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a28-1",
@@ -65738,9 +66790,9 @@
           "v-hat"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-109.webp",
       "imageAlt": "네 모자는 무슨 색이니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a28-4",
@@ -65770,9 +66822,9 @@
           "v-flower"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-110.webp",
       "imageAlt": "꽃은 무슨 색이니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a28-5",
@@ -65802,9 +66854,9 @@
           "v-car"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-111.webp",
       "imageAlt": "자동차는 무슨 색이니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a28-6",
@@ -65836,9 +66888,9 @@
           "v-pencil"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-112.webp",
       "imageAlt": "이 연필은 무슨 색이니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a29-1",
@@ -65930,9 +66982,9 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s45-1.webp",
       "imageAlt": "달릴 수 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a29-4",
@@ -65960,9 +67012,9 @@
           "v-swim"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s47-1.webp",
       "imageAlt": "수영할 수 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a29-5",
@@ -65990,9 +67042,9 @@
           "v-draw"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-113.webp",
       "imageAlt": "그림을 그릴 수 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a29-6",
@@ -66020,9 +67072,9 @@
           "v-dance"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-114.webp",
       "imageAlt": "춤을 출 수 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a29-7",
@@ -66050,9 +67102,9 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-115.webp",
       "imageAlt": "책을 읽을 수 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a29-8",
@@ -66080,9 +67132,9 @@
           "v-write"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-116.webp",
       "imageAlt": "글을 쓸 수 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a29-9",
@@ -66114,9 +67166,9 @@
           "v-ride"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-117.webp",
       "imageAlt": "자전거를 탈 수 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a30-1",
@@ -66212,9 +67264,9 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-118.webp",
       "imageAlt": "이 상자를 들어 올릴 수 없어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a30-4",
@@ -66248,9 +67300,9 @@
           "v-tie"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-119.webp",
       "imageAlt": "아직 신발 끈을 묶지 못해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a30-5",
@@ -66282,9 +67334,9 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-120.webp",
       "imageAlt": "이 병을 열 수 없어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a30-6",
@@ -66312,9 +67364,9 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-121.webp",
       "imageAlt": "네 말이 들리지 않아요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a31-1",
@@ -66408,9 +67460,9 @@
           "v-dance"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-122.webp",
       "imageAlt": "춤을 출 수 있니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a31-4",
@@ -66442,9 +67494,9 @@
           "v-ride"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-123.webp",
       "imageAlt": "자전거를 탈 수 있니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a31-5",
@@ -66474,9 +67526,9 @@
           "v-catch"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s48-2.webp",
       "imageAlt": "공을 잡을 수 있니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a31-6",
@@ -66508,9 +67560,9 @@
           "v-word"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-124.webp",
       "imageAlt": "이 단어를 읽을 수 있니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a32-1",
@@ -66608,9 +67660,9 @@
           "v-draw"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-125.webp",
       "imageAlt": "꽃을 그리고 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a32-4",
@@ -66642,9 +67694,9 @@
           "v-hand"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-126.webp",
       "imageAlt": "손을 씻고 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a32-5",
@@ -66676,9 +67728,9 @@
           "v-run"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-127.webp",
       "imageAlt": "아빠와 달리고 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a32-6",
@@ -66712,9 +67764,9 @@
           "v-dog"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-128.webp",
       "imageAlt": "강아지와 놀고 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a33-1",
@@ -66802,9 +67854,9 @@
           "v-dance"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-129.webp",
       "imageAlt": "그 아이는 춤을 추고 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a33-4",
@@ -66836,9 +67888,9 @@
           "v-ride"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-130.webp",
       "imageAlt": "그 아이는 자전거를 타고 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a33-5",
@@ -66870,9 +67922,9 @@
           "v-her"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-131.webp",
       "imageAlt": "그 아이는 손을 씻고 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a33-6",
@@ -66902,9 +67954,9 @@
           "v-lunch"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-132.webp",
       "imageAlt": "그 아이는 점심을 먹고 있어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a34-1",
@@ -66994,9 +68046,9 @@
           "v-swim"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s55-1.webp",
       "imageAlt": "수영하는 걸 좋아해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a34-4",
@@ -67024,9 +68076,9 @@
           "v-dance"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-133.webp",
       "imageAlt": "춤추는 걸 좋아해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a34-5",
@@ -67056,9 +68108,9 @@
           "v-card"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-134.webp",
       "imageAlt": "카드 만드는 걸 좋아해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a34-6",
@@ -67088,9 +68140,9 @@
           "v-outside"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s55-2.webp",
       "imageAlt": "밖에서 노는 걸 좋아해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a35-1",
@@ -67190,9 +68242,9 @@
           "v-do"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-135.webp",
       "imageAlt": "그 아이는 뭐 하고 있니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a35-4",
@@ -67222,9 +68274,9 @@
           "v-do"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-136.webp",
       "imageAlt": "그 아이는 뭐 하고 있니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a35-5",
@@ -67254,9 +68306,9 @@
           "v-they"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-137.webp",
       "imageAlt": "그 아이들은 뭐 하고 있니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a35-6",
@@ -67288,9 +68340,9 @@
           "v-in"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-138.webp",
       "imageAlt": "부엌에서 뭐 하고 있니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a36-1",
@@ -67388,9 +68440,9 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s60-1.webp",
       "imageAlt": "같이 놀아도 될까요?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a36-4",
@@ -67422,9 +68474,9 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-139.webp",
       "imageAlt": "이 연필을 써도 될까요?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a36-5",
@@ -67454,9 +68506,9 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s65-1.webp",
       "imageAlt": "밖에 나가도 될까요?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a36-6",
@@ -67488,9 +68540,9 @@
           "v-borrow"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-140.webp",
       "imageAlt": "네 책을 빌려도 될까?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a37-1",
@@ -67590,9 +68642,9 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-141.webp",
       "imageAlt": "숟가락을 주실 수 있나요?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a37-4",
@@ -67624,9 +68676,9 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-142.webp",
       "imageAlt": "수프를 좀 주실 수 있나요?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a37-5",
@@ -67658,9 +68710,9 @@
           "v-cookie"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s65-3.webp",
       "imageAlt": "쿠키 하나 주실 수 있나요?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a37-6",
@@ -67692,9 +68744,9 @@
           "v-can"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-143.webp",
       "imageAlt": "오렌지 두 개 주실 수 있나요?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a38-1",
@@ -67794,9 +68846,9 @@
           "v-would"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-144.webp",
       "imageAlt": "수프 좀 먹을래?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a38-4",
@@ -67828,9 +68880,9 @@
           "v-cookie"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-145.webp",
       "imageAlt": "쿠키 하나 먹을래?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a38-5",
@@ -67864,9 +68916,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-146.webp",
       "imageAlt": "밖에 나갈래?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a38-6",
@@ -67902,9 +68954,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-147.webp",
       "imageAlt": "게임할래?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a39-1",
@@ -68000,9 +69052,9 @@
           "v-soup"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s66-2.webp",
       "imageAlt": "수프를 좀 먹고 싶어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a39-4",
@@ -68034,9 +69086,9 @@
           "v-cookie"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-148.webp",
       "imageAlt": "쿠키 하나 주세요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a39-5",
@@ -68070,9 +69122,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-149.webp",
       "imageAlt": "그림을 그리고 싶어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a39-6",
@@ -68104,9 +69156,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-150.webp",
       "imageAlt": "여기 앉고 싶어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a40-1",
@@ -68206,9 +69258,9 @@
           "v-much"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-151.webp",
       "imageAlt": "이 모자는 얼마예요?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a40-4",
@@ -68238,9 +69290,9 @@
           "v-much"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-152.webp",
       "imageAlt": "주스는 얼마예요?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a40-5",
@@ -68272,9 +69324,9 @@
           "v-much"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-153.webp",
       "imageAlt": "저 가방은 얼마예요?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a40-6",
@@ -68306,9 +69358,9 @@
           "v-much"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-154.webp",
       "imageAlt": "이 샌드위치는 얼마예요?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a41-1",
@@ -68408,9 +69460,9 @@
           "v-which"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-155.webp",
       "imageAlt": "어떤 컵을 원하니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a41-4",
@@ -68442,9 +69494,9 @@
           "v-which"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-156.webp",
       "imageAlt": "어떤 모자를 원하니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a41-5",
@@ -68476,9 +69528,9 @@
           "v-which"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-157.webp",
       "imageAlt": "어떤 가방을 원하니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a41-6",
@@ -68514,9 +69566,9 @@
           "v-which"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-158.webp",
       "imageAlt": "어떤 게임을 하고 싶니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a42-1",
@@ -68622,9 +69674,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-159.webp",
       "imageAlt": "학교에 어떻게 가나요?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a42-4",
@@ -68658,9 +69710,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-160.webp",
       "imageAlt": "수영장에 어떻게 가나요?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a42-5",
@@ -68694,9 +69746,9 @@
           "v-shop"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-161.webp",
       "imageAlt": "가게에 어떻게 가나요?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a42-6",
@@ -68728,9 +69780,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-162.webp",
       "imageAlt": "동물원에 어떻게 가나요?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a43-1",
@@ -68836,9 +69888,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s66-7.webp",
       "imageAlt": "무엇을 마시고 싶니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a43-4",
@@ -68872,9 +69924,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/sentences/s59-7.webp",
       "imageAlt": "무엇을 그리고 싶니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a43-5",
@@ -68908,9 +69960,9 @@
           "v-buy"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-163.webp",
       "imageAlt": "무엇을 사고 싶니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a43-6",
@@ -68942,9 +69994,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-164.webp",
       "imageAlt": "무엇을 보고 싶니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a44-1",
@@ -69044,9 +70096,9 @@
           "v-bird"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-165.webp",
       "imageAlt": "오늘 아침에 새를 봤어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a44-4",
@@ -69080,9 +70132,9 @@
           "v-card"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-166.webp",
       "imageAlt": "아빠에게 드릴 카드를 만들었어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a44-5",
@@ -69114,9 +70166,9 @@
           "v-lunch"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-167.webp",
       "imageAlt": "점심때 우유를 마셨어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a44-6",
@@ -69150,9 +70202,9 @@
           "v-last"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-168.webp",
       "imageAlt": "어젯밤에 책을 읽었어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a45-1",
@@ -69250,9 +70302,9 @@
           "v-do"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-169.webp",
       "imageAlt": "손을 씻었니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a45-4",
@@ -69282,9 +70334,9 @@
           "v-moon"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-170.webp",
       "imageAlt": "달을 봤니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a45-5",
@@ -69314,9 +70366,9 @@
           "v-call"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-171.webp",
       "imageAlt": "엄마에게 전화했니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a45-6",
@@ -69346,9 +70398,9 @@
           "v-outside"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-172.webp",
       "imageAlt": "밖에서 놀았니?",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a46-1",
@@ -69446,9 +70498,9 @@
           "v-will"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-173.webp",
       "imageAlt": "할머니께 전화할 거예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a46-4",
@@ -69480,9 +70532,9 @@
           "v-bring"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-174.webp",
       "imageAlt": "내 가방을 가져올 거예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a46-5",
@@ -69516,9 +70568,9 @@
           "v-will"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-175.webp",
       "imageAlt": "일찍 잘 거예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a46-6",
@@ -69548,9 +70600,9 @@
           "v-will"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-176.webp",
       "imageAlt": "아빠를 도울 거예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a47-1",
@@ -69662,9 +70714,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-177.webp",
       "imageAlt": "자전거를 탈 거예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a47-4",
@@ -69698,9 +70750,9 @@
           "v-cookie"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-178.webp",
       "imageAlt": "쿠키를 구울 거예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a47-5",
@@ -69736,9 +70788,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-179.webp",
       "imageAlt": "공원에서 놀 거예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a47-6",
@@ -69774,9 +70826,9 @@
           "v-to"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-180.webp",
       "imageAlt": "손을 씻을 거예요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a48-1",
@@ -69884,9 +70936,9 @@
           "v-yours"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-181.webp",
       "imageAlt": "내 가방이 네 가방보다 무거워요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a48-4",
@@ -69920,9 +70972,9 @@
           "v-than"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-182.webp",
       "imageAlt": "이 길이 저 길보다 길어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a48-5",
@@ -69956,9 +71008,9 @@
           "v-than"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-183.webp",
       "imageAlt": "내 남자 형제가 나보다 키가 커요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a48-6",
@@ -69994,9 +71046,9 @@
           "v-than"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-184.webp",
       "imageAlt": "이 컵이 저 컵보다 작아요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a49-1",
@@ -70104,9 +71156,9 @@
           "v-because"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-185.webp",
       "imageAlt": "비가 와서 장화를 신었어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a49-4",
@@ -70142,9 +71194,9 @@
           "v-because"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-186.webp",
       "imageAlt": "더워서 창문을 열었어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a49-5",
@@ -70178,9 +71230,9 @@
           "v-because"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-187.webp",
       "imageAlt": "친구를 봐서 웃었어요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a49-6",
@@ -70216,9 +71268,9 @@
           "v-because"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-188.webp",
       "imageAlt": "어두워서 불빛이 필요해요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a50-1",
@@ -70322,9 +71374,9 @@
           "v-think"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-189.webp",
       "imageAlt": "새인 것 같아요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a50-4",
@@ -70356,9 +71408,9 @@
           "v-think"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-190.webp",
       "imageAlt": "빨간 가방이 내 것 같아요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a50-5",
@@ -70392,9 +71444,9 @@
           "v-think"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-191.webp",
       "imageAlt": "밖에서 놀 수 있을 것 같아요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     },
     {
       "id": "a50-6",
@@ -70426,9 +71478,9 @@
           "v-think"
         ]
       },
-      "image": null,
+      "image": "/illustrations/playground/pgx-192.webp",
       "imageAlt": "아빠가 집에 계신 것 같아요.",
-      "imageStatus": "missing"
+      "imageStatus": "ready"
     }
   ],
   "dialogues": [
