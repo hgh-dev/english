@@ -25,6 +25,14 @@ export function latestMistakes(state) {
  for(const attempt of state.attempts)latest.set(attempt.id,attempt);
  return [...latest.values()].filter(attempt=>!attempt.correct).sort((a,b)=>b.at-a.at);
 }
+const functionWordPartsOfSpeech = new Set(['pron', 'det', 'prep', 'conj', 'modal']);
+// The catalog tags auxiliaries as verbs and some dependent particles as adverbs.
+const contextOnlyHeadwords = new Set([
+ 'be', 'do', 'let', 'not', 'so', 'very', 'how', 'where', 'why', 'yet', 'rather', 'up', 'off',
+]);
+export function isStandaloneVocabulary(word){
+ return !functionWordPartsOfSpeech.has(word.pos)&&!contextOnlyHeadwords.has(word.en.toLowerCase().trim());
+}
 export function generateQuestions(data,state,{unitId='u01',level=null,type='mixed',scope='unit',limit=10,wrongOnly=false,reviewOnly=false},rng=Math.random){
  const units=data.units.filter(u=>scope==='all'||(scope==='level'?u.level<=Number(level):u.id===unitId));
  const sentenceIds=new Set(units.flatMap(u=>u.sentenceIds));
