@@ -1,7 +1,7 @@
 # 설아의 영어 정원 · 콘텐츠 검토 자료
 
 자동 구조 검사: 통과 (0개 오류)
-기본 어휘 606개 / 필수 문장 500개 / 패턴 50개 / 응용 100개 / 대화 79개
+기본 어휘 606개 / 필수 문장 500개 / 패턴 50개 / 응용 303개 / 대화 79개
 
 ## 검토가 필요한 사항
 - 모든 영어 문장·번역의 원어민 및 어린이 영어 교육 전문가 검토가 필요합니다.
@@ -1696,251 +1696,454 @@
 - 기본: I'm hungry.
 - I'm calm. — 마음이 차분해요.
 - I'm warm. — 몸이 따뜻해요.
+- I'm proud. — 자랑스러워요.
+- I'm surprised. — 놀랐어요.
+- I'm worried. — 걱정돼요.
+- I'm relaxed. — 마음이 편안해요.
 ### p02 I want + something
 - 의미: 원하는 것 말하기 / 첫 단원 u01
 - 기본: I want an apple.
 - I want a banana. — 바나나를 먹고 싶어요.
 - I want some milk. — 우유를 마시고 싶어요.
+- I want an orange. — 오렌지를 먹고 싶어요.
+- I want a sandwich. — 샌드위치를 먹고 싶어요.
+- I want a book. — 책을 갖고 싶어요.
+- I want a balloon. — 풍선을 갖고 싶어요.
 ### p03 I want to + action
 - 의미: 하고 싶은 일 말하기 / 첫 단원 u01
 - 기본: I want to eat.
 - I want to drink. — 마시고 싶어요.
 - I want to eat an apple. — 사과를 먹고 싶어요.
+- I want to read. — 책을 읽고 싶어요.
+- I want to draw. — 그림을 그리고 싶어요.
+- I want to sing. — 노래하고 싶어요.
+- I want to go outside. — 밖에 나가고 싶어요.
 ### p04 I need + something / to do
 - 의미: 필요한 것 말하기 / 첫 단원 u02
 - 기본: I need a cup.
 - I need some water. — 물이 좀 필요해요.
 - I need to rest. — 쉬어야겠어요.
+- I need a towel. — 수건이 필요해요.
+- I need a spoon. — 숟가락이 필요해요.
+- I need to wash my hands. — 손을 씻어야 해요.
+- I need to go home. — 집에 가야 해요.
 ### p05 Are you + feeling?
 - 의미: 상대의 상태 묻기 / 첫 단원 u01
 - 기본: Are you hungry?
 - Are you excited? — 신나니?
 - Are you warm? — 따뜻하니?
+- Are you bored? — 심심하니?
+- Are you ready? — 준비됐니?
+- Are you surprised? — 놀랐니?
+- Are you worried? — 걱정되니?
 ### p06 My + body part + hurts.
 - 의미: 아픈 곳 말하기 / 첫 단원 u06
 - 기본: My head hurts.
 - My foot hurts. — 발이 아파요.
 - My hand hurts. — 손이 아파요.
+- My arm hurts. — 팔이 아파요.
+- My knee hurts. — 무릎이 아파요.
+- My tooth hurts. — 이가 아파요.
+- My back hurts. — 등이 아파요.
 ### p07 My name is …
 - 의미: 내 이름 말하기 / 첫 단원 u12
 - 기본: My name is {name}.
 - My name is Ben. — 내 이름은 벤이에요.
 - My name is Lily. — 내 이름은 릴리예요.
+- My name is Mina. — 내 이름은 미나예요.
+- My name is Sam. — 내 이름은 샘이에요.
+- My name is Emma. — 내 이름은 엠마예요.
+- My name is Leo. — 내 이름은 레오예요.
 ### p08 This is …
 - 의미: 가까운 사람과 사물 소개하기 / 첫 단원 u12
 - 기본: This is my name tag.
 - This is my apple. — 이건 내 사과예요.
 - This is my cup. — 이건 내 컵이에요.
+- This is my pencil. — 이건 내 연필이에요.
+- This is my bag. — 이건 내 가방이에요.
+- This is my chair. — 이건 내 의자예요.
+- This is my dog. — 이 아이는 내 강아지예요.
 ### p09 He / She is …
 - 의미: 다른 사람 소개하기 / 첫 단원 u13
 - 기본: He is my dad.
 - She is happy. — 그 아이는 행복해요.
 - He is tired. — 그 아이는 피곤해요.
+- He is my grandpa. — 이분은 우리 할아버지예요.
+- She is my teacher. — 이분은 우리 선생님이에요.
+- He is my friend. — 이 아이는 내 친구예요.
+- She is kind. — 그 아이는 친절해요.
 ### p10 I like + something
 - 의미: 좋아하는 것 말하기 / 첫 단원 u14
 - 기본: I like my friends.
 - I like bananas. — 나는 바나나를 좋아해요.
 - I like water. — 나는 물을 좋아해요.
+- I like grapes. — 포도를 좋아해요.
+- I like soup. — 수프를 좋아해요.
+- I like this game. — 이 게임을 좋아해요.
+- I like dogs. — 강아지를 좋아해요.
 ### p11 I love …
 - 의미: 사랑하는 것 말하기 / 첫 단원 u13
 - 기본: I love my family.
 - I love my mom. — 나는 엄마를 사랑해요.
 - I love this song. — 나는 이 노래를 정말 좋아해요.
+- I love my dad. — 나는 아빠를 사랑해요.
+- I love stories. — 나는 이야기를 정말 좋아해요.
+- I love this book. — 나는 이 책을 정말 좋아해요.
+- I love the beach. — 나는 바닷가를 정말 좋아해요.
 ### p12 I have …
 - 의미: 가지고 있는 것 말하기 / 첫 단원 u13
 - 기본: I have a grandma and a grandpa.
 - I have a cup. — 나는 컵이 있어요.
 - I have a book. — 나는 책이 있어요.
+- I have a pencil. — 연필이 있어요.
+- I have a red hat. — 빨간 모자가 있어요.
+- I have some bread. — 빵이 좀 있어요.
+- I have a toy car. — 장난감 자동차가 있어요.
 ### p13 What is …?
 - 의미: 무엇인지 묻기 / 첫 단원 u12
 - 기본: What's your name?
 - What is this? — 이건 무엇이니?
 - What is your favorite color? — 가장 좋아하는 색은 뭐니?
+- What is that? — 저건 무엇이니?
+- What is in the box? — 상자 안에 뭐가 있니?
+- What is on the table? — 탁자 위에 뭐가 있니?
+- What is your favorite animal? — 가장 좋아하는 동물은 뭐니?
 ### p14 I + action
 - 의미: 내가 하는 일 말하기 / 첫 단원 u21
 - 기본: I wake up early.
 - I eat an apple. — 나는 사과를 먹어요.
 - I drink milk. — 나는 우유를 마셔요.
+- I brush my hair. — 머리를 빗어요.
+- I feed my dog. — 강아지에게 밥을 줘요.
+- I close the door. — 문을 닫아요.
+- I carry my bag. — 가방을 들고 가요.
 ### p15 I don't + action
 - 의미: 하지 않는 일 말하기 / 첫 단원 u21
 - 기본: I don't want to get up yet.
 - I don't like milk. — 나는 우유를 좋아하지 않아요.
 - I don't eat meat. — 나는 고기를 먹지 않아요.
+- I don't drink coffee. — 커피를 마시지 않아요.
+- I don't play soccer. — 축구를 하지 않아요.
+- I don't wear shoes inside. — 실내에서는 신발을 신지 않아요.
+- I don't like loud music. — 시끄러운 음악을 좋아하지 않아요.
 ### p16 Do you + action?
 - 의미: 평소 하는 일 묻기 / 첫 단원 u21
 - 기본: Do you wake up early?
 - Do you like apples? — 사과를 좋아하니?
 - Do you drink milk? — 우유를 마시니?
+- Do you eat breakfast? — 아침을 먹니?
+- Do you read at night? — 밤에 책을 읽니?
+- Do you play soccer? — 축구를 하니?
+- Do you walk to school? — 학교에 걸어가니?
 ### p17 Action, please.
 - 의미: 행동 부탁하기 / 첫 단원 u22
 - 기본: Turn on the water.
 - Close the door, please. — 문을 닫아 주세요.
 - Open the book, please. — 책을 펴 주세요.
+- Pass me the cup, please. — 컵을 건네주세요.
+- Put the book here, please. — 책을 여기에 놓아 주세요.
+- Speak slowly, please. — 천천히 말해 주세요.
+- Open the window, please. — 창문을 열어 주세요.
 ### p18 Let's + action
 - 의미: 함께 하자고 말하기 / 첫 단원 u25
 - 기본: Let's eat.
 - Let's read. — 같이 읽자.
 - Let's drink some water. — 물을 좀 마시자.
+- Let's make a cake. — 케이크를 만들자.
+- Let's open the box. — 상자를 열어 보자.
+- Let's go home. — 집에 가자.
+- Let's feed the ducks. — 오리에게 먹이를 주자.
 ### p19 It's time to + action
 - 의미: 무언가 할 시간 말하기 / 첫 단원 u21
 - 기본: It's time to get up.
 - It's time to eat. — 먹을 시간이야.
 - It's time to wash your hands. — 손을 씻을 시간이야.
+- It's time to read. — 책을 읽을 시간이야.
+- It's time to get dressed. — 옷을 입을 시간이야.
+- It's time to go home. — 집에 갈 시간이야.
+- It's time to stop playing. — 놀이를 그만할 시간이야.
 ### p20 That is …
 - 의미: 멀리 있는 것 말하기 / 첫 단원 u32
 - 기본: That is a banana.
 - That is a tree. — 저것은 나무예요.
 - That is a flower. — 저것은 꽃이에요.
+- That is a bird. — 저것은 새예요.
+- That is a train. — 저것은 기차예요.
+- That is a duck. — 저것은 오리예요.
+- That is a kite. — 저것은 연이에요.
 ### p21 It's + describing word
 - 의미: 특징 말하기 / 첫 단원 u32
 - 기본: It's red.
 - It's sweet. — 달콤해요.
 - It's cold. — 차가워요.
+- It's round. — 둥글어요.
+- It's soft. — 부드러워요.
+- It's heavy. — 무거워요.
+- It's yellow. — 노란색이에요.
 ### p22 These / Those are …
 - 의미: 여러 개 소개하기 / 첫 단원 u32
 - 기본: These are strawberries.
 - These are apples. — 이것들은 사과예요.
 - Those are books. — 저것들은 책이에요.
+- These are my pencils. — 이것들은 내 연필이에요.
+- These are carrots. — 이것들은 당근이에요.
+- Those are ducks. — 저것들은 오리예요.
+- Those are chairs. — 저것들은 의자예요.
 ### p23 How many …?
 - 의미: 개수 묻기 / 첫 단원 u42
 - 기본: How many apples do you have?
 - How many books do you have? — 책이 몇 권 있니?
 - How many cats are there? — 고양이가 몇 마리 있니?
+- How many pencils do you have? — 연필이 몇 자루 있니?
+- How many birds can you see? — 새가 몇 마리 보이니?
+- How many cups are on the table? — 탁자 위에 컵이 몇 개 있니?
+- How many legs does it have? — 다리가 몇 개니?
 ### p24 There is / are …
 - 의미: 있는 것 말하기 / 첫 단원 u32
 - 기본: There is some bread on the plate.
 - There is a cat on the bed. — 침대 위에 고양이가 있어요.
 - There are three apples. — 사과가 세 개 있어요.
+- There is a dog by the door. — 문 옆에 강아지가 있어요.
+- There is an orange in the bag. — 가방 안에 오렌지가 있어요.
+- There are two ducks in the pond. — 연못에 오리 두 마리가 있어요.
+- There are four cups on the table. — 탁자 위에 컵 네 개가 있어요.
 ### p25 Where is / are …?
 - 의미: 위치 묻기 / 첫 단원 u34
 - 기본: Where is my doll?
 - Where is my book? — 내 책은 어디에 있니?
 - Where are my shoes? — 내 신발은 어디에 있니?
+- Where is my hat? — 내 모자는 어디에 있니?
+- Where is the ball? — 공은 어디에 있니?
+- Where are my pencils? — 내 연필들은 어디에 있니?
+- Where are the books? — 책들은 어디에 있니?
 ### p26 Something is + place
 - 의미: 어디에 있는지 말하기 / 첫 단원 u33
 - 기본: The water is in the glass.
 - The book is on the table. — 책이 탁자 위에 있어요.
 - The ball is in the box. — 공이 상자 안에 있어요.
+- The bag is under the chair. — 가방이 의자 아래에 있어요.
+- The cup is next to the plate. — 컵이 접시 옆에 있어요.
+- The shoes are by the door. — 신발이 문 옆에 있어요.
+- The toy is behind the chair. — 장난감이 의자 뒤에 있어요.
 ### p27 He / She / It has …
 - 의미: 다른 이가 가진 것 말하기 / 첫 단원 u35
 - 기본: It has long ears.
 - He has a blue bag. — 그 아이는 파란 가방이 있어요.
 - It has four legs. — 다리가 네 개 있어요.
+- She has a pink hat. — 그 아이는 분홍색 모자가 있어요.
+- He has two pencils. — 그 아이는 연필이 두 자루 있어요.
+- It has a long tail. — 꼬리가 길어요.
+- It has two wings. — 날개가 두 개 있어요.
 ### p28 What color is …?
 - 의미: 색깔 묻기 / 첫 단원 u41
 - 기본: What color is it?
 - What color is your bag? — 네 가방은 무슨 색이니?
 - What color is the ball? — 공은 무슨 색이니?
+- What color is your hat? — 네 모자는 무슨 색이니?
+- What color is the flower? — 꽃은 무슨 색이니?
+- What color is the car? — 자동차는 무슨 색이니?
+- What color is this pencil? — 이 연필은 무슨 색이니?
 ### p29 I can + action
 - 의미: 할 수 있는 일 말하기 / 첫 단원 u45
 - 기본: I can run.
 - I can sing. — 나는 노래할 수 있어요.
 - I can draw a rabbit. — 나는 토끼를 그릴 수 있어요.
+- I can run. — 달릴 수 있어요.
+- I can swim. — 수영할 수 있어요.
+- I can draw. — 그림을 그릴 수 있어요.
+- I can dance. — 춤을 출 수 있어요.
+- I can read. — 책을 읽을 수 있어요.
+- I can write. — 글을 쓸 수 있어요.
+- I can ride a bike. — 자전거를 탈 수 있어요.
 ### p30 I can't + action
 - 의미: 아직 못하는 일 말하기 / 첫 단원 u45
 - 기본: I can't run that fast.
 - I can't reach the book. — 나는 책에 손이 닿지 않아요.
 - I can't find my hat. — 나는 모자를 찾을 수 없어요.
+- I can't lift this box. — 이 상자를 들어 올릴 수 없어요.
+- I can't tie my shoes yet. — 아직 신발 끈을 묶지 못해요.
+- I can't open this bottle. — 이 병을 열 수 없어요.
+- I can't hear you. — 네 말이 들리지 않아요.
 ### p31 Can you + action?
 - 의미: 할 수 있는지 묻기 / 첫 단원 u45
 - 기본: Can you run fast?
 - Can you draw a cat? — 고양이를 그릴 수 있니?
 - Can you open the door? — 문을 열 수 있니?
+- Can you dance? — 춤을 출 수 있니?
+- Can you ride a bike? — 자전거를 탈 수 있니?
+- Can you catch the ball? — 공을 잡을 수 있니?
+- Can you read this word? — 이 단어를 읽을 수 있니?
 ### p32 I'm + action-ing
 - 의미: 지금 하는 일 말하기 / 첫 단원 u45
 - 기본: I'm running in the park.
 - I'm drinking water. — 나는 물을 마시고 있어요.
 - I'm eating an apple. — 나는 사과를 먹고 있어요.
+- I'm drawing a flower. — 꽃을 그리고 있어요.
+- I'm washing my hands. — 손을 씻고 있어요.
+- I'm running with Dad. — 아빠와 달리고 있어요.
+- I'm playing with my dog. — 강아지와 놀고 있어요.
 ### p33 He / She is + action-ing
 - 의미: 다른 이의 행동 말하기 / 첫 단원 u46
 - 기본: He is jumping.
 - She is reading. — 그 아이는 읽고 있어요.
 - He is swimming. — 그 아이는 수영하고 있어요.
+- She is dancing. — 그 아이는 춤을 추고 있어요.
+- He is riding a bike. — 그 아이는 자전거를 타고 있어요.
+- She is washing her hands. — 그 아이는 손을 씻고 있어요.
+- He is eating lunch. — 그 아이는 점심을 먹고 있어요.
 ### p34 I like + action-ing
 - 의미: 즐기는 활동 말하기 / 첫 단원 u48
 - 기본: I like riding my bike.
 - I like singing. — 나는 노래하기를 좋아해요.
 - I like reading books. — 나는 책 읽기를 좋아해요.
+- I like swimming. — 수영하는 걸 좋아해요.
+- I like dancing. — 춤추는 걸 좋아해요.
+- I like making cards. — 카드 만드는 걸 좋아해요.
+- I like playing outside. — 밖에서 노는 걸 좋아해요.
 ### p35 What are you doing?
 - 의미: 지금 하는 일 묻기 / 첫 단원 u49
 - 기본: What are you doing?
 - What are you doing now? — 지금 뭐 하고 있니?
 - What are you doing at home? — 집에서 무엇을 하고 있니?
+- What is she doing? — 그 아이는 뭐 하고 있니?
+- What is he doing? — 그 아이는 뭐 하고 있니?
+- What are they doing? — 그 아이들은 뭐 하고 있니?
+- What are you doing in the kitchen? — 부엌에서 뭐 하고 있니?
 ### p36 Can I + action?
 - 의미: 허락 구하기 / 첫 단원 u57
 - 기본: Can I come in?
 - Can I open the door? — 문을 열어도 될까요?
 - Can I read this book? — 이 책을 읽어도 될까요?
+- Can I play with you? — 같이 놀아도 될까요?
+- Can I use this pencil? — 이 연필을 써도 될까요?
+- Can I go outside? — 밖에 나가도 될까요?
+- Can I borrow your book? — 네 책을 빌려도 될까?
 ### p37 Can I have …?
 - 의미: 공손하게 요청하기 / 첫 단원 u61
 - 기본: Can I have some milk?
 - Can I have an apple? — 사과 하나 주실 수 있나요?
 - Can I have some bread? — 빵 좀 주실 수 있나요?
+- Can I have a spoon? — 숟가락을 주실 수 있나요?
+- Can I have some soup? — 수프를 좀 주실 수 있나요?
+- Can I have a cookie? — 쿠키 하나 주실 수 있나요?
+- Can I have two oranges? — 오렌지 두 개 주실 수 있나요?
 ### p38 Would you like …?
 - 의미: 공손하게 제안하기 / 첫 단원 u59
 - 기본: Would you like to join us?
 - Would you like some water? — 물 좀 마실래?
 - Would you like an apple? — 사과 하나 먹을래?
+- Would you like some soup? — 수프 좀 먹을래?
+- Would you like a cookie? — 쿠키 하나 먹을래?
+- Would you like to go outside? — 밖에 나갈래?
+- Would you like to play a game? — 게임할래?
 ### p39 I'd like …
 - 의미: 공손하게 원하는 것 말하기 / 첫 단원 u59
 - 기본: I'd like to play a game.
 - I'd like some milk. — 우유를 좀 마시고 싶어요.
 - I'd like an apple, please. — 사과 하나 주세요.
+- I'd like some soup. — 수프를 좀 먹고 싶어요.
+- I'd like a cookie, please. — 쿠키 하나 주세요.
+- I'd like to draw a picture. — 그림을 그리고 싶어요.
+- I'd like to sit here. — 여기 앉고 싶어요.
 ### p40 How much is …?
 - 의미: 가격 묻기 / 첫 단원 u62
 - 기본: How much is this?
 - How much is this book? — 이 책은 얼마예요?
 - How much is this toy? — 이 장난감은 얼마예요?
+- How much is this hat? — 이 모자는 얼마예요?
+- How much is the juice? — 주스는 얼마예요?
+- How much is that bag? — 저 가방은 얼마예요?
+- How much is this sandwich? — 이 샌드위치는 얼마예요?
 ### p41 Which … do you want?
 - 의미: 선택 묻기 / 첫 단원 u59
 - 기본: Which game do you want?
 - Which apple do you want? — 어떤 사과를 원하니?
 - Which toy do you want? — 어떤 장난감을 원하니?
+- Which cup do you want? — 어떤 컵을 원하니?
+- Which hat do you want? — 어떤 모자를 원하니?
+- Which bag do you want? — 어떤 가방을 원하니?
+- Which game do you want to play? — 어떤 게임을 하고 싶니?
 ### p42 How do I get to …?
 - 의미: 가는 길 묻기 / 첫 단원 u63
 - 기본: How do I get to the park?
 - How do I get to the library? — 도서관에 어떻게 가나요?
 - How do I get to the station? — 역에 어떻게 가나요?
+- How do I get to the school? — 학교에 어떻게 가나요?
+- How do I get to the pool? — 수영장에 어떻게 가나요?
+- How do I get to the shop? — 가게에 어떻게 가나요?
+- How do I get to the zoo? — 동물원에 어떻게 가나요?
 ### p43 What do you want to …?
 - 의미: 하고 싶은 일 묻기 / 첫 단원 u59
 - 기본: What do you want to play?
 - What do you want to read? — 무엇을 읽고 싶니?
 - What do you want to make? — 무엇을 만들고 싶니?
+- What do you want to drink? — 무엇을 마시고 싶니?
+- What do you want to draw? — 무엇을 그리고 싶니?
+- What do you want to buy? — 무엇을 사고 싶니?
+- What do you want to watch? — 무엇을 보고 싶니?
 ### p44 I + past action
 - 의미: 지난 일 말하기 / 첫 단원 u69
 - 기본: I ate an apple yesterday.
 - I ate a banana. — 나는 바나나를 먹었어요.
 - I played with my sister. — 나는 여자 형제와 놀았어요.
+- I saw a bird this morning. — 오늘 아침에 새를 봤어요.
+- I made a card for Dad. — 아빠에게 드릴 카드를 만들었어요.
+- I drank milk at lunch. — 점심때 우유를 마셨어요.
+- I read a book last night. — 어젯밤에 책을 읽었어요.
 ### p45 Did you + action?
 - 의미: 지난 일 묻기 / 첫 단원 u73
 - 기본: Did you go to school?
 - Did you eat breakfast? — 아침을 먹었니?
 - Did you read this book? — 이 책을 읽었니?
+- Did you wash your hands? — 손을 씻었니?
+- Did you see the moon? — 달을 봤니?
+- Did you call Mom? — 엄마에게 전화했니?
+- Did you play outside? — 밖에서 놀았니?
 ### p46 I will + action
 - 의미: 앞으로 할 일 말하기 / 첫 단원 u69
 - 기본: I will play tomorrow.
 - I will drink some water. — 나는 물을 좀 마실 거예요.
 - I will read a story. — 나는 이야기를 읽을 거예요.
+- I will call Grandma. — 할머니께 전화할 거예요.
+- I will bring my bag. — 내 가방을 가져올 거예요.
+- I will go to bed early. — 일찍 잘 거예요.
+- I will help Dad. — 아빠를 도울 거예요.
 ### p47 I'm going to + action
 - 의미: 계획 말하기 / 첫 단원 u76
 - 기본: I'm going to visit my grandma.
 - I'm going to draw a cat. — 나는 고양이를 그릴 거예요.
 - I'm going to read a book. — 나는 책을 읽을 거예요.
+- I'm going to ride my bike. — 자전거를 탈 거예요.
+- I'm going to bake cookies. — 쿠키를 구울 거예요.
+- I'm going to play in the park. — 공원에서 놀 거예요.
+- I'm going to wash my hands. — 손을 씻을 거예요.
 ### p48 …er than …
 - 의미: 두 가지 비교하기 / 첫 단원 u78
 - 기본: This is bigger than that.
 - This apple is bigger than that one. — 이 사과는 저것보다 커요.
 - My pencil is shorter than yours. — 내 연필은 네 것보다 짧아요.
+- My bag is heavier than yours. — 내 가방이 네 가방보다 무거워요.
+- This road is longer than that one. — 이 길이 저 길보다 길어요.
+- My brother is taller than me. — 내 남자 형제가 나보다 키가 커요.
+- This cup is smaller than that one. — 이 컵이 저 컵보다 작아요.
 ### p49 … because …
 - 의미: 이유 덧붙이기 / 첫 단원 u72
 - 기본: I like spring because it's warm.
 - I want to rest because I'm tired. — 피곤해서 쉬고 싶어요.
 - I like apples because they're sweet. — 사과는 달콤해서 좋아요.
+- I wore boots because it was raining. — 비가 와서 장화를 신었어요.
+- I opened the window because it was hot. — 더워서 창문을 열었어요.
+- I smiled because I saw my friend. — 친구를 봐서 웃었어요.
+- I need a light because it's dark. — 어두워서 불빛이 필요해요.
 ### p50 I think …
 - 의미: 내 생각 말하기 / 첫 단원 u79
 - 기본: I think it's a good idea.
 - I think this book is good. — 이 책은 좋은 것 같아요.
 - I think she is kind. — 그 아이는 친절한 것 같아요.
+- I think it's a bird. — 새인 것 같아요.
+- I think the red bag is mine. — 빨간 가방이 내 것 같아요.
+- I think we can play outside. — 밖에서 놀 수 있을 것 같아요.
+- I think Dad is home. — 아빠가 집에 계신 것 같아요.
 
 ## 전체 대화
 ### d01 배고플 때

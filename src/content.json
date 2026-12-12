@@ -56232,7 +56232,11 @@
       ],
       "applicationIds": [
         "a01-1",
-        "a01-2"
+        "a01-2",
+        "a01-3",
+        "a01-4",
+        "a01-5",
+        "a01-6"
       ],
       "sentenceIds": [
         "s01-1",
@@ -56294,7 +56298,37 @@
         "u11",
         "u25",
         "u77"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I'm happy.",
+            "ko": "기뻐요."
+          },
+          {
+            "en": "I'm happy today.",
+            "ko": "오늘 기뻐요."
+          },
+          {
+            "en": "I'm happy today because you're here.",
+            "ko": "네가 여기 있어서 오늘 기뻐요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I'm happy.",
+            "ko": "기뻐요."
+          },
+          {
+            "en": "I'm not happy.",
+            "ko": "기쁘지 않아요."
+          },
+          {
+            "en": "Are you happy?",
+            "ko": "기쁘니?"
+          }
+        ]
+      }
     },
     {
       "id": "p02",
@@ -56309,7 +56343,11 @@
       ],
       "applicationIds": [
         "a02-1",
-        "a02-2"
+        "a02-2",
+        "a02-3",
+        "a02-4",
+        "a02-5",
+        "a02-6"
       ],
       "sentenceIds": [
         "s01-2",
@@ -56356,7 +56394,33 @@
         "u28",
         "u66",
         "u77"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I want a cup.",
+            "ko": "컵을 원해요."
+          },
+          {
+            "en": "I want a blue cup.",
+            "ko": "파란 컵을 원해요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I want a cup.",
+            "ko": "컵을 원해요."
+          },
+          {
+            "en": "I don't want a cup.",
+            "ko": "컵을 원하지 않아요."
+          },
+          {
+            "en": "Do you want a cup?",
+            "ko": "컵을 원하니?"
+          }
+        ]
+      }
     },
     {
       "id": "p03",
@@ -56371,7 +56435,11 @@
       ],
       "applicationIds": [
         "a03-1",
-        "a03-2"
+        "a03-2",
+        "a03-3",
+        "a03-4",
+        "a03-5",
+        "a03-6"
       ],
       "sentenceIds": [
         "s01-4",
@@ -56420,7 +56488,37 @@
         "u09",
         "u10",
         "u79"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I want to read.",
+            "ko": "읽고 싶어요."
+          },
+          {
+            "en": "I want to read a story.",
+            "ko": "이야기를 읽고 싶어요."
+          },
+          {
+            "en": "I want to read a story with Mom.",
+            "ko": "엄마와 이야기를 읽고 싶어요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I want to read.",
+            "ko": "읽고 싶어요."
+          },
+          {
+            "en": "I don't want to read.",
+            "ko": "읽고 싶지 않아요."
+          },
+          {
+            "en": "Do you want to read?",
+            "ko": "읽고 싶니?"
+          }
+        ]
+      }
     },
     {
       "id": "p04",
@@ -56435,7 +56533,11 @@
       ],
       "applicationIds": [
         "a04-1",
-        "a04-2"
+        "a04-2",
+        "a04-3",
+        "a04-4",
+        "a04-5",
+        "a04-6"
       ],
       "sentenceIds": [
         "s02-3",
@@ -56499,7 +56601,33 @@
         "u24",
         "u64",
         "u77"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I need a towel.",
+            "ko": "수건이 필요해요."
+          },
+          {
+            "en": "I need a dry towel.",
+            "ko": "마른 수건이 필요해요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I need a towel.",
+            "ko": "수건이 필요해요."
+          },
+          {
+            "en": "I don't need a towel.",
+            "ko": "수건은 필요 없어요."
+          },
+          {
+            "en": "Do you need a towel?",
+            "ko": "수건이 필요하니?"
+          }
+        ]
+      }
     },
     {
       "id": "p05",
@@ -56514,7 +56642,11 @@
       ],
       "applicationIds": [
         "a05-1",
-        "a05-2"
+        "a05-2",
+        "a05-3",
+        "a05-4",
+        "a05-5",
+        "a05-6"
       ],
       "sentenceIds": [
         "s01-5",
@@ -56553,7 +56685,33 @@
         "u10",
         "u11",
         "u17"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "Are you ready?",
+            "ko": "준비됐니?"
+          },
+          {
+            "en": "Are you ready for school?",
+            "ko": "학교 갈 준비가 됐니?"
+          }
+        ],
+        "structural": [
+          {
+            "en": "Are you ready?",
+            "ko": "준비됐니?"
+          },
+          {
+            "en": "Yes, I am.",
+            "ko": "네, 준비됐어요."
+          },
+          {
+            "en": "No, I'm not.",
+            "ko": "아니요, 아직이에요."
+          }
+        ]
+      }
     },
     {
       "id": "p06",
@@ -56568,7 +56726,11 @@
       ],
       "applicationIds": [
         "a06-1",
-        "a06-2"
+        "a06-2",
+        "a06-3",
+        "a06-4",
+        "a06-5",
+        "a06-6"
       ],
       "sentenceIds": [
         "s06-1",
@@ -56582,7 +56744,33 @@
       ],
       "unitIds": [
         "u06"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "My knee hurts.",
+            "ko": "무릎이 아파요."
+          },
+          {
+            "en": "My left knee hurts.",
+            "ko": "왼쪽 무릎이 아파요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "My knee hurts.",
+            "ko": "무릎이 아파요."
+          },
+          {
+            "en": "My knees hurt.",
+            "ko": "두 무릎이 아파요."
+          },
+          {
+            "en": "Does your knee hurt?",
+            "ko": "무릎이 아프니?"
+          }
+        ]
+      }
     },
     {
       "id": "p07",
@@ -56597,7 +56785,11 @@
       ],
       "applicationIds": [
         "a07-1",
-        "a07-2"
+        "a07-2",
+        "a07-3",
+        "a07-4",
+        "a07-5",
+        "a07-6"
       ],
       "sentenceIds": [
         "s12-1"
@@ -56609,7 +56801,33 @@
       ],
       "unitIds": [
         "u12"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "My name is Mina.",
+            "ko": "내 이름은 미나예요."
+          },
+          {
+            "en": "My name is Mina, and I'm seven.",
+            "ko": "내 이름은 미나이고 일곱 살이에요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "My name is Mina.",
+            "ko": "내 이름은 미나예요."
+          },
+          {
+            "en": "Her name is Mina.",
+            "ko": "그 아이의 이름은 미나예요."
+          },
+          {
+            "en": "What's your name?",
+            "ko": "이름이 뭐니?"
+          }
+        ]
+      }
     },
     {
       "id": "p08",
@@ -56624,7 +56842,11 @@
       ],
       "applicationIds": [
         "a08-1",
-        "a08-2"
+        "a08-2",
+        "a08-3",
+        "a08-4",
+        "a08-5",
+        "a08-6"
       ],
       "sentenceIds": [
         "s12-5",
@@ -56701,7 +56923,33 @@
         "u43",
         "u57",
         "u78"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "This is my bag.",
+            "ko": "이건 내 가방이에요."
+          },
+          {
+            "en": "This is my blue bag.",
+            "ko": "이건 내 파란 가방이에요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "This is my bag.",
+            "ko": "이건 내 가방이에요."
+          },
+          {
+            "en": "This isn't my bag.",
+            "ko": "이건 내 가방이 아니에요."
+          },
+          {
+            "en": "Is this your bag?",
+            "ko": "이게 네 가방이니?"
+          }
+        ]
+      }
     },
     {
       "id": "p09",
@@ -56716,7 +56964,11 @@
       ],
       "applicationIds": [
         "a09-1",
-        "a09-2"
+        "a09-2",
+        "a09-3",
+        "a09-4",
+        "a09-5",
+        "a09-6"
       ],
       "sentenceIds": [
         "s13-2",
@@ -56739,7 +56991,33 @@
       "unitIds": [
         "u13",
         "u14"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "He is my friend.",
+            "ko": "이 아이는 내 친구예요."
+          },
+          {
+            "en": "He is my friend from school.",
+            "ko": "이 아이는 내 학교 친구예요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "He is my friend.",
+            "ko": "이 아이는 내 친구예요."
+          },
+          {
+            "en": "She is my friend.",
+            "ko": "이 아이는 내 친구예요."
+          },
+          {
+            "en": "Is he your friend?",
+            "ko": "그 아이는 네 친구니?"
+          }
+        ]
+      }
     },
     {
       "id": "p10",
@@ -56754,7 +57032,11 @@
       ],
       "applicationIds": [
         "a10-1",
-        "a10-2"
+        "a10-2",
+        "a10-3",
+        "a10-4",
+        "a10-5",
+        "a10-6"
       ],
       "sentenceIds": [
         "s14-5",
@@ -56789,7 +57071,33 @@
         "u32",
         "u41",
         "u77"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I like soup.",
+            "ko": "수프를 좋아해요."
+          },
+          {
+            "en": "I like hot soup.",
+            "ko": "뜨거운 수프를 좋아해요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I like soup.",
+            "ko": "수프를 좋아해요."
+          },
+          {
+            "en": "I don't like soup.",
+            "ko": "수프를 좋아하지 않아요."
+          },
+          {
+            "en": "Do you like soup?",
+            "ko": "수프를 좋아하니?"
+          }
+        ]
+      }
     },
     {
       "id": "p11",
@@ -56804,7 +57112,11 @@
       ],
       "applicationIds": [
         "a11-1",
-        "a11-2"
+        "a11-2",
+        "a11-3",
+        "a11-4",
+        "a11-5",
+        "a11-6"
       ],
       "sentenceIds": [
         "s13-5",
@@ -56824,7 +57136,33 @@
         "u13",
         "u16",
         "u20"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I love stories.",
+            "ko": "이야기를 정말 좋아해요."
+          },
+          {
+            "en": "I love funny stories.",
+            "ko": "재미있는 이야기를 정말 좋아해요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I love stories.",
+            "ko": "이야기를 정말 좋아해요."
+          },
+          {
+            "en": "She loves stories.",
+            "ko": "그 아이는 이야기를 정말 좋아해요."
+          },
+          {
+            "en": "Do you love stories?",
+            "ko": "이야기를 정말 좋아하니?"
+          }
+        ]
+      }
     },
     {
       "id": "p12",
@@ -56839,7 +57177,11 @@
       ],
       "applicationIds": [
         "a12-1",
-        "a12-2"
+        "a12-2",
+        "a12-3",
+        "a12-4",
+        "a12-5",
+        "a12-6"
       ],
       "sentenceIds": [
         "s13-6",
@@ -56891,7 +57233,33 @@
         "u38",
         "u42",
         "u58"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I have a pencil.",
+            "ko": "연필이 있어요."
+          },
+          {
+            "en": "I have a yellow pencil.",
+            "ko": "노란 연필이 있어요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I have a pencil.",
+            "ko": "연필이 있어요."
+          },
+          {
+            "en": "I don't have a pencil.",
+            "ko": "연필이 없어요."
+          },
+          {
+            "en": "Do you have a pencil?",
+            "ko": "연필이 있니?"
+          }
+        ]
+      }
     },
     {
       "id": "p13",
@@ -56906,7 +57274,11 @@
       ],
       "applicationIds": [
         "a13-1",
-        "a13-2"
+        "a13-2",
+        "a13-3",
+        "a13-4",
+        "a13-5",
+        "a13-6"
       ],
       "sentenceIds": [
         "s12-2",
@@ -56922,7 +57294,29 @@
       "unitIds": [
         "u12",
         "u20"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "What is that?",
+            "ko": "저건 무엇이니?"
+          },
+          {
+            "en": "What is that on the shelf?",
+            "ko": "선반 위에 있는 저건 무엇이니?"
+          }
+        ],
+        "structural": [
+          {
+            "en": "What is this?",
+            "ko": "이건 무엇이니?"
+          },
+          {
+            "en": "What are these?",
+            "ko": "이것들은 무엇이니?"
+          }
+        ]
+      }
     },
     {
       "id": "p14",
@@ -56937,7 +57331,11 @@
       ],
       "applicationIds": [
         "a14-1",
-        "a14-2"
+        "a14-2",
+        "a14-3",
+        "a14-4",
+        "a14-5",
+        "a14-6"
       ],
       "sentenceIds": [
         "s21-1",
@@ -57048,7 +57446,33 @@
         "u30",
         "u31",
         "u70"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I brush my hair.",
+            "ko": "머리를 빗어요."
+          },
+          {
+            "en": "I brush my hair every morning.",
+            "ko": "아침마다 머리를 빗어요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I brush my hair.",
+            "ko": "머리를 빗어요."
+          },
+          {
+            "en": "She brushes her hair.",
+            "ko": "그 아이는 머리를 빗어요."
+          },
+          {
+            "en": "Do you brush your hair?",
+            "ko": "머리를 빗니?"
+          }
+        ]
+      }
     },
     {
       "id": "p15",
@@ -57063,7 +57487,11 @@
       ],
       "applicationIds": [
         "a15-1",
-        "a15-2"
+        "a15-2",
+        "a15-3",
+        "a15-4",
+        "a15-5",
+        "a15-6"
       ],
       "sentenceIds": [
         "s21-6",
@@ -57126,7 +57554,33 @@
         "u55",
         "u58",
         "u68"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I don't play soccer.",
+            "ko": "축구를 하지 않아요."
+          },
+          {
+            "en": "I don't play soccer after school.",
+            "ko": "방과 후에는 축구를 하지 않아요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I play soccer.",
+            "ko": "축구를 해요."
+          },
+          {
+            "en": "I don't play soccer.",
+            "ko": "축구를 하지 않아요."
+          },
+          {
+            "en": "Does she play soccer?",
+            "ko": "그 아이는 축구를 하니?"
+          }
+        ]
+      }
     },
     {
       "id": "p16",
@@ -57141,7 +57595,11 @@
       ],
       "applicationIds": [
         "a16-1",
-        "a16-2"
+        "a16-2",
+        "a16-3",
+        "a16-4",
+        "a16-5",
+        "a16-6"
       ],
       "sentenceIds": [
         "s21-5",
@@ -57188,7 +57646,37 @@
         "u27",
         "u30",
         "u55"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "Do you read?",
+            "ko": "책을 읽니?"
+          },
+          {
+            "en": "Do you read at night?",
+            "ko": "밤에 책을 읽니?"
+          },
+          {
+            "en": "Do you read at night before bed?",
+            "ko": "밤에 자기 전에 책을 읽니?"
+          }
+        ],
+        "structural": [
+          {
+            "en": "Do you read?",
+            "ko": "책을 읽니?"
+          },
+          {
+            "en": "Yes, I do.",
+            "ko": "네, 읽어요."
+          },
+          {
+            "en": "No, I don't.",
+            "ko": "아니요, 읽지 않아요."
+          }
+        ]
+      }
     },
     {
       "id": "p17",
@@ -57203,7 +57691,11 @@
       ],
       "applicationIds": [
         "a17-1",
-        "a17-2"
+        "a17-2",
+        "a17-3",
+        "a17-4",
+        "a17-5",
+        "a17-6"
       ],
       "sentenceIds": [
         "s22-2",
@@ -57301,7 +57793,33 @@
         "u63",
         "u64",
         "u68"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "Open the window, please.",
+            "ko": "창문을 열어 주세요."
+          },
+          {
+            "en": "Open the kitchen window, please.",
+            "ko": "부엌 창문을 열어 주세요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "Open the window.",
+            "ko": "창문을 열어."
+          },
+          {
+            "en": "Open the window, please.",
+            "ko": "창문을 열어 주세요."
+          },
+          {
+            "en": "Can you open the window?",
+            "ko": "창문을 열어 줄래?"
+          }
+        ]
+      }
     },
     {
       "id": "p18",
@@ -57316,7 +57834,11 @@
       ],
       "applicationIds": [
         "a18-1",
-        "a18-2"
+        "a18-2",
+        "a18-3",
+        "a18-4",
+        "a18-5",
+        "a18-6"
       ],
       "sentenceIds": [
         "s25-3",
@@ -57381,7 +57903,37 @@
         "u59",
         "u60",
         "u67"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "Let's read.",
+            "ko": "같이 읽자."
+          },
+          {
+            "en": "Let's read a book.",
+            "ko": "같이 책을 읽자."
+          },
+          {
+            "en": "Let's read a book under the tree.",
+            "ko": "나무 아래에서 같이 책을 읽자."
+          }
+        ],
+        "structural": [
+          {
+            "en": "Let's read.",
+            "ko": "같이 읽자."
+          },
+          {
+            "en": "Let's not read yet.",
+            "ko": "아직 읽지 말자."
+          },
+          {
+            "en": "Shall we read?",
+            "ko": "같이 읽을까?"
+          }
+        ]
+      }
     },
     {
       "id": "p19",
@@ -57396,7 +57948,11 @@
       ],
       "applicationIds": [
         "a19-1",
-        "a19-2"
+        "a19-2",
+        "a19-3",
+        "a19-4",
+        "a19-5",
+        "a19-6"
       ],
       "sentenceIds": [
         "s21-4",
@@ -57418,7 +57974,33 @@
         "u21",
         "u27",
         "u31"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "It's time to read.",
+            "ko": "읽을 시간이야."
+          },
+          {
+            "en": "It's time to read a story.",
+            "ko": "이야기를 읽을 시간이야."
+          }
+        ],
+        "structural": [
+          {
+            "en": "It's time to read.",
+            "ko": "읽을 시간이야."
+          },
+          {
+            "en": "Is it time to read?",
+            "ko": "읽을 시간이야?"
+          },
+          {
+            "en": "It's not time to read yet.",
+            "ko": "아직 읽을 시간이 아니야."
+          }
+        ]
+      }
     },
     {
       "id": "p20",
@@ -57433,7 +58015,11 @@
       ],
       "applicationIds": [
         "a20-1",
-        "a20-2"
+        "a20-2",
+        "a20-3",
+        "a20-4",
+        "a20-5",
+        "a20-6"
       ],
       "sentenceIds": [
         "s32-2",
@@ -57458,7 +58044,33 @@
         "u35",
         "u40",
         "u43"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "That is a bird.",
+            "ko": "저것은 새예요."
+          },
+          {
+            "en": "That is a small bird.",
+            "ko": "저것은 작은 새예요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "That is a bird.",
+            "ko": "저것은 새예요."
+          },
+          {
+            "en": "Those are birds.",
+            "ko": "저것들은 새예요."
+          },
+          {
+            "en": "Is that a bird?",
+            "ko": "저것은 새니?"
+          }
+        ]
+      }
     },
     {
       "id": "p21",
@@ -57473,7 +58085,11 @@
       ],
       "applicationIds": [
         "a21-1",
-        "a21-2"
+        "a21-2",
+        "a21-3",
+        "a21-4",
+        "a21-5",
+        "a21-6"
       ],
       "sentenceIds": [
         "s41-2",
@@ -57498,7 +58114,37 @@
         "u41",
         "u43",
         "u72"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "It's soft.",
+            "ko": "부드러워요."
+          },
+          {
+            "en": "It's very soft.",
+            "ko": "아주 부드러워요."
+          },
+          {
+            "en": "It's very soft and warm.",
+            "ko": "아주 부드럽고 따뜻해요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "It's soft.",
+            "ko": "부드러워요."
+          },
+          {
+            "en": "It isn't soft.",
+            "ko": "부드럽지 않아요."
+          },
+          {
+            "en": "Is it soft?",
+            "ko": "부드럽니?"
+          }
+        ]
+      }
     },
     {
       "id": "p22",
@@ -57513,7 +58159,11 @@
       ],
       "applicationIds": [
         "a22-1",
-        "a22-2"
+        "a22-2",
+        "a22-3",
+        "a22-4",
+        "a22-5",
+        "a22-6"
       ],
       "sentenceIds": [
         "s18-4",
@@ -57543,7 +58193,33 @@
         "u34",
         "u38",
         "u39"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "These are my pencils.",
+            "ko": "이것들은 내 연필이에요."
+          },
+          {
+            "en": "These are my yellow pencils.",
+            "ko": "이것들은 내 노란 연필이에요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "This is my pencil.",
+            "ko": "이것은 내 연필이에요."
+          },
+          {
+            "en": "These are my pencils.",
+            "ko": "이것들은 내 연필이에요."
+          },
+          {
+            "en": "Those are my pencils.",
+            "ko": "저것들은 내 연필이에요."
+          }
+        ]
+      }
     },
     {
       "id": "p23",
@@ -57558,7 +58234,11 @@
       ],
       "applicationIds": [
         "a23-1",
-        "a23-2"
+        "a23-2",
+        "a23-3",
+        "a23-4",
+        "a23-5",
+        "a23-6"
       ],
       "sentenceIds": [
         "s42-1"
@@ -57573,7 +58253,33 @@
       ],
       "unitIds": [
         "u42"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "How many birds can you see?",
+            "ko": "새가 몇 마리 보이니?"
+          },
+          {
+            "en": "How many birds can you see in the tree?",
+            "ko": "나무에 새가 몇 마리 보이니?"
+          }
+        ],
+        "structural": [
+          {
+            "en": "How many birds can you see?",
+            "ko": "새가 몇 마리 보이니?"
+          },
+          {
+            "en": "I can see one bird.",
+            "ko": "새 한 마리가 보여요."
+          },
+          {
+            "en": "I can see two birds.",
+            "ko": "새 두 마리가 보여요."
+          }
+        ]
+      }
     },
     {
       "id": "p24",
@@ -57588,7 +58294,11 @@
       ],
       "applicationIds": [
         "a24-1",
-        "a24-2"
+        "a24-2",
+        "a24-3",
+        "a24-4",
+        "a24-5",
+        "a24-6"
       ],
       "sentenceIds": [
         "s32-6",
@@ -57641,7 +58351,33 @@
         "u40",
         "u42",
         "u44"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "There is a dog.",
+            "ko": "강아지가 한 마리 있어요."
+          },
+          {
+            "en": "There is a dog by the door.",
+            "ko": "문 옆에 강아지가 한 마리 있어요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "There is one dog.",
+            "ko": "강아지가 한 마리 있어요."
+          },
+          {
+            "en": "There are two dogs.",
+            "ko": "강아지가 두 마리 있어요."
+          },
+          {
+            "en": "Is there a dog?",
+            "ko": "강아지가 있니?"
+          }
+        ]
+      }
     },
     {
       "id": "p25",
@@ -57656,7 +58392,11 @@
       ],
       "applicationIds": [
         "a25-1",
-        "a25-2"
+        "a25-2",
+        "a25-3",
+        "a25-4",
+        "a25-5",
+        "a25-6"
       ],
       "sentenceIds": [
         "s34-5",
@@ -57684,7 +58424,29 @@
         "u39",
         "u44",
         "u63"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "Where are the books?",
+            "ko": "책들은 어디에 있니?"
+          },
+          {
+            "en": "Where are the books about animals?",
+            "ko": "동물에 관한 책들은 어디에 있니?"
+          }
+        ],
+        "structural": [
+          {
+            "en": "Where is the book?",
+            "ko": "책은 어디에 있니?"
+          },
+          {
+            "en": "Where are the books?",
+            "ko": "책들은 어디에 있니?"
+          }
+        ]
+      }
     },
     {
       "id": "p26",
@@ -57699,7 +58461,11 @@
       ],
       "applicationIds": [
         "a26-1",
-        "a26-2"
+        "a26-2",
+        "a26-3",
+        "a26-4",
+        "a26-5",
+        "a26-6"
       ],
       "sentenceIds": [
         "s33-2",
@@ -57764,7 +58530,33 @@
         "u40",
         "u44",
         "u71"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "The cup is on the table.",
+            "ko": "컵이 탁자 위에 있어요."
+          },
+          {
+            "en": "The blue cup is on the kitchen table.",
+            "ko": "파란 컵이 부엌 탁자 위에 있어요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "The cup is on the table.",
+            "ko": "컵이 탁자 위에 있어요."
+          },
+          {
+            "en": "The cups are on the table.",
+            "ko": "컵들이 탁자 위에 있어요."
+          },
+          {
+            "en": "Is the cup on the table?",
+            "ko": "컵이 탁자 위에 있니?"
+          }
+        ]
+      }
     },
     {
       "id": "p27",
@@ -57779,7 +58571,11 @@
       ],
       "applicationIds": [
         "a27-1",
-        "a27-2"
+        "a27-2",
+        "a27-3",
+        "a27-4",
+        "a27-5",
+        "a27-6"
       ],
       "sentenceIds": [
         "s35-2",
@@ -57798,7 +58594,33 @@
       "unitIds": [
         "u35",
         "u39"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "She has a hat.",
+            "ko": "그 아이는 모자가 있어요."
+          },
+          {
+            "en": "She has a pink hat.",
+            "ko": "그 아이는 분홍 모자가 있어요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "She has a hat.",
+            "ko": "그 아이는 모자가 있어요."
+          },
+          {
+            "en": "She doesn't have a hat.",
+            "ko": "그 아이는 모자가 없어요."
+          },
+          {
+            "en": "Does she have a hat?",
+            "ko": "그 아이는 모자가 있니?"
+          }
+        ]
+      }
     },
     {
       "id": "p28",
@@ -57813,7 +58635,11 @@
       ],
       "applicationIds": [
         "a28-1",
-        "a28-2"
+        "a28-2",
+        "a28-3",
+        "a28-4",
+        "a28-5",
+        "a28-6"
       ],
       "sentenceIds": [
         "s41-1"
@@ -57826,7 +58652,33 @@
       ],
       "unitIds": [
         "u41"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "What color is the car?",
+            "ko": "자동차는 무슨 색이니?"
+          },
+          {
+            "en": "What color is the car next to the tree?",
+            "ko": "나무 옆에 있는 자동차는 무슨 색이니?"
+          }
+        ],
+        "structural": [
+          {
+            "en": "What color is the car?",
+            "ko": "자동차는 무슨 색이니?"
+          },
+          {
+            "en": "It's blue.",
+            "ko": "파란색이에요."
+          },
+          {
+            "en": "Is it blue?",
+            "ko": "파란색이니?"
+          }
+        ]
+      }
     },
     {
       "id": "p29",
@@ -57841,7 +58693,14 @@
       ],
       "applicationIds": [
         "a29-1",
-        "a29-2"
+        "a29-2",
+        "a29-3",
+        "a29-4",
+        "a29-5",
+        "a29-6",
+        "a29-7",
+        "a29-8",
+        "a29-9"
       ],
       "sentenceIds": [
         "s45-1",
@@ -57910,7 +58769,37 @@
         "u53",
         "u54",
         "u56"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I can swim.",
+            "ko": "수영할 수 있어요."
+          },
+          {
+            "en": "I can swim with Dad.",
+            "ko": "아빠와 수영할 수 있어요."
+          },
+          {
+            "en": "I can swim with Dad on Saturday.",
+            "ko": "토요일에 아빠와 수영할 수 있어요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I can swim.",
+            "ko": "수영할 수 있어요."
+          },
+          {
+            "en": "I can't swim.",
+            "ko": "수영할 수 없어요."
+          },
+          {
+            "en": "Can you swim?",
+            "ko": "수영할 수 있니?"
+          }
+        ]
+      }
     },
     {
       "id": "p30",
@@ -57925,7 +58814,11 @@
       ],
       "applicationIds": [
         "a30-1",
-        "a30-2"
+        "a30-2",
+        "a30-3",
+        "a30-4",
+        "a30-5",
+        "a30-6"
       ],
       "sentenceIds": [
         "s45-6",
@@ -57962,7 +58855,37 @@
         "u50",
         "u56",
         "u64"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I can't open it.",
+            "ko": "그걸 열 수 없어요."
+          },
+          {
+            "en": "I can't open this bottle.",
+            "ko": "이 병을 열 수 없어요."
+          },
+          {
+            "en": "I can't open this bottle by myself.",
+            "ko": "이 병은 혼자서 열 수 없어요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I can't open it.",
+            "ko": "그걸 열 수 없어요."
+          },
+          {
+            "en": "I can open it.",
+            "ko": "그걸 열 수 있어요."
+          },
+          {
+            "en": "Can you open it?",
+            "ko": "그걸 열 수 있니?"
+          }
+        ]
+      }
     },
     {
       "id": "p31",
@@ -57977,7 +58900,11 @@
       ],
       "applicationIds": [
         "a31-1",
-        "a31-2"
+        "a31-2",
+        "a31-3",
+        "a31-4",
+        "a31-5",
+        "a31-6"
       ],
       "sentenceIds": [
         "s45-4",
@@ -58037,7 +58964,37 @@
         "u54",
         "u56",
         "u64"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "Can you catch it?",
+            "ko": "그걸 잡을 수 있니?"
+          },
+          {
+            "en": "Can you catch the ball?",
+            "ko": "공을 잡을 수 있니?"
+          },
+          {
+            "en": "Can you catch the ball with one hand?",
+            "ko": "한 손으로 공을 잡을 수 있니?"
+          }
+        ],
+        "structural": [
+          {
+            "en": "Can you catch the ball?",
+            "ko": "공을 잡을 수 있니?"
+          },
+          {
+            "en": "Yes, I can.",
+            "ko": "네, 할 수 있어요."
+          },
+          {
+            "en": "No, I can't.",
+            "ko": "아니요, 할 수 없어요."
+          }
+        ]
+      }
     },
     {
       "id": "p32",
@@ -58052,7 +59009,11 @@
       ],
       "applicationIds": [
         "a32-1",
-        "a32-2"
+        "a32-2",
+        "a32-3",
+        "a32-4",
+        "a32-5",
+        "a32-6"
       ],
       "sentenceIds": [
         "s45-3",
@@ -58138,7 +59099,37 @@
         "u54",
         "u74",
         "u76"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I'm drawing.",
+            "ko": "그림을 그리고 있어요."
+          },
+          {
+            "en": "I'm drawing a flower.",
+            "ko": "꽃을 그리고 있어요."
+          },
+          {
+            "en": "I'm drawing a flower for Mom.",
+            "ko": "엄마에게 줄 꽃 그림을 그리고 있어요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I'm drawing.",
+            "ko": "그림을 그리고 있어요."
+          },
+          {
+            "en": "I'm not drawing.",
+            "ko": "그림을 그리고 있지 않아요."
+          },
+          {
+            "en": "Are you drawing?",
+            "ko": "그림을 그리고 있니?"
+          }
+        ]
+      }
     },
     {
       "id": "p33",
@@ -58153,7 +59144,11 @@
       ],
       "applicationIds": [
         "a33-1",
-        "a33-2"
+        "a33-2",
+        "a33-3",
+        "a33-4",
+        "a33-5",
+        "a33-6"
       ],
       "sentenceIds": [
         "s46-4",
@@ -58194,7 +59189,33 @@
         "u52",
         "u53",
         "u54"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "He is riding a bike.",
+            "ko": "그 아이는 자전거를 타고 있어요."
+          },
+          {
+            "en": "He is riding a bike in the park.",
+            "ko": "공원에서 자전거를 타고 있어요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "He is riding a bike.",
+            "ko": "그 아이는 자전거를 타고 있어요."
+          },
+          {
+            "en": "She is riding a bike.",
+            "ko": "그 아이는 자전거를 타고 있어요."
+          },
+          {
+            "en": "Is he riding a bike?",
+            "ko": "그 아이가 자전거를 타고 있니?"
+          }
+        ]
+      }
     },
     {
       "id": "p34",
@@ -58209,7 +59230,11 @@
       ],
       "applicationIds": [
         "a34-1",
-        "a34-2"
+        "a34-2",
+        "a34-3",
+        "a34-4",
+        "a34-5",
+        "a34-6"
       ],
       "sentenceIds": [
         "s48-5",
@@ -58271,7 +59296,33 @@
         "u54",
         "u55",
         "u72"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I like dancing.",
+            "ko": "춤추는 걸 좋아해요."
+          },
+          {
+            "en": "I like dancing with my friends.",
+            "ko": "친구들과 춤추는 걸 좋아해요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I like dancing.",
+            "ko": "춤추는 걸 좋아해요."
+          },
+          {
+            "en": "She likes dancing.",
+            "ko": "그 아이는 춤추는 걸 좋아해요."
+          },
+          {
+            "en": "Do you like dancing?",
+            "ko": "춤추는 걸 좋아하니?"
+          }
+        ]
+      }
     },
     {
       "id": "p35",
@@ -58286,7 +59337,11 @@
       ],
       "applicationIds": [
         "a35-1",
-        "a35-2"
+        "a35-2",
+        "a35-3",
+        "a35-4",
+        "a35-5",
+        "a35-6"
       ],
       "sentenceIds": [
         "s49-5"
@@ -58299,7 +59354,33 @@
       ],
       "unitIds": [
         "u49"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "What are you doing?",
+            "ko": "뭐 하고 있니?"
+          },
+          {
+            "en": "What are you doing in the kitchen?",
+            "ko": "부엌에서 뭐 하고 있니?"
+          }
+        ],
+        "structural": [
+          {
+            "en": "What are you doing?",
+            "ko": "뭐 하고 있니?"
+          },
+          {
+            "en": "I'm making lunch.",
+            "ko": "점심을 만들고 있어요."
+          },
+          {
+            "en": "What are they doing?",
+            "ko": "그 사람들은 뭐 하고 있니?"
+          }
+        ]
+      }
     },
     {
       "id": "p36",
@@ -58314,7 +59395,11 @@
       ],
       "applicationIds": [
         "a36-1",
-        "a36-2"
+        "a36-2",
+        "a36-3",
+        "a36-4",
+        "a36-5",
+        "a36-6"
       ],
       "sentenceIds": [
         "s57-1",
@@ -58356,7 +59441,37 @@
         "u58",
         "u60",
         "u65"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "Can I read?",
+            "ko": "읽어도 될까요?"
+          },
+          {
+            "en": "Can I read this book?",
+            "ko": "이 책을 읽어도 될까요?"
+          },
+          {
+            "en": "Can I read this book here?",
+            "ko": "이 책을 여기에서 읽어도 될까요?"
+          }
+        ],
+        "structural": [
+          {
+            "en": "Can I read this book?",
+            "ko": "이 책을 읽어도 될까요?"
+          },
+          {
+            "en": "Yes, you can.",
+            "ko": "응, 읽어도 돼."
+          },
+          {
+            "en": "No, you can't.",
+            "ko": "아니, 읽으면 안 돼."
+          }
+        ]
+      }
     },
     {
       "id": "p37",
@@ -58371,7 +59486,11 @@
       ],
       "applicationIds": [
         "a37-1",
-        "a37-2"
+        "a37-2",
+        "a37-3",
+        "a37-4",
+        "a37-5",
+        "a37-6"
       ],
       "sentenceIds": [
         "s61-2",
@@ -58396,7 +59515,33 @@
         "u61",
         "u62",
         "u65"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "Can I have a spoon?",
+            "ko": "숟가락을 주실 수 있나요?"
+          },
+          {
+            "en": "Can I have a clean spoon?",
+            "ko": "깨끗한 숟가락을 주실 수 있나요?"
+          }
+        ],
+        "structural": [
+          {
+            "en": "Can I have a spoon?",
+            "ko": "숟가락을 주실 수 있나요?"
+          },
+          {
+            "en": "Can we have two spoons?",
+            "ko": "저희에게 숟가락 두 개를 주실 수 있나요?"
+          },
+          {
+            "en": "Here you are.",
+            "ko": "여기 있어요."
+          }
+        ]
+      }
     },
     {
       "id": "p38",
@@ -58411,7 +59556,11 @@
       ],
       "applicationIds": [
         "a38-1",
-        "a38-2"
+        "a38-2",
+        "a38-3",
+        "a38-4",
+        "a38-5",
+        "a38-6"
       ],
       "sentenceIds": [
         "s59-3",
@@ -58440,7 +59589,37 @@
         "u60",
         "u61",
         "u67"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "Would you like to play?",
+            "ko": "놀래?"
+          },
+          {
+            "en": "Would you like to play a game?",
+            "ko": "게임할래?"
+          },
+          {
+            "en": "Would you like to play a game with us?",
+            "ko": "우리와 게임할래?"
+          }
+        ],
+        "structural": [
+          {
+            "en": "Would you like a cookie?",
+            "ko": "쿠키 먹을래?"
+          },
+          {
+            "en": "Yes, please.",
+            "ko": "네, 주세요."
+          },
+          {
+            "en": "No, thank you.",
+            "ko": "아니요, 괜찮아요."
+          }
+        ]
+      }
     },
     {
       "id": "p39",
@@ -58455,7 +59634,11 @@
       ],
       "applicationIds": [
         "a39-1",
-        "a39-2"
+        "a39-2",
+        "a39-3",
+        "a39-4",
+        "a39-5",
+        "a39-6"
       ],
       "sentenceIds": [
         "s59-2",
@@ -58482,7 +59665,33 @@
         "u61",
         "u62",
         "u66"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I'd like a sandwich.",
+            "ko": "샌드위치를 먹고 싶어요."
+          },
+          {
+            "en": "I'd like a cheese sandwich, please.",
+            "ko": "치즈 샌드위치 하나 주세요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I'd like a sandwich.",
+            "ko": "샌드위치를 먹고 싶어요."
+          },
+          {
+            "en": "No, thank you.",
+            "ko": "아니요, 괜찮아요."
+          },
+          {
+            "en": "Would you like a sandwich?",
+            "ko": "샌드위치 먹을래?"
+          }
+        ]
+      }
     },
     {
       "id": "p40",
@@ -58497,7 +59706,11 @@
       ],
       "applicationIds": [
         "a40-1",
-        "a40-2"
+        "a40-2",
+        "a40-3",
+        "a40-4",
+        "a40-5",
+        "a40-6"
       ],
       "sentenceIds": [
         "s62-1"
@@ -58510,7 +59723,33 @@
       ],
       "unitIds": [
         "u62"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "How much is this bag?",
+            "ko": "이 가방은 얼마예요?"
+          },
+          {
+            "en": "How much is this blue bag?",
+            "ko": "이 파란 가방은 얼마예요?"
+          }
+        ],
+        "structural": [
+          {
+            "en": "How much is this bag?",
+            "ko": "이 가방은 얼마예요?"
+          },
+          {
+            "en": "How much are these bags?",
+            "ko": "이 가방들은 얼마예요?"
+          },
+          {
+            "en": "This bag is ten dollars.",
+            "ko": "이 가방은 10달러예요."
+          }
+        ]
+      }
     },
     {
       "id": "p41",
@@ -58525,7 +59764,11 @@
       ],
       "applicationIds": [
         "a41-1",
-        "a41-2"
+        "a41-2",
+        "a41-3",
+        "a41-4",
+        "a41-5",
+        "a41-6"
       ],
       "sentenceIds": [
         "s59-5",
@@ -58545,7 +59788,33 @@
         "u59",
         "u62",
         "u66"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "Which hat do you want?",
+            "ko": "어떤 모자를 원하니?"
+          },
+          {
+            "en": "Which hat do you want to wear today?",
+            "ko": "오늘 어떤 모자를 쓰고 싶니?"
+          }
+        ],
+        "structural": [
+          {
+            "en": "Which hat do you want?",
+            "ko": "어떤 모자를 원하니?"
+          },
+          {
+            "en": "I want the blue hat.",
+            "ko": "파란 모자를 원해요."
+          },
+          {
+            "en": "Which hat does she want?",
+            "ko": "그 아이는 어떤 모자를 원하니?"
+          }
+        ]
+      }
     },
     {
       "id": "p42",
@@ -58560,7 +59829,11 @@
       ],
       "applicationIds": [
         "a42-1",
-        "a42-2"
+        "a42-2",
+        "a42-3",
+        "a42-4",
+        "a42-5",
+        "a42-6"
       ],
       "sentenceIds": [
         "s63-1"
@@ -58575,7 +59848,33 @@
       ],
       "unitIds": [
         "u63"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "How do I get to the library?",
+            "ko": "도서관에 어떻게 가나요?"
+          },
+          {
+            "en": "How do I get to the library from here?",
+            "ko": "여기서 도서관에 어떻게 가나요?"
+          }
+        ],
+        "structural": [
+          {
+            "en": "How do I get to the library?",
+            "ko": "도서관에 어떻게 가나요?"
+          },
+          {
+            "en": "How do we get to the library?",
+            "ko": "우리는 도서관에 어떻게 가나요?"
+          },
+          {
+            "en": "Go straight.",
+            "ko": "곧장 가세요."
+          }
+        ]
+      }
     },
     {
       "id": "p43",
@@ -58590,7 +59889,11 @@
       ],
       "applicationIds": [
         "a43-1",
-        "a43-2"
+        "a43-2",
+        "a43-3",
+        "a43-4",
+        "a43-5",
+        "a43-6"
       ],
       "sentenceIds": [
         "s59-1",
@@ -58612,7 +59915,33 @@
       "unitIds": [
         "u59",
         "u66"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "What do you want to draw?",
+            "ko": "무엇을 그리고 싶니?"
+          },
+          {
+            "en": "What do you want to draw today?",
+            "ko": "오늘 무엇을 그리고 싶니?"
+          }
+        ],
+        "structural": [
+          {
+            "en": "What do you want to draw?",
+            "ko": "무엇을 그리고 싶니?"
+          },
+          {
+            "en": "I want to draw a bird.",
+            "ko": "새를 그리고 싶어요."
+          },
+          {
+            "en": "What does he want to draw?",
+            "ko": "그 아이는 무엇을 그리고 싶니?"
+          }
+        ]
+      }
     },
     {
       "id": "p44",
@@ -58627,7 +59956,11 @@
       ],
       "applicationIds": [
         "a44-1",
-        "a44-2"
+        "a44-2",
+        "a44-3",
+        "a44-4",
+        "a44-5",
+        "a44-6"
       ],
       "sentenceIds": [
         "s69-6",
@@ -58678,7 +60011,37 @@
         "u70",
         "u73",
         "u77"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I saw a bird.",
+            "ko": "새를 봤어요."
+          },
+          {
+            "en": "I saw a bird this morning.",
+            "ko": "오늘 아침에 새를 봤어요."
+          },
+          {
+            "en": "I saw a bird in the park this morning.",
+            "ko": "오늘 아침 공원에서 새를 봤어요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I see a bird.",
+            "ko": "새가 보여요."
+          },
+          {
+            "en": "I saw a bird.",
+            "ko": "새를 봤어요."
+          },
+          {
+            "en": "Did you see a bird?",
+            "ko": "새를 봤니?"
+          }
+        ]
+      }
     },
     {
       "id": "p45",
@@ -58693,7 +60056,11 @@
       ],
       "applicationIds": [
         "a45-1",
-        "a45-2"
+        "a45-2",
+        "a45-3",
+        "a45-4",
+        "a45-5",
+        "a45-6"
       ],
       "sentenceIds": [
         "s73-3"
@@ -58707,7 +60074,37 @@
       ],
       "unitIds": [
         "u73"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "Did you play?",
+            "ko": "놀았니?"
+          },
+          {
+            "en": "Did you play outside?",
+            "ko": "밖에서 놀았니?"
+          },
+          {
+            "en": "Did you play outside after school?",
+            "ko": "방과 후에 밖에서 놀았니?"
+          }
+        ],
+        "structural": [
+          {
+            "en": "Did you play outside?",
+            "ko": "밖에서 놀았니?"
+          },
+          {
+            "en": "Yes, I did.",
+            "ko": "네, 놀았어요."
+          },
+          {
+            "en": "No, I didn't.",
+            "ko": "아니요, 놀지 않았어요."
+          }
+        ]
+      }
     },
     {
       "id": "p46",
@@ -58722,7 +60119,11 @@
       ],
       "applicationIds": [
         "a46-1",
-        "a46-2"
+        "a46-2",
+        "a46-3",
+        "a46-4",
+        "a46-5",
+        "a46-6"
       ],
       "sentenceIds": [
         "s69-5",
@@ -58765,7 +60166,33 @@
         "u71",
         "u72",
         "u75"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I will call Grandma.",
+            "ko": "할머니께 전화할 거예요."
+          },
+          {
+            "en": "I will call Grandma after dinner.",
+            "ko": "저녁을 먹고 할머니께 전화할 거예요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I will call Grandma.",
+            "ko": "할머니께 전화할 거예요."
+          },
+          {
+            "en": "I won't call Grandma today.",
+            "ko": "오늘은 할머니께 전화하지 않을 거예요."
+          },
+          {
+            "en": "Will you call Grandma?",
+            "ko": "할머니께 전화할 거니?"
+          }
+        ]
+      }
     },
     {
       "id": "p47",
@@ -58780,7 +60207,11 @@
       ],
       "applicationIds": [
         "a47-1",
-        "a47-2"
+        "a47-2",
+        "a47-3",
+        "a47-4",
+        "a47-5",
+        "a47-6"
       ],
       "sentenceIds": [
         "s76-1",
@@ -58808,7 +60239,37 @@
       ],
       "unitIds": [
         "u76"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I'm going to bake.",
+            "ko": "빵이나 과자를 구울 거예요."
+          },
+          {
+            "en": "I'm going to bake cookies.",
+            "ko": "쿠키를 구울 거예요."
+          },
+          {
+            "en": "I'm going to bake cookies with Mom.",
+            "ko": "엄마와 쿠키를 구울 거예요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I'm going to bake cookies.",
+            "ko": "쿠키를 구울 거예요."
+          },
+          {
+            "en": "I'm not going to bake cookies.",
+            "ko": "쿠키를 굽지 않을 거예요."
+          },
+          {
+            "en": "Are you going to bake cookies?",
+            "ko": "쿠키를 구울 거니?"
+          }
+        ]
+      }
     },
     {
       "id": "p48",
@@ -58823,7 +60284,11 @@
       ],
       "applicationIds": [
         "a48-1",
-        "a48-2"
+        "a48-2",
+        "a48-3",
+        "a48-4",
+        "a48-5",
+        "a48-6"
       ],
       "sentenceIds": [
         "s78-1",
@@ -58859,7 +60324,37 @@
       ],
       "unitIds": [
         "u78"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "My bag is heavy.",
+            "ko": "내 가방은 무거워요."
+          },
+          {
+            "en": "My bag is heavier than yours.",
+            "ko": "내 가방은 네 가방보다 무거워요."
+          },
+          {
+            "en": "My school bag is heavier than yours today.",
+            "ko": "오늘은 내 책가방이 네 책가방보다 무거워요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "My bag is heavy.",
+            "ko": "내 가방은 무거워요."
+          },
+          {
+            "en": "My bag is heavier than yours.",
+            "ko": "내 가방은 네 가방보다 무거워요."
+          },
+          {
+            "en": "Is your bag heavier than mine?",
+            "ko": "네 가방이 내 가방보다 무겁니?"
+          }
+        ]
+      }
     },
     {
       "id": "p49",
@@ -58874,7 +60369,11 @@
       ],
       "applicationIds": [
         "a49-1",
-        "a49-2"
+        "a49-2",
+        "a49-3",
+        "a49-4",
+        "a49-5",
+        "a49-6"
       ],
       "sentenceIds": [
         "s72-4",
@@ -58917,7 +60416,33 @@
         "u72",
         "u74",
         "u77"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I wore boots.",
+            "ko": "장화를 신었어요."
+          },
+          {
+            "en": "I wore boots because it was raining.",
+            "ko": "비가 와서 장화를 신었어요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "It was raining.",
+            "ko": "비가 왔어요."
+          },
+          {
+            "en": "I wore boots because it was raining.",
+            "ko": "비가 와서 장화를 신었어요."
+          },
+          {
+            "en": "Why did you wear boots?",
+            "ko": "왜 장화를 신었니?"
+          }
+        ]
+      }
     },
     {
       "id": "p50",
@@ -58932,7 +60457,11 @@
       ],
       "applicationIds": [
         "a50-1",
-        "a50-2"
+        "a50-2",
+        "a50-3",
+        "a50-4",
+        "a50-5",
+        "a50-6"
       ],
       "sentenceIds": [
         "s79-1",
@@ -58965,7 +60494,33 @@
       ],
       "unitIds": [
         "u79"
-      ]
+      ],
+      "expansions": {
+        "vertical": [
+          {
+            "en": "I think it's a bird.",
+            "ko": "새인 것 같아요."
+          },
+          {
+            "en": "I think it's a bird in the tree.",
+            "ko": "나무에 있는 건 새인 것 같아요."
+          }
+        ],
+        "structural": [
+          {
+            "en": "I think Dad is home.",
+            "ko": "아빠가 집에 계신 것 같아요."
+          },
+          {
+            "en": "I don't think Dad is home.",
+            "ko": "아빠는 집에 안 계신 것 같아요."
+          },
+          {
+            "en": "Do you think Dad is home?",
+            "ko": "아빠가 집에 계신 것 같니?"
+          }
+        ]
+      }
     }
   ],
   "applications": [
@@ -59030,6 +60585,118 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a01-3",
+      "en": "I'm proud.",
+      "ko": "자랑스러워요.",
+      "emoji": "😊",
+      "patternIds": [
+        "p01"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be"
+      ],
+      "firstUnit": "u01",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p01"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be"
+        ]
+      },
+      "image": null,
+      "imageAlt": "자랑스러워요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a01-4",
+      "en": "I'm surprised.",
+      "ko": "놀랐어요.",
+      "emoji": "😮",
+      "patternIds": [
+        "p01"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be"
+      ],
+      "firstUnit": "u01",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p01"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be"
+        ]
+      },
+      "image": null,
+      "imageAlt": "놀랐어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a01-5",
+      "en": "I'm worried.",
+      "ko": "걱정돼요.",
+      "emoji": "😟",
+      "patternIds": [
+        "p01"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be"
+      ],
+      "firstUnit": "u01",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p01"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be"
+        ]
+      },
+      "image": null,
+      "imageAlt": "걱정돼요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a01-6",
+      "en": "I'm relaxed.",
+      "ko": "마음이 편안해요.",
+      "emoji": "🌿",
+      "patternIds": [
+        "p01"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be"
+      ],
+      "firstUnit": "u01",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p01"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be"
+        ]
+      },
+      "image": null,
+      "imageAlt": "마음이 편안해요.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a02-1",
       "en": "I want a banana.",
       "ko": "바나나를 먹고 싶어요.",
@@ -59092,6 +60759,134 @@
       "image": "/illustrations/applications/a02-2.webp",
       "imageAlt": "우유를 마시고 싶어요.",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a02-3",
+      "en": "I want an orange.",
+      "ko": "오렌지를 먹고 싶어요.",
+      "emoji": "🍊",
+      "patternIds": [
+        "p02"
+      ],
+      "vocabIds": [
+        "v-want",
+        "v-i",
+        "v-a",
+        "v-orange"
+      ],
+      "firstUnit": "u01",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p02"
+        ],
+        "vocabIds": [
+          "v-want",
+          "v-i",
+          "v-a",
+          "v-orange"
+        ]
+      },
+      "image": null,
+      "imageAlt": "오렌지를 먹고 싶어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a02-4",
+      "en": "I want a sandwich.",
+      "ko": "샌드위치를 먹고 싶어요.",
+      "emoji": "🥪",
+      "patternIds": [
+        "p02"
+      ],
+      "vocabIds": [
+        "v-want",
+        "v-i",
+        "v-a",
+        "v-sandwich"
+      ],
+      "firstUnit": "u01",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p02"
+        ],
+        "vocabIds": [
+          "v-want",
+          "v-i",
+          "v-a",
+          "v-sandwich"
+        ]
+      },
+      "image": null,
+      "imageAlt": "샌드위치를 먹고 싶어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a02-5",
+      "en": "I want a book.",
+      "ko": "책을 갖고 싶어요.",
+      "emoji": "📚",
+      "patternIds": [
+        "p02"
+      ],
+      "vocabIds": [
+        "v-want",
+        "v-i",
+        "v-a",
+        "v-book"
+      ],
+      "firstUnit": "u01",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p02"
+        ],
+        "vocabIds": [
+          "v-want",
+          "v-i",
+          "v-a",
+          "v-book"
+        ]
+      },
+      "image": null,
+      "imageAlt": "책을 갖고 싶어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a02-6",
+      "en": "I want a balloon.",
+      "ko": "풍선을 갖고 싶어요.",
+      "emoji": "🎈",
+      "patternIds": [
+        "p02"
+      ],
+      "vocabIds": [
+        "v-want",
+        "v-i",
+        "v-a",
+        "v-balloon"
+      ],
+      "firstUnit": "u01",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p02"
+        ],
+        "vocabIds": [
+          "v-want",
+          "v-i",
+          "v-a",
+          "v-balloon"
+        ]
+      },
+      "image": null,
+      "imageAlt": "풍선을 갖고 싶어요.",
+      "imageStatus": "missing"
     },
     {
       "id": "a03-1",
@@ -59162,6 +60957,136 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a03-3",
+      "en": "I want to read.",
+      "ko": "책을 읽고 싶어요.",
+      "emoji": "📚",
+      "patternIds": [
+        "p03"
+      ],
+      "vocabIds": [
+        "v-want",
+        "v-i",
+        "v-read",
+        "v-to"
+      ],
+      "firstUnit": "u01",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p03"
+        ],
+        "vocabIds": [
+          "v-want",
+          "v-i",
+          "v-read",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "책을 읽고 싶어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a03-4",
+      "en": "I want to draw.",
+      "ko": "그림을 그리고 싶어요.",
+      "emoji": "🎨",
+      "patternIds": [
+        "p03"
+      ],
+      "vocabIds": [
+        "v-want",
+        "v-i",
+        "v-draw",
+        "v-to"
+      ],
+      "firstUnit": "u01",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p03"
+        ],
+        "vocabIds": [
+          "v-want",
+          "v-i",
+          "v-draw",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "그림을 그리고 싶어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a03-5",
+      "en": "I want to sing.",
+      "ko": "노래하고 싶어요.",
+      "emoji": "🎤",
+      "patternIds": [
+        "p03"
+      ],
+      "vocabIds": [
+        "v-want",
+        "v-i",
+        "v-sing",
+        "v-to"
+      ],
+      "firstUnit": "u01",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p03"
+        ],
+        "vocabIds": [
+          "v-want",
+          "v-i",
+          "v-sing",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "노래하고 싶어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a03-6",
+      "en": "I want to go outside.",
+      "ko": "밖에 나가고 싶어요.",
+      "emoji": "🌳",
+      "patternIds": [
+        "p03"
+      ],
+      "vocabIds": [
+        "v-want",
+        "v-i",
+        "v-go",
+        "v-outside",
+        "v-to"
+      ],
+      "firstUnit": "u01",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p03"
+        ],
+        "vocabIds": [
+          "v-want",
+          "v-i",
+          "v-go",
+          "v-outside",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "밖에 나가고 싶어요.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a04-1",
       "en": "I need some water.",
       "ko": "물이 좀 필요해요.",
@@ -59226,6 +61151,140 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a04-3",
+      "en": "I need a towel.",
+      "ko": "수건이 필요해요.",
+      "emoji": "🧺",
+      "patternIds": [
+        "p04"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-a",
+        "v-need",
+        "v-towel"
+      ],
+      "firstUnit": "u02",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p04"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-a",
+          "v-need",
+          "v-towel"
+        ]
+      },
+      "image": null,
+      "imageAlt": "수건이 필요해요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a04-4",
+      "en": "I need a spoon.",
+      "ko": "숟가락이 필요해요.",
+      "emoji": "🥄",
+      "patternIds": [
+        "p04"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-a",
+        "v-need",
+        "v-spoon"
+      ],
+      "firstUnit": "u02",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p04"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-a",
+          "v-need",
+          "v-spoon"
+        ]
+      },
+      "image": null,
+      "imageAlt": "숟가락이 필요해요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a04-5",
+      "en": "I need to wash my hands.",
+      "ko": "손을 씻어야 해요.",
+      "emoji": "🫧",
+      "patternIds": [
+        "p04"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-need",
+        "v-my",
+        "v-wash",
+        "v-hand",
+        "v-to"
+      ],
+      "firstUnit": "u02",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p04"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-need",
+          "v-my",
+          "v-wash",
+          "v-hand",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "손을 씻어야 해요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a04-6",
+      "en": "I need to go home.",
+      "ko": "집에 가야 해요.",
+      "emoji": "🏠",
+      "patternIds": [
+        "p04"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-need",
+        "v-home",
+        "v-go",
+        "v-to"
+      ],
+      "firstUnit": "u02",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p04"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-need",
+          "v-home",
+          "v-go",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "집에 가야 해요.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a05-1",
       "en": "Are you excited?",
       "ko": "신나니?",
@@ -59284,6 +61343,120 @@
       "image": "/illustrations/applications/a05-2.webp",
       "imageAlt": "따뜻하니?",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a05-3",
+      "en": "Are you bored?",
+      "ko": "심심하니?",
+      "emoji": "💭",
+      "patternIds": [
+        "p05"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-you"
+      ],
+      "firstUnit": "u01",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p05"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-you"
+        ]
+      },
+      "image": null,
+      "imageAlt": "심심하니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a05-4",
+      "en": "Are you ready?",
+      "ko": "준비됐니?",
+      "emoji": "🎒",
+      "patternIds": [
+        "p05"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-you",
+        "v-ready"
+      ],
+      "firstUnit": "u01",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p05"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-you",
+          "v-ready"
+        ]
+      },
+      "image": null,
+      "imageAlt": "준비됐니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a05-5",
+      "en": "Are you surprised?",
+      "ko": "놀랐니?",
+      "emoji": "😮",
+      "patternIds": [
+        "p05"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-you"
+      ],
+      "firstUnit": "u01",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p05"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-you"
+        ]
+      },
+      "image": null,
+      "imageAlt": "놀랐니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a05-6",
+      "en": "Are you worried?",
+      "ko": "걱정되니?",
+      "emoji": "😟",
+      "patternIds": [
+        "p05"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-you"
+      ],
+      "firstUnit": "u01",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p05"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-you"
+        ]
+      },
+      "image": null,
+      "imageAlt": "걱정되니?",
+      "imageStatus": "missing"
     },
     {
       "id": "a06-1",
@@ -59346,6 +61519,122 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a06-3",
+      "en": "My arm hurts.",
+      "ko": "팔이 아파요.",
+      "emoji": "💪",
+      "patternIds": [
+        "p06"
+      ],
+      "vocabIds": [
+        "v-my",
+        "v-hurt",
+        "v-arm"
+      ],
+      "firstUnit": "u06",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p06"
+        ],
+        "vocabIds": [
+          "v-my",
+          "v-hurt",
+          "v-arm"
+        ]
+      },
+      "image": null,
+      "imageAlt": "팔이 아파요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a06-4",
+      "en": "My knee hurts.",
+      "ko": "무릎이 아파요.",
+      "emoji": "🦵",
+      "patternIds": [
+        "p06"
+      ],
+      "vocabIds": [
+        "v-my",
+        "v-hurt"
+      ],
+      "firstUnit": "u06",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p06"
+        ],
+        "vocabIds": [
+          "v-my",
+          "v-hurt"
+        ]
+      },
+      "image": null,
+      "imageAlt": "무릎이 아파요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a06-5",
+      "en": "My tooth hurts.",
+      "ko": "이가 아파요.",
+      "emoji": "🦷",
+      "patternIds": [
+        "p06"
+      ],
+      "vocabIds": [
+        "v-my",
+        "v-hurt",
+        "v-tooth"
+      ],
+      "firstUnit": "u06",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p06"
+        ],
+        "vocabIds": [
+          "v-my",
+          "v-hurt",
+          "v-tooth"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이가 아파요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a06-6",
+      "en": "My back hurts.",
+      "ko": "등이 아파요.",
+      "emoji": "🩹",
+      "patternIds": [
+        "p06"
+      ],
+      "vocabIds": [
+        "v-my",
+        "v-hurt"
+      ],
+      "firstUnit": "u06",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p06"
+        ],
+        "vocabIds": [
+          "v-my",
+          "v-hurt"
+        ]
+      },
+      "image": null,
+      "imageAlt": "등이 아파요.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a07-1",
       "en": "My name is Ben.",
       "ko": "내 이름은 벤이에요.",
@@ -59404,6 +61693,126 @@
       "image": "/illustrations/applications/a07-2.webp",
       "imageAlt": "내 이름은 릴리예요.",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a07-3",
+      "en": "My name is Mina.",
+      "ko": "내 이름은 미나예요.",
+      "emoji": "👧",
+      "patternIds": [
+        "p07"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-my",
+        "v-name"
+      ],
+      "firstUnit": "u12",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p07"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-my",
+          "v-name"
+        ]
+      },
+      "image": null,
+      "imageAlt": "내 이름은 미나예요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a07-4",
+      "en": "My name is Sam.",
+      "ko": "내 이름은 샘이에요.",
+      "emoji": "👦",
+      "patternIds": [
+        "p07"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-my",
+        "v-name"
+      ],
+      "firstUnit": "u12",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p07"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-my",
+          "v-name"
+        ]
+      },
+      "image": null,
+      "imageAlt": "내 이름은 샘이에요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a07-5",
+      "en": "My name is Emma.",
+      "ko": "내 이름은 엠마예요.",
+      "emoji": "👧",
+      "patternIds": [
+        "p07"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-my",
+        "v-name"
+      ],
+      "firstUnit": "u12",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p07"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-my",
+          "v-name"
+        ]
+      },
+      "image": null,
+      "imageAlt": "내 이름은 엠마예요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a07-6",
+      "en": "My name is Leo.",
+      "ko": "내 이름은 레오예요.",
+      "emoji": "👦",
+      "patternIds": [
+        "p07"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-my",
+        "v-name"
+      ],
+      "firstUnit": "u12",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p07"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-my",
+          "v-name"
+        ]
+      },
+      "image": null,
+      "imageAlt": "내 이름은 레오예요.",
+      "imageStatus": "missing"
     },
     {
       "id": "a08-1",
@@ -59470,6 +61879,134 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a08-3",
+      "en": "This is my pencil.",
+      "ko": "이건 내 연필이에요.",
+      "emoji": "✏️",
+      "patternIds": [
+        "p08"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-my",
+        "v-this",
+        "v-pencil"
+      ],
+      "firstUnit": "u12",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p08"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-my",
+          "v-this",
+          "v-pencil"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이건 내 연필이에요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a08-4",
+      "en": "This is my bag.",
+      "ko": "이건 내 가방이에요.",
+      "emoji": "🎒",
+      "patternIds": [
+        "p08"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-my",
+        "v-this",
+        "v-bag"
+      ],
+      "firstUnit": "u12",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p08"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-my",
+          "v-this",
+          "v-bag"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이건 내 가방이에요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a08-5",
+      "en": "This is my chair.",
+      "ko": "이건 내 의자예요.",
+      "emoji": "🪑",
+      "patternIds": [
+        "p08"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-my",
+        "v-this",
+        "v-chair"
+      ],
+      "firstUnit": "u12",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p08"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-my",
+          "v-this",
+          "v-chair"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이건 내 의자예요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a08-6",
+      "en": "This is my dog.",
+      "ko": "이 아이는 내 강아지예요.",
+      "emoji": "🐶",
+      "patternIds": [
+        "p08"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-my",
+        "v-this",
+        "v-dog"
+      ],
+      "firstUnit": "u12",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p08"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-my",
+          "v-this",
+          "v-dog"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이 아이는 내 강아지예요.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a09-1",
       "en": "She is happy.",
       "ko": "그 아이는 행복해요.",
@@ -59530,6 +62067,132 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a09-3",
+      "en": "He is my grandpa.",
+      "ko": "이분은 우리 할아버지예요.",
+      "emoji": "👴",
+      "patternIds": [
+        "p09"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-my",
+        "v-he",
+        "v-grandpa"
+      ],
+      "firstUnit": "u13",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p09"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-my",
+          "v-he",
+          "v-grandpa"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이분은 우리 할아버지예요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a09-4",
+      "en": "She is my teacher.",
+      "ko": "이분은 우리 선생님이에요.",
+      "emoji": "👩‍🏫",
+      "patternIds": [
+        "p09"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-my",
+        "v-she",
+        "v-teacher"
+      ],
+      "firstUnit": "u13",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p09"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-my",
+          "v-she",
+          "v-teacher"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이분은 우리 선생님이에요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a09-5",
+      "en": "He is my friend.",
+      "ko": "이 아이는 내 친구예요.",
+      "emoji": "👦",
+      "patternIds": [
+        "p09"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-my",
+        "v-he",
+        "v-friend"
+      ],
+      "firstUnit": "u13",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p09"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-my",
+          "v-he",
+          "v-friend"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이 아이는 내 친구예요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a09-6",
+      "en": "She is kind.",
+      "ko": "그 아이는 친절해요.",
+      "emoji": "😊",
+      "patternIds": [
+        "p09"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-she",
+        "v-kind"
+      ],
+      "firstUnit": "u13",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p09"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-she",
+          "v-kind"
+        ]
+      },
+      "image": null,
+      "imageAlt": "그 아이는 친절해요.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a10-1",
       "en": "I like bananas.",
       "ko": "나는 바나나를 좋아해요.",
@@ -59588,6 +62251,128 @@
       "image": "/illustrations/applications/a10-2.webp",
       "imageAlt": "나는 물을 좋아해요.",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a10-3",
+      "en": "I like grapes.",
+      "ko": "포도를 좋아해요.",
+      "emoji": "🍇",
+      "patternIds": [
+        "p10"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-like",
+        "v-grape"
+      ],
+      "firstUnit": "u14",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p10"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-like",
+          "v-grape"
+        ]
+      },
+      "image": null,
+      "imageAlt": "포도를 좋아해요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a10-4",
+      "en": "I like soup.",
+      "ko": "수프를 좋아해요.",
+      "emoji": "🥣",
+      "patternIds": [
+        "p10"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-like",
+        "v-soup"
+      ],
+      "firstUnit": "u14",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p10"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-like",
+          "v-soup"
+        ]
+      },
+      "image": null,
+      "imageAlt": "수프를 좋아해요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a10-5",
+      "en": "I like this game.",
+      "ko": "이 게임을 좋아해요.",
+      "emoji": "🎲",
+      "patternIds": [
+        "p10"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-this",
+        "v-like",
+        "v-game"
+      ],
+      "firstUnit": "u14",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p10"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-this",
+          "v-like",
+          "v-game"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이 게임을 좋아해요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a10-6",
+      "en": "I like dogs.",
+      "ko": "강아지를 좋아해요.",
+      "emoji": "🐶",
+      "patternIds": [
+        "p10"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-like",
+        "v-dog"
+      ],
+      "firstUnit": "u14",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p10"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-like",
+          "v-dog"
+        ]
+      },
+      "image": null,
+      "imageAlt": "강아지를 좋아해요.",
+      "imageStatus": "missing"
     },
     {
       "id": "a11-1",
@@ -59654,6 +62439,128 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a11-3",
+      "en": "I love my dad.",
+      "ko": "나는 아빠를 사랑해요.",
+      "emoji": "❤️",
+      "patternIds": [
+        "p11"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-my",
+        "v-dad",
+        "v-love"
+      ],
+      "firstUnit": "u13",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p11"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-my",
+          "v-dad",
+          "v-love"
+        ]
+      },
+      "image": null,
+      "imageAlt": "나는 아빠를 사랑해요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a11-4",
+      "en": "I love stories.",
+      "ko": "나는 이야기를 정말 좋아해요.",
+      "emoji": "📖",
+      "patternIds": [
+        "p11"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-love",
+        "v-story"
+      ],
+      "firstUnit": "u13",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p11"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-love",
+          "v-story"
+        ]
+      },
+      "image": null,
+      "imageAlt": "나는 이야기를 정말 좋아해요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a11-5",
+      "en": "I love this book.",
+      "ko": "나는 이 책을 정말 좋아해요.",
+      "emoji": "📚",
+      "patternIds": [
+        "p11"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-this",
+        "v-love",
+        "v-book"
+      ],
+      "firstUnit": "u13",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p11"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-this",
+          "v-love",
+          "v-book"
+        ]
+      },
+      "image": null,
+      "imageAlt": "나는 이 책을 정말 좋아해요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a11-6",
+      "en": "I love the beach.",
+      "ko": "나는 바닷가를 정말 좋아해요.",
+      "emoji": "🏖️",
+      "patternIds": [
+        "p11"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-love"
+      ],
+      "firstUnit": "u13",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p11"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-love"
+        ]
+      },
+      "image": null,
+      "imageAlt": "나는 바닷가를 정말 좋아해요.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a12-1",
       "en": "I have a cup.",
       "ko": "나는 컵이 있어요.",
@@ -59716,6 +62623,138 @@
       "image": "/illustrations/applications/a12-2.webp",
       "imageAlt": "나는 책이 있어요.",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a12-3",
+      "en": "I have a pencil.",
+      "ko": "연필이 있어요.",
+      "emoji": "✏️",
+      "patternIds": [
+        "p12"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-a",
+        "v-have",
+        "v-pencil"
+      ],
+      "firstUnit": "u13",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p12"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-a",
+          "v-have",
+          "v-pencil"
+        ]
+      },
+      "image": null,
+      "imageAlt": "연필이 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a12-4",
+      "en": "I have a red hat.",
+      "ko": "빨간 모자가 있어요.",
+      "emoji": "🧢",
+      "patternIds": [
+        "p12"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-a",
+        "v-have",
+        "v-hat",
+        "v-red"
+      ],
+      "firstUnit": "u13",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p12"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-a",
+          "v-have",
+          "v-hat",
+          "v-red"
+        ]
+      },
+      "image": null,
+      "imageAlt": "빨간 모자가 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a12-5",
+      "en": "I have some bread.",
+      "ko": "빵이 좀 있어요.",
+      "emoji": "🍞",
+      "patternIds": [
+        "p12"
+      ],
+      "vocabIds": [
+        "v-bread",
+        "v-i",
+        "v-some",
+        "v-have"
+      ],
+      "firstUnit": "u13",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p12"
+        ],
+        "vocabIds": [
+          "v-bread",
+          "v-i",
+          "v-some",
+          "v-have"
+        ]
+      },
+      "image": null,
+      "imageAlt": "빵이 좀 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a12-6",
+      "en": "I have a toy car.",
+      "ko": "장난감 자동차가 있어요.",
+      "emoji": "🚗",
+      "patternIds": [
+        "p12"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-a",
+        "v-have",
+        "v-toy",
+        "v-car"
+      ],
+      "firstUnit": "u13",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p12"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-a",
+          "v-have",
+          "v-toy",
+          "v-car"
+        ]
+      },
+      "image": null,
+      "imageAlt": "장난감 자동차가 있어요.",
+      "imageStatus": "missing"
     },
     {
       "id": "a13-1",
@@ -59782,6 +62821,132 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a13-3",
+      "en": "What is that?",
+      "ko": "저건 무엇이니?",
+      "emoji": "🔍",
+      "patternIds": [
+        "p13"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-what",
+        "v-that"
+      ],
+      "firstUnit": "u12",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p13"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-what",
+          "v-that"
+        ]
+      },
+      "image": null,
+      "imageAlt": "저건 무엇이니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a13-4",
+      "en": "What is in the box?",
+      "ko": "상자 안에 뭐가 있니?",
+      "emoji": "📦",
+      "patternIds": [
+        "p13"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-what",
+        "v-in",
+        "v-box"
+      ],
+      "firstUnit": "u12",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p13"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-what",
+          "v-in",
+          "v-box"
+        ]
+      },
+      "image": null,
+      "imageAlt": "상자 안에 뭐가 있니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a13-5",
+      "en": "What is on the table?",
+      "ko": "탁자 위에 뭐가 있니?",
+      "emoji": "🍽️",
+      "patternIds": [
+        "p13"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-what",
+        "v-on",
+        "v-table"
+      ],
+      "firstUnit": "u12",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p13"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-what",
+          "v-on",
+          "v-table"
+        ]
+      },
+      "image": null,
+      "imageAlt": "탁자 위에 뭐가 있니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a13-6",
+      "en": "What is your favorite animal?",
+      "ko": "가장 좋아하는 동물은 뭐니?",
+      "emoji": "🐾",
+      "patternIds": [
+        "p13"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-your",
+        "v-what",
+        "v-favorite"
+      ],
+      "firstUnit": "u12",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p13"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-your",
+          "v-what",
+          "v-favorite"
+        ]
+      },
+      "image": null,
+      "imageAlt": "가장 좋아하는 동물은 뭐니?",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a14-1",
       "en": "I eat an apple.",
       "ko": "나는 사과를 먹어요.",
@@ -59842,6 +63007,128 @@
       "image": "/illustrations/applications/a14-2.webp",
       "imageAlt": "나는 우유를 마셔요.",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a14-3",
+      "en": "I brush my hair.",
+      "ko": "머리를 빗어요.",
+      "emoji": "🪮",
+      "patternIds": [
+        "p14"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-my",
+        "v-brush",
+        "v-hair"
+      ],
+      "firstUnit": "u21",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p14"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-my",
+          "v-brush",
+          "v-hair"
+        ]
+      },
+      "image": null,
+      "imageAlt": "머리를 빗어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a14-4",
+      "en": "I feed my dog.",
+      "ko": "강아지에게 밥을 줘요.",
+      "emoji": "🐶",
+      "patternIds": [
+        "p14"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-my",
+        "v-dog"
+      ],
+      "firstUnit": "u21",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p14"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-my",
+          "v-dog"
+        ]
+      },
+      "image": null,
+      "imageAlt": "강아지에게 밥을 줘요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a14-5",
+      "en": "I close the door.",
+      "ko": "문을 닫아요.",
+      "emoji": "🚪",
+      "patternIds": [
+        "p14"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-door",
+        "v-close"
+      ],
+      "firstUnit": "u21",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p14"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-door",
+          "v-close"
+        ]
+      },
+      "image": null,
+      "imageAlt": "문을 닫아요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a14-6",
+      "en": "I carry my bag.",
+      "ko": "가방을 들고 가요.",
+      "emoji": "🎒",
+      "patternIds": [
+        "p14"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-my",
+        "v-bag"
+      ],
+      "firstUnit": "u21",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p14"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-my",
+          "v-bag"
+        ]
+      },
+      "image": null,
+      "imageAlt": "가방을 들고 가요.",
+      "imageStatus": "missing"
     },
     {
       "id": "a15-1",
@@ -59908,6 +63195,136 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a15-3",
+      "en": "I don't drink coffee.",
+      "ko": "커피를 마시지 않아요.",
+      "emoji": "☕",
+      "patternIds": [
+        "p15"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-do",
+        "v-drink"
+      ],
+      "firstUnit": "u21",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p15"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-do",
+          "v-drink"
+        ]
+      },
+      "image": null,
+      "imageAlt": "커피를 마시지 않아요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a15-4",
+      "en": "I don't play soccer.",
+      "ko": "축구를 하지 않아요.",
+      "emoji": "⚽",
+      "patternIds": [
+        "p15"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-do",
+        "v-play",
+        "v-soccer"
+      ],
+      "firstUnit": "u21",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p15"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-do",
+          "v-play",
+          "v-soccer"
+        ]
+      },
+      "image": null,
+      "imageAlt": "축구를 하지 않아요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a15-5",
+      "en": "I don't wear shoes inside.",
+      "ko": "실내에서는 신발을 신지 않아요.",
+      "emoji": "👟",
+      "patternIds": [
+        "p15"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-do",
+        "v-shoe",
+        "v-wear",
+        "v-inside"
+      ],
+      "firstUnit": "u21",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p15"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-do",
+          "v-shoe",
+          "v-wear",
+          "v-inside"
+        ]
+      },
+      "image": null,
+      "imageAlt": "실내에서는 신발을 신지 않아요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a15-6",
+      "en": "I don't like loud music.",
+      "ko": "시끄러운 음악을 좋아하지 않아요.",
+      "emoji": "🎵",
+      "patternIds": [
+        "p15"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-like",
+        "v-music",
+        "v-do",
+        "v-loud"
+      ],
+      "firstUnit": "u21",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p15"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-like",
+          "v-music",
+          "v-do",
+          "v-loud"
+        ]
+      },
+      "image": null,
+      "imageAlt": "시끄러운 음악을 좋아하지 않아요.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a16-1",
       "en": "Do you like apples?",
       "ko": "사과를 좋아하니?",
@@ -59972,6 +63389,138 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a16-3",
+      "en": "Do you eat breakfast?",
+      "ko": "아침을 먹니?",
+      "emoji": "🍞",
+      "patternIds": [
+        "p16"
+      ],
+      "vocabIds": [
+        "v-eat",
+        "v-you",
+        "v-do",
+        "v-breakfast"
+      ],
+      "firstUnit": "u21",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p16"
+        ],
+        "vocabIds": [
+          "v-eat",
+          "v-you",
+          "v-do",
+          "v-breakfast"
+        ]
+      },
+      "image": null,
+      "imageAlt": "아침을 먹니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a16-4",
+      "en": "Do you read at night?",
+      "ko": "밤에 책을 읽니?",
+      "emoji": "📖",
+      "patternIds": [
+        "p16"
+      ],
+      "vocabIds": [
+        "v-you",
+        "v-night",
+        "v-do",
+        "v-at",
+        "v-read"
+      ],
+      "firstUnit": "u21",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p16"
+        ],
+        "vocabIds": [
+          "v-you",
+          "v-night",
+          "v-do",
+          "v-at",
+          "v-read"
+        ]
+      },
+      "image": null,
+      "imageAlt": "밤에 책을 읽니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a16-5",
+      "en": "Do you play soccer?",
+      "ko": "축구를 하니?",
+      "emoji": "⚽",
+      "patternIds": [
+        "p16"
+      ],
+      "vocabIds": [
+        "v-you",
+        "v-do",
+        "v-play",
+        "v-soccer"
+      ],
+      "firstUnit": "u21",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p16"
+        ],
+        "vocabIds": [
+          "v-you",
+          "v-do",
+          "v-play",
+          "v-soccer"
+        ]
+      },
+      "image": null,
+      "imageAlt": "축구를 하니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a16-6",
+      "en": "Do you walk to school?",
+      "ko": "학교에 걸어가니?",
+      "emoji": "🏫",
+      "patternIds": [
+        "p16"
+      ],
+      "vocabIds": [
+        "v-you",
+        "v-do",
+        "v-school",
+        "v-walk",
+        "v-to"
+      ],
+      "firstUnit": "u21",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p16"
+        ],
+        "vocabIds": [
+          "v-you",
+          "v-do",
+          "v-school",
+          "v-walk",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "학교에 걸어가니?",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a17-1",
       "en": "Close the door, please.",
       "ko": "문을 닫아 주세요.",
@@ -60032,6 +63581,126 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a17-3",
+      "en": "Pass me the cup, please.",
+      "ko": "컵을 건네주세요.",
+      "emoji": "🥛",
+      "patternIds": [
+        "p17"
+      ],
+      "vocabIds": [
+        "v-cup",
+        "v-me",
+        "v-please"
+      ],
+      "firstUnit": "u22",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p17"
+        ],
+        "vocabIds": [
+          "v-cup",
+          "v-me",
+          "v-please"
+        ]
+      },
+      "image": null,
+      "imageAlt": "컵을 건네주세요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a17-4",
+      "en": "Put the book here, please.",
+      "ko": "책을 여기에 놓아 주세요.",
+      "emoji": "📚",
+      "patternIds": [
+        "p17"
+      ],
+      "vocabIds": [
+        "v-here",
+        "v-book",
+        "v-put",
+        "v-please"
+      ],
+      "firstUnit": "u22",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p17"
+        ],
+        "vocabIds": [
+          "v-here",
+          "v-book",
+          "v-put",
+          "v-please"
+        ]
+      },
+      "image": null,
+      "imageAlt": "책을 여기에 놓아 주세요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a17-5",
+      "en": "Speak slowly, please.",
+      "ko": "천천히 말해 주세요.",
+      "emoji": "💬",
+      "patternIds": [
+        "p17"
+      ],
+      "vocabIds": [
+        "v-please",
+        "v-slowly"
+      ],
+      "firstUnit": "u22",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p17"
+        ],
+        "vocabIds": [
+          "v-please",
+          "v-slowly"
+        ]
+      },
+      "image": null,
+      "imageAlt": "천천히 말해 주세요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a17-6",
+      "en": "Open the window, please.",
+      "ko": "창문을 열어 주세요.",
+      "emoji": "🪟",
+      "patternIds": [
+        "p17"
+      ],
+      "vocabIds": [
+        "v-open",
+        "v-window",
+        "v-please"
+      ],
+      "firstUnit": "u22",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p17"
+        ],
+        "vocabIds": [
+          "v-open",
+          "v-window",
+          "v-please"
+        ]
+      },
+      "image": null,
+      "imageAlt": "창문을 열어 주세요.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a18-1",
       "en": "Let's read.",
       "ko": "같이 읽자.",
@@ -60090,6 +63759,126 @@
       "image": "/illustrations/applications/a18-2.webp",
       "imageAlt": "물을 좀 마시자.",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a18-3",
+      "en": "Let's make a cake.",
+      "ko": "케이크를 만들자.",
+      "emoji": "🎂",
+      "patternIds": [
+        "p18"
+      ],
+      "vocabIds": [
+        "v-a",
+        "v-cake",
+        "v-let",
+        "v-make"
+      ],
+      "firstUnit": "u25",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p18"
+        ],
+        "vocabIds": [
+          "v-a",
+          "v-cake",
+          "v-let",
+          "v-make"
+        ]
+      },
+      "image": null,
+      "imageAlt": "케이크를 만들자.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a18-4",
+      "en": "Let's open the box.",
+      "ko": "상자를 열어 보자.",
+      "emoji": "📦",
+      "patternIds": [
+        "p18"
+      ],
+      "vocabIds": [
+        "v-open",
+        "v-let",
+        "v-box"
+      ],
+      "firstUnit": "u25",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p18"
+        ],
+        "vocabIds": [
+          "v-open",
+          "v-let",
+          "v-box"
+        ]
+      },
+      "image": null,
+      "imageAlt": "상자를 열어 보자.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a18-5",
+      "en": "Let's go home.",
+      "ko": "집에 가자.",
+      "emoji": "🏠",
+      "patternIds": [
+        "p18"
+      ],
+      "vocabIds": [
+        "v-let",
+        "v-home",
+        "v-go"
+      ],
+      "firstUnit": "u25",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p18"
+        ],
+        "vocabIds": [
+          "v-let",
+          "v-home",
+          "v-go"
+        ]
+      },
+      "image": null,
+      "imageAlt": "집에 가자.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a18-6",
+      "en": "Let's feed the ducks.",
+      "ko": "오리에게 먹이를 주자.",
+      "emoji": "🦆",
+      "patternIds": [
+        "p18"
+      ],
+      "vocabIds": [
+        "v-let",
+        "v-duck"
+      ],
+      "firstUnit": "u25",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p18"
+        ],
+        "vocabIds": [
+          "v-let",
+          "v-duck"
+        ]
+      },
+      "image": null,
+      "imageAlt": "오리에게 먹이를 주자.",
+      "imageStatus": "missing"
     },
     {
       "id": "a19-1",
@@ -60164,6 +63953,146 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a19-3",
+      "en": "It's time to read.",
+      "ko": "책을 읽을 시간이야.",
+      "emoji": "📖",
+      "patternIds": [
+        "p19"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-time",
+        "v-it",
+        "v-read",
+        "v-to"
+      ],
+      "firstUnit": "u21",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p19"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-time",
+          "v-it",
+          "v-read",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "책을 읽을 시간이야.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a19-4",
+      "en": "It's time to get dressed.",
+      "ko": "옷을 입을 시간이야.",
+      "emoji": "👕",
+      "patternIds": [
+        "p19"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-time",
+        "v-it",
+        "v-get",
+        "v-to"
+      ],
+      "firstUnit": "u21",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p19"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-time",
+          "v-it",
+          "v-get",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "옷을 입을 시간이야.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a19-5",
+      "en": "It's time to go home.",
+      "ko": "집에 갈 시간이야.",
+      "emoji": "🏠",
+      "patternIds": [
+        "p19"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-time",
+        "v-it",
+        "v-home",
+        "v-go",
+        "v-to"
+      ],
+      "firstUnit": "u21",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p19"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-time",
+          "v-it",
+          "v-home",
+          "v-go",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "집에 갈 시간이야.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a19-6",
+      "en": "It's time to stop playing.",
+      "ko": "놀이를 그만할 시간이야.",
+      "emoji": "🧸",
+      "patternIds": [
+        "p19"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-time",
+        "v-it",
+        "v-play",
+        "v-to",
+        "v-stop"
+      ],
+      "firstUnit": "u21",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p19"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-time",
+          "v-it",
+          "v-play",
+          "v-to",
+          "v-stop"
+        ]
+      },
+      "image": null,
+      "imageAlt": "놀이를 그만할 시간이야.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a20-1",
       "en": "That is a tree.",
       "ko": "저것은 나무예요.",
@@ -60228,6 +64157,134 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a20-3",
+      "en": "That is a bird.",
+      "ko": "저것은 새예요.",
+      "emoji": "🐦",
+      "patternIds": [
+        "p20"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-a",
+        "v-that",
+        "v-bird"
+      ],
+      "firstUnit": "u32",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p20"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-a",
+          "v-that",
+          "v-bird"
+        ]
+      },
+      "image": null,
+      "imageAlt": "저것은 새예요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a20-4",
+      "en": "That is a train.",
+      "ko": "저것은 기차예요.",
+      "emoji": "🚆",
+      "patternIds": [
+        "p20"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-a",
+        "v-that",
+        "v-train"
+      ],
+      "firstUnit": "u32",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p20"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-a",
+          "v-that",
+          "v-train"
+        ]
+      },
+      "image": null,
+      "imageAlt": "저것은 기차예요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a20-5",
+      "en": "That is a duck.",
+      "ko": "저것은 오리예요.",
+      "emoji": "🦆",
+      "patternIds": [
+        "p20"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-a",
+        "v-that",
+        "v-duck"
+      ],
+      "firstUnit": "u32",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p20"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-a",
+          "v-that",
+          "v-duck"
+        ]
+      },
+      "image": null,
+      "imageAlt": "저것은 오리예요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a20-6",
+      "en": "That is a kite.",
+      "ko": "저것은 연이에요.",
+      "emoji": "🪁",
+      "patternIds": [
+        "p20"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-a",
+        "v-that",
+        "v-kite"
+      ],
+      "firstUnit": "u32",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p20"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-a",
+          "v-that",
+          "v-kite"
+        ]
+      },
+      "image": null,
+      "imageAlt": "저것은 연이에요.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a21-1",
       "en": "It's sweet.",
       "ko": "달콤해요.",
@@ -60288,6 +64345,126 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a21-3",
+      "en": "It's round.",
+      "ko": "둥글어요.",
+      "emoji": "⚽",
+      "patternIds": [
+        "p21"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-it",
+        "v-round"
+      ],
+      "firstUnit": "u32",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p21"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-it",
+          "v-round"
+        ]
+      },
+      "image": null,
+      "imageAlt": "둥글어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a21-4",
+      "en": "It's soft.",
+      "ko": "부드러워요.",
+      "emoji": "🧸",
+      "patternIds": [
+        "p21"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-it",
+        "v-soft"
+      ],
+      "firstUnit": "u32",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p21"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-it",
+          "v-soft"
+        ]
+      },
+      "image": null,
+      "imageAlt": "부드러워요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a21-5",
+      "en": "It's heavy.",
+      "ko": "무거워요.",
+      "emoji": "📦",
+      "patternIds": [
+        "p21"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-it",
+        "v-heavy"
+      ],
+      "firstUnit": "u32",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p21"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-it",
+          "v-heavy"
+        ]
+      },
+      "image": null,
+      "imageAlt": "무거워요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a21-6",
+      "en": "It's yellow.",
+      "ko": "노란색이에요.",
+      "emoji": "🌼",
+      "patternIds": [
+        "p21"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-it",
+        "v-yellow"
+      ],
+      "firstUnit": "u32",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p21"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-it",
+          "v-yellow"
+        ]
+      },
+      "image": null,
+      "imageAlt": "노란색이에요.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a22-1",
       "en": "These are apples.",
       "ko": "이것들은 사과예요.",
@@ -60346,6 +64523,128 @@
       "image": "/illustrations/applications/a22-2.webp",
       "imageAlt": "저것들은 책이에요.",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a22-3",
+      "en": "These are my pencils.",
+      "ko": "이것들은 내 연필이에요.",
+      "emoji": "✏️",
+      "patternIds": [
+        "p22"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-my",
+        "v-these",
+        "v-pencil"
+      ],
+      "firstUnit": "u32",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p22"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-my",
+          "v-these",
+          "v-pencil"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이것들은 내 연필이에요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a22-4",
+      "en": "These are carrots.",
+      "ko": "이것들은 당근이에요.",
+      "emoji": "🥕",
+      "patternIds": [
+        "p22"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-these",
+        "v-carrot"
+      ],
+      "firstUnit": "u32",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p22"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-these",
+          "v-carrot"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이것들은 당근이에요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a22-5",
+      "en": "Those are ducks.",
+      "ko": "저것들은 오리예요.",
+      "emoji": "🦆",
+      "patternIds": [
+        "p22"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-those",
+        "v-duck"
+      ],
+      "firstUnit": "u32",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p22"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-those",
+          "v-duck"
+        ]
+      },
+      "image": null,
+      "imageAlt": "저것들은 오리예요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a22-6",
+      "en": "Those are chairs.",
+      "ko": "저것들은 의자예요.",
+      "emoji": "🪑",
+      "patternIds": [
+        "p22"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-chair",
+        "v-those"
+      ],
+      "firstUnit": "u32",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p22"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-chair",
+          "v-those"
+        ]
+      },
+      "image": null,
+      "imageAlt": "저것들은 의자예요.",
+      "imageStatus": "missing"
     },
     {
       "id": "a23-1",
@@ -60418,6 +64717,150 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a23-3",
+      "en": "How many pencils do you have?",
+      "ko": "연필이 몇 자루 있니?",
+      "emoji": "✏️",
+      "patternIds": [
+        "p23"
+      ],
+      "vocabIds": [
+        "v-you",
+        "v-have",
+        "v-how",
+        "v-do",
+        "v-many",
+        "v-pencil"
+      ],
+      "firstUnit": "u42",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p23"
+        ],
+        "vocabIds": [
+          "v-you",
+          "v-have",
+          "v-how",
+          "v-do",
+          "v-many",
+          "v-pencil"
+        ]
+      },
+      "image": null,
+      "imageAlt": "연필이 몇 자루 있니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a23-4",
+      "en": "How many birds can you see?",
+      "ko": "새가 몇 마리 보이니?",
+      "emoji": "🐦",
+      "patternIds": [
+        "p23"
+      ],
+      "vocabIds": [
+        "v-you",
+        "v-how",
+        "v-see",
+        "v-bird",
+        "v-many",
+        "v-can"
+      ],
+      "firstUnit": "u42",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p23"
+        ],
+        "vocabIds": [
+          "v-you",
+          "v-how",
+          "v-see",
+          "v-bird",
+          "v-many",
+          "v-can"
+        ]
+      },
+      "image": null,
+      "imageAlt": "새가 몇 마리 보이니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a23-5",
+      "en": "How many cups are on the table?",
+      "ko": "탁자 위에 컵이 몇 개 있니?",
+      "emoji": "☕",
+      "patternIds": [
+        "p23"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-cup",
+        "v-how",
+        "v-on",
+        "v-table",
+        "v-many"
+      ],
+      "firstUnit": "u42",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p23"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-cup",
+          "v-how",
+          "v-on",
+          "v-table",
+          "v-many"
+        ]
+      },
+      "image": null,
+      "imageAlt": "탁자 위에 컵이 몇 개 있니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a23-6",
+      "en": "How many legs does it have?",
+      "ko": "다리가 몇 개니?",
+      "emoji": "🐾",
+      "patternIds": [
+        "p23"
+      ],
+      "vocabIds": [
+        "v-have",
+        "v-how",
+        "v-it",
+        "v-do",
+        "v-many",
+        "v-leg"
+      ],
+      "firstUnit": "u42",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p23"
+        ],
+        "vocabIds": [
+          "v-have",
+          "v-how",
+          "v-it",
+          "v-do",
+          "v-many",
+          "v-leg"
+        ]
+      },
+      "image": null,
+      "imageAlt": "다리가 몇 개니?",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a24-1",
       "en": "There is a cat on the bed.",
       "ko": "침대 위에 고양이가 있어요.",
@@ -60486,6 +64929,146 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a24-3",
+      "en": "There is a dog by the door.",
+      "ko": "문 옆에 강아지가 있어요.",
+      "emoji": "🐶",
+      "patternIds": [
+        "p24"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-a",
+        "v-door",
+        "v-there",
+        "v-dog"
+      ],
+      "firstUnit": "u32",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p24"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-a",
+          "v-door",
+          "v-there",
+          "v-dog"
+        ]
+      },
+      "image": null,
+      "imageAlt": "문 옆에 강아지가 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a24-4",
+      "en": "There is an orange in the bag.",
+      "ko": "가방 안에 오렌지가 있어요.",
+      "emoji": "🍊",
+      "patternIds": [
+        "p24"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-a",
+        "v-bag",
+        "v-in",
+        "v-there",
+        "v-orange"
+      ],
+      "firstUnit": "u32",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p24"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-a",
+          "v-bag",
+          "v-in",
+          "v-there",
+          "v-orange"
+        ]
+      },
+      "image": null,
+      "imageAlt": "가방 안에 오렌지가 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a24-5",
+      "en": "There are two ducks in the pond.",
+      "ko": "연못에 오리 두 마리가 있어요.",
+      "emoji": "🦆",
+      "patternIds": [
+        "p24"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-two",
+        "v-in",
+        "v-there",
+        "v-duck"
+      ],
+      "firstUnit": "u32",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p24"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-two",
+          "v-in",
+          "v-there",
+          "v-duck"
+        ]
+      },
+      "image": null,
+      "imageAlt": "연못에 오리 두 마리가 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a24-6",
+      "en": "There are four cups on the table.",
+      "ko": "탁자 위에 컵 네 개가 있어요.",
+      "emoji": "☕",
+      "patternIds": [
+        "p24"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-cup",
+        "v-on",
+        "v-there",
+        "v-table",
+        "v-four"
+      ],
+      "firstUnit": "u32",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p24"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-cup",
+          "v-on",
+          "v-there",
+          "v-table",
+          "v-four"
+        ]
+      },
+      "image": null,
+      "imageAlt": "탁자 위에 컵 네 개가 있어요.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a25-1",
       "en": "Where is my book?",
       "ko": "내 책은 어디에 있니?",
@@ -60550,6 +65133,130 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a25-3",
+      "en": "Where is my hat?",
+      "ko": "내 모자는 어디에 있니?",
+      "emoji": "🧢",
+      "patternIds": [
+        "p25"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-my",
+        "v-hat",
+        "v-where"
+      ],
+      "firstUnit": "u34",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p25"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-my",
+          "v-hat",
+          "v-where"
+        ]
+      },
+      "image": null,
+      "imageAlt": "내 모자는 어디에 있니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a25-4",
+      "en": "Where is the ball?",
+      "ko": "공은 어디에 있니?",
+      "emoji": "⚽",
+      "patternIds": [
+        "p25"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-ball",
+        "v-where"
+      ],
+      "firstUnit": "u34",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p25"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-ball",
+          "v-where"
+        ]
+      },
+      "image": null,
+      "imageAlt": "공은 어디에 있니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a25-5",
+      "en": "Where are my pencils?",
+      "ko": "내 연필들은 어디에 있니?",
+      "emoji": "✏️",
+      "patternIds": [
+        "p25"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-my",
+        "v-where",
+        "v-pencil"
+      ],
+      "firstUnit": "u34",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p25"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-my",
+          "v-where",
+          "v-pencil"
+        ]
+      },
+      "image": null,
+      "imageAlt": "내 연필들은 어디에 있니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a25-6",
+      "en": "Where are the books?",
+      "ko": "책들은 어디에 있니?",
+      "emoji": "📚",
+      "patternIds": [
+        "p25"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-book",
+        "v-where"
+      ],
+      "firstUnit": "u34",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p25"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-book",
+          "v-where"
+        ]
+      },
+      "image": null,
+      "imageAlt": "책들은 어디에 있니?",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a26-1",
       "en": "The book is on the table.",
       "ko": "책이 탁자 위에 있어요.",
@@ -60612,6 +65319,134 @@
       "image": "/illustrations/applications/a26-2.webp",
       "imageAlt": "공이 상자 안에 있어요.",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a26-3",
+      "en": "The bag is under the chair.",
+      "ko": "가방이 의자 아래에 있어요.",
+      "emoji": "🎒",
+      "patternIds": [
+        "p26"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-bag",
+        "v-chair",
+        "v-under"
+      ],
+      "firstUnit": "u33",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p26"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-bag",
+          "v-chair",
+          "v-under"
+        ]
+      },
+      "image": null,
+      "imageAlt": "가방이 의자 아래에 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a26-4",
+      "en": "The cup is next to the plate.",
+      "ko": "컵이 접시 옆에 있어요.",
+      "emoji": "☕",
+      "patternIds": [
+        "p26"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-cup",
+        "v-plate",
+        "v-to",
+        "v-next"
+      ],
+      "firstUnit": "u33",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p26"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-cup",
+          "v-plate",
+          "v-to",
+          "v-next"
+        ]
+      },
+      "image": null,
+      "imageAlt": "컵이 접시 옆에 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a26-5",
+      "en": "The shoes are by the door.",
+      "ko": "신발이 문 옆에 있어요.",
+      "emoji": "👟",
+      "patternIds": [
+        "p26"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-shoe",
+        "v-door"
+      ],
+      "firstUnit": "u33",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p26"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-shoe",
+          "v-door"
+        ]
+      },
+      "image": null,
+      "imageAlt": "신발이 문 옆에 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a26-6",
+      "en": "The toy is behind the chair.",
+      "ko": "장난감이 의자 뒤에 있어요.",
+      "emoji": "🧸",
+      "patternIds": [
+        "p26"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-toy",
+        "v-chair",
+        "v-behind"
+      ],
+      "firstUnit": "u33",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p26"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-toy",
+          "v-chair",
+          "v-behind"
+        ]
+      },
+      "image": null,
+      "imageAlt": "장난감이 의자 뒤에 있어요.",
+      "imageStatus": "missing"
     },
     {
       "id": "a27-1",
@@ -60680,6 +65515,136 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a27-3",
+      "en": "She has a pink hat.",
+      "ko": "그 아이는 분홍색 모자가 있어요.",
+      "emoji": "🧢",
+      "patternIds": [
+        "p27"
+      ],
+      "vocabIds": [
+        "v-a",
+        "v-she",
+        "v-have",
+        "v-hat",
+        "v-pink"
+      ],
+      "firstUnit": "u35",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p27"
+        ],
+        "vocabIds": [
+          "v-a",
+          "v-she",
+          "v-have",
+          "v-hat",
+          "v-pink"
+        ]
+      },
+      "image": null,
+      "imageAlt": "그 아이는 분홍색 모자가 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a27-4",
+      "en": "He has two pencils.",
+      "ko": "그 아이는 연필이 두 자루 있어요.",
+      "emoji": "✏️",
+      "patternIds": [
+        "p27"
+      ],
+      "vocabIds": [
+        "v-he",
+        "v-have",
+        "v-two",
+        "v-pencil"
+      ],
+      "firstUnit": "u35",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p27"
+        ],
+        "vocabIds": [
+          "v-he",
+          "v-have",
+          "v-two",
+          "v-pencil"
+        ]
+      },
+      "image": null,
+      "imageAlt": "그 아이는 연필이 두 자루 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a27-5",
+      "en": "It has a long tail.",
+      "ko": "꼬리가 길어요.",
+      "emoji": "🐱",
+      "patternIds": [
+        "p27"
+      ],
+      "vocabIds": [
+        "v-a",
+        "v-have",
+        "v-it",
+        "v-long"
+      ],
+      "firstUnit": "u35",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p27"
+        ],
+        "vocabIds": [
+          "v-a",
+          "v-have",
+          "v-it",
+          "v-long"
+        ]
+      },
+      "image": null,
+      "imageAlt": "꼬리가 길어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a27-6",
+      "en": "It has two wings.",
+      "ko": "날개가 두 개 있어요.",
+      "emoji": "🐦",
+      "patternIds": [
+        "p27"
+      ],
+      "vocabIds": [
+        "v-have",
+        "v-it",
+        "v-two",
+        "v-wing"
+      ],
+      "firstUnit": "u35",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p27"
+        ],
+        "vocabIds": [
+          "v-have",
+          "v-it",
+          "v-two",
+          "v-wing"
+        ]
+      },
+      "image": null,
+      "imageAlt": "날개가 두 개 있어요.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a28-1",
       "en": "What color is your bag?",
       "ko": "네 가방은 무슨 색이니?",
@@ -60746,6 +65711,138 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a28-3",
+      "en": "What color is your hat?",
+      "ko": "네 모자는 무슨 색이니?",
+      "emoji": "🧢",
+      "patternIds": [
+        "p28"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-your",
+        "v-what",
+        "v-color",
+        "v-hat"
+      ],
+      "firstUnit": "u41",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p28"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-your",
+          "v-what",
+          "v-color",
+          "v-hat"
+        ]
+      },
+      "image": null,
+      "imageAlt": "네 모자는 무슨 색이니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a28-4",
+      "en": "What color is the flower?",
+      "ko": "꽃은 무슨 색이니?",
+      "emoji": "🌼",
+      "patternIds": [
+        "p28"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-what",
+        "v-color",
+        "v-flower"
+      ],
+      "firstUnit": "u41",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p28"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-what",
+          "v-color",
+          "v-flower"
+        ]
+      },
+      "image": null,
+      "imageAlt": "꽃은 무슨 색이니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a28-5",
+      "en": "What color is the car?",
+      "ko": "자동차는 무슨 색이니?",
+      "emoji": "🚗",
+      "patternIds": [
+        "p28"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-what",
+        "v-color",
+        "v-car"
+      ],
+      "firstUnit": "u41",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p28"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-what",
+          "v-color",
+          "v-car"
+        ]
+      },
+      "image": null,
+      "imageAlt": "자동차는 무슨 색이니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a28-6",
+      "en": "What color is this pencil?",
+      "ko": "이 연필은 무슨 색이니?",
+      "emoji": "✏️",
+      "patternIds": [
+        "p28"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-what",
+        "v-this",
+        "v-color",
+        "v-pencil"
+      ],
+      "firstUnit": "u41",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p28"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-what",
+          "v-this",
+          "v-color",
+          "v-pencil"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이 연필은 무슨 색이니?",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a29-1",
       "en": "I can sing.",
       "ko": "나는 노래할 수 있어요.",
@@ -60808,6 +65905,220 @@
       "image": "/illustrations/applications/a29-2.webp",
       "imageAlt": "나는 토끼를 그릴 수 있어요.",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a29-3",
+      "en": "I can run.",
+      "ko": "달릴 수 있어요.",
+      "emoji": "🏃",
+      "patternIds": [
+        "p29"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-run",
+        "v-can"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p29"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-run",
+          "v-can"
+        ]
+      },
+      "image": null,
+      "imageAlt": "달릴 수 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a29-4",
+      "en": "I can swim.",
+      "ko": "수영할 수 있어요.",
+      "emoji": "🏊",
+      "patternIds": [
+        "p29"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-can",
+        "v-swim"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p29"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-can",
+          "v-swim"
+        ]
+      },
+      "image": null,
+      "imageAlt": "수영할 수 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a29-5",
+      "en": "I can draw.",
+      "ko": "그림을 그릴 수 있어요.",
+      "emoji": "🎨",
+      "patternIds": [
+        "p29"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-can",
+        "v-draw"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p29"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-can",
+          "v-draw"
+        ]
+      },
+      "image": null,
+      "imageAlt": "그림을 그릴 수 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a29-6",
+      "en": "I can dance.",
+      "ko": "춤을 출 수 있어요.",
+      "emoji": "💃",
+      "patternIds": [
+        "p29"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-can",
+        "v-dance"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p29"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-can",
+          "v-dance"
+        ]
+      },
+      "image": null,
+      "imageAlt": "춤을 출 수 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a29-7",
+      "en": "I can read.",
+      "ko": "책을 읽을 수 있어요.",
+      "emoji": "📖",
+      "patternIds": [
+        "p29"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-read",
+        "v-can"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p29"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-read",
+          "v-can"
+        ]
+      },
+      "image": null,
+      "imageAlt": "책을 읽을 수 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a29-8",
+      "en": "I can write.",
+      "ko": "글을 쓸 수 있어요.",
+      "emoji": "✏️",
+      "patternIds": [
+        "p29"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-can",
+        "v-write"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p29"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-can",
+          "v-write"
+        ]
+      },
+      "image": null,
+      "imageAlt": "글을 쓸 수 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a29-9",
+      "en": "I can ride a bike.",
+      "ko": "자전거를 탈 수 있어요.",
+      "emoji": "🚲",
+      "patternIds": [
+        "p29"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-a",
+        "v-bike",
+        "v-can",
+        "v-ride"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p29"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-a",
+          "v-bike",
+          "v-can",
+          "v-ride"
+        ]
+      },
+      "image": null,
+      "imageAlt": "자전거를 탈 수 있어요.",
+      "imageStatus": "missing"
     },
     {
       "id": "a30-1",
@@ -60876,6 +66187,138 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a30-3",
+      "en": "I can't lift this box.",
+      "ko": "이 상자를 들어 올릴 수 없어요.",
+      "emoji": "📦",
+      "patternIds": [
+        "p30"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-this",
+        "v-box",
+        "v-can"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p30"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-this",
+          "v-box",
+          "v-can"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이 상자를 들어 올릴 수 없어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a30-4",
+      "en": "I can't tie my shoes yet.",
+      "ko": "아직 신발 끈을 묶지 못해요.",
+      "emoji": "👟",
+      "patternIds": [
+        "p30"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-my",
+        "v-yet",
+        "v-shoe",
+        "v-can",
+        "v-tie"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p30"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-my",
+          "v-yet",
+          "v-shoe",
+          "v-can",
+          "v-tie"
+        ]
+      },
+      "image": null,
+      "imageAlt": "아직 신발 끈을 묶지 못해요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a30-5",
+      "en": "I can't open this bottle.",
+      "ko": "이 병을 열 수 없어요.",
+      "emoji": "🧴",
+      "patternIds": [
+        "p30"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-this",
+        "v-open",
+        "v-bottle",
+        "v-can"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p30"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-this",
+          "v-open",
+          "v-bottle",
+          "v-can"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이 병을 열 수 없어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a30-6",
+      "en": "I can't hear you.",
+      "ko": "네 말이 들리지 않아요.",
+      "emoji": "👂",
+      "patternIds": [
+        "p30"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-you",
+        "v-can"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p30"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-you",
+          "v-can"
+        ]
+      },
+      "image": null,
+      "imageAlt": "네 말이 들리지 않아요.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a31-1",
       "en": "Can you draw a cat?",
       "ko": "고양이를 그릴 수 있니?",
@@ -60940,6 +66383,136 @@
       "image": "/illustrations/applications/a31-2.webp",
       "imageAlt": "문을 열 수 있니?",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a31-3",
+      "en": "Can you dance?",
+      "ko": "춤을 출 수 있니?",
+      "emoji": "💃",
+      "patternIds": [
+        "p31"
+      ],
+      "vocabIds": [
+        "v-you",
+        "v-can",
+        "v-dance"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p31"
+        ],
+        "vocabIds": [
+          "v-you",
+          "v-can",
+          "v-dance"
+        ]
+      },
+      "image": null,
+      "imageAlt": "춤을 출 수 있니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a31-4",
+      "en": "Can you ride a bike?",
+      "ko": "자전거를 탈 수 있니?",
+      "emoji": "🚲",
+      "patternIds": [
+        "p31"
+      ],
+      "vocabIds": [
+        "v-a",
+        "v-you",
+        "v-bike",
+        "v-can",
+        "v-ride"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p31"
+        ],
+        "vocabIds": [
+          "v-a",
+          "v-you",
+          "v-bike",
+          "v-can",
+          "v-ride"
+        ]
+      },
+      "image": null,
+      "imageAlt": "자전거를 탈 수 있니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a31-5",
+      "en": "Can you catch the ball?",
+      "ko": "공을 잡을 수 있니?",
+      "emoji": "⚽",
+      "patternIds": [
+        "p31"
+      ],
+      "vocabIds": [
+        "v-you",
+        "v-ball",
+        "v-can",
+        "v-catch"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p31"
+        ],
+        "vocabIds": [
+          "v-you",
+          "v-ball",
+          "v-can",
+          "v-catch"
+        ]
+      },
+      "image": null,
+      "imageAlt": "공을 잡을 수 있니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a31-6",
+      "en": "Can you read this word?",
+      "ko": "이 단어를 읽을 수 있니?",
+      "emoji": "📖",
+      "patternIds": [
+        "p31"
+      ],
+      "vocabIds": [
+        "v-you",
+        "v-this",
+        "v-read",
+        "v-can",
+        "v-word"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p31"
+        ],
+        "vocabIds": [
+          "v-you",
+          "v-this",
+          "v-read",
+          "v-can",
+          "v-word"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이 단어를 읽을 수 있니?",
+      "imageStatus": "missing"
     },
     {
       "id": "a32-1",
@@ -61008,6 +66581,144 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a32-3",
+      "en": "I'm drawing a flower.",
+      "ko": "꽃을 그리고 있어요.",
+      "emoji": "🎨",
+      "patternIds": [
+        "p32"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be",
+        "v-a",
+        "v-flower",
+        "v-draw"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p32"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be",
+          "v-a",
+          "v-flower",
+          "v-draw"
+        ]
+      },
+      "image": null,
+      "imageAlt": "꽃을 그리고 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a32-4",
+      "en": "I'm washing my hands.",
+      "ko": "손을 씻고 있어요.",
+      "emoji": "🫧",
+      "patternIds": [
+        "p32"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be",
+        "v-my",
+        "v-wash",
+        "v-hand"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p32"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be",
+          "v-my",
+          "v-wash",
+          "v-hand"
+        ]
+      },
+      "image": null,
+      "imageAlt": "손을 씻고 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a32-5",
+      "en": "I'm running with Dad.",
+      "ko": "아빠와 달리고 있어요.",
+      "emoji": "🏃",
+      "patternIds": [
+        "p32"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be",
+        "v-dad",
+        "v-with",
+        "v-run"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p32"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be",
+          "v-dad",
+          "v-with",
+          "v-run"
+        ]
+      },
+      "image": null,
+      "imageAlt": "아빠와 달리고 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a32-6",
+      "en": "I'm playing with my dog.",
+      "ko": "강아지와 놀고 있어요.",
+      "emoji": "🐶",
+      "patternIds": [
+        "p32"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be",
+        "v-my",
+        "v-play",
+        "v-with",
+        "v-dog"
+      ],
+      "firstUnit": "u45",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p32"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be",
+          "v-my",
+          "v-play",
+          "v-with",
+          "v-dog"
+        ]
+      },
+      "image": null,
+      "imageAlt": "강아지와 놀고 있어요.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a33-1",
       "en": "She is reading.",
       "ko": "그 아이는 읽고 있어요.",
@@ -61066,6 +66777,136 @@
       "image": "/illustrations/applications/a33-2.webp",
       "imageAlt": "그 아이는 수영하고 있어요.",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a33-3",
+      "en": "She is dancing.",
+      "ko": "그 아이는 춤을 추고 있어요.",
+      "emoji": "💃",
+      "patternIds": [
+        "p33"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-she",
+        "v-dance"
+      ],
+      "firstUnit": "u46",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p33"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-she",
+          "v-dance"
+        ]
+      },
+      "image": null,
+      "imageAlt": "그 아이는 춤을 추고 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a33-4",
+      "en": "He is riding a bike.",
+      "ko": "그 아이는 자전거를 타고 있어요.",
+      "emoji": "🚲",
+      "patternIds": [
+        "p33"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-a",
+        "v-he",
+        "v-bike",
+        "v-ride"
+      ],
+      "firstUnit": "u46",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p33"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-a",
+          "v-he",
+          "v-bike",
+          "v-ride"
+        ]
+      },
+      "image": null,
+      "imageAlt": "그 아이는 자전거를 타고 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a33-5",
+      "en": "She is washing her hands.",
+      "ko": "그 아이는 손을 씻고 있어요.",
+      "emoji": "🫧",
+      "patternIds": [
+        "p33"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-wash",
+        "v-hand",
+        "v-she",
+        "v-her"
+      ],
+      "firstUnit": "u46",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p33"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-wash",
+          "v-hand",
+          "v-she",
+          "v-her"
+        ]
+      },
+      "image": null,
+      "imageAlt": "그 아이는 손을 씻고 있어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a33-6",
+      "en": "He is eating lunch.",
+      "ko": "그 아이는 점심을 먹고 있어요.",
+      "emoji": "🍽️",
+      "patternIds": [
+        "p33"
+      ],
+      "vocabIds": [
+        "v-eat",
+        "v-be",
+        "v-he",
+        "v-lunch"
+      ],
+      "firstUnit": "u46",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p33"
+        ],
+        "vocabIds": [
+          "v-eat",
+          "v-be",
+          "v-he",
+          "v-lunch"
+        ]
+      },
+      "image": null,
+      "imageAlt": "그 아이는 점심을 먹고 있어요.",
+      "imageStatus": "missing"
     },
     {
       "id": "a34-1",
@@ -61128,6 +66969,130 @@
       "image": "/illustrations/applications/a34-2.webp",
       "imageAlt": "나는 책 읽기를 좋아해요.",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a34-3",
+      "en": "I like swimming.",
+      "ko": "수영하는 걸 좋아해요.",
+      "emoji": "🏊",
+      "patternIds": [
+        "p34"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-like",
+        "v-swim"
+      ],
+      "firstUnit": "u48",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p34"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-like",
+          "v-swim"
+        ]
+      },
+      "image": null,
+      "imageAlt": "수영하는 걸 좋아해요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a34-4",
+      "en": "I like dancing.",
+      "ko": "춤추는 걸 좋아해요.",
+      "emoji": "💃",
+      "patternIds": [
+        "p34"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-like",
+        "v-dance"
+      ],
+      "firstUnit": "u48",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p34"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-like",
+          "v-dance"
+        ]
+      },
+      "image": null,
+      "imageAlt": "춤추는 걸 좋아해요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a34-5",
+      "en": "I like making cards.",
+      "ko": "카드 만드는 걸 좋아해요.",
+      "emoji": "💌",
+      "patternIds": [
+        "p34"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-like",
+        "v-make",
+        "v-card"
+      ],
+      "firstUnit": "u48",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p34"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-like",
+          "v-make",
+          "v-card"
+        ]
+      },
+      "image": null,
+      "imageAlt": "카드 만드는 걸 좋아해요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a34-6",
+      "en": "I like playing outside.",
+      "ko": "밖에서 노는 걸 좋아해요.",
+      "emoji": "🌳",
+      "patternIds": [
+        "p34"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-like",
+        "v-play",
+        "v-outside"
+      ],
+      "firstUnit": "u48",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p34"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-like",
+          "v-play",
+          "v-outside"
+        ]
+      },
+      "image": null,
+      "imageAlt": "밖에서 노는 걸 좋아해요.",
+      "imageStatus": "missing"
     },
     {
       "id": "a35-1",
@@ -61200,6 +67165,136 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a35-3",
+      "en": "What is she doing?",
+      "ko": "그 아이는 뭐 하고 있니?",
+      "emoji": "💬",
+      "patternIds": [
+        "p35"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-what",
+        "v-she",
+        "v-do"
+      ],
+      "firstUnit": "u49",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p35"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-what",
+          "v-she",
+          "v-do"
+        ]
+      },
+      "image": null,
+      "imageAlt": "그 아이는 뭐 하고 있니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a35-4",
+      "en": "What is he doing?",
+      "ko": "그 아이는 뭐 하고 있니?",
+      "emoji": "💬",
+      "patternIds": [
+        "p35"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-what",
+        "v-he",
+        "v-do"
+      ],
+      "firstUnit": "u49",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p35"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-what",
+          "v-he",
+          "v-do"
+        ]
+      },
+      "image": null,
+      "imageAlt": "그 아이는 뭐 하고 있니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a35-5",
+      "en": "What are they doing?",
+      "ko": "그 아이들은 뭐 하고 있니?",
+      "emoji": "💬",
+      "patternIds": [
+        "p35"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-what",
+        "v-do",
+        "v-they"
+      ],
+      "firstUnit": "u49",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p35"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-what",
+          "v-do",
+          "v-they"
+        ]
+      },
+      "image": null,
+      "imageAlt": "그 아이들은 뭐 하고 있니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a35-6",
+      "en": "What are you doing in the kitchen?",
+      "ko": "부엌에서 뭐 하고 있니?",
+      "emoji": "🍳",
+      "patternIds": [
+        "p35"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-you",
+        "v-what",
+        "v-do",
+        "v-in"
+      ],
+      "firstUnit": "u49",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p35"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-you",
+          "v-what",
+          "v-do",
+          "v-in"
+        ]
+      },
+      "image": null,
+      "imageAlt": "부엌에서 뭐 하고 있니?",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a36-1",
       "en": "Can I open the door?",
       "ko": "문을 열어도 될까요?",
@@ -61264,6 +67359,140 @@
       "image": "/illustrations/applications/a36-2.webp",
       "imageAlt": "이 책을 읽어도 될까요?",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a36-3",
+      "en": "Can I play with you?",
+      "ko": "같이 놀아도 될까요?",
+      "emoji": "🧸",
+      "patternIds": [
+        "p36"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-you",
+        "v-play",
+        "v-with",
+        "v-can"
+      ],
+      "firstUnit": "u57",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p36"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-you",
+          "v-play",
+          "v-with",
+          "v-can"
+        ]
+      },
+      "image": null,
+      "imageAlt": "같이 놀아도 될까요?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a36-4",
+      "en": "Can I use this pencil?",
+      "ko": "이 연필을 써도 될까요?",
+      "emoji": "✏️",
+      "patternIds": [
+        "p36"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-use",
+        "v-this",
+        "v-pencil",
+        "v-can"
+      ],
+      "firstUnit": "u57",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p36"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-use",
+          "v-this",
+          "v-pencil",
+          "v-can"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이 연필을 써도 될까요?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a36-5",
+      "en": "Can I go outside?",
+      "ko": "밖에 나가도 될까요?",
+      "emoji": "🌳",
+      "patternIds": [
+        "p36"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-go",
+        "v-outside",
+        "v-can"
+      ],
+      "firstUnit": "u57",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p36"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-go",
+          "v-outside",
+          "v-can"
+        ]
+      },
+      "image": null,
+      "imageAlt": "밖에 나가도 될까요?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a36-6",
+      "en": "Can I borrow your book?",
+      "ko": "네 책을 빌려도 될까?",
+      "emoji": "📚",
+      "patternIds": [
+        "p36"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-your",
+        "v-book",
+        "v-can",
+        "v-borrow"
+      ],
+      "firstUnit": "u57",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p36"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-your",
+          "v-book",
+          "v-can",
+          "v-borrow"
+        ]
+      },
+      "image": null,
+      "imageAlt": "네 책을 빌려도 될까?",
+      "imageStatus": "missing"
     },
     {
       "id": "a37-1",
@@ -61334,6 +67563,142 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a37-3",
+      "en": "Can I have a spoon?",
+      "ko": "숟가락을 주실 수 있나요?",
+      "emoji": "🥄",
+      "patternIds": [
+        "p37"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-a",
+        "v-have",
+        "v-spoon",
+        "v-can"
+      ],
+      "firstUnit": "u61",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p37"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-a",
+          "v-have",
+          "v-spoon",
+          "v-can"
+        ]
+      },
+      "image": null,
+      "imageAlt": "숟가락을 주실 수 있나요?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a37-4",
+      "en": "Can I have some soup?",
+      "ko": "수프를 좀 주실 수 있나요?",
+      "emoji": "🥣",
+      "patternIds": [
+        "p37"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-some",
+        "v-have",
+        "v-soup",
+        "v-can"
+      ],
+      "firstUnit": "u61",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p37"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-some",
+          "v-have",
+          "v-soup",
+          "v-can"
+        ]
+      },
+      "image": null,
+      "imageAlt": "수프를 좀 주실 수 있나요?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a37-5",
+      "en": "Can I have a cookie?",
+      "ko": "쿠키 하나 주실 수 있나요?",
+      "emoji": "🍪",
+      "patternIds": [
+        "p37"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-a",
+        "v-have",
+        "v-can",
+        "v-cookie"
+      ],
+      "firstUnit": "u61",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p37"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-a",
+          "v-have",
+          "v-can",
+          "v-cookie"
+        ]
+      },
+      "image": null,
+      "imageAlt": "쿠키 하나 주실 수 있나요?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a37-6",
+      "en": "Can I have two oranges?",
+      "ko": "오렌지 두 개 주실 수 있나요?",
+      "emoji": "🍊",
+      "patternIds": [
+        "p37"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-have",
+        "v-two",
+        "v-orange",
+        "v-can"
+      ],
+      "firstUnit": "u61",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p37"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-have",
+          "v-two",
+          "v-orange",
+          "v-can"
+        ]
+      },
+      "image": null,
+      "imageAlt": "오렌지 두 개 주실 수 있나요?",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a38-1",
       "en": "Would you like some water?",
       "ko": "물 좀 마실래?",
@@ -61402,6 +67767,148 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a38-3",
+      "en": "Would you like some soup?",
+      "ko": "수프 좀 먹을래?",
+      "emoji": "🥣",
+      "patternIds": [
+        "p38"
+      ],
+      "vocabIds": [
+        "v-some",
+        "v-you",
+        "v-like",
+        "v-soup",
+        "v-would"
+      ],
+      "firstUnit": "u59",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p38"
+        ],
+        "vocabIds": [
+          "v-some",
+          "v-you",
+          "v-like",
+          "v-soup",
+          "v-would"
+        ]
+      },
+      "image": null,
+      "imageAlt": "수프 좀 먹을래?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a38-4",
+      "en": "Would you like a cookie?",
+      "ko": "쿠키 하나 먹을래?",
+      "emoji": "🍪",
+      "patternIds": [
+        "p38"
+      ],
+      "vocabIds": [
+        "v-a",
+        "v-you",
+        "v-like",
+        "v-would",
+        "v-cookie"
+      ],
+      "firstUnit": "u59",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p38"
+        ],
+        "vocabIds": [
+          "v-a",
+          "v-you",
+          "v-like",
+          "v-would",
+          "v-cookie"
+        ]
+      },
+      "image": null,
+      "imageAlt": "쿠키 하나 먹을래?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a38-5",
+      "en": "Would you like to go outside?",
+      "ko": "밖에 나갈래?",
+      "emoji": "🌳",
+      "patternIds": [
+        "p38"
+      ],
+      "vocabIds": [
+        "v-you",
+        "v-like",
+        "v-go",
+        "v-outside",
+        "v-would",
+        "v-to"
+      ],
+      "firstUnit": "u59",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p38"
+        ],
+        "vocabIds": [
+          "v-you",
+          "v-like",
+          "v-go",
+          "v-outside",
+          "v-would",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "밖에 나갈래?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a38-6",
+      "en": "Would you like to play a game?",
+      "ko": "게임할래?",
+      "emoji": "🎲",
+      "patternIds": [
+        "p38"
+      ],
+      "vocabIds": [
+        "v-a",
+        "v-you",
+        "v-like",
+        "v-play",
+        "v-game",
+        "v-would",
+        "v-to"
+      ],
+      "firstUnit": "u59",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p38"
+        ],
+        "vocabIds": [
+          "v-a",
+          "v-you",
+          "v-like",
+          "v-play",
+          "v-game",
+          "v-would",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "게임할래?",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a39-1",
       "en": "I'd like some milk.",
       "ko": "우유를 좀 마시고 싶어요.",
@@ -61466,6 +67973,142 @@
       "image": "/illustrations/applications/a39-2.webp",
       "imageAlt": "사과 하나 주세요.",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a39-3",
+      "en": "I'd like some soup.",
+      "ko": "수프를 좀 먹고 싶어요.",
+      "emoji": "🥣",
+      "patternIds": [
+        "p39"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-some",
+        "v-like",
+        "v-soup"
+      ],
+      "firstUnit": "u59",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p39"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-some",
+          "v-like",
+          "v-soup"
+        ]
+      },
+      "image": null,
+      "imageAlt": "수프를 좀 먹고 싶어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a39-4",
+      "en": "I'd like a cookie, please.",
+      "ko": "쿠키 하나 주세요.",
+      "emoji": "🍪",
+      "patternIds": [
+        "p39"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-a",
+        "v-like",
+        "v-please",
+        "v-cookie"
+      ],
+      "firstUnit": "u59",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p39"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-a",
+          "v-like",
+          "v-please",
+          "v-cookie"
+        ]
+      },
+      "image": null,
+      "imageAlt": "쿠키 하나 주세요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a39-5",
+      "en": "I'd like to draw a picture.",
+      "ko": "그림을 그리고 싶어요.",
+      "emoji": "🎨",
+      "patternIds": [
+        "p39"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-a",
+        "v-like",
+        "v-picture",
+        "v-draw",
+        "v-to"
+      ],
+      "firstUnit": "u59",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p39"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-a",
+          "v-like",
+          "v-picture",
+          "v-draw",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "그림을 그리고 싶어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a39-6",
+      "en": "I'd like to sit here.",
+      "ko": "여기 앉고 싶어요.",
+      "emoji": "🪑",
+      "patternIds": [
+        "p39"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-sit",
+        "v-here",
+        "v-like",
+        "v-to"
+      ],
+      "firstUnit": "u59",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p39"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-sit",
+          "v-here",
+          "v-like",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "여기 앉고 싶어요.",
+      "imageStatus": "missing"
     },
     {
       "id": "a40-1",
@@ -61536,6 +68179,140 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a40-3",
+      "en": "How much is this hat?",
+      "ko": "이 모자는 얼마예요?",
+      "emoji": "🧢",
+      "patternIds": [
+        "p40"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-this",
+        "v-how",
+        "v-hat",
+        "v-much"
+      ],
+      "firstUnit": "u62",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p40"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-this",
+          "v-how",
+          "v-hat",
+          "v-much"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이 모자는 얼마예요?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a40-4",
+      "en": "How much is the juice?",
+      "ko": "주스는 얼마예요?",
+      "emoji": "🧃",
+      "patternIds": [
+        "p40"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-how",
+        "v-juice",
+        "v-much"
+      ],
+      "firstUnit": "u62",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p40"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-how",
+          "v-juice",
+          "v-much"
+        ]
+      },
+      "image": null,
+      "imageAlt": "주스는 얼마예요?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a40-5",
+      "en": "How much is that bag?",
+      "ko": "저 가방은 얼마예요?",
+      "emoji": "🎒",
+      "patternIds": [
+        "p40"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-how",
+        "v-that",
+        "v-bag",
+        "v-much"
+      ],
+      "firstUnit": "u62",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p40"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-how",
+          "v-that",
+          "v-bag",
+          "v-much"
+        ]
+      },
+      "image": null,
+      "imageAlt": "저 가방은 얼마예요?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a40-6",
+      "en": "How much is this sandwich?",
+      "ko": "이 샌드위치는 얼마예요?",
+      "emoji": "🥪",
+      "patternIds": [
+        "p40"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-this",
+        "v-how",
+        "v-sandwich",
+        "v-much"
+      ],
+      "firstUnit": "u62",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p40"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-this",
+          "v-how",
+          "v-sandwich",
+          "v-much"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이 샌드위치는 얼마예요?",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a41-1",
       "en": "Which apple do you want?",
       "ko": "어떤 사과를 원하니?",
@@ -61602,6 +68379,146 @@
       "image": "/illustrations/applications/a41-2.webp",
       "imageAlt": "어떤 장난감을 원하니?",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a41-3",
+      "en": "Which cup do you want?",
+      "ko": "어떤 컵을 원하니?",
+      "emoji": "☕",
+      "patternIds": [
+        "p41"
+      ],
+      "vocabIds": [
+        "v-want",
+        "v-you",
+        "v-cup",
+        "v-do",
+        "v-which"
+      ],
+      "firstUnit": "u59",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p41"
+        ],
+        "vocabIds": [
+          "v-want",
+          "v-you",
+          "v-cup",
+          "v-do",
+          "v-which"
+        ]
+      },
+      "image": null,
+      "imageAlt": "어떤 컵을 원하니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a41-4",
+      "en": "Which hat do you want?",
+      "ko": "어떤 모자를 원하니?",
+      "emoji": "🧢",
+      "patternIds": [
+        "p41"
+      ],
+      "vocabIds": [
+        "v-want",
+        "v-you",
+        "v-do",
+        "v-hat",
+        "v-which"
+      ],
+      "firstUnit": "u59",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p41"
+        ],
+        "vocabIds": [
+          "v-want",
+          "v-you",
+          "v-do",
+          "v-hat",
+          "v-which"
+        ]
+      },
+      "image": null,
+      "imageAlt": "어떤 모자를 원하니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a41-5",
+      "en": "Which bag do you want?",
+      "ko": "어떤 가방을 원하니?",
+      "emoji": "🎒",
+      "patternIds": [
+        "p41"
+      ],
+      "vocabIds": [
+        "v-want",
+        "v-you",
+        "v-do",
+        "v-bag",
+        "v-which"
+      ],
+      "firstUnit": "u59",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p41"
+        ],
+        "vocabIds": [
+          "v-want",
+          "v-you",
+          "v-do",
+          "v-bag",
+          "v-which"
+        ]
+      },
+      "image": null,
+      "imageAlt": "어떤 가방을 원하니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a41-6",
+      "en": "Which game do you want to play?",
+      "ko": "어떤 게임을 하고 싶니?",
+      "emoji": "🎲",
+      "patternIds": [
+        "p41"
+      ],
+      "vocabIds": [
+        "v-want",
+        "v-you",
+        "v-do",
+        "v-play",
+        "v-game",
+        "v-to",
+        "v-which"
+      ],
+      "firstUnit": "u59",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p41"
+        ],
+        "vocabIds": [
+          "v-want",
+          "v-you",
+          "v-do",
+          "v-play",
+          "v-game",
+          "v-to",
+          "v-which"
+        ]
+      },
+      "image": null,
+      "imageAlt": "어떤 게임을 하고 싶니?",
+      "imageStatus": "missing"
     },
     {
       "id": "a42-1",
@@ -61676,6 +68593,148 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a42-3",
+      "en": "How do I get to the school?",
+      "ko": "학교에 어떻게 가나요?",
+      "emoji": "🏫",
+      "patternIds": [
+        "p42"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-how",
+        "v-get",
+        "v-do",
+        "v-school",
+        "v-to"
+      ],
+      "firstUnit": "u63",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p42"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-how",
+          "v-get",
+          "v-do",
+          "v-school",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "학교에 어떻게 가나요?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a42-4",
+      "en": "How do I get to the pool?",
+      "ko": "수영장에 어떻게 가나요?",
+      "emoji": "🏊",
+      "patternIds": [
+        "p42"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-how",
+        "v-get",
+        "v-do",
+        "v-pool",
+        "v-to"
+      ],
+      "firstUnit": "u63",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p42"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-how",
+          "v-get",
+          "v-do",
+          "v-pool",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "수영장에 어떻게 가나요?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a42-5",
+      "en": "How do I get to the shop?",
+      "ko": "가게에 어떻게 가나요?",
+      "emoji": "🏪",
+      "patternIds": [
+        "p42"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-how",
+        "v-get",
+        "v-do",
+        "v-to",
+        "v-shop"
+      ],
+      "firstUnit": "u63",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p42"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-how",
+          "v-get",
+          "v-do",
+          "v-to",
+          "v-shop"
+        ]
+      },
+      "image": null,
+      "imageAlt": "가게에 어떻게 가나요?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a42-6",
+      "en": "How do I get to the zoo?",
+      "ko": "동물원에 어떻게 가나요?",
+      "emoji": "🐾",
+      "patternIds": [
+        "p42"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-how",
+        "v-get",
+        "v-do",
+        "v-to"
+      ],
+      "firstUnit": "u63",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p42"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-how",
+          "v-get",
+          "v-do",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "동물원에 어떻게 가나요?",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a43-1",
       "en": "What do you want to read?",
       "ko": "무엇을 읽고 싶니?",
@@ -61748,6 +68807,148 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a43-3",
+      "en": "What do you want to drink?",
+      "ko": "무엇을 마시고 싶니?",
+      "emoji": "🥛",
+      "patternIds": [
+        "p43"
+      ],
+      "vocabIds": [
+        "v-want",
+        "v-you",
+        "v-what",
+        "v-do",
+        "v-drink",
+        "v-to"
+      ],
+      "firstUnit": "u59",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p43"
+        ],
+        "vocabIds": [
+          "v-want",
+          "v-you",
+          "v-what",
+          "v-do",
+          "v-drink",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "무엇을 마시고 싶니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a43-4",
+      "en": "What do you want to draw?",
+      "ko": "무엇을 그리고 싶니?",
+      "emoji": "🎨",
+      "patternIds": [
+        "p43"
+      ],
+      "vocabIds": [
+        "v-want",
+        "v-you",
+        "v-what",
+        "v-do",
+        "v-draw",
+        "v-to"
+      ],
+      "firstUnit": "u59",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p43"
+        ],
+        "vocabIds": [
+          "v-want",
+          "v-you",
+          "v-what",
+          "v-do",
+          "v-draw",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "무엇을 그리고 싶니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a43-5",
+      "en": "What do you want to buy?",
+      "ko": "무엇을 사고 싶니?",
+      "emoji": "🛒",
+      "patternIds": [
+        "p43"
+      ],
+      "vocabIds": [
+        "v-want",
+        "v-you",
+        "v-what",
+        "v-do",
+        "v-to",
+        "v-buy"
+      ],
+      "firstUnit": "u59",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p43"
+        ],
+        "vocabIds": [
+          "v-want",
+          "v-you",
+          "v-what",
+          "v-do",
+          "v-to",
+          "v-buy"
+        ]
+      },
+      "image": null,
+      "imageAlt": "무엇을 사고 싶니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a43-6",
+      "en": "What do you want to watch?",
+      "ko": "무엇을 보고 싶니?",
+      "emoji": "📺",
+      "patternIds": [
+        "p43"
+      ],
+      "vocabIds": [
+        "v-want",
+        "v-you",
+        "v-what",
+        "v-do",
+        "v-to"
+      ],
+      "firstUnit": "u59",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p43"
+        ],
+        "vocabIds": [
+          "v-want",
+          "v-you",
+          "v-what",
+          "v-do",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "무엇을 보고 싶니?",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a44-1",
       "en": "I ate a banana.",
       "ko": "나는 바나나를 먹었어요.",
@@ -61812,6 +69013,148 @@
       "image": "/illustrations/applications/a44-2.webp",
       "imageAlt": "나는 여자 형제와 놀았어요.",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a44-3",
+      "en": "I saw a bird this morning.",
+      "ko": "오늘 아침에 새를 봤어요.",
+      "emoji": "🐦",
+      "patternIds": [
+        "p44"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-a",
+        "v-this",
+        "v-morning",
+        "v-see",
+        "v-bird"
+      ],
+      "firstUnit": "u69",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p44"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-a",
+          "v-this",
+          "v-morning",
+          "v-see",
+          "v-bird"
+        ]
+      },
+      "image": null,
+      "imageAlt": "오늘 아침에 새를 봤어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a44-4",
+      "en": "I made a card for Dad.",
+      "ko": "아빠에게 드릴 카드를 만들었어요.",
+      "emoji": "💌",
+      "patternIds": [
+        "p44"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-a",
+        "v-dad",
+        "v-for",
+        "v-make",
+        "v-card"
+      ],
+      "firstUnit": "u69",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p44"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-a",
+          "v-dad",
+          "v-for",
+          "v-make",
+          "v-card"
+        ]
+      },
+      "image": null,
+      "imageAlt": "아빠에게 드릴 카드를 만들었어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a44-5",
+      "en": "I drank milk at lunch.",
+      "ko": "점심때 우유를 마셨어요.",
+      "emoji": "🥛",
+      "patternIds": [
+        "p44"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-milk",
+        "v-drink",
+        "v-at",
+        "v-lunch"
+      ],
+      "firstUnit": "u69",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p44"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-milk",
+          "v-drink",
+          "v-at",
+          "v-lunch"
+        ]
+      },
+      "image": null,
+      "imageAlt": "점심때 우유를 마셨어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a44-6",
+      "en": "I read a book last night.",
+      "ko": "어젯밤에 책을 읽었어요.",
+      "emoji": "📚",
+      "patternIds": [
+        "p44"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-a",
+        "v-night",
+        "v-book",
+        "v-read",
+        "v-last"
+      ],
+      "firstUnit": "u69",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p44"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-a",
+          "v-night",
+          "v-book",
+          "v-read",
+          "v-last"
+        ]
+      },
+      "image": null,
+      "imageAlt": "어젯밤에 책을 읽었어요.",
+      "imageStatus": "missing"
     },
     {
       "id": "a45-1",
@@ -61880,6 +69223,136 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a45-3",
+      "en": "Did you wash your hands?",
+      "ko": "손을 씻었니?",
+      "emoji": "🫧",
+      "patternIds": [
+        "p45"
+      ],
+      "vocabIds": [
+        "v-you",
+        "v-wash",
+        "v-hand",
+        "v-your",
+        "v-do"
+      ],
+      "firstUnit": "u73",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p45"
+        ],
+        "vocabIds": [
+          "v-you",
+          "v-wash",
+          "v-hand",
+          "v-your",
+          "v-do"
+        ]
+      },
+      "image": null,
+      "imageAlt": "손을 씻었니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a45-4",
+      "en": "Did you see the moon?",
+      "ko": "달을 봤니?",
+      "emoji": "🌙",
+      "patternIds": [
+        "p45"
+      ],
+      "vocabIds": [
+        "v-you",
+        "v-see",
+        "v-do",
+        "v-moon"
+      ],
+      "firstUnit": "u73",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p45"
+        ],
+        "vocabIds": [
+          "v-you",
+          "v-see",
+          "v-do",
+          "v-moon"
+        ]
+      },
+      "image": null,
+      "imageAlt": "달을 봤니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a45-5",
+      "en": "Did you call Mom?",
+      "ko": "엄마에게 전화했니?",
+      "emoji": "📞",
+      "patternIds": [
+        "p45"
+      ],
+      "vocabIds": [
+        "v-you",
+        "v-mom",
+        "v-do",
+        "v-call"
+      ],
+      "firstUnit": "u73",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p45"
+        ],
+        "vocabIds": [
+          "v-you",
+          "v-mom",
+          "v-do",
+          "v-call"
+        ]
+      },
+      "image": null,
+      "imageAlt": "엄마에게 전화했니?",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a45-6",
+      "en": "Did you play outside?",
+      "ko": "밖에서 놀았니?",
+      "emoji": "🌳",
+      "patternIds": [
+        "p45"
+      ],
+      "vocabIds": [
+        "v-you",
+        "v-do",
+        "v-play",
+        "v-outside"
+      ],
+      "firstUnit": "u73",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p45"
+        ],
+        "vocabIds": [
+          "v-you",
+          "v-do",
+          "v-play",
+          "v-outside"
+        ]
+      },
+      "image": null,
+      "imageAlt": "밖에서 놀았니?",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a46-1",
       "en": "I will drink some water.",
       "ko": "나는 물을 좀 마실 거예요.",
@@ -61946,6 +69419,140 @@
       "image": "/illustrations/applications/a46-2.webp",
       "imageAlt": "나는 이야기를 읽을 거예요.",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a46-3",
+      "en": "I will call Grandma.",
+      "ko": "할머니께 전화할 거예요.",
+      "emoji": "📞",
+      "patternIds": [
+        "p46"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-grandma",
+        "v-call",
+        "v-will"
+      ],
+      "firstUnit": "u69",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p46"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-grandma",
+          "v-call",
+          "v-will"
+        ]
+      },
+      "image": null,
+      "imageAlt": "할머니께 전화할 거예요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a46-4",
+      "en": "I will bring my bag.",
+      "ko": "내 가방을 가져올 거예요.",
+      "emoji": "🎒",
+      "patternIds": [
+        "p46"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-my",
+        "v-bag",
+        "v-will",
+        "v-bring"
+      ],
+      "firstUnit": "u69",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p46"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-my",
+          "v-bag",
+          "v-will",
+          "v-bring"
+        ]
+      },
+      "image": null,
+      "imageAlt": "내 가방을 가져올 거예요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a46-5",
+      "en": "I will go to bed early.",
+      "ko": "일찍 잘 거예요.",
+      "emoji": "🛏️",
+      "patternIds": [
+        "p46"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-early",
+        "v-bed",
+        "v-go",
+        "v-to",
+        "v-will"
+      ],
+      "firstUnit": "u69",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p46"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-early",
+          "v-bed",
+          "v-go",
+          "v-to",
+          "v-will"
+        ]
+      },
+      "image": null,
+      "imageAlt": "일찍 잘 거예요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a46-6",
+      "en": "I will help Dad.",
+      "ko": "아빠를 도울 거예요.",
+      "emoji": "🤝",
+      "patternIds": [
+        "p46"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-help",
+        "v-dad",
+        "v-will"
+      ],
+      "firstUnit": "u69",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p46"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-help",
+          "v-dad",
+          "v-will"
+        ]
+      },
+      "image": null,
+      "imageAlt": "아빠를 도울 거예요.",
+      "imageStatus": "missing"
     },
     {
       "id": "a47-1",
@@ -62024,6 +69631,156 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a47-3",
+      "en": "I'm going to ride my bike.",
+      "ko": "자전거를 탈 거예요.",
+      "emoji": "🚲",
+      "patternIds": [
+        "p47"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be",
+        "v-my",
+        "v-go",
+        "v-bike",
+        "v-ride",
+        "v-to"
+      ],
+      "firstUnit": "u76",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p47"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be",
+          "v-my",
+          "v-go",
+          "v-bike",
+          "v-ride",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "자전거를 탈 거예요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a47-4",
+      "en": "I'm going to bake cookies.",
+      "ko": "쿠키를 구울 거예요.",
+      "emoji": "🍪",
+      "patternIds": [
+        "p47"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be",
+        "v-go",
+        "v-bake",
+        "v-to",
+        "v-cookie"
+      ],
+      "firstUnit": "u76",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p47"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be",
+          "v-go",
+          "v-bake",
+          "v-to",
+          "v-cookie"
+        ]
+      },
+      "image": null,
+      "imageAlt": "쿠키를 구울 거예요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a47-5",
+      "en": "I'm going to play in the park.",
+      "ko": "공원에서 놀 거예요.",
+      "emoji": "🌳",
+      "patternIds": [
+        "p47"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be",
+        "v-play",
+        "v-go",
+        "v-in",
+        "v-park",
+        "v-to"
+      ],
+      "firstUnit": "u76",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p47"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be",
+          "v-play",
+          "v-go",
+          "v-in",
+          "v-park",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "공원에서 놀 거예요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a47-6",
+      "en": "I'm going to wash my hands.",
+      "ko": "손을 씻을 거예요.",
+      "emoji": "🫧",
+      "patternIds": [
+        "p47"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be",
+        "v-my",
+        "v-wash",
+        "v-hand",
+        "v-go",
+        "v-to"
+      ],
+      "firstUnit": "u76",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p47"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be",
+          "v-my",
+          "v-wash",
+          "v-hand",
+          "v-go",
+          "v-to"
+        ]
+      },
+      "image": null,
+      "imageAlt": "손을 씻을 거예요.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a48-1",
       "en": "This apple is bigger than that one.",
       "ko": "이 사과는 저것보다 커요.",
@@ -62096,6 +69853,152 @@
       "image": "/illustrations/applications/a48-2.webp",
       "imageAlt": "내 연필은 네 것보다 짧아요.",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a48-3",
+      "en": "My bag is heavier than yours.",
+      "ko": "내 가방이 네 가방보다 무거워요.",
+      "emoji": "🎒",
+      "patternIds": [
+        "p48"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-my",
+        "v-bag",
+        "v-heavy",
+        "v-than",
+        "v-yours"
+      ],
+      "firstUnit": "u78",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p48"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-my",
+          "v-bag",
+          "v-heavy",
+          "v-than",
+          "v-yours"
+        ]
+      },
+      "image": null,
+      "imageAlt": "내 가방이 네 가방보다 무거워요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a48-4",
+      "en": "This road is longer than that one.",
+      "ko": "이 길이 저 길보다 길어요.",
+      "emoji": "🛣️",
+      "patternIds": [
+        "p48"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-this",
+        "v-that",
+        "v-one",
+        "v-road",
+        "v-than"
+      ],
+      "firstUnit": "u78",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p48"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-this",
+          "v-that",
+          "v-one",
+          "v-road",
+          "v-than"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이 길이 저 길보다 길어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a48-5",
+      "en": "My brother is taller than me.",
+      "ko": "내 남자 형제가 나보다 키가 커요.",
+      "emoji": "📏",
+      "patternIds": [
+        "p48"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-my",
+        "v-brother",
+        "v-me",
+        "v-tall",
+        "v-than"
+      ],
+      "firstUnit": "u78",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p48"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-my",
+          "v-brother",
+          "v-me",
+          "v-tall",
+          "v-than"
+        ]
+      },
+      "image": null,
+      "imageAlt": "내 남자 형제가 나보다 키가 커요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a48-6",
+      "en": "This cup is smaller than that one.",
+      "ko": "이 컵이 저 컵보다 작아요.",
+      "emoji": "☕",
+      "patternIds": [
+        "p48"
+      ],
+      "vocabIds": [
+        "v-be",
+        "v-cup",
+        "v-this",
+        "v-that",
+        "v-small",
+        "v-one",
+        "v-than"
+      ],
+      "firstUnit": "u78",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p48"
+        ],
+        "vocabIds": [
+          "v-be",
+          "v-cup",
+          "v-this",
+          "v-that",
+          "v-small",
+          "v-one",
+          "v-than"
+        ]
+      },
+      "image": null,
+      "imageAlt": "이 컵이 저 컵보다 작아요.",
+      "imageStatus": "missing"
     },
     {
       "id": "a49-1",
@@ -62174,6 +70077,152 @@
       "imageStatus": "ready"
     },
     {
+      "id": "a49-3",
+      "en": "I wore boots because it was raining.",
+      "ko": "비가 와서 장화를 신었어요.",
+      "emoji": "🌧️",
+      "patternIds": [
+        "p49"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be",
+        "v-it",
+        "v-boot",
+        "v-because"
+      ],
+      "firstUnit": "u72",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p49"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be",
+          "v-it",
+          "v-boot",
+          "v-because"
+        ]
+      },
+      "image": null,
+      "imageAlt": "비가 와서 장화를 신었어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a49-4",
+      "en": "I opened the window because it was hot.",
+      "ko": "더워서 창문을 열었어요.",
+      "emoji": "🪟",
+      "patternIds": [
+        "p49"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be",
+        "v-hot",
+        "v-it",
+        "v-open",
+        "v-window",
+        "v-because"
+      ],
+      "firstUnit": "u72",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p49"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be",
+          "v-hot",
+          "v-it",
+          "v-open",
+          "v-window",
+          "v-because"
+        ]
+      },
+      "image": null,
+      "imageAlt": "더워서 창문을 열었어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a49-5",
+      "en": "I smiled because I saw my friend.",
+      "ko": "친구를 봐서 웃었어요.",
+      "emoji": "😊",
+      "patternIds": [
+        "p49"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-my",
+        "v-smile",
+        "v-friend",
+        "v-see",
+        "v-because"
+      ],
+      "firstUnit": "u72",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p49"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-my",
+          "v-smile",
+          "v-friend",
+          "v-see",
+          "v-because"
+        ]
+      },
+      "image": null,
+      "imageAlt": "친구를 봐서 웃었어요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a49-6",
+      "en": "I need a light because it's dark.",
+      "ko": "어두워서 불빛이 필요해요.",
+      "emoji": "💡",
+      "patternIds": [
+        "p49"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be",
+        "v-a",
+        "v-need",
+        "v-light",
+        "v-it",
+        "v-because"
+      ],
+      "firstUnit": "u72",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p49"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be",
+          "v-a",
+          "v-need",
+          "v-light",
+          "v-it",
+          "v-because"
+        ]
+      },
+      "image": null,
+      "imageAlt": "어두워서 불빛이 필요해요.",
+      "imageStatus": "missing"
+    },
+    {
       "id": "a50-1",
       "en": "I think this book is good.",
       "ko": "이 책은 좋은 것 같아요.",
@@ -62242,6 +70291,146 @@
       "image": "/illustrations/applications/a50-2.webp",
       "imageAlt": "그 아이는 친절한 것 같아요.",
       "imageStatus": "ready"
+    },
+    {
+      "id": "a50-3",
+      "en": "I think it's a bird.",
+      "ko": "새인 것 같아요.",
+      "emoji": "🐦",
+      "patternIds": [
+        "p50"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be",
+        "v-a",
+        "v-it",
+        "v-bird",
+        "v-think"
+      ],
+      "firstUnit": "u79",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p50"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be",
+          "v-a",
+          "v-it",
+          "v-bird",
+          "v-think"
+        ]
+      },
+      "image": null,
+      "imageAlt": "새인 것 같아요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a50-4",
+      "en": "I think the red bag is mine.",
+      "ko": "빨간 가방이 내 것 같아요.",
+      "emoji": "🎒",
+      "patternIds": [
+        "p50"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be",
+        "v-bag",
+        "v-red",
+        "v-think"
+      ],
+      "firstUnit": "u79",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p50"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be",
+          "v-bag",
+          "v-red",
+          "v-think"
+        ]
+      },
+      "image": null,
+      "imageAlt": "빨간 가방이 내 것 같아요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a50-5",
+      "en": "I think we can play outside.",
+      "ko": "밖에서 놀 수 있을 것 같아요.",
+      "emoji": "🌳",
+      "patternIds": [
+        "p50"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-we",
+        "v-play",
+        "v-outside",
+        "v-can",
+        "v-think"
+      ],
+      "firstUnit": "u79",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p50"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-we",
+          "v-play",
+          "v-outside",
+          "v-can",
+          "v-think"
+        ]
+      },
+      "image": null,
+      "imageAlt": "밖에서 놀 수 있을 것 같아요.",
+      "imageStatus": "missing"
+    },
+    {
+      "id": "a50-6",
+      "en": "I think Dad is home.",
+      "ko": "아빠가 집에 계신 것 같아요.",
+      "emoji": "🏠",
+      "patternIds": [
+        "p50"
+      ],
+      "vocabIds": [
+        "v-i",
+        "v-be",
+        "v-dad",
+        "v-home",
+        "v-think"
+      ],
+      "firstUnit": "u79",
+      "essential": false,
+      "kind": "application",
+      "prerequisites": {
+        "patternIds": [
+          "p50"
+        ],
+        "vocabIds": [
+          "v-i",
+          "v-be",
+          "v-dad",
+          "v-home",
+          "v-think"
+        ]
+      },
+      "image": null,
+      "imageAlt": "아빠가 집에 계신 것 같아요.",
+      "imageStatus": "missing"
     }
   ],
   "dialogues": [

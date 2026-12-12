@@ -56,3 +56,24 @@ test('learning chunks preserve the original text and reviewed meaning boundaries
     'The chair is', 'next to the desk.',
   ]);
 });
+
+test('each playground pattern has distinct practice sentences and its own expansions', () => {
+  const byId = new Map(data.applications.map(item => [item.id, item]));
+  for (const pattern of data.patterns) {
+    const apps = pattern.applicationIds.map(id => byId.get(id));
+    assert.ok(apps.length >= 5, pattern.id);
+    assert.equal(new Set(apps.map(item => item.en)).size, apps.length, pattern.id);
+    assert.ok(apps.every(item => item.patternIds.includes(pattern.id)), pattern.id);
+    for (const mode of ['vertical', 'structural']) {
+      const examples = pattern.expansions[mode];
+      assert.ok(examples.length >= 2, `${pattern.id}: ${mode}`);
+      assert.equal(new Set(examples.map(item => item.en)).size, examples.length, pattern.id);
+      assert.ok(examples.every(item => item.en.trim() && item.ko.trim()), pattern.id);
+    }
+  }
+  const ability = data.patterns.find(pattern => pattern.id === 'p29');
+  const sentences = new Set(ability.applicationIds.map(id => byId.get(id).en));
+  for (const action of ['run', 'swim', 'sing', 'draw', 'dance', 'read', 'write', 'ride a bike']) {
+    assert.ok(sentences.has(`I can ${action}.`), action);
+  }
+});

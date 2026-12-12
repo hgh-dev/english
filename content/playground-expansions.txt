@@ -1,0 +1,50 @@
+p01|I'm happy.~기뻐요.;I'm happy today.~오늘 기뻐요.;I'm happy today because you're here.~네가 여기 있어서 오늘 기뻐요.|I'm happy.~기뻐요.;I'm not happy.~기쁘지 않아요.;Are you happy?~기쁘니?
+p02|I want a cup.~컵을 원해요.;I want a blue cup.~파란 컵을 원해요.|I want a cup.~컵을 원해요.;I don't want a cup.~컵을 원하지 않아요.;Do you want a cup?~컵을 원하니?
+p03|I want to read.~읽고 싶어요.;I want to read a story.~이야기를 읽고 싶어요.;I want to read a story with Mom.~엄마와 이야기를 읽고 싶어요.|I want to read.~읽고 싶어요.;I don't want to read.~읽고 싶지 않아요.;Do you want to read?~읽고 싶니?
+p04|I need a towel.~수건이 필요해요.;I need a dry towel.~마른 수건이 필요해요.|I need a towel.~수건이 필요해요.;I don't need a towel.~수건은 필요 없어요.;Do you need a towel?~수건이 필요하니?
+p05|Are you ready?~준비됐니?;Are you ready for school?~학교 갈 준비가 됐니?|Are you ready?~준비됐니?;Yes, I am.~네, 준비됐어요.;No, I'm not.~아니요, 아직이에요.
+p06|My knee hurts.~무릎이 아파요.;My left knee hurts.~왼쪽 무릎이 아파요.|My knee hurts.~무릎이 아파요.;My knees hurt.~두 무릎이 아파요.;Does your knee hurt?~무릎이 아프니?
+p07|My name is Mina.~내 이름은 미나예요.;My name is Mina, and I'm seven.~내 이름은 미나이고 일곱 살이에요.|My name is Mina.~내 이름은 미나예요.;Her name is Mina.~그 아이의 이름은 미나예요.;What's your name?~이름이 뭐니?
+p08|This is my bag.~이건 내 가방이에요.;This is my blue bag.~이건 내 파란 가방이에요.|This is my bag.~이건 내 가방이에요.;This isn't my bag.~이건 내 가방이 아니에요.;Is this your bag?~이게 네 가방이니?
+p09|He is my friend.~이 아이는 내 친구예요.;He is my friend from school.~이 아이는 내 학교 친구예요.|He is my friend.~이 아이는 내 친구예요.;She is my friend.~이 아이는 내 친구예요.;Is he your friend?~그 아이는 네 친구니?
+p10|I like soup.~수프를 좋아해요.;I like hot soup.~뜨거운 수프를 좋아해요.|I like soup.~수프를 좋아해요.;I don't like soup.~수프를 좋아하지 않아요.;Do you like soup?~수프를 좋아하니?
+p11|I love stories.~이야기를 정말 좋아해요.;I love funny stories.~재미있는 이야기를 정말 좋아해요.|I love stories.~이야기를 정말 좋아해요.;She loves stories.~그 아이는 이야기를 정말 좋아해요.;Do you love stories?~이야기를 정말 좋아하니?
+p12|I have a pencil.~연필이 있어요.;I have a yellow pencil.~노란 연필이 있어요.|I have a pencil.~연필이 있어요.;I don't have a pencil.~연필이 없어요.;Do you have a pencil?~연필이 있니?
+p13|What is that?~저건 무엇이니?;What is that on the shelf?~선반 위에 있는 저건 무엇이니?|What is this?~이건 무엇이니?;What are these?~이것들은 무엇이니?
+p14|I brush my hair.~머리를 빗어요.;I brush my hair every morning.~아침마다 머리를 빗어요.|I brush my hair.~머리를 빗어요.;She brushes her hair.~그 아이는 머리를 빗어요.;Do you brush your hair?~머리를 빗니?
+p15|I don't play soccer.~축구를 하지 않아요.;I don't play soccer after school.~방과 후에는 축구를 하지 않아요.|I play soccer.~축구를 해요.;I don't play soccer.~축구를 하지 않아요.;Does she play soccer?~그 아이는 축구를 하니?
+p16|Do you read?~책을 읽니?;Do you read at night?~밤에 책을 읽니?;Do you read at night before bed?~밤에 자기 전에 책을 읽니?|Do you read?~책을 읽니?;Yes, I do.~네, 읽어요.;No, I don't.~아니요, 읽지 않아요.
+p17|Open the window, please.~창문을 열어 주세요.;Open the kitchen window, please.~부엌 창문을 열어 주세요.|Open the window.~창문을 열어.;Open the window, please.~창문을 열어 주세요.;Can you open the window?~창문을 열어 줄래?
+p18|Let's read.~같이 읽자.;Let's read a book.~같이 책을 읽자.;Let's read a book under the tree.~나무 아래에서 같이 책을 읽자.|Let's read.~같이 읽자.;Let's not read yet.~아직 읽지 말자.;Shall we read?~같이 읽을까?
+p19|It's time to read.~읽을 시간이야.;It's time to read a story.~이야기를 읽을 시간이야.|It's time to read.~읽을 시간이야.;Is it time to read?~읽을 시간이야?;It's not time to read yet.~아직 읽을 시간이 아니야.
+p20|That is a bird.~저것은 새예요.;That is a small bird.~저것은 작은 새예요.|That is a bird.~저것은 새예요.;Those are birds.~저것들은 새예요.;Is that a bird?~저것은 새니?
+p21|It's soft.~부드러워요.;It's very soft.~아주 부드러워요.;It's very soft and warm.~아주 부드럽고 따뜻해요.|It's soft.~부드러워요.;It isn't soft.~부드럽지 않아요.;Is it soft?~부드럽니?
+p22|These are my pencils.~이것들은 내 연필이에요.;These are my yellow pencils.~이것들은 내 노란 연필이에요.|This is my pencil.~이것은 내 연필이에요.;These are my pencils.~이것들은 내 연필이에요.;Those are my pencils.~저것들은 내 연필이에요.
+p23|How many birds can you see?~새가 몇 마리 보이니?;How many birds can you see in the tree?~나무에 새가 몇 마리 보이니?|How many birds can you see?~새가 몇 마리 보이니?;I can see one bird.~새 한 마리가 보여요.;I can see two birds.~새 두 마리가 보여요.
+p24|There is a dog.~강아지가 한 마리 있어요.;There is a dog by the door.~문 옆에 강아지가 한 마리 있어요.|There is one dog.~강아지가 한 마리 있어요.;There are two dogs.~강아지가 두 마리 있어요.;Is there a dog?~강아지가 있니?
+p25|Where are the books?~책들은 어디에 있니?;Where are the books about animals?~동물에 관한 책들은 어디에 있니?|Where is the book?~책은 어디에 있니?;Where are the books?~책들은 어디에 있니?
+p26|The cup is on the table.~컵이 탁자 위에 있어요.;The blue cup is on the kitchen table.~파란 컵이 부엌 탁자 위에 있어요.|The cup is on the table.~컵이 탁자 위에 있어요.;The cups are on the table.~컵들이 탁자 위에 있어요.;Is the cup on the table?~컵이 탁자 위에 있니?
+p27|She has a hat.~그 아이는 모자가 있어요.;She has a pink hat.~그 아이는 분홍 모자가 있어요.|She has a hat.~그 아이는 모자가 있어요.;She doesn't have a hat.~그 아이는 모자가 없어요.;Does she have a hat?~그 아이는 모자가 있니?
+p28|What color is the car?~자동차는 무슨 색이니?;What color is the car next to the tree?~나무 옆에 있는 자동차는 무슨 색이니?|What color is the car?~자동차는 무슨 색이니?;It's blue.~파란색이에요.;Is it blue?~파란색이니?
+p29|I can swim.~수영할 수 있어요.;I can swim with Dad.~아빠와 수영할 수 있어요.;I can swim with Dad on Saturday.~토요일에 아빠와 수영할 수 있어요.|I can swim.~수영할 수 있어요.;I can't swim.~수영할 수 없어요.;Can you swim?~수영할 수 있니?
+p30|I can't open it.~그걸 열 수 없어요.;I can't open this bottle.~이 병을 열 수 없어요.;I can't open this bottle by myself.~이 병은 혼자서 열 수 없어요.|I can't open it.~그걸 열 수 없어요.;I can open it.~그걸 열 수 있어요.;Can you open it?~그걸 열 수 있니?
+p31|Can you catch it?~그걸 잡을 수 있니?;Can you catch the ball?~공을 잡을 수 있니?;Can you catch the ball with one hand?~한 손으로 공을 잡을 수 있니?|Can you catch the ball?~공을 잡을 수 있니?;Yes, I can.~네, 할 수 있어요.;No, I can't.~아니요, 할 수 없어요.
+p32|I'm drawing.~그림을 그리고 있어요.;I'm drawing a flower.~꽃을 그리고 있어요.;I'm drawing a flower for Mom.~엄마에게 줄 꽃 그림을 그리고 있어요.|I'm drawing.~그림을 그리고 있어요.;I'm not drawing.~그림을 그리고 있지 않아요.;Are you drawing?~그림을 그리고 있니?
+p33|He is riding a bike.~그 아이는 자전거를 타고 있어요.;He is riding a bike in the park.~공원에서 자전거를 타고 있어요.|He is riding a bike.~그 아이는 자전거를 타고 있어요.;She is riding a bike.~그 아이는 자전거를 타고 있어요.;Is he riding a bike?~그 아이가 자전거를 타고 있니?
+p34|I like dancing.~춤추는 걸 좋아해요.;I like dancing with my friends.~친구들과 춤추는 걸 좋아해요.|I like dancing.~춤추는 걸 좋아해요.;She likes dancing.~그 아이는 춤추는 걸 좋아해요.;Do you like dancing?~춤추는 걸 좋아하니?
+p35|What are you doing?~뭐 하고 있니?;What are you doing in the kitchen?~부엌에서 뭐 하고 있니?|What are you doing?~뭐 하고 있니?;I'm making lunch.~점심을 만들고 있어요.;What are they doing?~그 사람들은 뭐 하고 있니?
+p36|Can I read?~읽어도 될까요?;Can I read this book?~이 책을 읽어도 될까요?;Can I read this book here?~이 책을 여기에서 읽어도 될까요?|Can I read this book?~이 책을 읽어도 될까요?;Yes, you can.~응, 읽어도 돼.;No, you can't.~아니, 읽으면 안 돼.
+p37|Can I have a spoon?~숟가락을 주실 수 있나요?;Can I have a clean spoon?~깨끗한 숟가락을 주실 수 있나요?|Can I have a spoon?~숟가락을 주실 수 있나요?;Can we have two spoons?~저희에게 숟가락 두 개를 주실 수 있나요?;Here you are.~여기 있어요.
+p38|Would you like to play?~놀래?;Would you like to play a game?~게임할래?;Would you like to play a game with us?~우리와 게임할래?|Would you like a cookie?~쿠키 먹을래?;Yes, please.~네, 주세요.;No, thank you.~아니요, 괜찮아요.
+p39|I'd like a sandwich.~샌드위치를 먹고 싶어요.;I'd like a cheese sandwich, please.~치즈 샌드위치 하나 주세요.|I'd like a sandwich.~샌드위치를 먹고 싶어요.;No, thank you.~아니요, 괜찮아요.;Would you like a sandwich?~샌드위치 먹을래?
+p40|How much is this bag?~이 가방은 얼마예요?;How much is this blue bag?~이 파란 가방은 얼마예요?|How much is this bag?~이 가방은 얼마예요?;How much are these bags?~이 가방들은 얼마예요?;This bag is ten dollars.~이 가방은 10달러예요.
+p41|Which hat do you want?~어떤 모자를 원하니?;Which hat do you want to wear today?~오늘 어떤 모자를 쓰고 싶니?|Which hat do you want?~어떤 모자를 원하니?;I want the blue hat.~파란 모자를 원해요.;Which hat does she want?~그 아이는 어떤 모자를 원하니?
+p42|How do I get to the library?~도서관에 어떻게 가나요?;How do I get to the library from here?~여기서 도서관에 어떻게 가나요?|How do I get to the library?~도서관에 어떻게 가나요?;How do we get to the library?~우리는 도서관에 어떻게 가나요?;Go straight.~곧장 가세요.
+p43|What do you want to draw?~무엇을 그리고 싶니?;What do you want to draw today?~오늘 무엇을 그리고 싶니?|What do you want to draw?~무엇을 그리고 싶니?;I want to draw a bird.~새를 그리고 싶어요.;What does he want to draw?~그 아이는 무엇을 그리고 싶니?
+p44|I saw a bird.~새를 봤어요.;I saw a bird this morning.~오늘 아침에 새를 봤어요.;I saw a bird in the park this morning.~오늘 아침 공원에서 새를 봤어요.|I see a bird.~새가 보여요.;I saw a bird.~새를 봤어요.;Did you see a bird?~새를 봤니?
+p45|Did you play?~놀았니?;Did you play outside?~밖에서 놀았니?;Did you play outside after school?~방과 후에 밖에서 놀았니?|Did you play outside?~밖에서 놀았니?;Yes, I did.~네, 놀았어요.;No, I didn't.~아니요, 놀지 않았어요.
+p46|I will call Grandma.~할머니께 전화할 거예요.;I will call Grandma after dinner.~저녁을 먹고 할머니께 전화할 거예요.|I will call Grandma.~할머니께 전화할 거예요.;I won't call Grandma today.~오늘은 할머니께 전화하지 않을 거예요.;Will you call Grandma?~할머니께 전화할 거니?
+p47|I'm going to bake.~빵이나 과자를 구울 거예요.;I'm going to bake cookies.~쿠키를 구울 거예요.;I'm going to bake cookies with Mom.~엄마와 쿠키를 구울 거예요.|I'm going to bake cookies.~쿠키를 구울 거예요.;I'm not going to bake cookies.~쿠키를 굽지 않을 거예요.;Are you going to bake cookies?~쿠키를 구울 거니?
+p48|My bag is heavy.~내 가방은 무거워요.;My bag is heavier than yours.~내 가방은 네 가방보다 무거워요.;My school bag is heavier than yours today.~오늘은 내 책가방이 네 책가방보다 무거워요.|My bag is heavy.~내 가방은 무거워요.;My bag is heavier than yours.~내 가방은 네 가방보다 무거워요.;Is your bag heavier than mine?~네 가방이 내 가방보다 무겁니?
+p49|I wore boots.~장화를 신었어요.;I wore boots because it was raining.~비가 와서 장화를 신었어요.|It was raining.~비가 왔어요.;I wore boots because it was raining.~비가 와서 장화를 신었어요.;Why did you wear boots?~왜 장화를 신었니?
+p50|I think it's a bird.~새인 것 같아요.;I think it's a bird in the tree.~나무에 있는 건 새인 것 같아요.|I think Dad is home.~아빠가 집에 계신 것 같아요.;I don't think Dad is home.~아빠는 집에 안 계신 것 같아요.;Do you think Dad is home?~아빠가 집에 계신 것 같니?

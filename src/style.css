@@ -547,3 +547,9 @@ html:has(dialog[open]) {
 }
 .dictionary-thumbnail .illustration-fallback span { font-size: 20px; }
 .dictionary-thumbnail .illustration-fallback small { display: none; }
+
+.pattern-example-emoji { font-size: clamp(44px, 8vw, 74px); line-height: 1.2; }
+.pattern-pages .outline { padding-inline: 10px; }
+@media (orientation: landscape) and (min-width: 800px) {
+  .unit-lesson .pattern-example-emoji { font-size: clamp(36px, 7dvh, 64px); }
+}

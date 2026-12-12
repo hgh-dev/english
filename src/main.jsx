@@ -1,6 +1,6 @@
 import React,{useState,useEffect,useRef} from 'react';
 import {createRoot} from 'react-dom/client';
-import {Sprout,House,BookOpen,Shapes,MessageCircle,ChartNoAxesCombined,Settings,ChevronRight,ChevronLeft,ArrowRight,Volume2,Star,Leaf,Sun,RotateCcw,Search,X,Play,Pause,Headphones,PanelLeftClose,PanelLeftOpen,Trash2,Download,Upload,CheckCircle2,CalendarDays,Heart,Menu,Info,Lock} from 'lucide-react';
+import {Sprout,House,BookOpen,Shapes,MessageCircle,ChartNoAxesCombined,Settings,ChevronRight,ChevronLeft,ArrowRight,Volume2,Star,Leaf,Sun,RotateCcw,Search,X,Play,Pause,Headphones,PanelLeftClose,PanelLeftOpen,Trash2,Download,Upload,CheckCircle2,CalendarDays,Heart,Menu,Info} from 'lucide-react';
 import initialContent from './content.json';
 import {STORAGE_KEY,initialState,loadState,recordAnswer,finishSession,dueItems,materialize,generateQuestions,latestMistakes,eligibleApplication,validateContent,shuffle} from './engine';
 import {sortedEnglishVoices,voiceKey,chooseVoice,chooseSpeakerVoice,isChildVoice,makeUtterance} from './voice';
@@ -100,7 +100,55 @@ function App(){
    </div>
   </div>;
  }
- function renderPattern(){const available=page==='lesson'?data.patterns.filter(p=>[...unit.newPatternIds,...unit.reviewPatternIds].includes(p.id)):data.patterns;const p=available.find(p=>p.id===patternId)||available[0];if(!p)return <Empty title="이번 단원에서는 익숙한 표현을 연습해요." text="문장 듣기와 역할 대화를 먼저 해 보세요."/>;const apps=p.applicationIds.map(id=>data.applications.find(a=>a.id===id));const current=apps[variant%apps.length];const vertical=[['apple','사과','v-apple'],['an apple','사과 하나','v-apple'],['a red apple','빨간 사과 하나','v-red'],['I want a red apple.','빨간 사과 하나를 먹고 싶어요.','p02'],['I want to eat a red apple.','빨간 사과 하나를 먹고 싶어요.','p03'],['I want to eat a red apple now.','지금 빨간 사과 하나를 먹고 싶어요.','v-now'],["I want to eat a red apple because I'm hungry.",'배고파서 빨간 사과 하나를 먹고 싶어요.','p49']];const structural=[['I like apples.','나는 사과를 좋아해요.','p10'],["I don't like apples.",'나는 사과를 좋아하지 않아요.','p15'],['Do you like apples?','사과를 좋아하니?','p16'],['Yes, I do.','네, 좋아해요.','p16'],["No, I don't.",'아니요, 좋아하지 않아요.','p16'],['She likes apples.','그 아이는 사과를 좋아해요.','p14']];return <><div className="pattern-controls"><select aria-label="문장 패턴" value={p.id} onChange={e=>{setPatternId(e.target.value);setVariant(0);}}>{available.map(x=><option key={x.id} value={x.id}>{x.label} · {x.meaning}</option>)}</select><div className="segmented">{[['horizontal','바꿔 말하기'],['vertical','길게 말하기'],['structural','다르게 말하기']].map(([id,t])=><button className={expansion===id?'active':''} onClick={()=>setExpansion(id)} key={id}>{t}</button>)}</div></div>{expansion==='horizontal'?<div className="pattern-board"><span className="eyebrow">작은 표현이 더 큰 문장으로</span><h2>{p.meaning}</h2><p className="pattern-label">{p.label.split(/\+|…/).map((part,i)=><span className={i?'variable':'fixed'} key={i}>{part||'새로운 말'}</span>)}</p><Illustration key={current.id} path={current.image} alt={sayText(current.imageAlt||current.ko)} status={current.imageStatus} fallback={current.emoji} className="pattern-illustration"/><h2 className="english">{spoken(current.en)}</h2><p>{sayText(current.ko)}</p><div className="row center"><button className="outline" onClick={()=>{setVariant(variant+1);stop();}}><Shapes size={18}/> 다른 표현</button></div><div className="hint"><Info size={16}/> 검토용으로 작성한 올바른 조합만 보여줘요. 자유로운 단어 섞기는 하지 않아요.</div>{!eligibleApplication(current,state)&&<p className="fine">응용 테스트를 열려면 암기 테스트에서 관련 단어 문제를 풀고, 문장 순서 만들기나 빈칸 채우기로 표현 틀을 연습해 보세요.</p>}</div>:<div className="expansion-list">{(expansion==='vertical'?vertical:structural).map(([en,ko,req],i)=>{const unlocked=!!state.records[req]?.learnedAt;return <div className={unlocked?'':'muted-row'} key={en}><span className="num">{i+1}</span>{unlocked&&<Illustration path={`/illustrations/playground/${expansion}-${i+1}.webp`} alt={ko} status="ready" className="expansion-illustration"/>}<div><strong>{unlocked?spoken(en):'이 표현은 차근차근 배운 뒤 만나요'}</strong>{unlocked&&<p>{ko}</p>}{!unlocked&&<small>먼저 익힐 표현: {data.patterns.find(p=>p.id===req)?.label||data.vocabulary.find(v=>v.id===req)?.en} · 미리 보기</small>}</div>{!unlocked&&<Lock size={17}/>}</div>})}</div>}</>}
+ function renderPattern(){
+  const available=page==='lesson'
+   ?data.patterns.filter(p=>unit.newPatternIds.includes(p.id)||unit.reviewPatternIds.includes(p.id))
+   :data.patterns;
+  const pattern=available.find(p=>p.id===patternId)||available[0];
+  if(!pattern)return <Empty title="이번 단원에서는 익숙한 표현을 연습해요." text="문장 듣기와 역할 대화를 먼저 해 보세요."/>;
+  const apps=pattern.applicationIds.map(id=>data.applications.find(a=>a.id===id));
+  const index=apps.length?variant%apps.length:0;
+  const current=apps[index];
+  const savedPattern=initialContent.patterns.find(p=>p.id===pattern.id&&p.label===pattern.label);
+  const examples=(pattern.expansions||savedPattern?.expansions)?.[expansion]||[];
+  function patternPicture(example,className){
+   const image=example.imageStatus==='ready'?example:data.sentences.find(s=>s.en===example.en&&s.imageStatus==='ready')
+    ||apps.find(a=>a.en===example.en&&a.imageStatus==='ready');
+   if(image)return <Illustration key={image.id} path={image.image} alt={sayText(image.imageAlt||example.ko)} status={image.imageStatus} className={className}/>;
+   return example.emoji?<span className="pattern-example-emoji" aria-hidden="true">{example.emoji}</span>:null;
+  }
+  return <>
+   <div className="pattern-controls">
+    <select aria-label="문장 패턴" value={pattern.id} onChange={e=>{setPatternId(e.target.value);setVariant(0);stop();}}>
+     {available.map(p=><option key={p.id} value={p.id}>{p.label} · {p.meaning}</option>)}
+    </select>
+    <div className="segmented">
+     {[['horizontal','바꿔 말하기'],['vertical','길게 말하기'],['structural','다르게 말하기']].map(([id,text])=>
+      <button className={expansion===id?'active':''} aria-pressed={expansion===id} onClick={()=>{setExpansion(id);stop();}} key={id}>{text}</button>)}
+    </div>
+   </div>
+   {expansion==='horizontal'&&current?<div className="pattern-board">
+    <span className="eyebrow">작은 표현이 더 큰 문장으로</span>
+    <h2>{pattern.meaning}</h2>
+    <p className="pattern-label">{pattern.label.split(/\+|…/).map((part,i)=><span className={i?'variable':'fixed'} key={i}>{part||'새로운 말'}</span>)}</p>
+    {patternPicture(current,'pattern-illustration')}
+    <h2 className="english">{spoken(current.en)}</h2>
+    <p>{sayText(current.ko)}</p>
+    <div className="row center wrap pattern-pages">
+     <button className="outline" disabled={index===0} onClick={()=>{setVariant(index-1);stop();}} aria-label="이전 표현"><ChevronLeft size={18}/></button>
+     <span className="learning-card-counter" role="status">{index+1} / {apps.length}</span>
+     <button className="outline" disabled={apps.length<2} onClick={()=>{setVariant(index+1);stop();}}>다른 표현 <ChevronRight size={18}/></button>
+    </div>
+    {!eligibleApplication(current,state)&&<p className="fine">응용 테스트를 열려면 암기 테스트에서 관련 단어와 표현 틀을 연습해 보세요.</p>}
+   </div>:examples.length?<div className="expansion-list">
+    {examples.map((example,i)=><div key={example.en}>
+     <span className="num">{i+1}</span>
+     {patternPicture(example,'expansion-illustration')}
+     <div><strong>{spoken(example.en)}</strong><p>{sayText(example.ko)}</p></div>
+    </div>)}
+   </div>:<Empty title="이 패턴의 예문이 없어요" text="다른 패턴을 선택해 보세요."/>}
+  </>;
+ }
  function renderTest(){if(!test)return <div className="test-setup panel"><div className="round-icon"><Shapes size={30}/></div><h2>{step===7?'새로운 문장도 만들어 볼까요?':'얼마나 기억하는지 만나 볼까요?'}</h2><p>{step===7?'배운 표현을 조합해서 새 문장을 만들어요.':'선택한 범위의 전체 단어와 문장이 출제 대상이에요. 한 번에 최대 10문제를 풀어요.'}</p><div className="form-grid"><label>문제 종류<select value={testType} onChange={e=>setTestType(e.target.value)}>{[['mixed','여러 가지 골고루'],['listen','영어 듣고 뜻 찾기'],['meaning','영어 뜻 찾기'],['word-meaning','단어 뜻 찾기'],['word-speak','단어 떠올리기'],['situation','상황에 맞는 문장'],['order','단어 순서 만들기'],['blank','빈칸 채우기'],['speak','스스로 말하기'],['application','새 문장 만들기'],['dialogue','대화에 대답하기'],['listen-picture','듣고 그림 선택'],['picture-word','그림 보고 단어']].map(([v,t])=><option key={v} value={v}>{t}</option>)}</select></label><label>출제 범위<select value={testScope} onChange={e=>setTestScope(e.target.value)}><option value="unit">이번 단원</option><option value="level">Level {unit.level}까지 누적</option></select></label></div><label className="check-label"><input type="checkbox" checked={wrongOnly} onChange={e=>setWrongOnly(e.target.checked)}/> 최근에 틀린 표현만 다시</label><button className="primary" onClick={()=>startTest(step===7?{type:'application'}:{})}>가볍게 시작하기 <ArrowRight size={18}/></button><p className="fine">말하기는 녹음해서 들어보고, 정답을 확인한 뒤 스스로 평가해요. 녹음은 임시로 보관해요.</p></div>;
  if(test.done){const percent=Math.round(test.correct/test.questions.length*100);return <div className="complete panel"><div className="scene-emoji">🌼</div><span className="eyebrow">오늘도 한 뼘 자랐어요</span><h2>{test.questions.length}개 중 {test.correct}개를 해냈어요!</h2><p>{percent>=80?'배운 표현을 잘 기억했어요. 시간이 지난 뒤 다시 만나 봐요.':percent>=60?'조금 헷갈린 표현만 한 번 더 만나 볼까요?':'괜찮아요. 문장을 듣고 천천히 다시 해 봐요.'}</p><div className="result-stats"><div><b>{test.questions.filter(q=>q.scoring==='automatic').length}</b><span>자동 채점 문항</span></div><div><b>{test.questions.filter(q=>q.scoring==='self').length}</b><span>자기평가 문항</span></div></div><div className="row center"><button className="primary" onClick={()=>changeStep(8)}>복습 약속하기 <ArrowRight size={18}/></button><button className="outline" onClick={()=>nav('records')}>성장 기록에서 오답 보기</button></div></div>;}
  const q=test.questions[test.index],item=q.item;const en=sayText(item.en),tokens=en.replace(/[.!?]$/,'').split(' ');const blankIndex=tokens.length-1;return <div className="quiz panel"><div className="row between"><span className="badge">{q.scoring==='self'?'내가 평가하는 말하기':'생각하고 골라 봐요'}</span><span>{test.index+1} / {test.questions.length}</span></div><div className="progress"><i style={{width:`${test.index/test.questions.length*100}%`}}/></div><h2>{({listen:'듣고 알맞은 뜻을 찾아요',meaning:'이 말은 무슨 뜻일까요?','word-meaning':'이 단어는 무슨 뜻일까요?','word-speak':'이 뜻을 영어 단어로 말해요',situation:'이럴 때 어떻게 말할까요?',order:'말 조각을 순서대로 놓아요',blank:'빠진 말을 찾아요',speak:'뜻을 보고 영어로 말해요',application:'배운 말로 새 문장을 만들어요',dialogue:'친구의 말에 대답해요','listen-picture':'듣고 알맞은 그림을 골라요','picture-word':'그림을 보고 영어 단어를 찾아요'})[q.type]}</h2>{['listen','listen-picture'].includes(q.type)?audioButton(item.en,true):['meaning','word-meaning'].includes(q.type)?<h2 className="english">{spoken(item.en)}</h2>:q.type==='picture-word'?<img className="quiz-image" src={assetUrl(item.imageUrl)} alt="문제 그림"/>:<p className="prompt">{sayText(item.ko)}</p>}

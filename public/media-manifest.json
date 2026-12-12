@@ -13926,6 +13926,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm warm."
   },
   {
+    "targetId": "a01-3",
+    "type": "application",
+    "en": "I'm proud.",
+    "ko": "자랑스러워요.",
+    "recommendedFileName": "a01-3.webp",
+    "path": "/illustrations/applications/a01-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm proud."
+  },
+  {
+    "targetId": "a01-4",
+    "type": "application",
+    "en": "I'm surprised.",
+    "ko": "놀랐어요.",
+    "recommendedFileName": "a01-4.webp",
+    "path": "/illustrations/applications/a01-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm surprised."
+  },
+  {
+    "targetId": "a01-5",
+    "type": "application",
+    "en": "I'm worried.",
+    "ko": "걱정돼요.",
+    "recommendedFileName": "a01-5.webp",
+    "path": "/illustrations/applications/a01-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm worried."
+  },
+  {
+    "targetId": "a01-6",
+    "type": "application",
+    "en": "I'm relaxed.",
+    "ko": "마음이 편안해요.",
+    "recommendedFileName": "a01-6.webp",
+    "path": "/illustrations/applications/a01-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm relaxed."
+  },
+  {
     "targetId": "a02-1",
     "type": "application",
     "en": "I want a banana.",
@@ -13946,6 +13990,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want some milk."
+  },
+  {
+    "targetId": "a02-3",
+    "type": "application",
+    "en": "I want an orange.",
+    "ko": "오렌지를 먹고 싶어요.",
+    "recommendedFileName": "a02-3.webp",
+    "path": "/illustrations/applications/a02-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want an orange."
+  },
+  {
+    "targetId": "a02-4",
+    "type": "application",
+    "en": "I want a sandwich.",
+    "ko": "샌드위치를 먹고 싶어요.",
+    "recommendedFileName": "a02-4.webp",
+    "path": "/illustrations/applications/a02-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want a sandwich."
+  },
+  {
+    "targetId": "a02-5",
+    "type": "application",
+    "en": "I want a book.",
+    "ko": "책을 갖고 싶어요.",
+    "recommendedFileName": "a02-5.webp",
+    "path": "/illustrations/applications/a02-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want a book."
+  },
+  {
+    "targetId": "a02-6",
+    "type": "application",
+    "en": "I want a balloon.",
+    "ko": "풍선을 갖고 싶어요.",
+    "recommendedFileName": "a02-6.webp",
+    "path": "/illustrations/applications/a02-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want a balloon."
   },
   {
     "targetId": "a03-1",
@@ -13970,6 +14058,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want to eat an apple."
   },
   {
+    "targetId": "a03-3",
+    "type": "application",
+    "en": "I want to read.",
+    "ko": "책을 읽고 싶어요.",
+    "recommendedFileName": "a03-3.webp",
+    "path": "/illustrations/applications/a03-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want to read."
+  },
+  {
+    "targetId": "a03-4",
+    "type": "application",
+    "en": "I want to draw.",
+    "ko": "그림을 그리고 싶어요.",
+    "recommendedFileName": "a03-4.webp",
+    "path": "/illustrations/applications/a03-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want to draw."
+  },
+  {
+    "targetId": "a03-5",
+    "type": "application",
+    "en": "I want to sing.",
+    "ko": "노래하고 싶어요.",
+    "recommendedFileName": "a03-5.webp",
+    "path": "/illustrations/applications/a03-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want to sing."
+  },
+  {
+    "targetId": "a03-6",
+    "type": "application",
+    "en": "I want to go outside.",
+    "ko": "밖에 나가고 싶어요.",
+    "recommendedFileName": "a03-6.webp",
+    "path": "/illustrations/applications/a03-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I want to go outside."
+  },
+  {
     "targetId": "a04-1",
     "type": "application",
     "en": "I need some water.",
@@ -13990,6 +14122,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need to rest."
+  },
+  {
+    "targetId": "a04-3",
+    "type": "application",
+    "en": "I need a towel.",
+    "ko": "수건이 필요해요.",
+    "recommendedFileName": "a04-3.webp",
+    "path": "/illustrations/applications/a04-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need a towel."
+  },
+  {
+    "targetId": "a04-4",
+    "type": "application",
+    "en": "I need a spoon.",
+    "ko": "숟가락이 필요해요.",
+    "recommendedFileName": "a04-4.webp",
+    "path": "/illustrations/applications/a04-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need a spoon."
+  },
+  {
+    "targetId": "a04-5",
+    "type": "application",
+    "en": "I need to wash my hands.",
+    "ko": "손을 씻어야 해요.",
+    "recommendedFileName": "a04-5.webp",
+    "path": "/illustrations/applications/a04-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need to wash my hands."
+  },
+  {
+    "targetId": "a04-6",
+    "type": "application",
+    "en": "I need to go home.",
+    "ko": "집에 가야 해요.",
+    "recommendedFileName": "a04-6.webp",
+    "path": "/illustrations/applications/a04-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need to go home."
   },
   {
     "targetId": "a05-1",
@@ -14014,6 +14190,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Are you warm?"
   },
   {
+    "targetId": "a05-3",
+    "type": "application",
+    "en": "Are you bored?",
+    "ko": "심심하니?",
+    "recommendedFileName": "a05-3.webp",
+    "path": "/illustrations/applications/a05-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Are you bored?"
+  },
+  {
+    "targetId": "a05-4",
+    "type": "application",
+    "en": "Are you ready?",
+    "ko": "준비됐니?",
+    "recommendedFileName": "a05-4.webp",
+    "path": "/illustrations/applications/a05-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Are you ready?"
+  },
+  {
+    "targetId": "a05-5",
+    "type": "application",
+    "en": "Are you surprised?",
+    "ko": "놀랐니?",
+    "recommendedFileName": "a05-5.webp",
+    "path": "/illustrations/applications/a05-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Are you surprised?"
+  },
+  {
+    "targetId": "a05-6",
+    "type": "application",
+    "en": "Are you worried?",
+    "ko": "걱정되니?",
+    "recommendedFileName": "a05-6.webp",
+    "path": "/illustrations/applications/a05-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Are you worried?"
+  },
+  {
     "targetId": "a06-1",
     "type": "application",
     "en": "My foot hurts.",
@@ -14034,6 +14254,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My hand hurts."
+  },
+  {
+    "targetId": "a06-3",
+    "type": "application",
+    "en": "My arm hurts.",
+    "ko": "팔이 아파요.",
+    "recommendedFileName": "a06-3.webp",
+    "path": "/illustrations/applications/a06-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My arm hurts."
+  },
+  {
+    "targetId": "a06-4",
+    "type": "application",
+    "en": "My knee hurts.",
+    "ko": "무릎이 아파요.",
+    "recommendedFileName": "a06-4.webp",
+    "path": "/illustrations/applications/a06-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My knee hurts."
+  },
+  {
+    "targetId": "a06-5",
+    "type": "application",
+    "en": "My tooth hurts.",
+    "ko": "이가 아파요.",
+    "recommendedFileName": "a06-5.webp",
+    "path": "/illustrations/applications/a06-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My tooth hurts."
+  },
+  {
+    "targetId": "a06-6",
+    "type": "application",
+    "en": "My back hurts.",
+    "ko": "등이 아파요.",
+    "recommendedFileName": "a06-6.webp",
+    "path": "/illustrations/applications/a06-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My back hurts."
   },
   {
     "targetId": "a07-1",
@@ -14058,6 +14322,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My name is Lily."
   },
   {
+    "targetId": "a07-3",
+    "type": "application",
+    "en": "My name is Mina.",
+    "ko": "내 이름은 미나예요.",
+    "recommendedFileName": "a07-3.webp",
+    "path": "/illustrations/applications/a07-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My name is Mina."
+  },
+  {
+    "targetId": "a07-4",
+    "type": "application",
+    "en": "My name is Sam.",
+    "ko": "내 이름은 샘이에요.",
+    "recommendedFileName": "a07-4.webp",
+    "path": "/illustrations/applications/a07-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My name is Sam."
+  },
+  {
+    "targetId": "a07-5",
+    "type": "application",
+    "en": "My name is Emma.",
+    "ko": "내 이름은 엠마예요.",
+    "recommendedFileName": "a07-5.webp",
+    "path": "/illustrations/applications/a07-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My name is Emma."
+  },
+  {
+    "targetId": "a07-6",
+    "type": "application",
+    "en": "My name is Leo.",
+    "ko": "내 이름은 레오예요.",
+    "recommendedFileName": "a07-6.webp",
+    "path": "/illustrations/applications/a07-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My name is Leo."
+  },
+  {
     "targetId": "a08-1",
     "type": "application",
     "en": "This is my apple.",
@@ -14078,6 +14386,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This is my cup."
+  },
+  {
+    "targetId": "a08-3",
+    "type": "application",
+    "en": "This is my pencil.",
+    "ko": "이건 내 연필이에요.",
+    "recommendedFileName": "a08-3.webp",
+    "path": "/illustrations/applications/a08-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This is my pencil."
+  },
+  {
+    "targetId": "a08-4",
+    "type": "application",
+    "en": "This is my bag.",
+    "ko": "이건 내 가방이에요.",
+    "recommendedFileName": "a08-4.webp",
+    "path": "/illustrations/applications/a08-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This is my bag."
+  },
+  {
+    "targetId": "a08-5",
+    "type": "application",
+    "en": "This is my chair.",
+    "ko": "이건 내 의자예요.",
+    "recommendedFileName": "a08-5.webp",
+    "path": "/illustrations/applications/a08-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This is my chair."
+  },
+  {
+    "targetId": "a08-6",
+    "type": "application",
+    "en": "This is my dog.",
+    "ko": "이 아이는 내 강아지예요.",
+    "recommendedFileName": "a08-6.webp",
+    "path": "/illustrations/applications/a08-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This is my dog."
   },
   {
     "targetId": "a09-1",
@@ -14102,6 +14454,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: He is tired."
   },
   {
+    "targetId": "a09-3",
+    "type": "application",
+    "en": "He is my grandpa.",
+    "ko": "이분은 우리 할아버지예요.",
+    "recommendedFileName": "a09-3.webp",
+    "path": "/illustrations/applications/a09-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: He is my grandpa."
+  },
+  {
+    "targetId": "a09-4",
+    "type": "application",
+    "en": "She is my teacher.",
+    "ko": "이분은 우리 선생님이에요.",
+    "recommendedFileName": "a09-4.webp",
+    "path": "/illustrations/applications/a09-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: She is my teacher."
+  },
+  {
+    "targetId": "a09-5",
+    "type": "application",
+    "en": "He is my friend.",
+    "ko": "이 아이는 내 친구예요.",
+    "recommendedFileName": "a09-5.webp",
+    "path": "/illustrations/applications/a09-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: He is my friend."
+  },
+  {
+    "targetId": "a09-6",
+    "type": "application",
+    "en": "She is kind.",
+    "ko": "그 아이는 친절해요.",
+    "recommendedFileName": "a09-6.webp",
+    "path": "/illustrations/applications/a09-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: She is kind."
+  },
+  {
     "targetId": "a10-1",
     "type": "application",
     "en": "I like bananas.",
@@ -14122,6 +14518,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I like water."
+  },
+  {
+    "targetId": "a10-3",
+    "type": "application",
+    "en": "I like grapes.",
+    "ko": "포도를 좋아해요.",
+    "recommendedFileName": "a10-3.webp",
+    "path": "/illustrations/applications/a10-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I like grapes."
+  },
+  {
+    "targetId": "a10-4",
+    "type": "application",
+    "en": "I like soup.",
+    "ko": "수프를 좋아해요.",
+    "recommendedFileName": "a10-4.webp",
+    "path": "/illustrations/applications/a10-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I like soup."
+  },
+  {
+    "targetId": "a10-5",
+    "type": "application",
+    "en": "I like this game.",
+    "ko": "이 게임을 좋아해요.",
+    "recommendedFileName": "a10-5.webp",
+    "path": "/illustrations/applications/a10-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I like this game."
+  },
+  {
+    "targetId": "a10-6",
+    "type": "application",
+    "en": "I like dogs.",
+    "ko": "강아지를 좋아해요.",
+    "recommendedFileName": "a10-6.webp",
+    "path": "/illustrations/applications/a10-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I like dogs."
   },
   {
     "targetId": "a11-1",
@@ -14146,6 +14586,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I love this song."
   },
   {
+    "targetId": "a11-3",
+    "type": "application",
+    "en": "I love my dad.",
+    "ko": "나는 아빠를 사랑해요.",
+    "recommendedFileName": "a11-3.webp",
+    "path": "/illustrations/applications/a11-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I love my dad."
+  },
+  {
+    "targetId": "a11-4",
+    "type": "application",
+    "en": "I love stories.",
+    "ko": "나는 이야기를 정말 좋아해요.",
+    "recommendedFileName": "a11-4.webp",
+    "path": "/illustrations/applications/a11-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I love stories."
+  },
+  {
+    "targetId": "a11-5",
+    "type": "application",
+    "en": "I love this book.",
+    "ko": "나는 이 책을 정말 좋아해요.",
+    "recommendedFileName": "a11-5.webp",
+    "path": "/illustrations/applications/a11-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I love this book."
+  },
+  {
+    "targetId": "a11-6",
+    "type": "application",
+    "en": "I love the beach.",
+    "ko": "나는 바닷가를 정말 좋아해요.",
+    "recommendedFileName": "a11-6.webp",
+    "path": "/illustrations/applications/a11-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I love the beach."
+  },
+  {
     "targetId": "a12-1",
     "type": "application",
     "en": "I have a cup.",
@@ -14166,6 +14650,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I have a book."
+  },
+  {
+    "targetId": "a12-3",
+    "type": "application",
+    "en": "I have a pencil.",
+    "ko": "연필이 있어요.",
+    "recommendedFileName": "a12-3.webp",
+    "path": "/illustrations/applications/a12-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I have a pencil."
+  },
+  {
+    "targetId": "a12-4",
+    "type": "application",
+    "en": "I have a red hat.",
+    "ko": "빨간 모자가 있어요.",
+    "recommendedFileName": "a12-4.webp",
+    "path": "/illustrations/applications/a12-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I have a red hat."
+  },
+  {
+    "targetId": "a12-5",
+    "type": "application",
+    "en": "I have some bread.",
+    "ko": "빵이 좀 있어요.",
+    "recommendedFileName": "a12-5.webp",
+    "path": "/illustrations/applications/a12-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I have some bread."
+  },
+  {
+    "targetId": "a12-6",
+    "type": "application",
+    "en": "I have a toy car.",
+    "ko": "장난감 자동차가 있어요.",
+    "recommendedFileName": "a12-6.webp",
+    "path": "/illustrations/applications/a12-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I have a toy car."
   },
   {
     "targetId": "a13-1",
@@ -14190,6 +14718,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What is your favorite color?"
   },
   {
+    "targetId": "a13-3",
+    "type": "application",
+    "en": "What is that?",
+    "ko": "저건 무엇이니?",
+    "recommendedFileName": "a13-3.webp",
+    "path": "/illustrations/applications/a13-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What is that?"
+  },
+  {
+    "targetId": "a13-4",
+    "type": "application",
+    "en": "What is in the box?",
+    "ko": "상자 안에 뭐가 있니?",
+    "recommendedFileName": "a13-4.webp",
+    "path": "/illustrations/applications/a13-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What is in the box?"
+  },
+  {
+    "targetId": "a13-5",
+    "type": "application",
+    "en": "What is on the table?",
+    "ko": "탁자 위에 뭐가 있니?",
+    "recommendedFileName": "a13-5.webp",
+    "path": "/illustrations/applications/a13-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What is on the table?"
+  },
+  {
+    "targetId": "a13-6",
+    "type": "application",
+    "en": "What is your favorite animal?",
+    "ko": "가장 좋아하는 동물은 뭐니?",
+    "recommendedFileName": "a13-6.webp",
+    "path": "/illustrations/applications/a13-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What is your favorite animal?"
+  },
+  {
     "targetId": "a14-1",
     "type": "application",
     "en": "I eat an apple.",
@@ -14210,6 +14782,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I drink milk."
+  },
+  {
+    "targetId": "a14-3",
+    "type": "application",
+    "en": "I brush my hair.",
+    "ko": "머리를 빗어요.",
+    "recommendedFileName": "a14-3.webp",
+    "path": "/illustrations/applications/a14-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I brush my hair."
+  },
+  {
+    "targetId": "a14-4",
+    "type": "application",
+    "en": "I feed my dog.",
+    "ko": "강아지에게 밥을 줘요.",
+    "recommendedFileName": "a14-4.webp",
+    "path": "/illustrations/applications/a14-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I feed my dog."
+  },
+  {
+    "targetId": "a14-5",
+    "type": "application",
+    "en": "I close the door.",
+    "ko": "문을 닫아요.",
+    "recommendedFileName": "a14-5.webp",
+    "path": "/illustrations/applications/a14-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I close the door."
+  },
+  {
+    "targetId": "a14-6",
+    "type": "application",
+    "en": "I carry my bag.",
+    "ko": "가방을 들고 가요.",
+    "recommendedFileName": "a14-6.webp",
+    "path": "/illustrations/applications/a14-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I carry my bag."
   },
   {
     "targetId": "a15-1",
@@ -14234,6 +14850,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I don't eat meat."
   },
   {
+    "targetId": "a15-3",
+    "type": "application",
+    "en": "I don't drink coffee.",
+    "ko": "커피를 마시지 않아요.",
+    "recommendedFileName": "a15-3.webp",
+    "path": "/illustrations/applications/a15-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I don't drink coffee."
+  },
+  {
+    "targetId": "a15-4",
+    "type": "application",
+    "en": "I don't play soccer.",
+    "ko": "축구를 하지 않아요.",
+    "recommendedFileName": "a15-4.webp",
+    "path": "/illustrations/applications/a15-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I don't play soccer."
+  },
+  {
+    "targetId": "a15-5",
+    "type": "application",
+    "en": "I don't wear shoes inside.",
+    "ko": "실내에서는 신발을 신지 않아요.",
+    "recommendedFileName": "a15-5.webp",
+    "path": "/illustrations/applications/a15-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I don't wear shoes inside."
+  },
+  {
+    "targetId": "a15-6",
+    "type": "application",
+    "en": "I don't like loud music.",
+    "ko": "시끄러운 음악을 좋아하지 않아요.",
+    "recommendedFileName": "a15-6.webp",
+    "path": "/illustrations/applications/a15-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I don't like loud music."
+  },
+  {
     "targetId": "a16-1",
     "type": "application",
     "en": "Do you like apples?",
@@ -14254,6 +14914,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Do you drink milk?"
+  },
+  {
+    "targetId": "a16-3",
+    "type": "application",
+    "en": "Do you eat breakfast?",
+    "ko": "아침을 먹니?",
+    "recommendedFileName": "a16-3.webp",
+    "path": "/illustrations/applications/a16-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Do you eat breakfast?"
+  },
+  {
+    "targetId": "a16-4",
+    "type": "application",
+    "en": "Do you read at night?",
+    "ko": "밤에 책을 읽니?",
+    "recommendedFileName": "a16-4.webp",
+    "path": "/illustrations/applications/a16-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Do you read at night?"
+  },
+  {
+    "targetId": "a16-5",
+    "type": "application",
+    "en": "Do you play soccer?",
+    "ko": "축구를 하니?",
+    "recommendedFileName": "a16-5.webp",
+    "path": "/illustrations/applications/a16-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Do you play soccer?"
+  },
+  {
+    "targetId": "a16-6",
+    "type": "application",
+    "en": "Do you walk to school?",
+    "ko": "학교에 걸어가니?",
+    "recommendedFileName": "a16-6.webp",
+    "path": "/illustrations/applications/a16-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Do you walk to school?"
   },
   {
     "targetId": "a17-1",
@@ -14278,6 +14982,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Open the book, please."
   },
   {
+    "targetId": "a17-3",
+    "type": "application",
+    "en": "Pass me the cup, please.",
+    "ko": "컵을 건네주세요.",
+    "recommendedFileName": "a17-3.webp",
+    "path": "/illustrations/applications/a17-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Pass me the cup, please."
+  },
+  {
+    "targetId": "a17-4",
+    "type": "application",
+    "en": "Put the book here, please.",
+    "ko": "책을 여기에 놓아 주세요.",
+    "recommendedFileName": "a17-4.webp",
+    "path": "/illustrations/applications/a17-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Put the book here, please."
+  },
+  {
+    "targetId": "a17-5",
+    "type": "application",
+    "en": "Speak slowly, please.",
+    "ko": "천천히 말해 주세요.",
+    "recommendedFileName": "a17-5.webp",
+    "path": "/illustrations/applications/a17-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Speak slowly, please."
+  },
+  {
+    "targetId": "a17-6",
+    "type": "application",
+    "en": "Open the window, please.",
+    "ko": "창문을 열어 주세요.",
+    "recommendedFileName": "a17-6.webp",
+    "path": "/illustrations/applications/a17-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Open the window, please."
+  },
+  {
     "targetId": "a18-1",
     "type": "application",
     "en": "Let's read.",
@@ -14298,6 +15046,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Let's drink some water."
+  },
+  {
+    "targetId": "a18-3",
+    "type": "application",
+    "en": "Let's make a cake.",
+    "ko": "케이크를 만들자.",
+    "recommendedFileName": "a18-3.webp",
+    "path": "/illustrations/applications/a18-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Let's make a cake."
+  },
+  {
+    "targetId": "a18-4",
+    "type": "application",
+    "en": "Let's open the box.",
+    "ko": "상자를 열어 보자.",
+    "recommendedFileName": "a18-4.webp",
+    "path": "/illustrations/applications/a18-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Let's open the box."
+  },
+  {
+    "targetId": "a18-5",
+    "type": "application",
+    "en": "Let's go home.",
+    "ko": "집에 가자.",
+    "recommendedFileName": "a18-5.webp",
+    "path": "/illustrations/applications/a18-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Let's go home."
+  },
+  {
+    "targetId": "a18-6",
+    "type": "application",
+    "en": "Let's feed the ducks.",
+    "ko": "오리에게 먹이를 주자.",
+    "recommendedFileName": "a18-6.webp",
+    "path": "/illustrations/applications/a18-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Let's feed the ducks."
   },
   {
     "targetId": "a19-1",
@@ -14322,6 +15114,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It's time to wash your hands."
   },
   {
+    "targetId": "a19-3",
+    "type": "application",
+    "en": "It's time to read.",
+    "ko": "책을 읽을 시간이야.",
+    "recommendedFileName": "a19-3.webp",
+    "path": "/illustrations/applications/a19-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It's time to read."
+  },
+  {
+    "targetId": "a19-4",
+    "type": "application",
+    "en": "It's time to get dressed.",
+    "ko": "옷을 입을 시간이야.",
+    "recommendedFileName": "a19-4.webp",
+    "path": "/illustrations/applications/a19-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It's time to get dressed."
+  },
+  {
+    "targetId": "a19-5",
+    "type": "application",
+    "en": "It's time to go home.",
+    "ko": "집에 갈 시간이야.",
+    "recommendedFileName": "a19-5.webp",
+    "path": "/illustrations/applications/a19-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It's time to go home."
+  },
+  {
+    "targetId": "a19-6",
+    "type": "application",
+    "en": "It's time to stop playing.",
+    "ko": "놀이를 그만할 시간이야.",
+    "recommendedFileName": "a19-6.webp",
+    "path": "/illustrations/applications/a19-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It's time to stop playing."
+  },
+  {
     "targetId": "a20-1",
     "type": "application",
     "en": "That is a tree.",
@@ -14342,6 +15178,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: That is a flower."
+  },
+  {
+    "targetId": "a20-3",
+    "type": "application",
+    "en": "That is a bird.",
+    "ko": "저것은 새예요.",
+    "recommendedFileName": "a20-3.webp",
+    "path": "/illustrations/applications/a20-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: That is a bird."
+  },
+  {
+    "targetId": "a20-4",
+    "type": "application",
+    "en": "That is a train.",
+    "ko": "저것은 기차예요.",
+    "recommendedFileName": "a20-4.webp",
+    "path": "/illustrations/applications/a20-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: That is a train."
+  },
+  {
+    "targetId": "a20-5",
+    "type": "application",
+    "en": "That is a duck.",
+    "ko": "저것은 오리예요.",
+    "recommendedFileName": "a20-5.webp",
+    "path": "/illustrations/applications/a20-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: That is a duck."
+  },
+  {
+    "targetId": "a20-6",
+    "type": "application",
+    "en": "That is a kite.",
+    "ko": "저것은 연이에요.",
+    "recommendedFileName": "a20-6.webp",
+    "path": "/illustrations/applications/a20-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: That is a kite."
   },
   {
     "targetId": "a21-1",
@@ -14366,6 +15246,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It's cold."
   },
   {
+    "targetId": "a21-3",
+    "type": "application",
+    "en": "It's round.",
+    "ko": "둥글어요.",
+    "recommendedFileName": "a21-3.webp",
+    "path": "/illustrations/applications/a21-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It's round."
+  },
+  {
+    "targetId": "a21-4",
+    "type": "application",
+    "en": "It's soft.",
+    "ko": "부드러워요.",
+    "recommendedFileName": "a21-4.webp",
+    "path": "/illustrations/applications/a21-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It's soft."
+  },
+  {
+    "targetId": "a21-5",
+    "type": "application",
+    "en": "It's heavy.",
+    "ko": "무거워요.",
+    "recommendedFileName": "a21-5.webp",
+    "path": "/illustrations/applications/a21-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It's heavy."
+  },
+  {
+    "targetId": "a21-6",
+    "type": "application",
+    "en": "It's yellow.",
+    "ko": "노란색이에요.",
+    "recommendedFileName": "a21-6.webp",
+    "path": "/illustrations/applications/a21-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It's yellow."
+  },
+  {
     "targetId": "a22-1",
     "type": "application",
     "en": "These are apples.",
@@ -14386,6 +15310,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Those are books."
+  },
+  {
+    "targetId": "a22-3",
+    "type": "application",
+    "en": "These are my pencils.",
+    "ko": "이것들은 내 연필이에요.",
+    "recommendedFileName": "a22-3.webp",
+    "path": "/illustrations/applications/a22-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: These are my pencils."
+  },
+  {
+    "targetId": "a22-4",
+    "type": "application",
+    "en": "These are carrots.",
+    "ko": "이것들은 당근이에요.",
+    "recommendedFileName": "a22-4.webp",
+    "path": "/illustrations/applications/a22-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: These are carrots."
+  },
+  {
+    "targetId": "a22-5",
+    "type": "application",
+    "en": "Those are ducks.",
+    "ko": "저것들은 오리예요.",
+    "recommendedFileName": "a22-5.webp",
+    "path": "/illustrations/applications/a22-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Those are ducks."
+  },
+  {
+    "targetId": "a22-6",
+    "type": "application",
+    "en": "Those are chairs.",
+    "ko": "저것들은 의자예요.",
+    "recommendedFileName": "a22-6.webp",
+    "path": "/illustrations/applications/a22-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Those are chairs."
   },
   {
     "targetId": "a23-1",
@@ -14410,6 +15378,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: How many cats are there?"
   },
   {
+    "targetId": "a23-3",
+    "type": "application",
+    "en": "How many pencils do you have?",
+    "ko": "연필이 몇 자루 있니?",
+    "recommendedFileName": "a23-3.webp",
+    "path": "/illustrations/applications/a23-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: How many pencils do you have?"
+  },
+  {
+    "targetId": "a23-4",
+    "type": "application",
+    "en": "How many birds can you see?",
+    "ko": "새가 몇 마리 보이니?",
+    "recommendedFileName": "a23-4.webp",
+    "path": "/illustrations/applications/a23-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: How many birds can you see?"
+  },
+  {
+    "targetId": "a23-5",
+    "type": "application",
+    "en": "How many cups are on the table?",
+    "ko": "탁자 위에 컵이 몇 개 있니?",
+    "recommendedFileName": "a23-5.webp",
+    "path": "/illustrations/applications/a23-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: How many cups are on the table?"
+  },
+  {
+    "targetId": "a23-6",
+    "type": "application",
+    "en": "How many legs does it have?",
+    "ko": "다리가 몇 개니?",
+    "recommendedFileName": "a23-6.webp",
+    "path": "/illustrations/applications/a23-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: How many legs does it have?"
+  },
+  {
     "targetId": "a24-1",
     "type": "application",
     "en": "There is a cat on the bed.",
@@ -14430,6 +15442,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: There are three apples."
+  },
+  {
+    "targetId": "a24-3",
+    "type": "application",
+    "en": "There is a dog by the door.",
+    "ko": "문 옆에 강아지가 있어요.",
+    "recommendedFileName": "a24-3.webp",
+    "path": "/illustrations/applications/a24-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: There is a dog by the door."
+  },
+  {
+    "targetId": "a24-4",
+    "type": "application",
+    "en": "There is an orange in the bag.",
+    "ko": "가방 안에 오렌지가 있어요.",
+    "recommendedFileName": "a24-4.webp",
+    "path": "/illustrations/applications/a24-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: There is an orange in the bag."
+  },
+  {
+    "targetId": "a24-5",
+    "type": "application",
+    "en": "There are two ducks in the pond.",
+    "ko": "연못에 오리 두 마리가 있어요.",
+    "recommendedFileName": "a24-5.webp",
+    "path": "/illustrations/applications/a24-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: There are two ducks in the pond."
+  },
+  {
+    "targetId": "a24-6",
+    "type": "application",
+    "en": "There are four cups on the table.",
+    "ko": "탁자 위에 컵 네 개가 있어요.",
+    "recommendedFileName": "a24-6.webp",
+    "path": "/illustrations/applications/a24-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: There are four cups on the table."
   },
   {
     "targetId": "a25-1",
@@ -14454,6 +15510,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Where are my shoes?"
   },
   {
+    "targetId": "a25-3",
+    "type": "application",
+    "en": "Where is my hat?",
+    "ko": "내 모자는 어디에 있니?",
+    "recommendedFileName": "a25-3.webp",
+    "path": "/illustrations/applications/a25-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Where is my hat?"
+  },
+  {
+    "targetId": "a25-4",
+    "type": "application",
+    "en": "Where is the ball?",
+    "ko": "공은 어디에 있니?",
+    "recommendedFileName": "a25-4.webp",
+    "path": "/illustrations/applications/a25-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Where is the ball?"
+  },
+  {
+    "targetId": "a25-5",
+    "type": "application",
+    "en": "Where are my pencils?",
+    "ko": "내 연필들은 어디에 있니?",
+    "recommendedFileName": "a25-5.webp",
+    "path": "/illustrations/applications/a25-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Where are my pencils?"
+  },
+  {
+    "targetId": "a25-6",
+    "type": "application",
+    "en": "Where are the books?",
+    "ko": "책들은 어디에 있니?",
+    "recommendedFileName": "a25-6.webp",
+    "path": "/illustrations/applications/a25-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Where are the books?"
+  },
+  {
     "targetId": "a26-1",
     "type": "application",
     "en": "The book is on the table.",
@@ -14474,6 +15574,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The ball is in the box."
+  },
+  {
+    "targetId": "a26-3",
+    "type": "application",
+    "en": "The bag is under the chair.",
+    "ko": "가방이 의자 아래에 있어요.",
+    "recommendedFileName": "a26-3.webp",
+    "path": "/illustrations/applications/a26-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The bag is under the chair."
+  },
+  {
+    "targetId": "a26-4",
+    "type": "application",
+    "en": "The cup is next to the plate.",
+    "ko": "컵이 접시 옆에 있어요.",
+    "recommendedFileName": "a26-4.webp",
+    "path": "/illustrations/applications/a26-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The cup is next to the plate."
+  },
+  {
+    "targetId": "a26-5",
+    "type": "application",
+    "en": "The shoes are by the door.",
+    "ko": "신발이 문 옆에 있어요.",
+    "recommendedFileName": "a26-5.webp",
+    "path": "/illustrations/applications/a26-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The shoes are by the door."
+  },
+  {
+    "targetId": "a26-6",
+    "type": "application",
+    "en": "The toy is behind the chair.",
+    "ko": "장난감이 의자 뒤에 있어요.",
+    "recommendedFileName": "a26-6.webp",
+    "path": "/illustrations/applications/a26-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: The toy is behind the chair."
   },
   {
     "targetId": "a27-1",
@@ -14498,6 +15642,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It has four legs."
   },
   {
+    "targetId": "a27-3",
+    "type": "application",
+    "en": "She has a pink hat.",
+    "ko": "그 아이는 분홍색 모자가 있어요.",
+    "recommendedFileName": "a27-3.webp",
+    "path": "/illustrations/applications/a27-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: She has a pink hat."
+  },
+  {
+    "targetId": "a27-4",
+    "type": "application",
+    "en": "He has two pencils.",
+    "ko": "그 아이는 연필이 두 자루 있어요.",
+    "recommendedFileName": "a27-4.webp",
+    "path": "/illustrations/applications/a27-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: He has two pencils."
+  },
+  {
+    "targetId": "a27-5",
+    "type": "application",
+    "en": "It has a long tail.",
+    "ko": "꼬리가 길어요.",
+    "recommendedFileName": "a27-5.webp",
+    "path": "/illustrations/applications/a27-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It has a long tail."
+  },
+  {
+    "targetId": "a27-6",
+    "type": "application",
+    "en": "It has two wings.",
+    "ko": "날개가 두 개 있어요.",
+    "recommendedFileName": "a27-6.webp",
+    "path": "/illustrations/applications/a27-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: It has two wings."
+  },
+  {
     "targetId": "a28-1",
     "type": "application",
     "en": "What color is your bag?",
@@ -14518,6 +15706,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What color is the ball?"
+  },
+  {
+    "targetId": "a28-3",
+    "type": "application",
+    "en": "What color is your hat?",
+    "ko": "네 모자는 무슨 색이니?",
+    "recommendedFileName": "a28-3.webp",
+    "path": "/illustrations/applications/a28-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What color is your hat?"
+  },
+  {
+    "targetId": "a28-4",
+    "type": "application",
+    "en": "What color is the flower?",
+    "ko": "꽃은 무슨 색이니?",
+    "recommendedFileName": "a28-4.webp",
+    "path": "/illustrations/applications/a28-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What color is the flower?"
+  },
+  {
+    "targetId": "a28-5",
+    "type": "application",
+    "en": "What color is the car?",
+    "ko": "자동차는 무슨 색이니?",
+    "recommendedFileName": "a28-5.webp",
+    "path": "/illustrations/applications/a28-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What color is the car?"
+  },
+  {
+    "targetId": "a28-6",
+    "type": "application",
+    "en": "What color is this pencil?",
+    "ko": "이 연필은 무슨 색이니?",
+    "recommendedFileName": "a28-6.webp",
+    "path": "/illustrations/applications/a28-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What color is this pencil?"
   },
   {
     "targetId": "a29-1",
@@ -14542,6 +15774,83 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I can draw a rabbit."
   },
   {
+    "targetId": "a29-3",
+    "type": "application",
+    "en": "I can run.",
+    "ko": "달릴 수 있어요.",
+    "recommendedFileName": "a29-3.webp",
+    "path": "/illustrations/applications/a29-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I can run."
+  },
+  {
+    "targetId": "a29-4",
+    "type": "application",
+    "en": "I can swim.",
+    "ko": "수영할 수 있어요.",
+    "recommendedFileName": "a29-4.webp",
+    "path": "/illustrations/applications/a29-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I can swim."
+  },
+  {
+    "targetId": "a29-5",
+    "type": "application",
+    "en": "I can draw.",
+    "ko": "그림을 그릴 수 있어요.",
+    "recommendedFileName": "a29-5.webp",
+    "path": "/illustrations/applications/a29-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I can draw."
+  },
+  {
+    "targetId": "a29-6",
+    "type": "application",
+    "en": "I can dance.",
+    "ko": "춤을 출 수 있어요.",
+    "recommendedFileName": "a29-6.webp",
+    "path": "/illustrations/applications/a29-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I can dance."
+  },
+  {
+    "targetId": "a29-7",
+    "type": "application",
+    "en": "I can read.",
+    "ko": "책을 읽을 수 있어요.",
+    "recommendedFileName": "a29-7.webp",
+    "path": "/illustrations/applications/a29-7.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I can read."
+  },
+  {
+    "targetId": "a29-8",
+    "type": "application",
+    "en": "I can write.",
+    "ko": "글을 쓸 수 있어요.",
+    "recommendedFileName": "a29-8.webp",
+    "path": "/illustrations/applications/a29-8.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I can write."
+  },
+  {
+    "targetId": "a29-9",
+    "type": "application",
+    "en": "I can ride a bike.",
+    "ko": "자전거를 탈 수 있어요.",
+    "recommendedFileName": "a29-9.webp",
+    "path": "/illustrations/applications/a29-9.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I can ride a bike."
+  },
+  {
     "targetId": "a30-1",
     "type": "application",
     "en": "I can't reach the book.",
@@ -14562,6 +15871,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I can't find my hat."
+  },
+  {
+    "targetId": "a30-3",
+    "type": "application",
+    "en": "I can't lift this box.",
+    "ko": "이 상자를 들어 올릴 수 없어요.",
+    "recommendedFileName": "a30-3.webp",
+    "path": "/illustrations/applications/a30-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I can't lift this box."
+  },
+  {
+    "targetId": "a30-4",
+    "type": "application",
+    "en": "I can't tie my shoes yet.",
+    "ko": "아직 신발 끈을 묶지 못해요.",
+    "recommendedFileName": "a30-4.webp",
+    "path": "/illustrations/applications/a30-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I can't tie my shoes yet."
+  },
+  {
+    "targetId": "a30-5",
+    "type": "application",
+    "en": "I can't open this bottle.",
+    "ko": "이 병을 열 수 없어요.",
+    "recommendedFileName": "a30-5.webp",
+    "path": "/illustrations/applications/a30-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I can't open this bottle."
+  },
+  {
+    "targetId": "a30-6",
+    "type": "application",
+    "en": "I can't hear you.",
+    "ko": "네 말이 들리지 않아요.",
+    "recommendedFileName": "a30-6.webp",
+    "path": "/illustrations/applications/a30-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I can't hear you."
   },
   {
     "targetId": "a31-1",
@@ -14586,6 +15939,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Can you open the door?"
   },
   {
+    "targetId": "a31-3",
+    "type": "application",
+    "en": "Can you dance?",
+    "ko": "춤을 출 수 있니?",
+    "recommendedFileName": "a31-3.webp",
+    "path": "/illustrations/applications/a31-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Can you dance?"
+  },
+  {
+    "targetId": "a31-4",
+    "type": "application",
+    "en": "Can you ride a bike?",
+    "ko": "자전거를 탈 수 있니?",
+    "recommendedFileName": "a31-4.webp",
+    "path": "/illustrations/applications/a31-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Can you ride a bike?"
+  },
+  {
+    "targetId": "a31-5",
+    "type": "application",
+    "en": "Can you catch the ball?",
+    "ko": "공을 잡을 수 있니?",
+    "recommendedFileName": "a31-5.webp",
+    "path": "/illustrations/applications/a31-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Can you catch the ball?"
+  },
+  {
+    "targetId": "a31-6",
+    "type": "application",
+    "en": "Can you read this word?",
+    "ko": "이 단어를 읽을 수 있니?",
+    "recommendedFileName": "a31-6.webp",
+    "path": "/illustrations/applications/a31-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Can you read this word?"
+  },
+  {
     "targetId": "a32-1",
     "type": "application",
     "en": "I'm drinking water.",
@@ -14606,6 +16003,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm eating an apple."
+  },
+  {
+    "targetId": "a32-3",
+    "type": "application",
+    "en": "I'm drawing a flower.",
+    "ko": "꽃을 그리고 있어요.",
+    "recommendedFileName": "a32-3.webp",
+    "path": "/illustrations/applications/a32-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm drawing a flower."
+  },
+  {
+    "targetId": "a32-4",
+    "type": "application",
+    "en": "I'm washing my hands.",
+    "ko": "손을 씻고 있어요.",
+    "recommendedFileName": "a32-4.webp",
+    "path": "/illustrations/applications/a32-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm washing my hands."
+  },
+  {
+    "targetId": "a32-5",
+    "type": "application",
+    "en": "I'm running with Dad.",
+    "ko": "아빠와 달리고 있어요.",
+    "recommendedFileName": "a32-5.webp",
+    "path": "/illustrations/applications/a32-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm running with Dad."
+  },
+  {
+    "targetId": "a32-6",
+    "type": "application",
+    "en": "I'm playing with my dog.",
+    "ko": "강아지와 놀고 있어요.",
+    "recommendedFileName": "a32-6.webp",
+    "path": "/illustrations/applications/a32-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm playing with my dog."
   },
   {
     "targetId": "a33-1",
@@ -14630,6 +16071,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: He is swimming."
   },
   {
+    "targetId": "a33-3",
+    "type": "application",
+    "en": "She is dancing.",
+    "ko": "그 아이는 춤을 추고 있어요.",
+    "recommendedFileName": "a33-3.webp",
+    "path": "/illustrations/applications/a33-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: She is dancing."
+  },
+  {
+    "targetId": "a33-4",
+    "type": "application",
+    "en": "He is riding a bike.",
+    "ko": "그 아이는 자전거를 타고 있어요.",
+    "recommendedFileName": "a33-4.webp",
+    "path": "/illustrations/applications/a33-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: He is riding a bike."
+  },
+  {
+    "targetId": "a33-5",
+    "type": "application",
+    "en": "She is washing her hands.",
+    "ko": "그 아이는 손을 씻고 있어요.",
+    "recommendedFileName": "a33-5.webp",
+    "path": "/illustrations/applications/a33-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: She is washing her hands."
+  },
+  {
+    "targetId": "a33-6",
+    "type": "application",
+    "en": "He is eating lunch.",
+    "ko": "그 아이는 점심을 먹고 있어요.",
+    "recommendedFileName": "a33-6.webp",
+    "path": "/illustrations/applications/a33-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: He is eating lunch."
+  },
+  {
     "targetId": "a34-1",
     "type": "application",
     "en": "I like singing.",
@@ -14650,6 +16135,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I like reading books."
+  },
+  {
+    "targetId": "a34-3",
+    "type": "application",
+    "en": "I like swimming.",
+    "ko": "수영하는 걸 좋아해요.",
+    "recommendedFileName": "a34-3.webp",
+    "path": "/illustrations/applications/a34-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I like swimming."
+  },
+  {
+    "targetId": "a34-4",
+    "type": "application",
+    "en": "I like dancing.",
+    "ko": "춤추는 걸 좋아해요.",
+    "recommendedFileName": "a34-4.webp",
+    "path": "/illustrations/applications/a34-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I like dancing."
+  },
+  {
+    "targetId": "a34-5",
+    "type": "application",
+    "en": "I like making cards.",
+    "ko": "카드 만드는 걸 좋아해요.",
+    "recommendedFileName": "a34-5.webp",
+    "path": "/illustrations/applications/a34-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I like making cards."
+  },
+  {
+    "targetId": "a34-6",
+    "type": "application",
+    "en": "I like playing outside.",
+    "ko": "밖에서 노는 걸 좋아해요.",
+    "recommendedFileName": "a34-6.webp",
+    "path": "/illustrations/applications/a34-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I like playing outside."
   },
   {
     "targetId": "a35-1",
@@ -14674,6 +16203,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What are you doing at home?"
   },
   {
+    "targetId": "a35-3",
+    "type": "application",
+    "en": "What is she doing?",
+    "ko": "그 아이는 뭐 하고 있니?",
+    "recommendedFileName": "a35-3.webp",
+    "path": "/illustrations/applications/a35-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What is she doing?"
+  },
+  {
+    "targetId": "a35-4",
+    "type": "application",
+    "en": "What is he doing?",
+    "ko": "그 아이는 뭐 하고 있니?",
+    "recommendedFileName": "a35-4.webp",
+    "path": "/illustrations/applications/a35-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What is he doing?"
+  },
+  {
+    "targetId": "a35-5",
+    "type": "application",
+    "en": "What are they doing?",
+    "ko": "그 아이들은 뭐 하고 있니?",
+    "recommendedFileName": "a35-5.webp",
+    "path": "/illustrations/applications/a35-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What are they doing?"
+  },
+  {
+    "targetId": "a35-6",
+    "type": "application",
+    "en": "What are you doing in the kitchen?",
+    "ko": "부엌에서 뭐 하고 있니?",
+    "recommendedFileName": "a35-6.webp",
+    "path": "/illustrations/applications/a35-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What are you doing in the kitchen?"
+  },
+  {
     "targetId": "a36-1",
     "type": "application",
     "en": "Can I open the door?",
@@ -14694,6 +16267,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Can I read this book?"
+  },
+  {
+    "targetId": "a36-3",
+    "type": "application",
+    "en": "Can I play with you?",
+    "ko": "같이 놀아도 될까요?",
+    "recommendedFileName": "a36-3.webp",
+    "path": "/illustrations/applications/a36-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Can I play with you?"
+  },
+  {
+    "targetId": "a36-4",
+    "type": "application",
+    "en": "Can I use this pencil?",
+    "ko": "이 연필을 써도 될까요?",
+    "recommendedFileName": "a36-4.webp",
+    "path": "/illustrations/applications/a36-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Can I use this pencil?"
+  },
+  {
+    "targetId": "a36-5",
+    "type": "application",
+    "en": "Can I go outside?",
+    "ko": "밖에 나가도 될까요?",
+    "recommendedFileName": "a36-5.webp",
+    "path": "/illustrations/applications/a36-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Can I go outside?"
+  },
+  {
+    "targetId": "a36-6",
+    "type": "application",
+    "en": "Can I borrow your book?",
+    "ko": "네 책을 빌려도 될까?",
+    "recommendedFileName": "a36-6.webp",
+    "path": "/illustrations/applications/a36-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Can I borrow your book?"
   },
   {
     "targetId": "a37-1",
@@ -14718,6 +16335,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Can I have some bread?"
   },
   {
+    "targetId": "a37-3",
+    "type": "application",
+    "en": "Can I have a spoon?",
+    "ko": "숟가락을 주실 수 있나요?",
+    "recommendedFileName": "a37-3.webp",
+    "path": "/illustrations/applications/a37-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Can I have a spoon?"
+  },
+  {
+    "targetId": "a37-4",
+    "type": "application",
+    "en": "Can I have some soup?",
+    "ko": "수프를 좀 주실 수 있나요?",
+    "recommendedFileName": "a37-4.webp",
+    "path": "/illustrations/applications/a37-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Can I have some soup?"
+  },
+  {
+    "targetId": "a37-5",
+    "type": "application",
+    "en": "Can I have a cookie?",
+    "ko": "쿠키 하나 주실 수 있나요?",
+    "recommendedFileName": "a37-5.webp",
+    "path": "/illustrations/applications/a37-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Can I have a cookie?"
+  },
+  {
+    "targetId": "a37-6",
+    "type": "application",
+    "en": "Can I have two oranges?",
+    "ko": "오렌지 두 개 주실 수 있나요?",
+    "recommendedFileName": "a37-6.webp",
+    "path": "/illustrations/applications/a37-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Can I have two oranges?"
+  },
+  {
     "targetId": "a38-1",
     "type": "application",
     "en": "Would you like some water?",
@@ -14738,6 +16399,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Would you like an apple?"
+  },
+  {
+    "targetId": "a38-3",
+    "type": "application",
+    "en": "Would you like some soup?",
+    "ko": "수프 좀 먹을래?",
+    "recommendedFileName": "a38-3.webp",
+    "path": "/illustrations/applications/a38-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Would you like some soup?"
+  },
+  {
+    "targetId": "a38-4",
+    "type": "application",
+    "en": "Would you like a cookie?",
+    "ko": "쿠키 하나 먹을래?",
+    "recommendedFileName": "a38-4.webp",
+    "path": "/illustrations/applications/a38-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Would you like a cookie?"
+  },
+  {
+    "targetId": "a38-5",
+    "type": "application",
+    "en": "Would you like to go outside?",
+    "ko": "밖에 나갈래?",
+    "recommendedFileName": "a38-5.webp",
+    "path": "/illustrations/applications/a38-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Would you like to go outside?"
+  },
+  {
+    "targetId": "a38-6",
+    "type": "application",
+    "en": "Would you like to play a game?",
+    "ko": "게임할래?",
+    "recommendedFileName": "a38-6.webp",
+    "path": "/illustrations/applications/a38-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Would you like to play a game?"
   },
   {
     "targetId": "a39-1",
@@ -14762,6 +16467,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'd like an apple, please."
   },
   {
+    "targetId": "a39-3",
+    "type": "application",
+    "en": "I'd like some soup.",
+    "ko": "수프를 좀 먹고 싶어요.",
+    "recommendedFileName": "a39-3.webp",
+    "path": "/illustrations/applications/a39-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'd like some soup."
+  },
+  {
+    "targetId": "a39-4",
+    "type": "application",
+    "en": "I'd like a cookie, please.",
+    "ko": "쿠키 하나 주세요.",
+    "recommendedFileName": "a39-4.webp",
+    "path": "/illustrations/applications/a39-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'd like a cookie, please."
+  },
+  {
+    "targetId": "a39-5",
+    "type": "application",
+    "en": "I'd like to draw a picture.",
+    "ko": "그림을 그리고 싶어요.",
+    "recommendedFileName": "a39-5.webp",
+    "path": "/illustrations/applications/a39-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'd like to draw a picture."
+  },
+  {
+    "targetId": "a39-6",
+    "type": "application",
+    "en": "I'd like to sit here.",
+    "ko": "여기 앉고 싶어요.",
+    "recommendedFileName": "a39-6.webp",
+    "path": "/illustrations/applications/a39-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'd like to sit here."
+  },
+  {
     "targetId": "a40-1",
     "type": "application",
     "en": "How much is this book?",
@@ -14782,6 +16531,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: How much is this toy?"
+  },
+  {
+    "targetId": "a40-3",
+    "type": "application",
+    "en": "How much is this hat?",
+    "ko": "이 모자는 얼마예요?",
+    "recommendedFileName": "a40-3.webp",
+    "path": "/illustrations/applications/a40-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: How much is this hat?"
+  },
+  {
+    "targetId": "a40-4",
+    "type": "application",
+    "en": "How much is the juice?",
+    "ko": "주스는 얼마예요?",
+    "recommendedFileName": "a40-4.webp",
+    "path": "/illustrations/applications/a40-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: How much is the juice?"
+  },
+  {
+    "targetId": "a40-5",
+    "type": "application",
+    "en": "How much is that bag?",
+    "ko": "저 가방은 얼마예요?",
+    "recommendedFileName": "a40-5.webp",
+    "path": "/illustrations/applications/a40-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: How much is that bag?"
+  },
+  {
+    "targetId": "a40-6",
+    "type": "application",
+    "en": "How much is this sandwich?",
+    "ko": "이 샌드위치는 얼마예요?",
+    "recommendedFileName": "a40-6.webp",
+    "path": "/illustrations/applications/a40-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: How much is this sandwich?"
   },
   {
     "targetId": "a41-1",
@@ -14806,6 +16599,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Which toy do you want?"
   },
   {
+    "targetId": "a41-3",
+    "type": "application",
+    "en": "Which cup do you want?",
+    "ko": "어떤 컵을 원하니?",
+    "recommendedFileName": "a41-3.webp",
+    "path": "/illustrations/applications/a41-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Which cup do you want?"
+  },
+  {
+    "targetId": "a41-4",
+    "type": "application",
+    "en": "Which hat do you want?",
+    "ko": "어떤 모자를 원하니?",
+    "recommendedFileName": "a41-4.webp",
+    "path": "/illustrations/applications/a41-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Which hat do you want?"
+  },
+  {
+    "targetId": "a41-5",
+    "type": "application",
+    "en": "Which bag do you want?",
+    "ko": "어떤 가방을 원하니?",
+    "recommendedFileName": "a41-5.webp",
+    "path": "/illustrations/applications/a41-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Which bag do you want?"
+  },
+  {
+    "targetId": "a41-6",
+    "type": "application",
+    "en": "Which game do you want to play?",
+    "ko": "어떤 게임을 하고 싶니?",
+    "recommendedFileName": "a41-6.webp",
+    "path": "/illustrations/applications/a41-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Which game do you want to play?"
+  },
+  {
     "targetId": "a42-1",
     "type": "application",
     "en": "How do I get to the library?",
@@ -14826,6 +16663,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: How do I get to the station?"
+  },
+  {
+    "targetId": "a42-3",
+    "type": "application",
+    "en": "How do I get to the school?",
+    "ko": "학교에 어떻게 가나요?",
+    "recommendedFileName": "a42-3.webp",
+    "path": "/illustrations/applications/a42-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: How do I get to the school?"
+  },
+  {
+    "targetId": "a42-4",
+    "type": "application",
+    "en": "How do I get to the pool?",
+    "ko": "수영장에 어떻게 가나요?",
+    "recommendedFileName": "a42-4.webp",
+    "path": "/illustrations/applications/a42-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: How do I get to the pool?"
+  },
+  {
+    "targetId": "a42-5",
+    "type": "application",
+    "en": "How do I get to the shop?",
+    "ko": "가게에 어떻게 가나요?",
+    "recommendedFileName": "a42-5.webp",
+    "path": "/illustrations/applications/a42-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: How do I get to the shop?"
+  },
+  {
+    "targetId": "a42-6",
+    "type": "application",
+    "en": "How do I get to the zoo?",
+    "ko": "동물원에 어떻게 가나요?",
+    "recommendedFileName": "a42-6.webp",
+    "path": "/illustrations/applications/a42-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: How do I get to the zoo?"
   },
   {
     "targetId": "a43-1",
@@ -14850,6 +16731,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What do you want to make?"
   },
   {
+    "targetId": "a43-3",
+    "type": "application",
+    "en": "What do you want to drink?",
+    "ko": "무엇을 마시고 싶니?",
+    "recommendedFileName": "a43-3.webp",
+    "path": "/illustrations/applications/a43-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What do you want to drink?"
+  },
+  {
+    "targetId": "a43-4",
+    "type": "application",
+    "en": "What do you want to draw?",
+    "ko": "무엇을 그리고 싶니?",
+    "recommendedFileName": "a43-4.webp",
+    "path": "/illustrations/applications/a43-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What do you want to draw?"
+  },
+  {
+    "targetId": "a43-5",
+    "type": "application",
+    "en": "What do you want to buy?",
+    "ko": "무엇을 사고 싶니?",
+    "recommendedFileName": "a43-5.webp",
+    "path": "/illustrations/applications/a43-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What do you want to buy?"
+  },
+  {
+    "targetId": "a43-6",
+    "type": "application",
+    "en": "What do you want to watch?",
+    "ko": "무엇을 보고 싶니?",
+    "recommendedFileName": "a43-6.webp",
+    "path": "/illustrations/applications/a43-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: What do you want to watch?"
+  },
+  {
     "targetId": "a44-1",
     "type": "application",
     "en": "I ate a banana.",
@@ -14870,6 +16795,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I played with my sister."
+  },
+  {
+    "targetId": "a44-3",
+    "type": "application",
+    "en": "I saw a bird this morning.",
+    "ko": "오늘 아침에 새를 봤어요.",
+    "recommendedFileName": "a44-3.webp",
+    "path": "/illustrations/applications/a44-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I saw a bird this morning."
+  },
+  {
+    "targetId": "a44-4",
+    "type": "application",
+    "en": "I made a card for Dad.",
+    "ko": "아빠에게 드릴 카드를 만들었어요.",
+    "recommendedFileName": "a44-4.webp",
+    "path": "/illustrations/applications/a44-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I made a card for Dad."
+  },
+  {
+    "targetId": "a44-5",
+    "type": "application",
+    "en": "I drank milk at lunch.",
+    "ko": "점심때 우유를 마셨어요.",
+    "recommendedFileName": "a44-5.webp",
+    "path": "/illustrations/applications/a44-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I drank milk at lunch."
+  },
+  {
+    "targetId": "a44-6",
+    "type": "application",
+    "en": "I read a book last night.",
+    "ko": "어젯밤에 책을 읽었어요.",
+    "recommendedFileName": "a44-6.webp",
+    "path": "/illustrations/applications/a44-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I read a book last night."
   },
   {
     "targetId": "a45-1",
@@ -14894,6 +16863,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Did you read this book?"
   },
   {
+    "targetId": "a45-3",
+    "type": "application",
+    "en": "Did you wash your hands?",
+    "ko": "손을 씻었니?",
+    "recommendedFileName": "a45-3.webp",
+    "path": "/illustrations/applications/a45-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Did you wash your hands?"
+  },
+  {
+    "targetId": "a45-4",
+    "type": "application",
+    "en": "Did you see the moon?",
+    "ko": "달을 봤니?",
+    "recommendedFileName": "a45-4.webp",
+    "path": "/illustrations/applications/a45-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Did you see the moon?"
+  },
+  {
+    "targetId": "a45-5",
+    "type": "application",
+    "en": "Did you call Mom?",
+    "ko": "엄마에게 전화했니?",
+    "recommendedFileName": "a45-5.webp",
+    "path": "/illustrations/applications/a45-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Did you call Mom?"
+  },
+  {
+    "targetId": "a45-6",
+    "type": "application",
+    "en": "Did you play outside?",
+    "ko": "밖에서 놀았니?",
+    "recommendedFileName": "a45-6.webp",
+    "path": "/illustrations/applications/a45-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: Did you play outside?"
+  },
+  {
     "targetId": "a46-1",
     "type": "application",
     "en": "I will drink some water.",
@@ -14914,6 +16927,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I will read a story."
+  },
+  {
+    "targetId": "a46-3",
+    "type": "application",
+    "en": "I will call Grandma.",
+    "ko": "할머니께 전화할 거예요.",
+    "recommendedFileName": "a46-3.webp",
+    "path": "/illustrations/applications/a46-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I will call Grandma."
+  },
+  {
+    "targetId": "a46-4",
+    "type": "application",
+    "en": "I will bring my bag.",
+    "ko": "내 가방을 가져올 거예요.",
+    "recommendedFileName": "a46-4.webp",
+    "path": "/illustrations/applications/a46-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I will bring my bag."
+  },
+  {
+    "targetId": "a46-5",
+    "type": "application",
+    "en": "I will go to bed early.",
+    "ko": "일찍 잘 거예요.",
+    "recommendedFileName": "a46-5.webp",
+    "path": "/illustrations/applications/a46-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I will go to bed early."
+  },
+  {
+    "targetId": "a46-6",
+    "type": "application",
+    "en": "I will help Dad.",
+    "ko": "아빠를 도울 거예요.",
+    "recommendedFileName": "a46-6.webp",
+    "path": "/illustrations/applications/a46-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I will help Dad."
   },
   {
     "targetId": "a47-1",
@@ -14938,6 +16995,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm going to read a book."
   },
   {
+    "targetId": "a47-3",
+    "type": "application",
+    "en": "I'm going to ride my bike.",
+    "ko": "자전거를 탈 거예요.",
+    "recommendedFileName": "a47-3.webp",
+    "path": "/illustrations/applications/a47-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm going to ride my bike."
+  },
+  {
+    "targetId": "a47-4",
+    "type": "application",
+    "en": "I'm going to bake cookies.",
+    "ko": "쿠키를 구울 거예요.",
+    "recommendedFileName": "a47-4.webp",
+    "path": "/illustrations/applications/a47-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm going to bake cookies."
+  },
+  {
+    "targetId": "a47-5",
+    "type": "application",
+    "en": "I'm going to play in the park.",
+    "ko": "공원에서 놀 거예요.",
+    "recommendedFileName": "a47-5.webp",
+    "path": "/illustrations/applications/a47-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm going to play in the park."
+  },
+  {
+    "targetId": "a47-6",
+    "type": "application",
+    "en": "I'm going to wash my hands.",
+    "ko": "손을 씻을 거예요.",
+    "recommendedFileName": "a47-6.webp",
+    "path": "/illustrations/applications/a47-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I'm going to wash my hands."
+  },
+  {
     "targetId": "a48-1",
     "type": "application",
     "en": "This apple is bigger than that one.",
@@ -14958,6 +17059,50 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My pencil is shorter than yours."
+  },
+  {
+    "targetId": "a48-3",
+    "type": "application",
+    "en": "My bag is heavier than yours.",
+    "ko": "내 가방이 네 가방보다 무거워요.",
+    "recommendedFileName": "a48-3.webp",
+    "path": "/illustrations/applications/a48-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My bag is heavier than yours."
+  },
+  {
+    "targetId": "a48-4",
+    "type": "application",
+    "en": "This road is longer than that one.",
+    "ko": "이 길이 저 길보다 길어요.",
+    "recommendedFileName": "a48-4.webp",
+    "path": "/illustrations/applications/a48-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This road is longer than that one."
+  },
+  {
+    "targetId": "a48-5",
+    "type": "application",
+    "en": "My brother is taller than me.",
+    "ko": "내 남자 형제가 나보다 키가 커요.",
+    "recommendedFileName": "a48-5.webp",
+    "path": "/illustrations/applications/a48-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: My brother is taller than me."
+  },
+  {
+    "targetId": "a48-6",
+    "type": "application",
+    "en": "This cup is smaller than that one.",
+    "ko": "이 컵이 저 컵보다 작아요.",
+    "recommendedFileName": "a48-6.webp",
+    "path": "/illustrations/applications/a48-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: This cup is smaller than that one."
   },
   {
     "targetId": "a49-1",
@@ -14982,6 +17127,50 @@
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I like apples because they're sweet."
   },
   {
+    "targetId": "a49-3",
+    "type": "application",
+    "en": "I wore boots because it was raining.",
+    "ko": "비가 와서 장화를 신었어요.",
+    "recommendedFileName": "a49-3.webp",
+    "path": "/illustrations/applications/a49-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I wore boots because it was raining."
+  },
+  {
+    "targetId": "a49-4",
+    "type": "application",
+    "en": "I opened the window because it was hot.",
+    "ko": "더워서 창문을 열었어요.",
+    "recommendedFileName": "a49-4.webp",
+    "path": "/illustrations/applications/a49-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I opened the window because it was hot."
+  },
+  {
+    "targetId": "a49-5",
+    "type": "application",
+    "en": "I smiled because I saw my friend.",
+    "ko": "친구를 봐서 웃었어요.",
+    "recommendedFileName": "a49-5.webp",
+    "path": "/illustrations/applications/a49-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I smiled because I saw my friend."
+  },
+  {
+    "targetId": "a49-6",
+    "type": "application",
+    "en": "I need a light because it's dark.",
+    "ko": "어두워서 불빛이 필요해요.",
+    "recommendedFileName": "a49-6.webp",
+    "path": "/illustrations/applications/a49-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I need a light because it's dark."
+  },
+  {
     "targetId": "a50-1",
     "type": "application",
     "en": "I think this book is good.",
@@ -15002,5 +17191,49 @@
     "status": "ready",
     "priority": 5,
     "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I think she is kind."
+  },
+  {
+    "targetId": "a50-3",
+    "type": "application",
+    "en": "I think it's a bird.",
+    "ko": "새인 것 같아요.",
+    "recommendedFileName": "a50-3.webp",
+    "path": "/illustrations/applications/a50-3.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I think it's a bird."
+  },
+  {
+    "targetId": "a50-4",
+    "type": "application",
+    "en": "I think the red bag is mine.",
+    "ko": "빨간 가방이 내 것 같아요.",
+    "recommendedFileName": "a50-4.webp",
+    "path": "/illustrations/applications/a50-4.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I think the red bag is mine."
+  },
+  {
+    "targetId": "a50-5",
+    "type": "application",
+    "en": "I think we can play outside.",
+    "ko": "밖에서 놀 수 있을 것 같아요.",
+    "recommendedFileName": "a50-5.webp",
+    "path": "/illustrations/applications/a50-5.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I think we can play outside."
+  },
+  {
+    "targetId": "a50-6",
+    "type": "application",
+    "en": "I think Dad is home.",
+    "ko": "아빠가 집에 계신 것 같아요.",
+    "recommendedFileName": "a50-6.webp",
+    "path": "/illustrations/applications/a50-6.webp",
+    "status": "missing",
+    "priority": 5,
+    "prompt": "Child-friendly consistent soft watercolor illustration, no text or letters. Depict: I think Dad is home."
   }
 ]

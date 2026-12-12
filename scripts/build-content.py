@@ -30,14 +30,33 @@ def refs(text):
  for v in vocab:
   if compiled_refs[v['id']].search(text):result.append(v['id'])
  return result
+# Keep the two original applications first so the existing IDs and illustrations stay valid.
+def playground_rows(filename, columns):
+ rows={}
+ for line in (root/'content'/filename).read_text().splitlines():
+  fields=line.split('|')
+  if len(fields)!=columns or fields[0] in rows:
+   raise ValueError(f'Invalid or duplicate playground row: {line}')
+  rows[fields[0]]=fields[1:]
+ return rows
+def playground_examples(line):
+ return [dict(en=en,ko=ko) for en,ko in (pair.split('~') for pair in line.split(';'))]
+extra_apps=playground_rows('playground-applications.txt',2)
+expansions=playground_rows('playground-expansions.txt',3)
 patterns=[];applications=[]
 for i,line in enumerate((root/'content/patterns.txt').read_text().splitlines(),1):
  n,label,meaning,base,second,apps=line.split('|');n=int(n);pid=f'p{i:02}'
  p=dict(id=pid,label=label,meaning=meaning,firstUnit=uid(n),level=level(n),base=base,examples=[base,second],applicationIds=[],sentenceIds=[],vocabIds=[],unitIds=[])
- for j,a in enumerate(apps.split(';'),1):
+ vertical,structural=expansions.pop(pid)
+ p['expansions']={'vertical':playground_examples(vertical),'structural':playground_examples(structural)}
+ examples=(apps+';'+extra_apps.pop(pid)[0]).split(';')
+ if len(examples)<5 or len({norm(a.split('~')[0]) for a in examples})!=len(examples):
+  raise ValueError(f'{pid}: expected at least 5 distinct applications')
+ for j,a in enumerate(examples,1):
   en,ko,emoji=a.split('~'); aid=f'a{i:02}-{j}'
   applications.append(dict(id=aid,en=en,ko=ko,emoji=emoji,patternIds=[pid],vocabIds=refs(en),firstUnit=uid(n),essential=False,kind='application',prerequisites={'patternIds':[pid],'vocabIds':refs(en)}));p['applicationIds'].append(aid)
  patterns.append(p)
+if extra_apps or expansions:raise ValueError('Playground rows refer to unknown patterns')
 # Conservative recognizers: a sentence can have several patterns; supportive expressions need none.
 regexes=[r"^I'm (?:hungry|thirsty|sleepy|tired|sick|happy|excited|sad|angry|upset|scared|cold|hot|full|safe|so happy)",r'^I want (?!to )',r'^I want to ',r'^I need ',r'^Are you ',r'^My .+ hurts',r'^My name is ',r'^This is ',r'^(He|She) is (?!\w+ing)',r'^I like (?!\w+ing)',r'^I love ',r'^I have ',r'^What(?: is|\x27s) ',r'^I (wake|wash|brush|put|eat|drink|go|come|take|clean|open|close|sit|use|dry|rinse|pack|walk|live|read|stretch|pick)\b',r"^I don't ",r'^Do you ',r'^(Open|Close|Turn|Wash|Put|Read|Sleep|Be|Zip|Listen|Please|Go|Wait)\b',r"^Let's ",r"^It's time to ",r'^That is ',r"^It's (red|small|cold|sunny|windy|sweet)",r'^(These|Those) are ',r'^How many ',r'^There (is|are) ',r'^Where (is|are) ',r'^(The|My).+ (is|are) (in|on|under|behind|next to|between) ',r'^(He|She|It) has ',r'^What color is ',r'^I can ',r"^I can't ",r'^Can you ',r"^I'm \w+ing\b",r'^(He|She) is \w+ing\b',r'^I like \w+ing\b',r'^What are you doing',r'^Can I (?!have)',r'^Can I have ',r'^Would you like ',r"^I'd like ",r'^How much is ',r'^Which .+ do you want',r'^How do I get to ',r'^What do you want to ',r'^I (ate|went|saw|drank|made|played|stayed)\b',r'^Did you ',r'^I will ',r"^I'm going to ",r'\bthan\b',r'\bbecause\b',r'^I think ']
 # Editorial boundaries are keyed by the exact source sentence, including punctuation.
