@@ -92,6 +92,7 @@ test('every reading word has a playable model; unsupported isolated vowels have 
 test('the five-unit curriculum presents playable, correctly highlighted examples', async()=>{
  const {chapters,letters,vowels,consonantPairs,magicE,vowelPairs,lessonWord,highlights}=await import('../src/reading-lessons.js');
  const extras=JSON.parse(fs.readFileSync(path.join(root,'src/reading-example-audio.json')));
+ const illustrations=JSON.parse(fs.readFileSync(path.join(root,'src/reading-illustrations.json')));
  const groups=[[letters,'letters'],[vowels,'letters'],[consonantPairs,'consonants'],[magicE,'magic-e'],[vowelPairs,'vowels']];
  assert.deepEqual(chapters.map(chapter=>chapter.id),['alphabet','letters','consonants','magic-e','vowels']);
  for(const [rows,chapter] of groups){
@@ -106,6 +107,10 @@ test('the five-unit curriculum presents playable, correctly highlighted examples
     assert.equal(word.segments.map(segment=>segment.text).join(''),name);
     assert(word.segments.some((segment,index)=>highlights(segment,row,chapter,index===word.segments.length-1)),name);
     assert(word.ko||original.vocabulary.some(item=>item.en.toLowerCase()===word.id&&item.ko),name);
+    const vocabulary=original.vocabulary.find(item=>item.en.toLowerCase()===word.id);
+    const illustration=(vocabulary?.imageStatus==='ready'&&vocabulary.image)
+     || (word.imageStatus==='ready'&&word.image) || illustrations[word.id];
+    assert(illustration&&fs.existsSync(path.join(root,'public',illustration)),name+' illustration');
     assert(audioReady(catalog.audio['model-'+word.id])||extras[name],name);
     for(const segment of word.segments){
      if(segment.rule.startsWith('silent'))continue;

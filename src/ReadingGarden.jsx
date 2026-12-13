@@ -2,6 +2,7 @@ import React, {useEffect, useMemo, useRef, useState} from 'react';
 import {ChevronLeft, Volume2} from 'lucide-react';
 import catalog from './reading-content.json';
 import Illustration from './Illustration';
+import readingIllustrations from './reading-illustrations.json';
 import examples from './reading-example-audio.json';
 import {audioReady, loadReading} from './reading-engine';
 import {chapters, letters, vowels, consonantPairs, magicE, vowelPairs, lessonWord, extraRules, highlights} from './reading-lessons';
@@ -177,10 +178,11 @@ export default function ReadingGarden({data, speak, stop}) {
 
 function WordCard({word, item, row, chapter, before, onSound, onWord, onSilent}) {
   const meaning = item?.ko || word.ko;
-  const image = item?.image || word.image;
-  const imageStatus = item?.image ? item.imageStatus : word.imageStatus;
+  const existingImage = item?.imageStatus === 'ready' && item.image
+    || word.imageStatus === 'ready' && word.image;
+  const image = existingImage || readingIllustrations[word.id];
   return <article className="panel reading-word">
-    {imageStatus === 'ready' && image && <Illustration path={image} status="ready" alt={meaning}/>}
+    {image && <Illustration path={image} status="ready" alt={meaning}/>}
     {before && <button className="quiet reading-before" onClick={() => onWord(before)}>
       <span lang="en">{before}</span> <Volume2 size={15}/> <span aria-hidden="true">→</span>
     </button>}

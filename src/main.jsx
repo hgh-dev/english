@@ -299,7 +299,7 @@ function App(){
      const Icon=icons[id];
      const active=page===id||id==='learn'&&page==='lesson';
      return <React.Fragment key={id}>
-      {(id==='patterns'||id==='records')&&<hr className="sidebar-divider"/>}
+      {(id==='learn'||id==='patterns'||id==='records')&&<hr className="sidebar-divider"/>}
       <button title={label} className={active?'active':''} aria-current={active?'page':undefined} onClick={()=>nav(id)}>
        <Icon size={20} aria-hidden="true"/><span className="sidebar-label">{label}</span>
       </button>

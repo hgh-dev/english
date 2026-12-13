@@ -26,6 +26,12 @@ try {
  });
  await page.goto(url);
  await page.getByRole('button',{name:'메뉴 열기'}).click();
+ const navItems=await page.locator('#app-sidebar nav').locator(':scope > *').evaluateAll(items=>
+  items.map(item=>item.tagName==='HR'?'|':item.textContent.trim())
+ );
+ assert.deepEqual(navItems,[
+  '나의 정원','|','말하기 정원','읽기 정원','|','문장 놀이터','이야기 친구','나의 영어 사전','|','성장 기록',
+ ]);
  await page.getByRole('button',{name:'읽기 정원',exact:true}).click();
  const garden=page.locator('.reading-garden');
  assert.equal(await garden.locator('.reading-chapter').count(),5);
@@ -90,6 +96,10 @@ try {
   await plays(file,()=>garden.locator('.reading-focus').getByRole('button',{name:'소리 듣기',exact:true}).click());
   assert.deepEqual(await page.evaluate(()=>window.testSpokenWords),['cat','cap','rain']);
  }
+ await garden.getByRole('button',{name:'oi',exact:true}).click();
+ const newPicture=garden.getByRole('img',{name:'동전',exact:true});
+ await newPicture.scrollIntoViewIfNeeded();
+ await page.waitForFunction(()=>[...document.images].some(img=>img.alt==='동전'&&img.complete&&img.naturalWidth>0));
  await garden.getByRole('button',{name:'oo 두 번째 소리',exact:true}).click();
  const book=garden.locator('article').filter({has:page.getByRole('button',{name:'book 전체 듣기'})});
  await plays('sound-650.mp3',()=>book.getByRole('button',{name:'oo 소리 듣기',exact:true}).click());
