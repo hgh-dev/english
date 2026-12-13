@@ -571,3 +571,11 @@ html:has(dialog[open]) {
 @media (orientation: landscape) and (min-width: 800px) {
   .unit-lesson .pattern-example-emoji { font-size: clamp(36px, 7dvh, 64px); }
 }
+
+/* Prevent accidental text highlighting and the touch callout during children's activities. */
+#root { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+#root :is(input, textarea, select, [contenteditable="true"]) {
+  user-select: text;
+  -webkit-user-select: text;
+  -webkit-touch-callout: default;
+}

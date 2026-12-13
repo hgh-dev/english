@@ -127,9 +127,8 @@ export default function ReadingGarden({data, speak, stop}) {
       </div>
       <p className="reading-letter-note">{selectedAlphabet === 'Q'
         ? 'Q는 보통 U와 함께 QU로 읽어요.'
-        : selectedAlphabet === 'L' ? 'L 소리만 들으면 흐리게 들릴 수 있어요. lamp의 첫소리와 함께 들어 봐요.'
+        : selectedAlphabet === 'L' ? 'L 소리만 들으면 흐리게 들릴 수 있어요. 아래 예시 단어의 첫소리도 들어 봐요.'
         : '다른 글자와 만나면 같은 글자도 소리가 달라질 수 있어요.'}</p>
-      {selectedAlphabet === 'L' && <button className="outline" onClick={() => playWord('lamp')}><Volume2 size={17}/> lamp 들어보기</button>}
     </section>}
     {chapter && chapterId !== 'alphabet' && <>
       {chapterId === 'letters' && <>
@@ -163,7 +162,6 @@ export default function ReadingGarden({data, speak, stop}) {
         <button className="outline" disabled={!hasClip(soundFor(selectedRow.rule))} onClick={() => playSound(soundFor(selectedRow.rule))}>
           <Volume2 size={17}/> {hasClip(soundFor(selectedRow.rule)) ? '소리 듣기' : '소리 준비 중'}
         </button>
-        {chapterId === 'letters' && selectedRow.rule === 'l' && <button className="outline" onClick={() => playWord('lamp')}><Volume2 size={17}/> lamp 들어보기</button>}
         {selectedRow.note && <p>{selectedRow.note}</p>}
         {chapterId === 'magic-e' && <p>끝 e 자체는 소리가 안 나요. 앞 모음의 소리가 어떻게 바뀌는지 들어 봐요.</p>}
       </div>
