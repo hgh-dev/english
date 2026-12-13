@@ -1,6 +1,6 @@
 import React,{useState,useEffect,useRef} from 'react';
 import {createRoot} from 'react-dom/client';
-import {Sprout,House,BookOpen,Shapes,MessageCircle,ChartNoAxesCombined,Settings,ChevronRight,ChevronLeft,ArrowRight,Volume2,Star,Leaf,Sun,RotateCcw,Search,X,Play,Pause,Headphones,PanelLeftClose,PanelLeftOpen,Trash2,Download,Upload,CheckCircle2,CalendarDays,Heart,Menu,Info} from 'lucide-react';
+import {Sprout,House,BookOpen,Shapes,MessageCircle,ChartNoAxesCombined,Settings,ChevronRight,ChevronLeft,ArrowRight,Volume2,Star,Leaf,Sun,RotateCcw,Search,X,Play,Pause,Headphones,Speech,Trash2,Download,Upload,CheckCircle2,CalendarDays,Heart,Menu,Info} from 'lucide-react';
 import initialContent from './content.json';
 import {STORAGE_KEY,initialState,loadState,recordAnswer,finishSession,dueItems,materialize,generateQuestions,latestMistakes,eligibleApplication,isStandaloneVocabulary,validateContent,shuffle} from './engine';
 import {sortedEnglishVoices,voiceKey,chooseVoice,chooseSpeakerVoice,isChildVoice,makeUtterance} from './voice';
@@ -11,8 +11,8 @@ import StudyGuide from './StudyGuide';
 import RecallRecorder from './RecallRecorder';
 import './style.css';
 import ReadingGarden from './ReadingGarden';
-const icons={home:House,learn:BookOpen,reading:BookOpen,patterns:Shapes,dialogue:MessageCircle,dictionary:Search,records:ChartNoAxesCombined};
-const labels={home:'나의 정원',learn:'상황별 학습',reading:'읽기 정원',patterns:'문장 놀이터',dialogue:'이야기 친구',dictionary:'나의 영어 사전',records:'성장 기록'};
+const icons={home:House,learn:Speech,reading:BookOpen,patterns:Shapes,dialogue:MessageCircle,dictionary:Search,records:ChartNoAxesCombined};
+const labels={home:'나의 정원',learn:'말하기 정원',reading:'읽기 정원',patterns:'문장 놀이터',dialogue:'이야기 친구',dictionary:'나의 영어 사전',records:'성장 기록'};
 const stages=['미학습','인식','암기','활용','숙달'];
 const STEPS=['상황 듣기','단어 만나기','문장 듣기','기억해 말하기','문장 놀이터','역할 대화','암기 테스트','응용 테스트','복습 약속'];
 const assetUrl=path=>import.meta.env.BASE_URL+path.replace(/^\//,'');
@@ -22,7 +22,8 @@ function GardenArt({small=false}){return <svg viewBox="0 0 500 320" className={s
 function App(){
  const [data,setData]=useState(getContent),[state,setState]=useState(()=>loadState(localStorage)),[page,setPage]=useState('home'),[unitId,setUnitId]=useState(()=>loadState(localStorage).lastUnit||'u01'),[level,setLevel]=useState(1),[step,setStep]=useState(0),[card,setCard]=useState(0),[modal,setModal]=useState(null),[settingsOpen,setSettingsOpen]=useState(false),[toast,setToast]=useState(''),[menu,setMenu]=useState(false),[search,setSearch]=useState(''),[hidden,setHidden]=useState(false),[enHidden,setEnHidden]=useState(false),[turn,setTurn]=useState(0),[revealed,setRevealed]=useState(false),[playing,setPlaying]=useState(false),[test,setTest]=useState(null),[testType,setTestType]=useState('mixed'),[testScope,setTestScope]=useState('unit'),[wrongOnly,setWrongOnly]=useState(false),[selected,setSelected]=useState([]),[feedback,setFeedback]=useState(null),[patternId,setPatternId]=useState('p01'),[variant,setVariant]=useState(0),[expansion,setExpansion]=useState('horizontal'),[pending,setPending]=useState(null),[voices,setVoices]=useState([]);
  const [activeChunk,setActiveChunk]=useState(null);
- const [sidebarExpanded,setSidebarExpanded]=useState(false);
+ const [sidebarExpanded,setSidebarExpanded]=useState(true);
+ const mobileMenuButton=useRef(null);
  const [resultDismissed,setResultDismissed]=useState(false);
  const [progressAction,setProgressAction]=useState(null);
  const audioToken=useRef(0),toastTimer=useRef(null),fileInput=useRef(null),contentInput=useRef(null);
@@ -56,6 +57,16 @@ function App(){
  function stop(){setActiveChunk(null);audioToken.current++;window.speechSynthesis?.cancel();setPlaying(false);}
  function speak(text,onEnd,speaker='A'){stop();const token=audioToken.current;if(!window.speechSynthesis){notify('이 기기에서는 음성 읽기를 지원하지 않아요. 영어 문장을 함께 읽어 주세요.');return;}const utterance=makeUtterance(sayText(text),state.settings,window.speechSynthesis.getVoices(),speaker);if(!utterance){notify('사용할 수 있는 일반 영어 목소리가 없어요. 기기에 영어 음성을 추가해 주세요.');return;}utterance.onend=()=>{if(audioToken.current!==token)return;setPlaying(false);onEnd?.();};utterance.onerror=()=>{if(audioToken.current!==token)return;setPlaying(false);notify('영어 음성을 재생하지 못했어요. 기기의 영어 음성 설정을 확인해 주세요.');};setPlaying(true);window.speechSynthesis.speak(utterance);}
  function playDialogue(){if(playing){stop();return;}stop();const token=audioToken.current;function next(i){if(i>=dialogue.turns.length)return;const t=dialogue.turns[i];setTurn(i);if(!window.speechSynthesis){notify('이 기기는 음성 재생을 지원하지 않아요.');return;}const utterance=makeUtterance(sayText(t.en),state.settings,window.speechSynthesis.getVoices(),t.speaker);if(!utterance){notify('사용할 수 있는 일반 영어 목소리가 없어요. 기기에 영어 음성을 추가해 주세요.');return;}utterance.onend=()=>{if(audioToken.current===token){if(i+1<dialogue.turns.length)next(i+1);else setPlaying(false);}};utterance.onerror=()=>{setPlaying(false);notify('음성 재생을 확인해 주세요.');};setPlaying(true);window.speechSynthesis.speak(utterance);}next(0);}
+ function closeMobileMenu(){
+  setMenu(false);
+  mobileMenuButton.current?.focus();
+ }
+ useEffect(()=>{
+  if(!menu)return;
+  const dismiss=event=>{if(event.key==='Escape')closeMobileMenu();};
+  window.addEventListener('keydown',dismiss);
+  return ()=>window.removeEventListener('keydown',dismiss);
+ },[menu]);
  function openSettings(){stop();setMenu(false);setSettingsOpen(true);}
  function closeSettings(){stop();setSettingsOpen(false);}
  function nav(p){stop();setPage(p);setMenu(false);setSearch('');setTest(null);setModal(null);setRevealed(false);}
@@ -218,7 +229,7 @@ function App(){
   const visibleUnits=data.units.filter(u=>(search||u.level===level)&&u.title.includes(search));
   return <>
    <span className="eyebrow">ONE LITTLE STORY AT A TIME</span>
-   <h1>상황별 학습</h1>
+   <h1>말하기 정원</h1>
    <p className="subheading">설아의 하루를 닮은 79가지 이야기</p>
    <div className="filter-row">
     <select aria-label="학습 단계" value={level} onChange={e=>setLevel(Number(e.target.value))}>
@@ -270,17 +281,55 @@ function App(){
  }
  function renderRecords(){const counts=[1,2,3,4,5].map(n=>Object.values(state.records).filter(r=>r.stage===n).length);return <><span className="eyebrow">GROW AT YOUR OWN PACE</span><h1>조금씩 자라는 {state.profile.nameKo}</h1><p className="subheading">잘한 날도, 다시 해 본 날도 모두 소중해요.</p>{renderMistakes()}<div className="record-summary"><div><Sprout/><b>{learned}</b><span>만난 학습 항목</span></div><div><CheckCircle2/><b>{finishedUnits.size}</b><span>학습 완료 단원</span></div><div><RotateCcw/><b>{due.length}</b><span>지금 복습할 항목</span></div></div><div className="panel"><h2>내 표현은 어디까지 자랐을까요?</h2><div className="stage-grid">{stages.map((s,i)=><div key={s}><span>{['🌰','🌱','🌿','🌳','🌼'][i]}</span><strong>{s}</strong><b>{counts[i]}개</b></div>)}</div><p className="fine">미학습에는 배웠지만 아직 평가하지 않은 항목이 포함돼요. 숙달은 인출·응용과 7일 이상 지난 복습 기록이 있어야 올라가요.</p></div><div className="section-title"><h2>테스트 기록</h2></div>{!state.sessions.length?<Empty title="아직 테스트 기록이 없어요" text="이야기를 배우고 시험을 마치면 여기에 기록돼요."/>:<div className="history">{[...state.sessions].reverse().map((s,i)=><div key={i}><span className="icon-tile green"><Leaf size={20}/></span><div><strong>{data.units.find(u=>u.id===s.unitId)?.title||'누적 학습'}</strong><p>{new Date(s.at).toLocaleDateString('ko-KR')} · {s.kind==='review'?'단원 복습':s.kind==='mistakes'?'오답 복습':s.kind==='application'?'응용 시험':'암기 시험'}</p></div><b>{s.correct} / {s.total}</b><button type="button" className="outline" onClick={()=>setProgressAction({type:'delete',session:s})}><Trash2 size={16}/> 삭제</button></div>)}</div>}<div className="row between fine"><span>객관식 채점 {state.attempts.filter(a=>a.scoring==='automatic').length}회</span></div></>}
  function renderSettings(){const errors=validateContent(data);return <><div className="parent-grid"><div className="panel"><h2>우리 아이 설정</h2><div className="form-grid"><label>한국어 이름<input maxLength="20" value={state.profile.nameKo} onChange={e=>setState(s=>({...s,profile:{...s.profile,nameKo:e.target.value}}))}/></label><label>영어 이름<input maxLength="30" value={state.profile.name} onChange={e=>setState(s=>({...s,profile:{...s.profile,name:e.target.value}}))}/></label><label>나이<input type="number" min="3" max="18" value={state.profile.age} onChange={e=>setState(s=>({...s,profile:{...s.profile,age:Math.max(3,Math.min(18,Number(e.target.value)))}}))}/></label><label>하루 약속<select value={state.settings.dailyMinutes} onChange={e=>setState(s=>({...s,settings:{...s.settings,dailyMinutes:Number(e.target.value)}}))}><option value="5">5분</option><option value="10">10분</option><option value="15">15분</option></select></label></div><label>대화 속 부모님<select aria-label="대화 속 부모님" value={state.settings.parentRole||'mom'} onChange={e=>{stop();setState(s=>({...s,settings:{...s.settings,parentRole:e.target.value,voiceKey:''}}));}}><option value="mom">엄마와 아이</option><option value="dad">아빠와 아이</option></select></label><label>{parentLabel} 목소리<select aria-label="영어 목소리" value={state.settings.voiceKey&&voices.some(v=>voiceKey(v)===state.settings.voiceKey)?state.settings.voiceKey:''} onChange={e=>setState(s=>({...s,settings:{...s.settings,voiceKey:e.target.value}}))}><option value="">일반 영어 목소리 자동 선택</option>{voices.map(v=><option key={voiceKey(v)} value={voiceKey(v)}>{v.name} ({v.lang})</option>)}</select></label><p className="fine">현재 목소리: {selectedVoice?.name||'사용 가능한 음성 없음'} · 목소리를 선택한 뒤 아래 버튼으로 들어 보세요.</p><label>아이 목소리 (B)<select aria-label="아이 목소리" value={state.settings.voiceKeyB&&voices.some(v=>voiceKey(v)===state.settings.voiceKeyB)?state.settings.voiceKeyB:''} onChange={e=>setState(s=>({...s,settings:{...s.settings,voiceKeyB:e.target.value}}))}><option value="">아이 음성 우선 자동 선택</option>{voices.map(v=><option key={voiceKey(v)} value={voiceKey(v)}>{v.name} ({v.lang})</option>)}</select></label><p className="fine">{parentLabel}: {selectedVoice?.name||'사용 가능한 음성 없음'} · 아이: {secondVoice?.name||'사용 가능한 음성 없음'}</p>{!isChildVoice(secondVoice)&&<p className="fine">현재 아이 역할은 대체 목소리로 읽어요. 이 기기에 아이 영어 음성이 제공되면 목록에서 선택할 수 있어요. 음높이를 억지로 바꾸지는 않아요.</p>}<label>영어 읽기 속도 <b>{Number(state.settings.rate).toFixed(2)}×</b><input type="range" min="0.65" max="1.4" step="0.05" value={state.settings.rate} onChange={e=>setState(s=>({...s,settings:{...s.settings,rate:Number(e.target.value)}}))}/></label><div className="speed-presets">{[[0.7,'느리게'],[1,'보통'],[1.3,'빠르게']].map(([rate,label])=><button key={rate} className={Math.abs(state.settings.rate-rate)<.01?'active':''} onClick={()=>setState(s=>({...s,settings:{...s.settings,rate}}))}>{label}</button>)}</div><button className="outline" onClick={()=>speak('Hello! Let\'s learn together.')}><Volume2 size={18}/> {parentLabel} 목소리 들어 보기</button><button className="outline" onClick={()=>speak('Hello! Let\'s learn together.',undefined,'B')}><Volume2 size={18}/> 아이 목소리 들어 보기</button><p className="fine">미국식 영어 음성을 우선 사용합니다. 기기에 설치된 목소리에 따라 선택지와 소리가 달라집니다. 원하는 목소리가 목록에 없다면 기기의 영어 음성을 추가해 주세요. 목소리가 하나뿐이면 A와 B가 같게 들립니다. 일부 기기 음성 엔진은 속도 변경을 거의 반영하지 않을 수 있습니다. 녹음·음성 인식·유료 API는 사용하지 않습니다.</p></div><div className="panel"><h2>기록을 안전하게 보관해요</h2><p>듣기·말하기 기록은 이 브라우저에 저장돼요. 다른 기기로 옮길 때 백업 파일을 사용하세요. 읽기 기록은 읽기 정원의 부모님 화면에서 따로 백업할 수 있어요.</p><div className="stack"><button className="outline" onClick={()=>download(state,'seola-progress.json')}><Download size={18}/> 학습 기록 백업</button><button className="outline" onClick={()=>fileInput.current.click()}><Upload size={18}/> 학습 기록 가져오기</button></div><input hidden ref={fileInput} type="file" accept=".json" onChange={e=>importFile(e,'progress')}/><button className="outline progress-danger" onClick={()=>setProgressAction({type:'reset'})}><Trash2 size={16}/> 학습 기록 초기화</button><div className="hint"><Heart size={18}/><span>아이와 짧게, 자주 이야기해 주세요.<br/>‘따라 말하기’를 강요하지 않아도 괜찮아요.</span></div><button className="text-link" onClick={()=>setModal('guide')}>교육 방식과 성취도 정책 읽기 <ArrowRight size={16}/></button></div></div><div className="panel content-panel"><div className="section-title"><div><h2>교육과정 관리</h2><p>원본은 안정적인 ID로 연결되어 있습니다. 가져오기 전 구조와 참조를 검사합니다.</p></div><span className="badge">{errors.length?`오류 ${errors.length}개`:'구조 검사 통과'}</span></div><div className="content-stats">{[['단계',data.levels.length],['단원',data.units.length],['기본 어휘',data.vocabulary.length],['필수 문장',data.sentences.length],['문장 패턴',data.patterns.length],['응용 문장',data.applications.length],['대화',data.dialogues.length]].map(([t,n])=><div key={t}><b>{n}</b><span>{t}</span></div>)}</div><div className="table-wrap"><table><thead><tr><th>단계</th><th>단원</th><th>새 어휘</th><th>필수 문장</th><th>새 패턴</th></tr></thead><tbody>{data.levels.map(l=><tr key={l.id}><td>Level {l.id} · {l.title}</td><td>{l.unitIds.length}</td><td>{data.vocabulary.filter(v=>v.level===l.id).length}</td><td>{data.sentences.filter(s=>s.level===l.id).length}</td><td>{data.patterns.filter(p=>p.level===l.id).length}</td></tr>)}</tbody></table></div><div className="row wrap"><button className="outline" onClick={()=>download(data,'little-english-content.json')}><Download size={16}/> 전체 콘텐츠 JSON</button><button className="outline" onClick={()=>contentInput.current.click()}><Upload size={16}/> 수정한 콘텐츠 가져오기</button><button className="outline" onClick={()=>download(data.units.map(u=>({단원:u.title,새어휘:u.newVocabIds.map(id=>data.vocabulary.find(v=>v.id===id)?.en),복습어휘:u.reviewVocabIds.map(id=>data.vocabulary.find(v=>v.id===id)?.en),문장:u.sentenceIds.map(id=>data.sentences.find(s=>s.id===id))})),'curriculum-review.json')}>단원 검토 자료</button></div><input hidden ref={contentInput} type="file" accept=".json" onChange={e=>importFile(e,'content')}/><div className="row wrap deliverable-links"><a className="outline" href={assetUrl('/downloads/little-english-source.zip')} download>앱 소스 다운로드</a><a className="outline" href={assetUrl('/downloads/CURRICULUM_REVIEW.md')} download>전체 교육과정 검토 보고서</a><a className="outline" href={assetUrl('/downloads/READING_GARDEN_GUIDE.md')} download>읽기 정원 5단원 안내</a><a className="outline" href={assetUrl('/downloads/README.md')} download>실행 방법과 제한사항</a></div><div className="illustration-admin"><h3>삽화 현황</h3><div className="content-stats">{[['단어',data.vocabulary,'image'],['문장',data.sentences,'image'],['단원',data.units,'coverImage'],['대화',data.dialogues,'image']].map(([label,items,field])=><div key={label}><b>{items.filter(x=>x[field]).length}</b><span>{label} 삽화</span></div>)}<div><b>{[...data.vocabulary,...data.sentences,...data.units,...data.dialogues].filter(x=>!x.image&&!x.coverImage).length}</b><span>미등록</span></div></div><details><summary>미등록 삽화 목록과 파일 경로 보기</summary><div className="missing-media-list">{[['word',data.vocabulary,'image','words'],['sentence',data.sentences,'image','sentences'],['unit',data.units,'coverImage','units'],['dialogue',data.dialogues,'image','dialogues']].flatMap(([kind,items,field,folder])=>items.filter(x=>!x[field]).map(x=><div key={kind+x.id}><strong>{kind} · {x.id}</strong><span>{x.ko||x.title||x.en}</span><code>/illustrations/{folder}/{x.id}.webp</code></div>))}</div></details><button className="outline" onClick={()=>download([...data.vocabulary.map(x=>({type:'word',id:x.id,text:x.en,meaning:x.ko,path:`/illustrations/words/${x.id}.webp`,status:x.imageStatus})),...data.sentences.map(x=>({type:'sentence',id:x.id,text:x.en,meaning:x.ko,path:`/illustrations/sentences/${x.id}.webp`,status:x.imageStatus})),...data.units.map(x=>({type:'unit',id:x.id,text:x.title,meaning:x.context,path:`/illustrations/units/${x.id}.webp`,status:x.coverImageStatus})),...data.dialogues.map(x=>({type:'dialogue',id:x.id,text:x.title,path:`/illustrations/dialogues/${x.id}.webp`,status:x.imageStatus}))].filter(x=>x.status!=='ready'),'missing-illustrations.json')}>미등록 목록 JSON 다운로드</button></div><div className="editorial-note"><Info size={20}/><div><b>사람의 교육 콘텐츠 검토가 필요합니다</b><p>자동 검사는 문법과 교육 적합성을 보증하지 않습니다. 원어민 자연스러움, 번역, 선행 학습 범위와 대화 연결을 검토해 주세요. 기본 어휘는 상황별 표현을 빠뜨리지 않도록 목표 500개보다 확장한 606개입니다.</p><p>삽화는 Level 1부터 순차적으로 제작하고 있습니다. 이모지는 탐색 보조이며, 그림 기반 시험은 준비된 삽화가 있는 항목에만 출제됩니다.</p><a href={assetUrl('/media-manifest.json')} download>미제작 삽화 목록과 제작 프롬프트 내려받기</a></div></div></div></>}
- return <div className={sidebarExpanded?'app sidebar-expanded':'app sidebar-compact'}><aside id="app-sidebar" className={menu?'sidebar open':'sidebar'}><button className="brand" aria-label="나의 정원" onClick={()=>nav('home')}><span className="brand-mark"><Sprout size={27}/></span><span>little by little<small>설아의 영어 정원</small></span></button><button
- className="portrait-sidebar-toggle outline"
- aria-controls="app-sidebar"
- aria-expanded={sidebarExpanded}
- aria-label={sidebarExpanded?'사이드바 접기':'사이드바 펼치기'}
- title={sidebarExpanded?'사이드바 접기':'사이드바 펼치기'}
- onClick={()=>setSidebarExpanded(value=>!value)}
- >{sidebarExpanded?<PanelLeftClose size={20}/>:<PanelLeftOpen size={20}/>}</button><div className="sidebar-greeting"><span className="avatar">🌷</span><div><strong>{state.profile.nameKo}의 작은 정원</strong><span>오늘도 한 뼘 자라요</span></div><span className="online-dot"/></div><span className="nav-title">MY LITTLE WORLD</span><nav>{Object.entries(labels).map(([id,label])=>{const Icon=icons[id];return <button key={id} title={label} className={page===id||id==='learn'&&page==='lesson'?'active':''} onClick={()=>nav(id)}><Icon size={20}/>{label}{id==='home'&&<span className="active-dot"/>}</button>})}</nav><div className="sidebar-bottom"><div className="tiny-note"><span>🌱</span><p>서두르지 않아도 괜찮아.<br/><strong>우리는 매일 자라고 있어!</strong></p></div><div className="sidebar-actions">
- <button className="parent-button" title="학습방법" aria-haspopup="dialog" onClick={()=>{stop();setModal('study-guide');}}><BookOpen size={18}/> 학습방법 <ChevronRight size={16}/></button>
- <button className="parent-button" title="설정" onClick={openSettings}><Settings size={18}/> 설정 <ChevronRight size={16}/></button>
- </div></div></aside>{menu&&<button className="scrim" aria-label="메뉴 닫기" onClick={()=>setMenu(false)}/> }<div className="main-shell"><header className="topbar"><button className="mobile-menu" onClick={()=>setMenu(!menu)} aria-label="메뉴 열기"><Menu size={22}/></button><div className="breadcrumb">설아의 영어 정원 <ChevronRight size={13}/><span>{page==='lesson'?'상황별 학습':labels[page]}</span></div><div className="top-actions"><span className="soft-pill"><Leaf size={16}/> 나만의 속도로</span><button className="profile-dot" aria-label="설정 열기" onClick={openSettings}>S</button></div></header><main>{page==='home'?renderHome():page==='learn'?renderLearn():page==='lesson'?renderLesson():page==='patterns'?<><span className="eyebrow">PLAY WITH YOUR WORDS</span><h1>문장 놀이터</h1><p className="subheading">알고 있는 말을 바꾸고, 덧붙이고, 이어 봐요.</p>{renderPattern()}</>:page==='dialogue'?<><span className="eyebrow">LET'S TALK TOGETHER</span><h1>이야기 친구</h1><p className="subheading">대화를 듣고 함께 말해요.</p><select className="dialogue-select" value={unitId} onChange={e=>{setUnitId(e.target.value);setTurn(0);setRevealed(false);stop();}}>{data.units.map(u=><option key={u.id} value={u.id}>{u.number}. {u.title}</option>)}</select>{renderDialogue()}<div className="row between"><button className="quiet" disabled={unit.number===1} onClick={()=>{setUnitId(data.units[unit.number-2].id);setTurn(0);stop();}}><ChevronLeft size={18}/> 이전 이야기</button><button className="quiet" disabled={unit.number===79} onClick={()=>{setUnitId(data.units[unit.number].id);setTurn(0);stop();}}>다음 이야기 <ChevronRight size={18}/></button></div></>:page==='dictionary'?renderDictionary():page==='reading'?<ReadingGarden data={data} speak={speak} stop={stop}/>:renderRecords()}<footer><Sprout size={14}/><span>little by little</span><span>작은 시작, 커다란 세상.</span></footer></main></div><StudyGuide open={modal==='study-guide'} onDismiss={()=>setModal(null)}/><Modal open={settingsOpen} onDismiss={closeSettings} label="설정" className="settings-dialog">
+ return <div className={sidebarExpanded?'app':'app sidebar-compact'}>
+  <aside id="app-sidebar" className={menu?'sidebar open':'sidebar'}>
+   <button type="button" className="sidebar-toggle desktop-sidebar-toggle"
+    aria-controls="app-sidebar" aria-expanded={sidebarExpanded}
+    aria-label={sidebarExpanded?'사이드바 접기':'사이드바 펼치기'}
+    onClick={()=>setSidebarExpanded(value=>!value)}>
+    <Menu size={22} aria-hidden="true"/>
+   </button>
+   <button type="button" className="sidebar-toggle mobile-sidebar-close"
+    aria-controls="app-sidebar" aria-expanded={menu}
+    aria-label="사이드바 접기" onClick={closeMobileMenu}>
+    <Menu size={22} aria-hidden="true"/>
+   </button>
+   <nav aria-label="주 메뉴">
+    {Object.entries(labels).map(([id,label])=>{
+     const Icon=icons[id];
+     const active=page===id||id==='learn'&&page==='lesson';
+     return <React.Fragment key={id}>
+      {(id==='patterns'||id==='records')&&<hr className="sidebar-divider"/>}
+      <button title={label} className={active?'active':''} aria-current={active?'page':undefined} onClick={()=>nav(id)}>
+       <Icon size={20} aria-hidden="true"/><span className="sidebar-label">{label}</span>
+      </button>
+     </React.Fragment>;
+    })}
+   </nav>
+   <div className="sidebar-bottom">
+    <div className="tiny-note"><span>🌱</span><p>서두르지 않아도 괜찮아.<br/><strong>우리는 매일 자라고 있어!</strong></p></div>
+    <div className="sidebar-actions">
+     <button className="parent-button" title="학습방법" aria-haspopup="dialog" onClick={()=>{stop();setModal('study-guide');}}><BookOpen size={18}/> <span className="sidebar-label">학습방법</span> <ChevronRight size={16}/></button>
+     <button className="parent-button" title="설정" onClick={openSettings}><Settings size={18}/> <span className="sidebar-label">설정</span> <ChevronRight size={16}/></button>
+    </div>
+   </div>
+  </aside>
+  {menu&&<button className="scrim" aria-label="메뉴 닫기" onClick={closeMobileMenu}/>}
+  <div className="main-shell">
+   <header className="topbar">
+    <div className="topbar-leading">
+     <button ref={mobileMenuButton} type="button" className="mobile-menu sidebar-toggle"
+      aria-label="메뉴 열기" aria-controls="app-sidebar" aria-expanded={menu}
+      onClick={()=>setMenu(true)}><Menu size={22} aria-hidden="true"/></button>
+     <button className="brand" aria-label="little by little, 나의 정원으로" onClick={()=>nav('home')}>
+      <span className="brand-mark"><Sprout size={24} aria-hidden="true"/></span>
+      <span>little by little<small>설아의 영어 정원</small></span>
+     </button>
+     {page!=='home'&&<div className="breadcrumb"><ChevronRight size={13} aria-hidden="true"/><span>{labels[page==='lesson'?'learn':page]}</span></div>}
+    </div>
+    <div className="top-actions"><span className="soft-pill"><Leaf size={16}/> 나만의 속도로</span><button className="profile-dot" aria-label="설정 열기" onClick={openSettings}>S</button></div>
+   </header>
+   <main>{page==='home'?renderHome():page==='learn'?renderLearn():page==='lesson'?renderLesson():page==='patterns'?<><span className="eyebrow">PLAY WITH YOUR WORDS</span><h1>문장 놀이터</h1><p className="subheading">알고 있는 말을 바꾸고, 덧붙이고, 이어 봐요.</p>{renderPattern()}</>:page==='dialogue'?<><span className="eyebrow">LET'S TALK TOGETHER</span><h1>이야기 친구</h1><p className="subheading">대화를 듣고 함께 말해요.</p><select className="dialogue-select" value={unitId} onChange={e=>{setUnitId(e.target.value);setTurn(0);setRevealed(false);stop();}}>{data.units.map(u=><option key={u.id} value={u.id}>{u.number}. {u.title}</option>)}</select>{renderDialogue()}<div className="row between"><button className="quiet" disabled={unit.number===1} onClick={()=>{setUnitId(data.units[unit.number-2].id);setTurn(0);stop();}}><ChevronLeft size={18}/> 이전 이야기</button><button className="quiet" disabled={unit.number===79} onClick={()=>{setUnitId(data.units[unit.number].id);setTurn(0);stop();}}>다음 이야기 <ChevronRight size={18}/></button></div></>:page==='dictionary'?renderDictionary():page==='reading'?<ReadingGarden data={data} speak={speak} stop={stop}/>:renderRecords()}<footer><Sprout size={14}/><span>little by little</span><span>작은 시작, 커다란 세상.</span></footer></main></div><StudyGuide open={modal==='study-guide'} onDismiss={()=>setModal(null)}/><Modal open={settingsOpen} onDismiss={closeSettings} label="설정" className="settings-dialog">
  <div className="settings-dialog-header">
   <h2>설정</h2>
   <button className="quiet" onClick={closeSettings} aria-label="설정 닫기" autoFocus><X size={22}/></button>

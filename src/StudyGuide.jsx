@@ -12,7 +12,7 @@ export default function StudyGuide({open, onDismiss}) {
         </button>
       </div>
       <div className="settings-dialog-body">
-        <p>처음이라면 ‘상황별 학습’에서 Level 1의 첫 단원을 열어 보세요. 하루에 한두 활동씩 해도 좋아요.</p>
+        <p>처음이라면 ‘말하기 정원’에서 Level 1의 첫 단원을 열어 보세요. 하루에 한두 활동씩 해도 좋아요.</p>
         <ol className="study-guide-steps">
           <li>
             <h3>상황 듣기 → 단어 만나기 → 문장 듣기</h3>
