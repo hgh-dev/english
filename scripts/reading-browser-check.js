@@ -78,6 +78,19 @@ record=await page.evaluate(()=>JSON.parse(localStorage.getItem('little-english.r
 for(const n of [2,3,4,5,6,7]){
  await page.getByRole('button',{name:new RegExp('^Level '+n+' ')}).click();
  await page.locator('.reading-unit').first().click();
+ if(n===4){
+  await page.getByRole('button',{name:'새로운 소리 만나기',exact:true}).click();
+  const example=page.waitForResponse(r=>r.url().endsWith('/audio/reading/example-sound-101-618.mp3')&&r.ok());
+  await page.getByRole('button',{name:'단어 속 소리 듣기',exact:true}).click();
+  await example;
+  await page.getByRole('button',{name:'소리 모으기',exact:true}).click();
+  await page.getByRole('button',{name:'다음 카드',exact:true}).click();
+  const model=page.waitForResponse(r=>r.url().endsWith('/audio/reading/model-cape.mp3')&&r.ok());
+  await page.getByRole('button',{name:'소리 이어 읽기',exact:true}).click();
+  await model;
+  await page.getByText('이 소리는 내가 말해 볼 차례!',{exact:true}).waitFor();
+  await page.locator('.reading-model-whole').waitFor();
+ }
  if(n===3){
   await page.getByRole('button',{name:'새로운 소리 만나기',exact:true}).click();
   const response=page.waitForResponse(r=>r.url().endsWith('/audio/reading/sound-643.mp3')&&r.ok());

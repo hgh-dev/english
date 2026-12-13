@@ -71,3 +71,20 @@ test('reading storage/import validation is separate and rejects malformed observ
  assert.deepEqual(loadReading(storage,catalog),s);
  assert.deepEqual(loadReading({getItem:()=>'{invalid'},catalog),emptyReading());
 });
+
+test('every reading word has a playable model; unsupported isolated vowels have whole-word examples',()=>{
+ for(const word of Object.values(catalog.words)){
+  const model=catalog.audio[word.modelAudioId];
+  assert(audioReady(model),word.id);
+  assert.equal(model.starts.length,word.segments.length,word.id);
+  for(const [index,part] of word.segments.entries()){
+   assert.equal(model.starts[index]===null,part.soundId===null);
+   if(part.soundId&&!audioReady(catalog.audio[part.soundId])){
+    assert(model.promptOnly?.includes(index),word.id);
+    const example=catalog.audio[catalog.audio[part.soundId].contextAudioId];
+    assert(audioReady(example),part.soundId);
+    assert.equal(example.kind,'context-example');
+   }
+  }
+ }
+});

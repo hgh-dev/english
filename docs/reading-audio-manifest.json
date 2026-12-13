@@ -1115,7 +1115,8 @@
     "status": "missing",
     "path": null,
     "reviewer": null,
-    "license": null
+    "license": null,
+    "contextAudioId": "example-sound-97-618"
   },
   {
     "id": "sound-240",
@@ -1237,7 +1238,8 @@
     "status": "missing",
     "path": null,
     "reviewer": null,
-    "license": null
+    "license": null,
+    "contextAudioId": "example-sound-101-618"
   },
   {
     "id": "sound-111-650",
@@ -1261,7 +1263,8 @@
     "status": "missing",
     "path": null,
     "reviewer": null,
-    "license": null
+    "license": null,
+    "contextAudioId": "example-sound-111-650"
   },
   {
     "id": "sound-106-32-117",
@@ -1271,10 +1274,16 @@
       "cube",
       "cute"
     ],
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/sound-106-32-117.mp3",
+    "reviewer": "Reviewed component clips; no additional pronunciation generated",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "See SOURCES.md",
+    "segmentSources": [
+      "sound-106",
+      "sound-117"
+    ],
+    "paced": true
   },
   {
     "id": "sound-105",
@@ -1357,7 +1366,8 @@
     "status": "missing",
     "path": null,
     "reviewer": null,
-    "license": null
+    "license": null,
+    "contextAudioId": "example-sound-596-618"
   },
   {
     "id": "sound-97-650",
@@ -1373,7 +1383,8 @@
     "status": "missing",
     "path": null,
     "reviewer": null,
-    "license": null
+    "license": null,
+    "contextAudioId": "example-sound-97-650"
   },
   {
     "id": "sound-596",
@@ -1404,10 +1415,16 @@
       "cart",
       "park"
     ],
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/sound-593-32-633.mp3",
+    "reviewer": "Reviewed component clips; no additional pronunciation generated",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "See SOURCES.md",
+    "segmentSources": [
+      "sound-593",
+      "sound-633"
+    ],
+    "paced": true
   },
   {
     "id": "sound-596-32-633",
@@ -1418,10 +1435,16 @@
       "fork",
       "horn"
     ],
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/sound-596-32-633.mp3",
+    "reviewer": "Reviewed component clips; no additional pronunciation generated",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "See SOURCES.md",
+    "segmentSources": [
+      "sound-596",
+      "sound-633"
+    ],
+    "paced": true
   },
   {
     "id": "sound-605",
@@ -1440,7 +1463,8 @@
     "status": "missing",
     "path": null,
     "reviewer": null,
-    "license": null
+    "license": null,
+    "contextAudioId": "example-sound-605"
   },
   {
     "id": "sound-618-32-122",
@@ -1450,10 +1474,16 @@
       "boxes",
       "foxes"
     ],
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/sound-618-32-122.mp3",
+    "reviewer": "Reviewed component clips; no additional pronunciation generated",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "See SOURCES.md",
+    "segmentSources": [
+      "sound-618",
+      "sound-122"
+    ],
+    "paced": true
   },
   {
     "id": "sound-618-32-331",
@@ -1463,10 +1493,16 @@
       "playing",
       "singing"
     ],
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/sound-618-32-331.mp3",
+    "reviewer": "Reviewed component clips; no additional pronunciation generated",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "See SOURCES.md",
+    "segmentSources": [
+      "sound-618",
+      "sound-331"
+    ],
+    "paced": true
   },
   {
     "id": "sound-618-32-100",
@@ -1476,10 +1512,16 @@
       "rested",
       "wanted"
     ],
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/sound-618-32-100.mp3",
+    "reviewer": "Reviewed component clips; no additional pronunciation generated",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "See SOURCES.md",
+    "segmentSources": [
+      "sound-618",
+      "sound-100"
+    ],
+    "paced": true
   },
   {
     "id": "sound-102-32-601-32-108",
@@ -1489,10 +1531,17 @@
       "helpful",
       "playful"
     ],
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/sound-102-32-601-32-108.mp3",
+    "reviewer": "Reviewed component clips; no additional pronunciation generated",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "See SOURCES.md",
+    "segmentSources": [
+      "sound-102",
+      "sound-601",
+      "sound-108"
+    ],
+    "paced": true
   },
   {
     "id": "sound-119-32-652",
@@ -1501,10 +1550,16 @@
     "examples": [
       "one"
     ],
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/sound-119-32-652.mp3",
+    "reviewer": "Reviewed component clips; no additional pronunciation generated",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "See SOURCES.md",
+    "segmentSources": [
+      "sound-119",
+      "sound-652"
+    ],
+    "paced": true
   },
   {
     "id": "oral-1",
@@ -1665,10 +1720,24 @@
     "id": "model-sit",
     "kind": "blending-model",
     "script": "s / ɪ / t → sit",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-sit.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.01
+    ],
+    "wholeAt": 1.53,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-618",
+      "sound-116"
+    ]
   },
   {
     "id": "model-sun",
@@ -1714,10 +1783,24 @@
     "id": "model-sat",
     "kind": "blending-model",
     "script": "s / æ / t → sat",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-sat.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.175
+    ],
+    "wholeAt": 1.695,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-230",
+      "sound-116"
+    ]
   },
   {
     "id": "model-pat",
@@ -1744,10 +1827,24 @@
     "id": "model-sap",
     "kind": "blending-model",
     "script": "s / æ / p → sap",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-sap.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.175
+    ],
+    "wholeAt": 1.655,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-230",
+      "sound-112"
+    ]
   },
   {
     "id": "model-tap",
@@ -1814,10 +1911,24 @@
     "id": "model-tip",
     "kind": "blending-model",
     "script": "t / ɪ / p → tip",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-tip.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.32,
+      0.68
+    ],
+    "wholeAt": 1.16,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-116",
+      "sound-618",
+      "sound-112"
+    ]
   },
   {
     "id": "model-in",
@@ -1926,10 +2037,24 @@
     "id": "model-tin",
     "kind": "blending-model",
     "script": "t / ɪ / n → tin",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-tin.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.32,
+      0.68
+    ],
+    "wholeAt": 1.68,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-116",
+      "sound-618",
+      "sound-110"
+    ]
   },
   {
     "id": "model-man",
@@ -1998,46 +2123,116 @@
     "id": "model-dad",
     "kind": "blending-model",
     "script": "d / æ / d → dad",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-dad.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      0.785
+    ],
+    "wholeAt": 1.245,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-100",
+      "sound-230",
+      "sound-100"
+    ]
   },
   {
     "id": "model-dim",
     "kind": "blending-model",
     "script": "d / ɪ / m → dim",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-dim.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      0.62
+    ],
+    "wholeAt": 1.6,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-100",
+      "sound-618",
+      "sound-109"
+    ]
   },
   {
     "id": "model-sad",
     "kind": "blending-model",
     "script": "s / æ / d → sad",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-sad.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.175
+    ],
+    "wholeAt": 1.635,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-230",
+      "sound-100"
+    ]
   },
   {
     "id": "model-dig",
     "kind": "blending-model",
     "script": "d / ɪ / ɡ → dig",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-dig.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      0.62
+    ],
+    "wholeAt": 1.215,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-100",
+      "sound-618",
+      "sound-609"
+    ]
   },
   {
     "id": "model-gap",
     "kind": "blending-model",
     "script": "ɡ / æ / p → gap",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-gap.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.395,
+      0.92
+    ],
+    "wholeAt": 1.4,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-609",
+      "sound-230",
+      "sound-112"
+    ]
   },
   {
     "id": "model-pig",
@@ -2085,10 +2280,22 @@
     "id": "model-on",
     "kind": "blending-model",
     "script": "ɑ / n → on",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-on.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.44
+    ],
+    "wholeAt": 1.44,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-593",
+      "sound-110"
+    ]
   },
   {
     "id": "model-pot",
@@ -2157,10 +2364,24 @@
     "id": "model-cot",
     "kind": "blending-model",
     "script": "k / ɑ / t → cot",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-cot.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      0.7
+    ],
+    "wholeAt": 1.22,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107",
+      "sound-593",
+      "sound-116"
+    ]
   },
   {
     "id": "model-kid",
@@ -2187,10 +2408,24 @@
     "id": "model-kit",
     "kind": "blending-model",
     "script": "k / ɪ / t → kit",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-kit.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      0.62
+    ],
+    "wholeAt": 1.14,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107",
+      "sound-618",
+      "sound-116"
+    ]
   },
   {
     "id": "model-net",
@@ -2217,10 +2452,24 @@
     "id": "model-pen",
     "kind": "blending-model",
     "script": "p / ɛ / n → pen",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-pen.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.28,
+      0.75
+    ],
+    "wholeAt": 1.75,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-112",
+      "sound-603",
+      "sound-110"
+    ]
   },
   {
     "id": "model-ten",
@@ -2268,10 +2517,24 @@
     "id": "model-pup",
     "kind": "blending-model",
     "script": "p / ʌ / p → pup",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-pup.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.28,
+      0.71
+    ],
+    "wholeAt": 1.19,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-112",
+      "sound-652",
+      "sound-112"
+    ]
   },
   {
     "id": "model-rat",
@@ -2298,10 +2561,24 @@
     "id": "model-red",
     "kind": "blending-model",
     "script": "ɹ / ɛ / d → red",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-red.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.79,
+      1.26
+    ],
+    "wholeAt": 1.72,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-633",
+      "sound-603",
+      "sound-100"
+    ]
   },
   {
     "id": "model-run",
@@ -2391,10 +2668,24 @@
     "id": "model-bag",
     "kind": "blending-model",
     "script": "b / æ / ɡ → bag",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-bag.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      0.865
+    ],
+    "wholeAt": 1.46,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-230",
+      "sound-609"
+    ]
   },
   {
     "id": "model-bat",
@@ -2421,10 +2712,24 @@
     "id": "model-bed",
     "kind": "blending-model",
     "script": "b / ɛ / d → bed",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-bed.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      0.81
+    ],
+    "wholeAt": 1.27,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-603",
+      "sound-100"
+    ]
   },
   {
     "id": "model-fan",
@@ -2472,19 +2777,47 @@
     "id": "model-fit",
     "kind": "blending-model",
     "script": "f / ɪ / t → fit",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-fit.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.01
+    ],
+    "wholeAt": 1.53,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-102",
+      "sound-618",
+      "sound-116"
+    ]
   },
   {
     "id": "model-lap",
     "kind": "blending-model",
     "script": "l / æ / p → lap",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-lap.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.785,
+      1.31
+    ],
+    "wholeAt": 1.79,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-108",
+      "sound-230",
+      "sound-112"
+    ]
   },
   {
     "id": "model-lip",
@@ -2511,19 +2844,47 @@
     "id": "model-log",
     "kind": "blending-model",
     "script": "l / ɑ / ɡ → log",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-log.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.785,
+      1.225
+    ],
+    "wholeAt": 1.82,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-108",
+      "sound-593",
+      "sound-609"
+    ]
   },
   {
     "id": "model-jam",
     "kind": "blending-model",
     "script": "dʒ / æ / m → jam",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-jam.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.36,
+      0.885
+    ],
+    "wholeAt": 1.865,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-100-658",
+      "sound-230",
+      "sound-109"
+    ]
   },
   {
     "id": "model-jet",
@@ -2550,10 +2911,24 @@
     "id": "model-jog",
     "kind": "blending-model",
     "script": "dʒ / ɑ / ɡ → jog",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-jog.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.36,
+      0.8
+    ],
+    "wholeAt": 1.395,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-100-658",
+      "sound-593",
+      "sound-609"
+    ]
   },
   {
     "id": "model-van",
@@ -2580,19 +2955,47 @@
     "id": "model-vet",
     "kind": "blending-model",
     "script": "v / ɛ / t → vet",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-vet.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.8,
+      1.27
+    ],
+    "wholeAt": 1.79,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-118",
+      "sound-603",
+      "sound-116"
+    ]
   },
   {
     "id": "model-wag",
     "kind": "blending-model",
     "script": "w / æ / ɡ → wag",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-wag.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.43,
+      0.955
+    ],
+    "wholeAt": 1.55,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-119",
+      "sound-230",
+      "sound-609"
+    ]
   },
   {
     "id": "model-wet",
@@ -2619,10 +3022,24 @@
     "id": "model-win",
     "kind": "blending-model",
     "script": "w / ɪ / n → win",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-win.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.43,
+      0.79
+    ],
+    "wholeAt": 1.79,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-119",
+      "sound-618",
+      "sound-110"
+    ]
   },
   {
     "id": "model-box",
@@ -2670,37 +3087,93 @@
     "id": "model-six",
     "kind": "blending-model",
     "script": "s / ɪ / k s → six",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-six.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.01
+    ],
+    "wholeAt": 1.91,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-618",
+      "sound-107-32-115"
+    ]
   },
   {
     "id": "model-yam",
     "kind": "blending-model",
     "script": "j / æ / m → yam",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-yam.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.36,
+      0.885
+    ],
+    "wholeAt": 1.865,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-106",
+      "sound-230",
+      "sound-109"
+    ]
   },
   {
     "id": "model-yes",
     "kind": "blending-model",
     "script": "j / ɛ / s → yes",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-yes.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.36,
+      0.83
+    ],
+    "wholeAt": 1.68,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-106",
+      "sound-603",
+      "sound-115"
+    ]
   },
   {
     "id": "model-yet",
     "kind": "blending-model",
     "script": "j / ɛ / t → yet",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-yet.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.36,
+      0.83
+    ],
+    "wholeAt": 1.35,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-106",
+      "sound-603",
+      "sound-116"
+    ]
   },
   {
     "id": "model-zip",
@@ -2727,19 +3200,47 @@
     "id": "model-quit",
     "kind": "blending-model",
     "script": "k w / ɪ / t → quit",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-quit.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      0.7
+    ],
+    "wholeAt": 1.22,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107-32-119",
+      "sound-618",
+      "sound-116"
+    ]
   },
   {
     "id": "model-quiz",
     "kind": "blending-model",
     "script": "k w / ɪ / z → quiz",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-quiz.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      0.7
+    ],
+    "wholeAt": 1.675,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107-32-119",
+      "sound-618",
+      "sound-122"
+    ]
   },
   {
     "id": "model-an",
@@ -2764,46 +3265,114 @@
     "id": "model-up",
     "kind": "blending-model",
     "script": "ʌ / p → up",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-up.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.43
+    ],
+    "wholeAt": 0.91,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-652",
+      "sound-112"
+    ]
   },
   {
     "id": "model-gum",
     "kind": "blending-model",
     "script": "ɡ / ʌ / m → gum",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-gum.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.395,
+      0.825
+    ],
+    "wholeAt": 1.805,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-609",
+      "sound-652",
+      "sound-109"
+    ]
   },
   {
     "id": "model-cab",
     "kind": "blending-model",
     "script": "k / æ / b → cab",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-cab.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      0.785
+    ],
+    "wholeAt": 1.325,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107",
+      "sound-230",
+      "sound-98"
+    ]
   },
   {
     "id": "model-big",
     "kind": "blending-model",
     "script": "b / ɪ / ɡ → big",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-big.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      0.7
+    ],
+    "wholeAt": 1.295,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-618",
+      "sound-609"
+    ]
   },
   {
     "id": "model-rim",
     "kind": "blending-model",
     "script": "ɹ / ɪ / m → rim",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-rim.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.79,
+      1.15
+    ],
+    "wholeAt": 2.13,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-633",
+      "sound-618",
+      "sound-109"
+    ]
   },
   {
     "id": "model-sip",
@@ -2830,10 +3399,24 @@
     "id": "model-rod",
     "kind": "blending-model",
     "script": "ɹ / ɑ / d → rod",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-rod.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.79,
+      1.23
+    ],
+    "wholeAt": 1.69,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-633",
+      "sound-593",
+      "sound-100"
+    ]
   },
   {
     "id": "model-top",
@@ -2860,10 +3443,24 @@
     "id": "model-peg",
     "kind": "blending-model",
     "script": "p / ɛ / ɡ → peg",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-peg.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.28,
+      0.75
+    ],
+    "wholeAt": 1.345,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-112",
+      "sound-603",
+      "sound-609"
+    ]
   },
   {
     "id": "model-bus",
@@ -2890,19 +3487,47 @@
     "id": "model-fun",
     "kind": "blending-model",
     "script": "f / ʌ / n → fun",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-fun.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.08
+    ],
+    "wholeAt": 2.08,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-102",
+      "sound-652",
+      "sound-110"
+    ]
   },
   {
     "id": "model-mud",
     "kind": "blending-model",
     "script": "m / ʌ / d → mud",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-mud.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.78,
+      1.21
+    ],
+    "wholeAt": 1.67,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-109",
+      "sound-652",
+      "sound-100"
+    ]
   },
   {
     "id": "model-cut",
@@ -2971,28 +3596,62 @@
     "id": "model-a",
     "kind": "blending-model",
     "script": "ə → a",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-a.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0
+    ],
+    "wholeAt": 0.835,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-601"
+    ]
   },
   {
     "id": "model-cop",
     "kind": "blending-model",
     "script": "k / ɑ / p → cop",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-cop.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      0.7
+    ],
+    "wholeAt": 1.18,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107",
+      "sound-593",
+      "sound-112"
+    ]
   },
   {
     "id": "model-i",
     "kind": "blending-model",
     "script": "aɪ → I",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-i.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0
+    ],
+    "wholeAt": 0.9,
+    "promptOnly": [
+      0
+    ],
+    "segmentSources": []
   },
   {
     "id": "model-is",
@@ -3017,559 +3676,1499 @@
     "id": "model-the",
     "kind": "blending-model",
     "script": "ð / ə → the",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-the.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.865
+    ],
+    "wholeAt": 1.7,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-240",
+      "sound-601"
+    ]
   },
   {
     "id": "model-fish",
     "kind": "blending-model",
     "script": "f / ɪ / ʃ → fish",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-fish.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.01
+    ],
+    "wholeAt": 1.87,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-102",
+      "sound-618",
+      "sound-643"
+    ]
   },
   {
     "id": "model-shed",
     "kind": "blending-model",
     "script": "ʃ / ɛ / d → shed",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-shed.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.66,
+      1.13
+    ],
+    "wholeAt": 1.59,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-643",
+      "sound-603",
+      "sound-100"
+    ]
   },
   {
     "id": "model-ship",
     "kind": "blending-model",
     "script": "ʃ / ɪ / p → ship",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-ship.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.66,
+      1.02
+    ],
+    "wholeAt": 1.5,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-643",
+      "sound-618",
+      "sound-112"
+    ]
   },
   {
     "id": "model-shop",
     "kind": "blending-model",
     "script": "ʃ / ɑ / p → shop",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-shop.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.66,
+      1.1
+    ],
+    "wholeAt": 1.58,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-643",
+      "sound-593",
+      "sound-112"
+    ]
   },
   {
     "id": "model-chin",
     "kind": "blending-model",
     "script": "tʃ / ɪ / n → chin",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-chin.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.45,
+      0.81
+    ],
+    "wholeAt": 1.81,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-116-643",
+      "sound-618",
+      "sound-110"
+    ]
   },
   {
     "id": "model-chip",
     "kind": "blending-model",
     "script": "tʃ / ɪ / p → chip",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-chip.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.45,
+      0.81
+    ],
+    "wholeAt": 1.29,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-116-643",
+      "sound-618",
+      "sound-112"
+    ]
   },
   {
     "id": "model-chop",
     "kind": "blending-model",
     "script": "tʃ / ɑ / p → chop",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-chop.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.45,
+      0.89
+    ],
+    "wholeAt": 1.37,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-116-643",
+      "sound-593",
+      "sound-112"
+    ]
   },
   {
     "id": "model-much",
     "kind": "blending-model",
     "script": "m / ʌ / tʃ → much",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-much.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.78,
+      1.21
+    ],
+    "wholeAt": 1.86,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-109",
+      "sound-652",
+      "sound-116-643"
+    ]
   },
   {
     "id": "model-bath",
     "kind": "blending-model",
     "script": "b / æ / θ → bath",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-bath.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      0.865
+    ],
+    "wholeAt": 1.695,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-230",
+      "sound-952"
+    ]
   },
   {
     "id": "model-moth",
     "kind": "blending-model",
     "script": "m / ɑ / θ → moth",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-moth.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.78,
+      1.22
+    ],
+    "wholeAt": 2.05,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-109",
+      "sound-593",
+      "sound-952"
+    ]
   },
   {
     "id": "model-thin",
     "kind": "blending-model",
     "script": "θ / ɪ / n → thin",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-thin.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.63,
+      0.99
+    ],
+    "wholeAt": 1.99,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-952",
+      "sound-618",
+      "sound-110"
+    ]
   },
   {
     "id": "model-that",
     "kind": "blending-model",
     "script": "ð / æ / t → that",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-that.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.865,
+      1.39
+    ],
+    "wholeAt": 1.91,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-240",
+      "sound-230",
+      "sound-116"
+    ]
   },
   {
     "id": "model-them",
     "kind": "blending-model",
     "script": "ð / ɛ / m → them",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-them.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.865,
+      1.335
+    ],
+    "wholeAt": 2.315,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-240",
+      "sound-603",
+      "sound-109"
+    ]
   },
   {
     "id": "model-this",
     "kind": "blending-model",
     "script": "ð / ɪ / s → this",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-this.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.865,
+      1.225
+    ],
+    "wholeAt": 2.075,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-240",
+      "sound-618",
+      "sound-115"
+    ]
   },
   {
     "id": "model-hang",
     "kind": "blending-model",
     "script": "h / æ / ŋ → hang",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-hang.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.37,
+      0.895
+    ],
+    "wholeAt": 1.905,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-104",
+      "sound-230",
+      "sound-331"
+    ]
   },
   {
     "id": "model-king",
     "kind": "blending-model",
     "script": "k / ɪ / ŋ → king",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-king.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      0.62
+    ],
+    "wholeAt": 1.63,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107",
+      "sound-618",
+      "sound-331"
+    ]
   },
   {
     "id": "model-ring",
     "kind": "blending-model",
     "script": "ɹ / ɪ / ŋ → ring",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-ring.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.79,
+      1.15
+    ],
+    "wholeAt": 2.16,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-633",
+      "sound-618",
+      "sound-331"
+    ]
   },
   {
     "id": "model-sing",
     "kind": "blending-model",
     "script": "s / ɪ / ŋ → sing",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-sing.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.01
+    ],
+    "wholeAt": 2.02,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-618",
+      "sound-331"
+    ]
   },
   {
     "id": "model-back",
     "kind": "blending-model",
     "script": "b / æ / k → back",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-back.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      0.865
+    ],
+    "wholeAt": 1.325,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-230",
+      "sound-107"
+    ]
   },
   {
     "id": "model-duck",
     "kind": "blending-model",
     "script": "d / ʌ / k → duck",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-duck.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      0.69
+    ],
+    "wholeAt": 1.15,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-100",
+      "sound-652",
+      "sound-107"
+    ]
   },
   {
     "id": "model-neck",
     "kind": "blending-model",
     "script": "n / ɛ / k → neck",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-neck.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.8,
+      1.27
+    ],
+    "wholeAt": 1.73,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-110",
+      "sound-603",
+      "sound-107"
+    ]
   },
   {
     "id": "model-sock",
     "kind": "blending-model",
     "script": "s / ɑ / k → sock",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-sock.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.09
+    ],
+    "wholeAt": 1.55,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-593",
+      "sound-107"
+    ]
   },
   {
     "id": "model-when",
     "kind": "blending-model",
     "script": "w / ɛ / n → when",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-when.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.43,
+      0.9
+    ],
+    "wholeAt": 1.9,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-119",
+      "sound-603",
+      "sound-110"
+    ]
   },
   {
     "id": "model-which",
     "kind": "blending-model",
     "script": "w / ɪ / tʃ → which",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-which.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.43,
+      0.79
+    ],
+    "wholeAt": 1.44,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-119",
+      "sound-618",
+      "sound-116-643"
+    ]
   },
   {
     "id": "model-whip",
     "kind": "blending-model",
     "script": "w / ɪ / p → whip",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-whip.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.43,
+      0.79
+    ],
+    "wholeAt": 1.27,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-119",
+      "sound-618",
+      "sound-112"
+    ]
   },
   {
     "id": "model-stem",
     "kind": "blending-model",
     "script": "s / t / ɛ / m → stem",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-stem.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      0.97,
+      1.44
+    ],
+    "wholeAt": 2.42,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-116",
+      "sound-603",
+      "sound-109"
+    ]
   },
   {
     "id": "model-step",
     "kind": "blending-model",
     "script": "s / t / ɛ / p → step",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-step.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      0.97,
+      1.44
+    ],
+    "wholeAt": 1.92,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-116",
+      "sound-603",
+      "sound-112"
+    ]
   },
   {
     "id": "model-stop",
     "kind": "blending-model",
     "script": "s / t / ɑ / p → stop",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-stop.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      0.97,
+      1.41
+    ],
+    "wholeAt": 1.89,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-116",
+      "sound-593",
+      "sound-112"
+    ]
   },
   {
     "id": "model-spin",
     "kind": "blending-model",
     "script": "s / p / ɪ / n → spin",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-spin.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      0.93,
+      1.29
+    ],
+    "wholeAt": 2.29,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-112",
+      "sound-618",
+      "sound-110"
+    ]
   },
   {
     "id": "model-spot",
     "kind": "blending-model",
     "script": "s / p / ɑ / t → spot",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-spot.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      0.93,
+      1.37
+    ],
+    "wholeAt": 1.89,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-112",
+      "sound-593",
+      "sound-116"
+    ]
   },
   {
     "id": "model-spun",
     "kind": "blending-model",
     "script": "s / p / ʌ / n → spun",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-spun.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      0.93,
+      1.36
+    ],
+    "wholeAt": 2.36,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-112",
+      "sound-652",
+      "sound-110"
+    ]
   },
   {
     "id": "model-snap",
     "kind": "blending-model",
     "script": "s / n / æ / p → snap",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-snap.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.45,
+      1.975
+    ],
+    "wholeAt": 2.455,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-110",
+      "sound-230",
+      "sound-112"
+    ]
   },
   {
     "id": "model-snip",
     "kind": "blending-model",
     "script": "s / n / ɪ / p → snip",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-snip.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.45,
+      1.81
+    ],
+    "wholeAt": 2.29,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-110",
+      "sound-618",
+      "sound-112"
+    ]
   },
   {
     "id": "model-snug",
     "kind": "blending-model",
     "script": "s / n / ʌ / ɡ → snug",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-snug.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.45,
+      1.88
+    ],
+    "wholeAt": 2.475,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-110",
+      "sound-652",
+      "sound-609"
+    ]
   },
   {
     "id": "model-black",
     "kind": "blending-model",
     "script": "b / l / æ / k → black",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-black.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      1.125,
+      1.65
+    ],
+    "wholeAt": 2.11,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-108",
+      "sound-230",
+      "sound-107"
+    ]
   },
   {
     "id": "model-blink",
     "kind": "blending-model",
     "script": "b / l / ɪ / ŋ / k → blink",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-blink.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      1.125,
+      1.485,
+      2.295
+    ],
+    "wholeAt": 2.755,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-108",
+      "sound-618",
+      "sound-331",
+      "sound-107"
+    ]
   },
   {
     "id": "model-blot",
     "kind": "blending-model",
     "script": "b / l / ɑ / t → blot",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-blot.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      1.125,
+      1.565
+    ],
+    "wholeAt": 2.085,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-108",
+      "sound-593",
+      "sound-116"
+    ]
   },
   {
     "id": "model-clap",
     "kind": "blending-model",
     "script": "k / l / æ / p → clap",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-clap.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      1.045,
+      1.57
+    ],
+    "wholeAt": 2.05,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107",
+      "sound-108",
+      "sound-230",
+      "sound-112"
+    ]
   },
   {
     "id": "model-clip",
     "kind": "blending-model",
     "script": "k / l / ɪ / p → clip",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-clip.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      1.045,
+      1.405
+    ],
+    "wholeAt": 1.885,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107",
+      "sound-108",
+      "sound-618",
+      "sound-112"
+    ]
   },
   {
     "id": "model-clog",
     "kind": "blending-model",
     "script": "k / l / ɑ / ɡ → clog",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-clog.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      1.045,
+      1.485
+    ],
+    "wholeAt": 2.08,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107",
+      "sound-108",
+      "sound-593",
+      "sound-609"
+    ]
   },
   {
     "id": "model-flag",
     "kind": "blending-model",
     "script": "f / l / æ / ɡ → flag",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-flag.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.435,
+      1.96
+    ],
+    "wholeAt": 2.555,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-102",
+      "sound-108",
+      "sound-230",
+      "sound-609"
+    ]
   },
   {
     "id": "model-flat",
     "kind": "blending-model",
     "script": "f / l / æ / t → flat",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-flat.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.435,
+      1.96
+    ],
+    "wholeAt": 2.48,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-102",
+      "sound-108",
+      "sound-230",
+      "sound-116"
+    ]
   },
   {
     "id": "model-flip",
     "kind": "blending-model",
     "script": "f / l / ɪ / p → flip",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-flip.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.435,
+      1.795
+    ],
+    "wholeAt": 2.275,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-102",
+      "sound-108",
+      "sound-618",
+      "sound-112"
+    ]
   },
   {
     "id": "model-brag",
     "kind": "blending-model",
     "script": "b / ɹ / æ / ɡ → brag",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-brag.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      1.13,
+      1.655
+    ],
+    "wholeAt": 2.25,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-633",
+      "sound-230",
+      "sound-609"
+    ]
   },
   {
     "id": "model-brush",
     "kind": "blending-model",
     "script": "b / ɹ / ʌ / ʃ → brush",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-brush.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      1.13,
+      1.56
+    ],
+    "wholeAt": 2.42,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-633",
+      "sound-652",
+      "sound-643"
+    ]
   },
   {
     "id": "model-crab",
     "kind": "blending-model",
     "script": "k / ɹ / æ / b → crab",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-crab.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      1.05,
+      1.575
+    ],
+    "wholeAt": 2.115,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107",
+      "sound-633",
+      "sound-230",
+      "sound-98"
+    ]
   },
   {
     "id": "model-crop",
     "kind": "blending-model",
     "script": "k / ɹ / ɑ / p → crop",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-crop.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      1.05,
+      1.49
+    ],
+    "wholeAt": 1.97,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107",
+      "sound-633",
+      "sound-593",
+      "sound-112"
+    ]
   },
   {
     "id": "model-fresh",
     "kind": "blending-model",
     "script": "f / ɹ / ɛ / ʃ → fresh",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-fresh.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.44,
+      1.91
+    ],
+    "wholeAt": 2.77,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-102",
+      "sound-633",
+      "sound-603",
+      "sound-643"
+    ]
   },
   {
     "id": "model-frog",
     "kind": "blending-model",
     "script": "f / ɹ / ɑ / ɡ → frog",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-frog.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.44,
+      1.88
+    ],
+    "wholeAt": 2.475,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-102",
+      "sound-633",
+      "sound-593",
+      "sound-609"
+    ]
   },
   {
     "id": "model-trap",
     "kind": "blending-model",
     "script": "t / ɹ / æ / p → trap",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-trap.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.32,
+      1.11,
+      1.635
+    ],
+    "wholeAt": 2.115,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-116",
+      "sound-633",
+      "sound-230",
+      "sound-112"
+    ]
   },
   {
     "id": "model-trip",
     "kind": "blending-model",
     "script": "t / ɹ / ɪ / p → trip",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-trip.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.32,
+      1.11,
+      1.47
+    ],
+    "wholeAt": 1.95,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-116",
+      "sound-633",
+      "sound-618",
+      "sound-112"
+    ]
   },
   {
     "id": "model-bend",
     "kind": "blending-model",
     "script": "b / ɛ / n / d → bend",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-bend.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      0.81,
+      1.61
+    ],
+    "wholeAt": 2.07,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-603",
+      "sound-110",
+      "sound-100"
+    ]
   },
   {
     "id": "model-hand",
     "kind": "blending-model",
     "script": "h / æ / n / d → hand",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-hand.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.37,
+      0.895,
+      1.695
+    ],
+    "wholeAt": 2.155,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-104",
+      "sound-230",
+      "sound-110",
+      "sound-100"
+    ]
   },
   {
     "id": "model-sand",
     "kind": "blending-model",
     "script": "s / æ / n / d → sand",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-sand.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.175,
+      1.975
+    ],
+    "wholeAt": 2.435,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-230",
+      "sound-110",
+      "sound-100"
+    ]
   },
   {
     "id": "model-bent",
     "kind": "blending-model",
     "script": "b / ɛ / n / t → bent",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-bent.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      0.81,
+      1.61
+    ],
+    "wholeAt": 2.13,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-603",
+      "sound-110",
+      "sound-116"
+    ]
   },
   {
     "id": "model-tent",
     "kind": "blending-model",
     "script": "t / ɛ / n / t → tent",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-tent.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.32,
+      0.79,
+      1.59
+    ],
+    "wholeAt": 2.11,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-116",
+      "sound-603",
+      "sound-110",
+      "sound-116"
+    ]
   },
   {
     "id": "model-bump",
     "kind": "blending-model",
     "script": "b / ʌ / m / p → bump",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-bump.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      0.77,
+      1.55
+    ],
+    "wholeAt": 2.03,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-652",
+      "sound-109",
+      "sound-112"
+    ]
   },
   {
     "id": "model-jump",
     "kind": "blending-model",
     "script": "dʒ / ʌ / m / p → jump",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-jump.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.36,
+      0.79,
+      1.57
+    ],
+    "wholeAt": 2.05,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-100-658",
+      "sound-652",
+      "sound-109",
+      "sound-112"
+    ]
   },
   {
     "id": "model-lamp",
     "kind": "blending-model",
     "script": "l / æ / m / p → lamp",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-lamp.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.785,
+      1.31,
+      2.09
+    ],
+    "wholeAt": 2.57,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-108",
+      "sound-230",
+      "sound-109",
+      "sound-112"
+    ]
   },
   {
     "id": "model-pond",
     "kind": "blending-model",
     "script": "p / ɑ / n / d → pond",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-pond.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.28,
+      0.72,
+      1.52
+    ],
+    "wholeAt": 1.98,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-112",
+      "sound-593",
+      "sound-110",
+      "sound-100"
+    ]
   },
   {
     "id": "model-ramp",
     "kind": "blending-model",
     "script": "ɹ / æ / m / p → ramp",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-ramp.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.79,
+      1.315,
+      2.095
+    ],
+    "wholeAt": 2.575,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-633",
+      "sound-230",
+      "sound-109",
+      "sound-112"
+    ]
   },
   {
     "id": "model-cap",
@@ -3596,55 +5195,151 @@
     "id": "model-cape",
     "kind": "blending-model",
     "script": "k / eɪ / p → cape",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-cape.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      0.96,
+      null
+    ],
+    "wholeAt": 1.44,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-107",
+      "sound-112"
+    ]
   },
   {
     "id": "model-hate",
     "kind": "blending-model",
     "script": "h / eɪ / t → hate",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-hate.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.37,
+      1.07,
+      null
+    ],
+    "wholeAt": 1.59,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-104",
+      "sound-116"
+    ]
   },
   {
     "id": "model-tape",
     "kind": "blending-model",
     "script": "t / eɪ / p → tape",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-tape.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.32,
+      1.02,
+      null
+    ],
+    "wholeAt": 1.5,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-116",
+      "sound-112"
+    ]
   },
   {
     "id": "model-fine",
     "kind": "blending-model",
     "script": "f / aɪ / n → fine",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-fine.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.35,
+      null
+    ],
+    "wholeAt": 2.35,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-102",
+      "sound-110"
+    ]
   },
   {
     "id": "model-kite",
     "kind": "blending-model",
     "script": "k / aɪ / t → kite",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-kite.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      0.96,
+      null
+    ],
+    "wholeAt": 1.48,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-107",
+      "sound-116"
+    ]
   },
   {
     "id": "model-pine",
     "kind": "blending-model",
     "script": "p / aɪ / n → pine",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-pine.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.28,
+      0.98,
+      null
+    ],
+    "wholeAt": 1.98,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-112",
+      "sound-110"
+    ]
   },
   {
     "id": "model-hop",
@@ -3671,37 +5366,99 @@
     "id": "model-hope",
     "kind": "blending-model",
     "script": "h / oʊ / p → hope",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-hope.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.37,
+      1.07,
+      null
+    ],
+    "wholeAt": 1.55,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-104",
+      "sound-112"
+    ]
   },
   {
     "id": "model-not",
     "kind": "blending-model",
     "script": "n / ɑ / t → not",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-not.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.8,
+      1.24
+    ],
+    "wholeAt": 1.76,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-110",
+      "sound-593",
+      "sound-116"
+    ]
   },
   {
     "id": "model-note",
     "kind": "blending-model",
     "script": "n / oʊ / t → note",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-note.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.8,
+      1.5,
+      null
+    ],
+    "wholeAt": 2.02,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-110",
+      "sound-116"
+    ]
   },
   {
     "id": "model-robe",
     "kind": "blending-model",
     "script": "ɹ / oʊ / b → robe",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-robe.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.79,
+      1.49,
+      null
+    ],
+    "wholeAt": 2.03,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-633",
+      "sound-98"
+    ]
   },
   {
     "id": "model-cub",
@@ -3728,172 +5485,437 @@
     "id": "model-cube",
     "kind": "blending-model",
     "script": "k / j u / b → cube",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-cube.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      1.465,
+      null
+    ],
+    "wholeAt": 2.005,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107",
+      "sound-106-32-117",
+      "sound-98"
+    ]
   },
   {
     "id": "model-cute",
     "kind": "blending-model",
     "script": "k / j u / t → cute",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-cute.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      1.465,
+      null
+    ],
+    "wholeAt": 1.985,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107",
+      "sound-106-32-117",
+      "sound-116"
+    ]
   },
   {
     "id": "model-go",
     "kind": "blending-model",
     "script": "ɡ / oʊ → go",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-go.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.395
+    ],
+    "wholeAt": 1.295,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-609"
+    ]
   },
   {
     "id": "model-he",
     "kind": "blending-model",
     "script": "h / i → he",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-he.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.37
+    ],
+    "wholeAt": 1.24,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-104",
+      "sound-105"
+    ]
   },
   {
     "id": "model-me",
     "kind": "blending-model",
     "script": "m / i → me",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-me.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.78
+    ],
+    "wholeAt": 1.65,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-109",
+      "sound-105"
+    ]
   },
   {
     "id": "model-no",
     "kind": "blending-model",
     "script": "n / oʊ → no",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-no.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.8
+    ],
+    "wholeAt": 1.7,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-110"
+    ]
   },
   {
     "id": "model-she",
     "kind": "blending-model",
     "script": "ʃ / i → she",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-she.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.66
+    ],
+    "wholeAt": 1.53,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-643",
+      "sound-105"
+    ]
   },
   {
     "id": "model-so",
     "kind": "blending-model",
     "script": "s / oʊ → so",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-so.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65
+    ],
+    "wholeAt": 1.55,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-115"
+    ]
   },
   {
     "id": "model-theme",
     "kind": "blending-model",
     "script": "θ / i / m → theme",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-theme.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.63,
+      1.3,
+      null
+    ],
+    "wholeAt": 2.28,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-952",
+      "sound-105",
+      "sound-109"
+    ]
   },
   {
     "id": "model-these",
     "kind": "blending-model",
     "script": "ð / i / z → these",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-these.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.865,
+      1.535,
+      null
+    ],
+    "wholeAt": 2.51,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-240",
+      "sound-105",
+      "sound-122"
+    ]
   },
   {
     "id": "model-pain",
     "kind": "blending-model",
     "script": "p / eɪ / n → pain",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-pain.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.28,
+      0.98
+    ],
+    "wholeAt": 1.98,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-112",
+      "sound-110"
+    ]
   },
   {
     "id": "model-rain",
     "kind": "blending-model",
     "script": "ɹ / eɪ / n → rain",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-rain.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.79,
+      1.49
+    ],
+    "wholeAt": 2.49,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-633",
+      "sound-110"
+    ]
   },
   {
     "id": "model-train",
     "kind": "blending-model",
     "script": "t / ɹ / eɪ / n → train",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-train.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.32,
+      1.11,
+      1.81
+    ],
+    "wholeAt": 2.81,
+    "promptOnly": [
+      2
+    ],
+    "segmentSources": [
+      "sound-116",
+      "sound-633",
+      "sound-110"
+    ]
   },
   {
     "id": "model-day",
     "kind": "blending-model",
     "script": "d / eɪ → day",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-day.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26
+    ],
+    "wholeAt": 1.16,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-100"
+    ]
   },
   {
     "id": "model-play",
     "kind": "blending-model",
     "script": "p / l / eɪ → play",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-play.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.28,
+      1.065
+    ],
+    "wholeAt": 1.965,
+    "promptOnly": [
+      2
+    ],
+    "segmentSources": [
+      "sound-112",
+      "sound-108"
+    ]
   },
   {
     "id": "model-tray",
     "kind": "blending-model",
     "script": "t / ɹ / eɪ → tray",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-tray.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.32,
+      1.11
+    ],
+    "wholeAt": 2.01,
+    "promptOnly": [
+      2
+    ],
+    "segmentSources": [
+      "sound-116",
+      "sound-633"
+    ]
   },
   {
     "id": "model-feet",
     "kind": "blending-model",
     "script": "f / i / t → feet",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-feet.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.32
+    ],
+    "wholeAt": 1.84,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-102",
+      "sound-105",
+      "sound-116"
+    ]
   },
   {
     "id": "model-see",
     "kind": "blending-model",
     "script": "s / i → see",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-see.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65
+    ],
+    "wholeAt": 1.52,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-105"
+    ]
   },
   {
     "id": "model-seed",
     "kind": "blending-model",
     "script": "s / i / d → seed",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-seed.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.32
+    ],
+    "wholeAt": 1.78,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-105",
+      "sound-100"
+    ]
   },
   {
     "id": "model-tree",
@@ -3920,163 +5942,420 @@
     "id": "model-eat",
     "kind": "blending-model",
     "script": "i / t → eat",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-eat.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.67
+    ],
+    "wholeAt": 1.19,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-105",
+      "sound-116"
+    ]
   },
   {
     "id": "model-sea",
     "kind": "blending-model",
     "script": "s / i → sea",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-sea.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65
+    ],
+    "wholeAt": 1.52,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-105"
+    ]
   },
   {
     "id": "model-team",
     "kind": "blending-model",
     "script": "t / i / m → team",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-team.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.32,
+      0.99
+    ],
+    "wholeAt": 1.97,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-116",
+      "sound-105",
+      "sound-109"
+    ]
   },
   {
     "id": "model-boat",
     "kind": "blending-model",
     "script": "b / oʊ / t → boat",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-boat.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      1.04
+    ],
+    "wholeAt": 1.56,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-98",
+      "sound-116"
+    ]
   },
   {
     "id": "model-coat",
     "kind": "blending-model",
     "script": "k / oʊ / t → coat",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-coat.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      0.96
+    ],
+    "wholeAt": 1.48,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-107",
+      "sound-116"
+    ]
   },
   {
     "id": "model-goat",
     "kind": "blending-model",
     "script": "ɡ / oʊ / t → goat",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-goat.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.395,
+      1.095
+    ],
+    "wholeAt": 1.615,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-609",
+      "sound-116"
+    ]
   },
   {
     "id": "model-grow",
     "kind": "blending-model",
     "script": "ɡ / ɹ / oʊ → grow",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-grow.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.395,
+      1.185
+    ],
+    "wholeAt": 2.085,
+    "promptOnly": [
+      2
+    ],
+    "segmentSources": [
+      "sound-609",
+      "sound-633"
+    ]
   },
   {
     "id": "model-show",
     "kind": "blending-model",
     "script": "s / h / oʊ → show",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-show.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.02
+    ],
+    "wholeAt": 1.92,
+    "promptOnly": [
+      2
+    ],
+    "segmentSources": [
+      "sound-115",
+      "sound-104"
+    ]
   },
   {
     "id": "model-snow",
     "kind": "blending-model",
     "script": "s / n / oʊ → snow",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-snow.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.45
+    ],
+    "wholeAt": 2.35,
+    "promptOnly": [
+      2
+    ],
+    "segmentSources": [
+      "sound-115",
+      "sound-110"
+    ]
   },
   {
     "id": "model-light",
     "kind": "blending-model",
     "script": "l / aɪ / t → light",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-light.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.785,
+      1.485
+    ],
+    "wholeAt": 2.005,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-108",
+      "sound-116"
+    ]
   },
   {
     "id": "model-night",
     "kind": "blending-model",
     "script": "n / aɪ / t → night",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-night.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.8,
+      1.5
+    ],
+    "wholeAt": 2.02,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-110",
+      "sound-116"
+    ]
   },
   {
     "id": "model-sight",
     "kind": "blending-model",
     "script": "s / aɪ / t → sight",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-sight.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.35
+    ],
+    "wholeAt": 1.87,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-115",
+      "sound-116"
+    ]
   },
   {
     "id": "model-food",
     "kind": "blending-model",
     "script": "f / u / d → food",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-food.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.435
+    ],
+    "wholeAt": 1.895,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-102",
+      "sound-117",
+      "sound-100"
+    ]
   },
   {
     "id": "model-moon",
     "kind": "blending-model",
     "script": "m / u / n → moon",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-moon.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.78,
+      1.565
+    ],
+    "wholeAt": 2.565,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-109",
+      "sound-117",
+      "sound-110"
+    ]
   },
   {
     "id": "model-room",
     "kind": "blending-model",
     "script": "ɹ / u / m → room",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-room.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.79,
+      1.575
+    ],
+    "wholeAt": 2.555,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-633",
+      "sound-117",
+      "sound-109"
+    ]
   },
   {
     "id": "model-book",
     "kind": "blending-model",
     "script": "b / ʊ / k → book",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-book.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      1.06
+    ],
+    "wholeAt": 1.52,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-650",
+      "sound-107"
+    ]
   },
   {
     "id": "model-foot",
     "kind": "blending-model",
     "script": "f / ʊ / t → foot",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-foot.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.37
+    ],
+    "wholeAt": 1.89,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-102",
+      "sound-650",
+      "sound-116"
+    ]
   },
   {
     "id": "model-look",
     "kind": "blending-model",
     "script": "l / ʊ / k → look",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-look.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.785,
+      1.505
+    ],
+    "wholeAt": 1.965,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-108",
+      "sound-650",
+      "sound-107"
+    ]
   },
   {
     "id": "model-blue",
@@ -4124,747 +6403,2109 @@
     "id": "model-flew",
     "kind": "blending-model",
     "script": "f / l / u → flew",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-flew.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.435
+    ],
+    "wholeAt": 2.42,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-102",
+      "sound-108",
+      "sound-117"
+    ]
   },
   {
     "id": "model-new",
     "kind": "blending-model",
     "script": "n / u → new",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-new.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.8
+    ],
+    "wholeAt": 1.785,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-110",
+      "sound-117"
+    ]
   },
   {
     "id": "model-coin",
     "kind": "blending-model",
     "script": "k / ɔɪ / n → coin",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-coin.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      0.96
+    ],
+    "wholeAt": 1.96,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-107",
+      "sound-110"
+    ]
   },
   {
     "id": "model-soil",
     "kind": "blending-model",
     "script": "s / ɔɪ / l → soil",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-soil.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.35
+    ],
+    "wholeAt": 2.335,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-115",
+      "sound-108"
+    ]
   },
   {
     "id": "model-boy",
     "kind": "blending-model",
     "script": "b / ɔɪ → boy",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-boy.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34
+    ],
+    "wholeAt": 1.24,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-98"
+    ]
   },
   {
     "id": "model-joy",
     "kind": "blending-model",
     "script": "dʒ / ɔɪ → joy",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-joy.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.36
+    ],
+    "wholeAt": 1.26,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-100-658"
+    ]
   },
   {
     "id": "model-toy",
     "kind": "blending-model",
     "script": "t / ɔɪ → toy",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-toy.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.32
+    ],
+    "wholeAt": 1.22,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-116"
+    ]
   },
   {
     "id": "model-house",
     "kind": "blending-model",
     "script": "h / aʊ / s → house",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-house.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.37,
+      1.07,
+      null
+    ],
+    "wholeAt": 1.92,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-104",
+      "sound-115"
+    ]
   },
   {
     "id": "model-mouse",
     "kind": "blending-model",
     "script": "m / aʊ / s → mouse",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-mouse.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.78,
+      1.48,
+      null
+    ],
+    "wholeAt": 2.33,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-109",
+      "sound-115"
+    ]
   },
   {
     "id": "model-shout",
     "kind": "blending-model",
     "script": "ʃ / aʊ / t → shout",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-shout.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.66,
+      1.36
+    ],
+    "wholeAt": 1.88,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-643",
+      "sound-116"
+    ]
   },
   {
     "id": "model-cow",
     "kind": "blending-model",
     "script": "k / aʊ → cow",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-cow.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26
+    ],
+    "wholeAt": 1.16,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-107"
+    ]
   },
   {
     "id": "model-how",
     "kind": "blending-model",
     "script": "h / aʊ → how",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-how.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.37
+    ],
+    "wholeAt": 1.27,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-104"
+    ]
   },
   {
     "id": "model-haul",
     "kind": "blending-model",
     "script": "h / ɔ / l → haul",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-haul.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.37,
+      1.06
+    ],
+    "wholeAt": 2.045,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-104",
+      "sound-596",
+      "sound-108"
+    ]
   },
   {
     "id": "model-draw",
     "kind": "blending-model",
     "script": "d / ɹ / ɔ → draw",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-draw.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      1.05
+    ],
+    "wholeAt": 1.94,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-100",
+      "sound-633",
+      "sound-596"
+    ]
   },
   {
     "id": "model-paw",
     "kind": "blending-model",
     "script": "p / ɔ → paw",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-paw.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.28
+    ],
+    "wholeAt": 1.17,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-112",
+      "sound-596"
+    ]
   },
   {
     "id": "model-saw",
     "kind": "blending-model",
     "script": "s / ɔ → saw",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-saw.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65
+    ],
+    "wholeAt": 1.54,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-596"
+    ]
   },
   {
     "id": "model-car",
     "kind": "blending-model",
     "script": "k / ɑ ɹ → car",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-car.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26
+    ],
+    "wholeAt": 1.75,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107",
+      "sound-593-32-633"
+    ]
   },
   {
     "id": "model-cart",
     "kind": "blending-model",
     "script": "k / ɑ ɹ / t → cart",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-cart.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      1.55
+    ],
+    "wholeAt": 2.07,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107",
+      "sound-593-32-633",
+      "sound-116"
+    ]
   },
   {
     "id": "model-park",
     "kind": "blending-model",
     "script": "p / ɑ ɹ / k → park",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-park.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.28,
+      1.57
+    ],
+    "wholeAt": 2.03,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-112",
+      "sound-593-32-633",
+      "sound-107"
+    ]
   },
   {
     "id": "model-corn",
     "kind": "blending-model",
     "script": "k / ɔ ɹ / n → corn",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-corn.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      1.8
+    ],
+    "wholeAt": 2.8,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107",
+      "sound-596-32-633",
+      "sound-110"
+    ]
   },
   {
     "id": "model-fork",
     "kind": "blending-model",
     "script": "f / ɔ ɹ / k → fork",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-fork.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      2.19
+    ],
+    "wholeAt": 2.65,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-102",
+      "sound-596-32-633",
+      "sound-107"
+    ]
   },
   {
     "id": "model-horn",
     "kind": "blending-model",
     "script": "h / ɔ ɹ / n → horn",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-horn.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.37,
+      1.91
+    ],
+    "wholeAt": 2.91,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-104",
+      "sound-596-32-633",
+      "sound-110"
+    ]
   },
   {
     "id": "model-fern",
     "kind": "blending-model",
     "script": "f / ɝ / n → fern",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-fern.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.35
+    ],
+    "wholeAt": 2.35,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-102",
+      "sound-110"
+    ]
   },
   {
     "id": "model-her",
     "kind": "blending-model",
     "script": "h / ɝ → her",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-her.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.37
+    ],
+    "wholeAt": 1.27,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-104"
+    ]
   },
   {
     "id": "model-bird",
     "kind": "blending-model",
     "script": "b / ɝ / d → bird",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-bird.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      1.04
+    ],
+    "wholeAt": 1.5,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-98",
+      "sound-100"
+    ]
   },
   {
     "id": "model-girl",
     "kind": "blending-model",
     "script": "ɡ / ɝ / l → girl",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-girl.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.395,
+      1.095
+    ],
+    "wholeAt": 2.08,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-609",
+      "sound-108"
+    ]
   },
   {
     "id": "model-shirt",
     "kind": "blending-model",
     "script": "ʃ / ɝ / t → shirt",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-shirt.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.66,
+      1.36
+    ],
+    "wholeAt": 1.88,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-643",
+      "sound-116"
+    ]
   },
   {
     "id": "model-burn",
     "kind": "blending-model",
     "script": "b / ɝ / n → burn",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-burn.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      1.04
+    ],
+    "wholeAt": 2.04,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-98",
+      "sound-110"
+    ]
   },
   {
     "id": "model-hurt",
     "kind": "blending-model",
     "script": "h / ɝ / t → hurt",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-hurt.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.37,
+      1.07
+    ],
+    "wholeAt": 1.59,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-104",
+      "sound-116"
+    ]
   },
   {
     "id": "model-turn",
     "kind": "blending-model",
     "script": "t / ɝ / n → turn",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-turn.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.32,
+      1.02
+    ],
+    "wholeAt": 2.02,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-116",
+      "sound-110"
+    ]
   },
   {
     "id": "model-bread",
     "kind": "blending-model",
     "script": "b / ɹ / ɛ / d → bread",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-bread.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      1.13,
+      1.6
+    ],
+    "wholeAt": 2.06,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-633",
+      "sound-603",
+      "sound-100"
+    ]
   },
   {
     "id": "model-head",
     "kind": "blending-model",
     "script": "h / ɛ / d → head",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-head.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.37,
+      0.84
+    ],
+    "wholeAt": 1.3,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-104",
+      "sound-603",
+      "sound-100"
+    ]
   },
   {
     "id": "model-brook",
     "kind": "blending-model",
     "script": "b / ɹ / ʊ / k → brook",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-brook.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      1.13,
+      1.85
+    ],
+    "wholeAt": 2.31,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-633",
+      "sound-650",
+      "sound-107"
+    ]
   },
   {
     "id": "model-muffin",
     "kind": "blending-model",
     "script": "m / ʌ / f / ɪ / n → muffin",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-muffin.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.78,
+      1.21,
+      1.86,
+      2.22
+    ],
+    "wholeAt": 3.22,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-109",
+      "sound-652",
+      "sound-102",
+      "sound-618",
+      "sound-110"
+    ]
   },
   {
     "id": "model-picnic",
     "kind": "blending-model",
     "script": "p / ɪ / k / n / ɪ / k → picnic",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-picnic.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.28,
+      0.64,
+      0.9,
+      1.7,
+      2.06
+    ],
+    "wholeAt": 2.52,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-112",
+      "sound-618",
+      "sound-107",
+      "sound-110",
+      "sound-618",
+      "sound-107"
+    ]
   },
   {
     "id": "model-rabbit",
     "kind": "blending-model",
     "script": "ɹ / æ / b / ɪ / t → rabbit",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-rabbit.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.79,
+      1.315,
+      1.655,
+      2.015
+    ],
+    "wholeAt": 2.535,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-633",
+      "sound-230",
+      "sound-98",
+      "sound-618",
+      "sound-116"
+    ]
   },
   {
     "id": "model-animal",
     "kind": "blending-model",
     "script": "æ / n / ə / m / ə / l → animal",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-animal.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.525,
+      1.325,
+      1.96,
+      2.74,
+      3.375
+    ],
+    "wholeAt": 4.36,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-230",
+      "sound-110",
+      "sound-601",
+      "sound-109",
+      "sound-601",
+      "sound-108"
+    ]
   },
   {
     "id": "model-banana",
     "kind": "blending-model",
     "script": "b / ə / n / æ / n / ə → banana",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-banana.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      0.975,
+      1.775,
+      2.3,
+      3.1
+    ],
+    "wholeAt": 3.935,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-601",
+      "sound-110",
+      "sound-230",
+      "sound-110",
+      "sound-601"
+    ]
   },
   {
     "id": "model-lemon",
     "kind": "blending-model",
     "script": "l / ɛ / m / ə / n → lemon",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-lemon.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.785,
+      1.255,
+      2.035,
+      2.67
+    ],
+    "wholeAt": 3.67,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-108",
+      "sound-603",
+      "sound-109",
+      "sound-601",
+      "sound-110"
+    ]
   },
   {
     "id": "model-robot",
     "kind": "blending-model",
     "script": "ɹ / oʊ / b / ɑ / t → robot",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-robot.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.79,
+      1.49,
+      1.83,
+      2.27
+    ],
+    "wholeAt": 2.79,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-633",
+      "sound-98",
+      "sound-593",
+      "sound-116"
+    ]
   },
   {
     "id": "model-bedroom",
     "kind": "blending-model",
     "script": "b / ɛ / d / ɹ / u / m → bedroom",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-bedroom.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      0.81,
+      1.07,
+      1.86,
+      2.645
+    ],
+    "wholeAt": 3.625,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-603",
+      "sound-100",
+      "sound-633",
+      "sound-117",
+      "sound-109"
+    ]
   },
   {
     "id": "model-football",
     "kind": "blending-model",
     "script": "f / ʊ / t / b / ɔ / l → football",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-football.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.37,
+      1.69,
+      2.03,
+      2.72
+    ],
+    "wholeAt": 3.705,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-102",
+      "sound-650",
+      "sound-116",
+      "sound-98",
+      "sound-596",
+      "sound-108"
+    ]
   },
   {
     "id": "model-sunset",
     "kind": "blending-model",
     "script": "s / ʌ / n / s / ɛ / t → sunset",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-sunset.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.08,
+      1.88,
+      2.53,
+      3.0
+    ],
+    "wholeAt": 3.52,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-652",
+      "sound-110",
+      "sound-115",
+      "sound-603",
+      "sound-116"
+    ]
   },
   {
     "id": "model-sunshine",
     "kind": "blending-model",
     "script": "s / ʌ / n / ʃ / aɪ / n → sunshine",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-sunshine.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.08,
+      1.88,
+      2.54,
+      3.24,
+      null
+    ],
+    "wholeAt": 4.24,
+    "promptOnly": [
+      4
+    ],
+    "segmentSources": [
+      "sound-115",
+      "sound-652",
+      "sound-110",
+      "sound-643",
+      "sound-110"
+    ]
   },
   {
     "id": "model-cats",
     "kind": "blending-model",
     "script": "k / æ / t / s → cats",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-cats.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      0.785,
+      1.105
+    ],
+    "wholeAt": 1.955,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107",
+      "sound-230",
+      "sound-116",
+      "sound-115"
+    ]
   },
   {
     "id": "model-cups",
     "kind": "blending-model",
     "script": "k / ʌ / p / s → cups",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-cups.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      0.69,
+      0.97
+    ],
+    "wholeAt": 1.82,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-107",
+      "sound-652",
+      "sound-112",
+      "sound-115"
+    ]
   },
   {
     "id": "model-dogs",
     "kind": "blending-model",
     "script": "d / ɑ / ɡ / z → dogs",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-dogs.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      0.7,
+      1.095
+    ],
+    "wholeAt": 2.07,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-100",
+      "sound-593",
+      "sound-609",
+      "sound-122"
+    ]
   },
   {
     "id": "model-pens",
     "kind": "blending-model",
     "script": "p / ɛ / n / z → pens",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-pens.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.28,
+      0.75,
+      1.55
+    ],
+    "wholeAt": 2.525,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-112",
+      "sound-603",
+      "sound-110",
+      "sound-122"
+    ]
   },
   {
     "id": "model-boxes",
     "kind": "blending-model",
     "script": "b / ɑ / k s / ɪ z → boxes",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-boxes.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      0.78,
+      1.48
+    ],
+    "wholeAt": 2.875,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-593",
+      "sound-107-32-115",
+      "sound-618-32-122"
+    ]
   },
   {
     "id": "model-foxes",
     "kind": "blending-model",
     "script": "f / ɑ / k s / ɪ z → foxes",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-foxes.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.09,
+      1.79
+    ],
+    "wholeAt": 3.185,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-102",
+      "sound-593",
+      "sound-107-32-115",
+      "sound-618-32-122"
+    ]
   },
   {
     "id": "model-playing",
     "kind": "blending-model",
     "script": "p / l / eɪ / ɪ ŋ → playing",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-playing.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.28,
+      1.065,
+      1.765
+    ],
+    "wholeAt": 3.195,
+    "promptOnly": [
+      2
+    ],
+    "segmentSources": [
+      "sound-112",
+      "sound-108",
+      "sound-618-32-331"
+    ]
   },
   {
     "id": "model-singing",
     "kind": "blending-model",
     "script": "s / ɪ / ŋ / ɪ ŋ → singing",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-singing.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.01,
+      1.82
+    ],
+    "wholeAt": 3.25,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-618",
+      "sound-331",
+      "sound-618-32-331"
+    ]
   },
   {
     "id": "model-helped",
     "kind": "blending-model",
     "script": "h / ɛ / l / p / t → helped",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-helped.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.37,
+      0.84,
+      1.625,
+      1.905
+    ],
+    "wholeAt": 2.425,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-104",
+      "sound-603",
+      "sound-108",
+      "sound-112",
+      "sound-116"
+    ]
   },
   {
     "id": "model-jumped",
     "kind": "blending-model",
     "script": "dʒ / ʌ / m / p / t → jumped",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-jumped.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.36,
+      0.79,
+      1.57,
+      1.85
+    ],
+    "wholeAt": 2.37,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-100-658",
+      "sound-652",
+      "sound-109",
+      "sound-112",
+      "sound-116"
+    ]
   },
   {
     "id": "model-played",
     "kind": "blending-model",
     "script": "p / l / eɪ / d → played",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-played.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.28,
+      1.065,
+      1.765
+    ],
+    "wholeAt": 2.225,
+    "promptOnly": [
+      2
+    ],
+    "segmentSources": [
+      "sound-112",
+      "sound-108",
+      "sound-100"
+    ]
   },
   {
     "id": "model-rained",
     "kind": "blending-model",
     "script": "ɹ / eɪ / n / d → rained",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-rained.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.79,
+      1.49,
+      2.29
+    ],
+    "wholeAt": 2.75,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-633",
+      "sound-110",
+      "sound-100"
+    ]
   },
   {
     "id": "model-rested",
     "kind": "blending-model",
     "script": "ɹ / ɛ / s / t / ɪ d → rested",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-rested.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.79,
+      1.26,
+      1.91,
+      2.23
+    ],
+    "wholeAt": 3.11,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-633",
+      "sound-603",
+      "sound-115",
+      "sound-116",
+      "sound-618-32-100"
+    ]
   },
   {
     "id": "model-want",
     "kind": "blending-model",
     "script": "w / ɑ / n / t → want",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-want.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.43,
+      0.87,
+      1.67
+    ],
+    "wholeAt": 2.19,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-119",
+      "sound-593",
+      "sound-110",
+      "sound-116"
+    ]
   },
   {
     "id": "model-wanted",
     "kind": "blending-model",
     "script": "w / ɑ / n / t / ɪ d → wanted",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-wanted.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.43,
+      0.87,
+      1.67,
+      1.99
+    ],
+    "wholeAt": 2.87,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-119",
+      "sound-593",
+      "sound-110",
+      "sound-116",
+      "sound-618-32-100"
+    ]
   },
   {
     "id": "model-help",
     "kind": "blending-model",
     "script": "h / ɛ / l / p → help",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-help.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.37,
+      0.84,
+      1.625
+    ],
+    "wholeAt": 2.105,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-104",
+      "sound-603",
+      "sound-108",
+      "sound-112"
+    ]
   },
   {
     "id": "model-helpful",
     "kind": "blending-model",
     "script": "h / ɛ / l / p / f ə l → helpful",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-helpful.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.37,
+      0.84,
+      1.625,
+      1.905
+    ],
+    "wholeAt": 4.215,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-104",
+      "sound-603",
+      "sound-108",
+      "sound-112",
+      "sound-102-32-601-32-108"
+    ]
   },
   {
     "id": "model-playful",
     "kind": "blending-model",
     "script": "p / l / eɪ / f ə l → playful",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-playful.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.28,
+      1.065,
+      1.765
+    ],
+    "wholeAt": 4.075,
+    "promptOnly": [
+      2
+    ],
+    "segmentSources": [
+      "sound-112",
+      "sound-108",
+      "sound-102-32-601-32-108"
+    ]
   },
   {
     "id": "model-knee",
     "kind": "blending-model",
     "script": "n / i → knee",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-knee.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.8
+    ],
+    "wholeAt": 1.67,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-110",
+      "sound-105"
+    ]
   },
   {
     "id": "model-knit",
     "kind": "blending-model",
     "script": "n / ɪ / t → knit",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-knit.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.8,
+      1.16
+    ],
+    "wholeAt": 1.68,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-110",
+      "sound-618",
+      "sound-116"
+    ]
   },
   {
     "id": "model-wrist",
     "kind": "blending-model",
     "script": "ɹ / ɪ / s / t → wrist",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-wrist.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.79,
+      1.15,
+      1.8
+    ],
+    "wholeAt": 2.32,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-633",
+      "sound-618",
+      "sound-115",
+      "sound-116"
+    ]
   },
   {
     "id": "model-write",
     "kind": "blending-model",
     "script": "ɹ / aɪ / t → write",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-write.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.79,
+      1.49,
+      null
+    ],
+    "wholeAt": 2.01,
+    "promptOnly": [
+      1
+    ],
+    "segmentSources": [
+      "sound-633",
+      "sound-116"
+    ]
   },
   {
     "id": "model-lamb",
     "kind": "blending-model",
     "script": "l / æ / m → lamb",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-lamb.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.785,
+      1.31
+    ],
+    "wholeAt": 2.29,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-108",
+      "sound-230",
+      "sound-109"
+    ]
   },
   {
     "id": "model-limb",
     "kind": "blending-model",
     "script": "l / ɪ / m → limb",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-limb.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.785,
+      1.145
+    ],
+    "wholeAt": 2.125,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-108",
+      "sound-618",
+      "sound-109"
+    ]
   },
   {
     "id": "model-said",
     "kind": "blending-model",
     "script": "s / ɛ / d → said",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-said.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.12
+    ],
+    "wholeAt": 1.58,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-603",
+      "sound-100"
+    ]
   },
   {
     "id": "model-was",
     "kind": "blending-model",
     "script": "w / ʌ / z → was",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-was.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.43,
+      0.86
+    ],
+    "wholeAt": 1.835,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-119",
+      "sound-652",
+      "sound-122"
+    ]
   },
   {
     "id": "model-does",
     "kind": "blending-model",
     "script": "d / ʌ / z → does",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-does.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      0.69
+    ],
+    "wholeAt": 1.665,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-100",
+      "sound-652",
+      "sound-122"
+    ]
   },
   {
     "id": "model-one",
     "kind": "blending-model",
     "script": "w ʌ / n → one",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-one.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.92,
+      null
+    ],
+    "wholeAt": 1.92,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-119-32-652",
+      "sound-110"
+    ]
   },
   {
     "id": "model-grin",
     "kind": "blending-model",
     "script": "ɡ / ɹ / ɪ / n → grin",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-grin.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.395,
+      1.185,
+      1.545
+    ],
+    "wholeAt": 2.545,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-609",
+      "sound-633",
+      "sound-618",
+      "sound-110"
+    ]
   },
   {
     "id": "model-ball",
     "kind": "blending-model",
     "script": "b / ɔ / l → ball",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-ball.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.34,
+      1.03
+    ],
+    "wholeAt": 2.015,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-98",
+      "sound-596",
+      "sound-108"
+    ]
   },
   {
     "id": "model-drum",
     "kind": "blending-model",
     "script": "d / ɹ / ʌ / m → drum",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-drum.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      1.05,
+      1.48
+    ],
+    "wholeAt": 2.46,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-100",
+      "sound-633",
+      "sound-652",
+      "sound-109"
+    ]
   },
   {
     "id": "model-has",
     "kind": "blending-model",
     "script": "h / æ / z → has",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-has.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.37,
+      0.895
+    ],
+    "wholeAt": 1.87,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-104",
+      "sound-230",
+      "sound-122"
+    ]
   },
   {
     "id": "model-runs",
     "kind": "blending-model",
     "script": "ɹ / ʌ / n / z → runs",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-runs.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.79,
+      1.22,
+      2.02
+    ],
+    "wholeAt": 2.995,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-633",
+      "sound-652",
+      "sound-110",
+      "sound-122"
+    ]
   },
   {
     "id": "model-with",
     "kind": "blending-model",
     "script": "w / ɪ / ð → with",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-with.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.43,
+      0.79
+    ],
+    "wholeAt": 1.855,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-119",
+      "sound-618",
+      "sound-240"
+    ]
   },
   {
     "id": "model-plum",
     "kind": "blending-model",
     "script": "p / l / ʌ / m → plum",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-plum.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.28,
+      1.065,
+      1.495
+    ],
+    "wholeAt": 2.475,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-112",
+      "sound-108",
+      "sound-652",
+      "sound-109"
+    ]
   },
   {
     "id": "model-swing",
     "kind": "blending-model",
     "script": "s / w / ɪ / ŋ → swing",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-swing.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      1.08,
+      1.44
+    ],
+    "wholeAt": 2.45,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-119",
+      "sound-618",
+      "sound-331"
+    ]
   },
   {
     "id": "model-drip",
     "kind": "blending-model",
     "script": "d / ɹ / ɪ / p → drip",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-drip.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.26,
+      1.05,
+      1.41
+    ],
+    "wholeAt": 1.89,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-100",
+      "sound-633",
+      "sound-618",
+      "sound-112"
+    ]
   },
   {
     "id": "model-skid",
     "kind": "blending-model",
     "script": "s / k / ɪ / d → skid",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-skid.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.65,
+      0.91,
+      1.27
+    ],
+    "wholeAt": 1.73,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-115",
+      "sound-107",
+      "sound-618",
+      "sound-100"
+    ]
   },
   {
     "id": "model-to",
     "kind": "blending-model",
     "script": "t / u → to",
-    "status": "missing",
-    "path": null,
-    "reviewer": null,
-    "license": null
+    "status": "ready",
+    "path": "/audio/reading/model-to.mp3",
+    "reviewer": "Source audio assembled; Flite SLT complete word",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/festvox/flite",
+    "wholeVoice": "flite-slt",
+    "starts": [
+      0,
+      0.32
+    ],
+    "wholeAt": 1.305,
+    "promptOnly": [],
+    "segmentSources": [
+      "sound-116",
+      "sound-117"
+    ]
+  },
+  {
+    "id": "example-sound-97-618",
+    "kind": "context-example",
+    "script": "kite",
+    "path": "/audio/reading/example-sound-97-618.mp3",
+    "source": "https://github.com/festvox/flite",
+    "reviewer": "Flite SLT whole-word example",
+    "license": "CMU Flite notice; see SOURCES.md",
+    "exampleWord": "kite",
+    "exampleFor": "sound-97-618",
+    "status": "ready"
+  },
+  {
+    "id": "example-sound-101-618",
+    "kind": "context-example",
+    "script": "rain",
+    "path": "/audio/reading/example-sound-101-618.mp3",
+    "source": "https://github.com/festvox/flite",
+    "reviewer": "Flite SLT whole-word example",
+    "license": "CMU Flite notice; see SOURCES.md",
+    "exampleWord": "rain",
+    "exampleFor": "sound-101-618",
+    "status": "ready"
+  },
+  {
+    "id": "example-sound-111-650",
+    "kind": "context-example",
+    "script": "boat",
+    "path": "/audio/reading/example-sound-111-650.mp3",
+    "source": "https://github.com/festvox/flite",
+    "reviewer": "Flite SLT whole-word example",
+    "license": "CMU Flite notice; see SOURCES.md",
+    "exampleWord": "boat",
+    "exampleFor": "sound-111-650",
+    "status": "ready"
+  },
+  {
+    "id": "example-sound-596-618",
+    "kind": "context-example",
+    "script": "toy",
+    "path": "/audio/reading/example-sound-596-618.mp3",
+    "source": "https://github.com/festvox/flite",
+    "reviewer": "Flite SLT whole-word example",
+    "license": "CMU Flite notice; see SOURCES.md",
+    "exampleWord": "toy",
+    "exampleFor": "sound-596-618",
+    "status": "ready"
+  },
+  {
+    "id": "example-sound-97-650",
+    "kind": "context-example",
+    "script": "cow",
+    "path": "/audio/reading/example-sound-97-650.mp3",
+    "source": "https://github.com/festvox/flite",
+    "reviewer": "Flite SLT whole-word example",
+    "license": "CMU Flite notice; see SOURCES.md",
+    "exampleWord": "cow",
+    "exampleFor": "sound-97-650",
+    "status": "ready"
+  },
+  {
+    "id": "example-sound-605",
+    "kind": "context-example",
+    "script": "bird",
+    "path": "/audio/reading/example-sound-605.mp3",
+    "source": "https://github.com/festvox/flite",
+    "reviewer": "Flite SLT whole-word example",
+    "license": "CMU Flite notice; see SOURCES.md",
+    "exampleWord": "bird",
+    "exampleFor": "sound-605",
+    "status": "ready"
   }
 ]

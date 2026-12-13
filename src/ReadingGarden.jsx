@@ -8,10 +8,14 @@ import './reading.css';
 const asset=p=>import.meta.env.BASE_URL+p.replace(/^\//,'');
 const skillNames={sound:'글자 소리',blend:'소리 연결',segment:'나누기·조합',familiar:'익숙한 단어',transfer:'새 단어 적용',sentence:'문장 읽기',meaning:'뜻 이해'};
 function SoundButton({id, play, label, ariaLabel, compact=false}){
- const ready=audioReady(catalog.audio[id]);
- const text=ready?label:`${label} · 준비 중`;
- return <button className={compact?undefined:'outline'} aria-label={ready?ariaLabel:text}
-   disabled={!ready} onClick={()=>play(id)}>
+ const entry=catalog.audio[id];
+ const context=catalog.audio[entry?.contextAudioId];
+ const selected=audioReady(entry)?entry:context;
+ const ready=audioReady(selected);
+ const text=selected?.kind==='context-example'?'단어 속 소리 듣기':entry?.paced?'소리 차례로 듣기':ready?label:`${label} · 준비 중`;
+ const accessibleName=ready&&ariaLabel?(text===label?ariaLabel:`${ariaLabel} (${text})`):text;
+ return <button className={compact?undefined:'outline'} aria-label={accessibleName}
+   disabled={!ready} onClick={()=>play(selected.id)}>
   <Volume2 size={16}/>{compact?<small>{text}</small>:text}
  </button>;
 }
@@ -27,7 +31,7 @@ export default function ReadingGarden({data,speak,stop}){
  const unit=catalog.units.find(u=>u.id===unitId);
  const markSeen=w=>setProgress(p=>p.seen[w]?p:{...p,seen:{...p.seen,[w]:Date.now()}});
  const record=a=>setProgress(p=>saveAttempt(p,{...a,unitId:unit.id}));
- async function play(id,{onTime,onEnded}={}){
+ async function play(id,{onTime,onEnded,from=0}={}){
   stopAudio();
   const entry=catalog.audio[id];
   if(!audioReady(entry)){
@@ -38,6 +42,7 @@ export default function ReadingGarden({data,speak,stop}){
   const token=generation.current;
   const clip=new Audio(asset(entry.path));
   audio.current=clip;
+  if(from>0)clip.currentTime=from;
   const isCurrent=()=>token===generation.current;
   if(onTime)clip.ontimeupdate=()=>{if(isCurrent())onTime(clip.currentTime);};
   if(onEnded)clip.onended=()=>{if(isCurrent())onEnded();};
@@ -51,7 +56,7 @@ export default function ReadingGarden({data,speak,stop}){
  }
  function open(id){stopAudio();const u=catalog.units.find(x=>x.id===id);setLevel(u.level);setUnitId(id);setActivity(u.kind==='oral'?'oral':u.reviewRules.length||u.reviewWords.length?'review':'introduce');setIndex(0);setMessage('');setProgress(p=>({...p,lastUnit:id}));}
  function switchActivity(id){stopAudio();setActivity(id);setIndex(0);setMessage('');}
- function visibleActivities(u){if(u.kind==='oral')return [{id:'oral',title:'귀로 소리 놀이',prompt:'귀를 기울여 봐요.'},u.activities.at(-1)];return u.activities.filter(a=>({review:u.reviewRules.length+u.reviewWords.length,introduce:u.newRules.length,listen:u.newRules.some(r=>audioReady(catalog.audio[catalog.rules[r].soundId])),blend:u.practice.length,segment:u.practice.length,change:u.change.length,read:u.practice.length,sentence:u.sentences.length,challenge:u.challenge.length,finish:1})[a.id]);}
+ function visibleActivities(u){if(u.kind==='oral')return [{id:'oral',title:'귀로 소리 놀이',prompt:'귀를 기울여 봐요.'},u.activities.at(-1)];return u.activities.filter(a=>({review:u.reviewRules.length+u.reviewWords.length,introduce:u.newRules.length,listen:u.newRules.some(r=>hasQuizSound(r)),blend:u.practice.length,segment:u.practice.length,change:u.change.length,read:u.practice.length,sentence:u.sentences.length,challenge:u.challenge.length,finish:1})[a.id]);}
  async function importProgress(e){try{const f=e.target.files[0];if(!f)return;if(f.size>4*1024*1024)throw Error('읽기 기록 파일이 너무 커요.');const s=JSON.parse(await f.text());if(!validReading(s,catalog))throw Error('올바른 읽기 기록 파일이 아니에요.');setProgress(s);setMessage('읽기 기록을 가져왔어요.');}catch(err){setMessage(err.message);}e.target.value='';}
  const dynamicWord=id=>{const w=catalog.words[id];const linked=data.vocabulary.find(v=>v.id===w.vocabularyId&&v.en.toLowerCase()===id);return linked?{...w,image:linked.image,imageStatus:linked.imageStatus}:w;};
  function parentPanel(){const due=reviewItems(progress);return <section className="panel reading-parent"><h2>부모님과 함께 살펴봐요</h2><p>화면 완료와 읽기 능력은 달라요. 자동 발음 판정은 하지 않아요. 기기 내 녹음을 함께 듣고 관찰해 주세요. 읽기 기록은 듣기·말하기 기록과 별도로 저장돼요.</p><div className="table-wrap"><table><thead><tr><th>관찰 항목</th><th>혼자</th><th>함께</th><th>다시</th></tr></thead><tbody>{Object.entries(skillNames).map(([k,n])=>{const s=skillSummary(progress,k);return <tr key={k}><td>{n}</td><td>{s.independent}</td><td>{s.assisted}</td><td>{s.retry}</td></tr>;})}</tbody></table></div><h3>다시 만날 친구</h3>{due.length?<div className="row wrap">{due.slice(0,12).map(a=><button className="outline" key={`${a.unitId}:${a.skill}:${a.itemId}`} onClick={()=>open(a.unitId)}>{a.itemId} · {skillNames[a.skill]}</button>)}</div>:<p>아직 다시 연습할 항목이 없어요.</p>}<details><summary>규칙별 관찰 기록</summary>{[...new Set(progress.attempts.flatMap(a=>catalog.words[a.itemId]?.requires||[]))].map(r=><p key={r}>{catalog.rules[r]?.label||r}: {ruleEvidence(progress,catalog,r)}</p>)}</details><div className="row wrap"><button className="outline" onClick={()=>download(progress,'seola-reading-progress.json')}>읽기 기록 백업</button><button className="outline" onClick={()=>file.current.click()}>읽기 기록 가져오기</button><input type="file" accept=".json" hidden ref={file} onChange={importProgress}/><a className="outline" href={asset('/downloads/READING_CURRICULUM_REVIEW.md')} download>단원별 상세 보고서</a><a className="outline" href={asset('/reading-audio-manifest.json')} download>음원 목록</a><a className="outline" href="https://github.com/purplecomputerorg/openlettersounds">기본 글자 소리 출처</a><a className="outline" href={asset('/audio/reading/SOURCES.md')} download>추가 음원 출처</a></div><p className="fine">가져오기는 읽기 기록만 대체합니다. 기존 듣기·말하기 백업에는 읽기 기록이 포함되지 않으므로 두 파일을 따로 보관해 주세요.</p><details><summary>최근 관찰 내역</summary>{progress.attempts.slice(-12).reverse().map((a,i)=><p key={i}>{a.itemId} · {skillNames[a.skill]} · {a.result==='independent'?'혼자':a.result==='assisted'?'함께':'다시'} · {a.observer==='parent'?'부모 관찰':a.observer==='automatic'?'글자·뜻 선택 확인':'자기 관찰'}</p>)}</details></section>;}
@@ -96,8 +101,10 @@ function BuildCard({word,activity,play,stop,speak,markSeen,record}){
  const correct=selected.map(i=>tiles[i].text).join('')===word.id;
  const model=catalog.audio[word.modelAudioId];
  const [whole,setWhole]=useState(false);
+ const [followingModel,setFollowingModel]=useState(false);
  async function modelReading(){
   setHelped(true);
+  setFollowingModel(true);
   setWhole(false);
   setActive(model.starts.findIndex(start=>start!==null));
   const started=await play(model.id,{
@@ -106,21 +113,25 @@ function BuildCard({word,activity,play,stop,speak,markSeen,record}){
     setWhole(readingWhole);
     setActive(readingWhole?-1:model.starts.findLastIndex(start=>start!==null&&start<=time));
    },
-   onEnded:()=>{setActive(-1);setWhole(false);}
+   onEnded:()=>{setFollowingModel(false);setActive(-1);setWhole(false);}
   });
-  if(!started){setActive(-1);setWhole(false);}
+  if(!started){setFollowingModel(false);setActive(-1);setWhole(false);}
  }
- return <section className="panel reading-card"><span className="badge">{activity==='blend'?'소리를 모아요':'소리를 나누고 글자로 만들어요'}</span>{activity==='blend'?<><Segments word={word} play={id=>{setWhole(false);setActive(-1);play(id);}} active={active}/><div className="row wrap reading-center"><button className="outline" onClick={()=>{stop();setWhole(false);setActive(n=>(n+1)%word.segments.length);}}>왼쪽부터 글자 짚기</button><SoundButton id={model.id} play={modelReading} label="소리 이어 읽기"/></div><p className={whole?"reading-text reading-model-whole":"reading-text"} lang="en">{word.en}</p><button className="outline" onClick={()=>{stop();setWhole(false);setActive(-1);setHelped(true);speak(word.en);}}>전체 단어 듣기</button><p className="fine">{audioReady(model)?"한 소리씩 듣고, 마지막에 단어를 이어 말해 봐요.":"글자 카드의 소리를 들어 봐요. 이 단어의 이어 읽기 시범은 준비 중이에요."}</p><Observation record={record} itemId={word.id} skill="blend" helped={helped}/></>:<><p>단어를 듣고 글자 카드를 놓아 봐요.</p><button className="outline" onClick={()=>speak(word.en)}>단어 듣기</button><div className="reading-answer" aria-live="polite">{selected.length?selected.map(i=>tiles[i].text).join(''):'여기에 글자를 놓아요'}</div><div className="reading-segments">{tiles.map((p,i)=><button className="reading-tile" key={i} disabled={selected.includes(i)||checked} onClick={()=>setSelected(a=>[...a,i])}>{p.text}</button>)}</div><div className="row wrap reading-center"><button className="outline" disabled={checked} onClick={()=>setSelected(a=>a.slice(0,-1))}>하나 되돌리기</button><button className="primary" disabled={checked||selected.length!==tiles.length} onClick={()=>{setChecked(true);setMessage(correct?'글자들이 모였어요!':'괜찮아. 소리와 글자를 다시 살펴보자.');record({itemId:word.id,skill:'segment',result:correct?(helped?'assisted':'independent'):'retry',observer:'automatic',helped});}}>만든 단어 확인</button><button className="outline" onClick={()=>setHelped(true)}>도움 받기</button></div>{(helped||checked)&&<Segments word={word} play={play}/>}<p role="status">{message}</p><p className="fine">글자 조합 결과를 기록해요. 입으로 소리를 나누는 능력은 부모님이 따로 살펴봐 주세요.</p></>}{word.chunks.length>0&&<p className="reading-chunks">작게 나누면: <span lang="en">{word.chunks.join(' · ')}</span></p>}</section>;
+ return <section className="panel reading-card"><span className="badge">{activity==='blend'?'소리를 모아요':'소리를 나누고 글자로 만들어요'}</span>{activity==='blend'?<><Segments word={word} play={id=>{setFollowingModel(false);setWhole(false);setActive(-1);play(id);}} active={active}/><div className="row wrap reading-center"><button className="outline" onClick={()=>{stop();setFollowingModel(false);setWhole(false);setActive(n=>(n+1)%word.segments.length);}}>왼쪽부터 글자 짚기</button><SoundButton id={model.id} play={modelReading} label="소리 이어 읽기"/></div><p className={whole?"reading-text reading-model-whole":"reading-text"} lang="en">{word.en}</p><button className="outline" onClick={()=>{stop();setFollowingModel(false);setWhole(false);setActive(-1);setHelped(true);if(audioReady(model))play(model.id,{from:model.wholeAt});else speak(word.en);}}>전체 단어 듣기</button><p className="fine">{audioReady(model)?"한 소리씩 듣고, 마지막에 단어를 이어 말해 봐요.":"글자 카드의 소리를 들어 봐요. 이 단어의 이어 읽기 시범은 준비 중이에요."}</p>{followingModel&&model.promptOnly?.includes(active)&&<p className="reading-feedback" role="status">이 소리는 내가 말해 볼 차례!</p>}<Observation record={record} itemId={word.id} skill="blend" helped={helped}/></>:<><p>단어를 듣고 글자 카드를 놓아 봐요.</p><button className="outline" onClick={()=>speak(word.en)}>단어 듣기</button><div className="reading-answer" aria-live="polite">{selected.length?selected.map(i=>tiles[i].text).join(''):'여기에 글자를 놓아요'}</div><div className="reading-segments">{tiles.map((p,i)=><button className="reading-tile" key={i} disabled={selected.includes(i)||checked} onClick={()=>setSelected(a=>[...a,i])}>{p.text}</button>)}</div><div className="row wrap reading-center"><button className="outline" disabled={checked} onClick={()=>setSelected(a=>a.slice(0,-1))}>하나 되돌리기</button><button className="primary" disabled={checked||selected.length!==tiles.length} onClick={()=>{setChecked(true);setMessage(correct?'글자들이 모였어요!':'괜찮아. 소리와 글자를 다시 살펴보자.');record({itemId:word.id,skill:'segment',result:correct?(helped?'assisted':'independent'):'retry',observer:'automatic',helped});}}>만든 단어 확인</button><button className="outline" onClick={()=>setHelped(true)}>도움 받기</button></div>{(helped||checked)&&<Segments word={word} play={play}/>}<p role="status">{message}</p><p className="fine">글자 조합 결과를 기록해요. 입으로 소리를 나누는 능력은 부모님이 따로 살펴봐 주세요.</p></>}{word.chunks.length>0&&<p className="reading-chunks">작게 나누면: <span lang="en">{word.chunks.join(' · ')}</span></p>}</section>;
 }
 function ChangeCard({ids,word,speak,seen}){const [index,setIndex]=useState(0);const w=word(ids[index]);useEffect(()=>seen(w.id),[w.id]);const prev=index?word(ids[index-1]):null;return <section className="panel reading-card"><h3>어떤 글자가 바뀌었니?</h3>{prev&&<p className="reading-before" lang="en">{prev.en} →</p>}<div className="reading-segments">{[...w.en].map((c,i)=><span key={i} className={`reading-segment ${prev?.en[i]!==c&&prev?'long-vowel':''}`}>{c}</span>)}</div><Segments word={w}/><button className="outline" onClick={()=>speak(w.en)}>지금 단어 듣기</button>{prev&&<button className="outline" onClick={()=>speak(prev.en)}>바뀌기 전 듣기</button>}<p>{w.ko}</p><div className="row wrap reading-center"><button className="outline" disabled={!index} onClick={()=>setIndex(index-1)}>이전 단어</button><button className="primary" disabled={index>=ids.length-1} onClick={()=>setIndex(index+1)}>글자 바꾸기</button></div></section>;}
+function hasQuizSound(ruleId){
+ const entry=catalog.audio[catalog.rules[ruleId].soundId];
+ return audioReady(entry)&&!entry.paced;
+}
 function SoundChoice({unit,play,record}){
- const target=unit.newRules.find(id=>audioReady(catalog.audio[catalog.rules[id].soundId]));
+ const target=unit.newRules.find(hasQuizSound);
  const soundId=catalog.rules[target].soundId;
  const alternatives=[];
  const usedSounds=new Set([soundId]);
  for(const id of [...unit.reviewRules,...unit.availableRules]){
   const candidate=catalog.rules[id].soundId;
-  if(unit.newRules.includes(id)||!audioReady(catalog.audio[candidate])||usedSounds.has(candidate))continue;
+  if(unit.newRules.includes(id)||!hasQuizSound(id)||usedSounds.has(candidate))continue;
   alternatives.push(id);
   usedSounds.add(candidate);
  }
