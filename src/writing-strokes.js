@@ -1,5 +1,9 @@
 // Manuscript print practice: top 12, x-height 35, baseline 62, descender 88.
 // Each path is a pen-down stroke; vertical stems start at the top.
+// Two semicircles return to the start without a straight closing segment.
+// Each stem touches the circle at its leftmost or rightmost point.
+const rightStemLoop = "M60.8 40.4 A13.5 13.5 0 0 0 39.2 56.6 A13.5 13.5 0 0 0 60.8 40.4";
+const leftStemLoop = "M39.2 40.4 A13.5 13.5 0 0 1 60.8 56.6 A13.5 13.5 0 0 1 39.2 40.4";
 export const strokes={
   "A": [
     [
@@ -7,10 +11,7 @@ export const strokes={
       "M50 12 L71.08 62",
       "M36.98 43 H63.02"
     ],
-    [
-      "M63.64 39 C48.76 25 33.88 36 33.88 49 C33.88 65 54.96 68 63.64 54 Z",
-      "M63.64 35 V62"
-    ]
+    [rightStemLoop, "M63.5 35 V62"]
   ],
   "B": [
     [
@@ -18,10 +19,7 @@ export const strokes={
       "M32.02 12 H49 C73 12 73 36 49 36 H32.02",
       "M32.02 36 H50 C76 36 76 62 50 62 H32.02"
     ],
-    [
-      "M35.12 12 V62",
-      "M35.12 40 C52.48 25 66.12 37 66.12 49 C66.12 64 49.38 68 35.12 57 Z"
-    ]
+    ["M36.5 12 V62", leftStemLoop]
   ],
   "C": [
     [
@@ -36,10 +34,7 @@ export const strokes={
       "M31.4 12 L31.4 62",
       "M31.4 12 H44 C78 12 78 62 44 62 H31.4"
     ],
-    [
-      "M64.88 12 V62",
-      "M64.88 40 C51 29 33.88 36 33.88 49 C33.88 63 51 68 64.88 55 Z"
-    ]
+    [rightStemLoop, "M63.5 12 V62"]
   ],
   "E": [
     [
@@ -68,10 +63,7 @@ export const strokes={
       "M67.36 21 C55.58 8 28.3 11 28.3 37 C28.3 63 54.96 69 67.98 55",
       "M53.1 40 H67.98 V55"
     ],
-    [
-      "M63.64 39 C48.76 25 33.88 36 33.88 49 C33.88 65 54.96 68 63.64 54 Z",
-      "M63.64 35 V74 C63.64 92 42.56 92 35.12 80"
-    ]
+    [rightStemLoop, "M63.5 35 V75 C63.5 91 44 91 38 81"]
   ],
   "H": [
     [
@@ -161,20 +153,14 @@ export const strokes={
       "M31.4 12 V62",
       "M31.4 12 H49 C75 12 75 39 49 39 H31.4"
     ],
-    [
-      "M35.12 35 V88",
-      "M35.12 40 C52.48 25 66.12 37 66.12 49 C66.12 64 49.38 68 35.12 57 Z"
-    ]
+    ["M36.5 35 V88", leftStemLoop]
   ],
   "Q": [
     [
       "M50 12 C36.36 12 28.3 23 28.3 37 C28.3 51 36.36 62 50 62 C63.64 62 71.7 51 71.7 37 C71.7 23 63.64 12 50 12 Z",
       "M54.34 51 L69.84 69"
     ],
-    [
-      "M64.88 39 C50 25 33.88 36 33.88 49 C33.88 65 54.96 68 64.88 54 Z",
-      "M64.88 35 V88"
-    ]
+    [rightStemLoop, "M63.5 35 V88"]
   ],
   "R": [
     [

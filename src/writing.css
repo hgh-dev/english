@@ -3,6 +3,6 @@
 /* Keep every notebook square so paths and tracing guides retain their proportions. */
 .writing-model-button,.writing-pad-surface{height:auto;aspect-ratio:1}
 /* Keep the pen tip rounded throughout the animation; hide delayed strokes completely. */
-.writing-stroke-animated{stroke-linecap:round;stroke-dasharray:1 1;stroke-dashoffset:1.02;visibility:hidden;animation:writing-draw .95s linear forwards;animation-delay:var(--stroke-delay)}
-@keyframes writing-draw{0%{visibility:hidden;stroke-dashoffset:1.02}1%{visibility:visible}to{visibility:visible;stroke-dashoffset:0}}
+.writing-stroke-animated{stroke-linecap:round;stroke-dasharray:1 2;stroke-dashoffset:1;visibility:hidden;animation:writing-draw .95s linear forwards;animation-delay:var(--stroke-delay)}
+@keyframes writing-draw{0%{visibility:hidden;stroke-dashoffset:1}1%{visibility:visible}to{visibility:visible;stroke-dashoffset:0}}
 @media(prefers-reduced-motion:reduce){.writing-stroke-animated{animation:none;visibility:visible;stroke-dasharray:none;stroke-dashoffset:0}}
