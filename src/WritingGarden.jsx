@@ -13,13 +13,15 @@ function Notebook({children}){
 function LetterModel({letter,kind,speak}){
  const [replay,setReplay]=useState(0);
  const paths=strokes[letter][kind==='upper'?0:1];
+ const start=paths[0].match(/^M\s*([\d.]+)[ ,]+([\d.]+)/);
  const show=()=>{setReplay(n=>n+1);speak(letter);};
  return <div className="writing-cell writing-model">
   <span className="writing-cell-label">보고 들어요</span>
   <button type="button" className="writing-model-button" onClick={show} aria-label={`${kind==='upper'?'대문자':'소문자'} ${kind==='upper'?letter:letter.toLowerCase()} 이름 듣고 획순 보기`}>
    <Notebook/>
    <svg key={replay} viewBox="0 0 100 100" preserveAspectRatio="none" className="writing-glyph" aria-hidden="true">
-    {paths.map((path,i)=><path key={i} d={path} pathLength="1" fill="none" stroke="#4d7356" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" className={replay?'writing-stroke-animated':''} style={replay?{'--stroke-delay':`${i*1.2}s`}:undefined}/>)}
+    {paths.map((path,i)=><path key={i} d={path} pathLength="1" fill="none" stroke="#8e9996" strokeWidth="3.8" strokeLinecap="round" strokeLinejoin="round" className={replay?'writing-stroke-animated':''} style={replay?{'--stroke-delay':`${i*1.2}s`}:undefined}/>)}
+    {start&&<circle cx={start[1]} cy={start[2]} r="2.7" fill="#db665f"/>}
    </svg>
    <span className="writing-play"><Volume2 size={15}/> 획순 보기</span>
   </button>
@@ -51,7 +53,7 @@ function WritingPad({letter,kind,guide}){
   <div className="writing-pad-surface">
    <Notebook/>
    <svg ref={svg} viewBox="0 0 100 100" preserveAspectRatio="none" className="writing-ink" role="img" aria-label={`${kind==='upper'?'대문자':'소문자'} ${kind==='upper'?letter:letter.toLowerCase()} ${guide?'따라 쓰기':'혼자 쓰기'} 공간`} onPointerDown={start} onPointerMove={move} onPointerUp={end} onPointerCancel={end} onLostPointerCapture={end}>
-    {guide&&shape.map((path,i)=><path key={i} d={path} fill="none" stroke="#a7b9aa" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" opacity=".52" pointerEvents="none"/>)}
+    {guide&&shape.map((path,i)=><path key={i} d={path} fill="none" stroke="#b9c0bf" strokeWidth="3.8" strokeLinecap="round" strokeLinejoin="round" opacity=".72" pointerEvents="none"/>)}
     {marks.map((mark,i)=><polyline key={i} points={mark.map(p=>p.join(',')).join(' ')} fill="none" stroke="#34473b" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" pointerEvents="none"/>)}
    </svg>
   </div>
@@ -79,7 +81,7 @@ export default function WritingGarden({speak}){
    {alphabet.map(char=><button key={char} type="button" className={letter===char?'selected':''} aria-pressed={letter===char} onClick={()=>setLetter(char)}>{char}{char.toLowerCase()}</button>)}
   </div>
   {letter?<div className="writing-practice" key={letter}>
-   <p className="writing-instruction"><strong>{letter}{letter.toLowerCase()}</strong> 첫 칸의 글자를 누르면 이름을 듣고 쓰는 순서를 볼 수 있어요.</p>
+   <p className="writing-instruction"><strong>{letter}{letter.toLowerCase()}</strong> 첫 칸을 누르고 빨간 점에서 시작하는 쓰기 순서를 봐요.</p>
    <PracticeRow letter={letter} kind="upper" speak={speak}/>
    <PracticeRow letter={letter} kind="lower" speak={speak}/>
   </div>:<p className="writing-start">위에서 연습할 알파벳을 골라 주세요.</p>}
