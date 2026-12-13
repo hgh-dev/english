@@ -1,127 +1,75 @@
 import {chromium} from '@playwright/test';
 import assert from 'node:assert/strict';
-import fs from 'node:fs';
+
+const url=process.env.READING_TEST_URL||'http://127.0.0.1:3000/';
 const browser=await chromium.launch({executablePath:'/usr/bin/chromium',headless:true,args:['--no-sandbox']});
-const page=await browser.newPage({viewport:{width:1440,height:1000}});
-const errors=[];page.on('pageerror',e=>errors.push(e.message));
-const shots='/workspace/work/reading-screenshots';fs.mkdirSync(shots,{recursive:true});
-await page.goto('http://127.0.0.1:3000');
-await page.getByRole('button',{name:'읽기 정원',exact:true}).click();
-await page.getByRole('heading',{name:'읽기 정원',exact:true}).waitFor();
-await page.screenshot({path:shots+'/catalog.png',fullPage:true,animations:'disabled'});
-await page.getByRole('button',{name:/001.*귀로 소리를 찾아요/}).click();
-const oralCard=page.locator('.reading-card');
-assert.equal(await oralCard.locator('[lang="en"]').count(),0);
-const same=oralCard.getByRole('button',{name:'같아요',exact:true});
-assert(await same.isDisabled());
-await oralCard.getByRole('button',{name:'문제 듣기',exact:true}).click();
-await same.click();
-await oralCard.getByText('잘 들었어요!',{exact:true}).waitFor();
-for(let i=0;i<2;i++) await oralCard.getByRole('button',{name:'다음 문제'}).click();
-const pick=oralCard.getByRole('button',{name:'2번 고르기'});
-await oralCard.getByRole('button',{name:'문제 듣기',exact:true}).click();
-await oralCard.getByRole('button',{name:'선택지 1 듣기'}).click();
-await oralCard.getByRole('button',{name:'선택지 1 듣기',pressed:true}).waitFor();
-await oralCard.getByRole('button',{name:'선택지 2 듣기'}).click();
-await pick.click();
-await oralCard.getByText('잘 들었어요!',{exact:true}).waitFor();
-await page.getByRole('button',{name:'단원 목록',exact:true}).click();
+try {
+ const page=await browser.newPage({viewport:{width:390,height:844},acceptDownloads:true});
+ const errors=[];
+ page.on('pageerror', error=>errors.push(error.message));
+ await page.goto(url);
+ await page.getByRole('button',{name:'메뉴 열기'}).click();
+ await page.getByRole('button',{name:'읽기 정원',exact:true}).click();
+ const garden=page.locator('.reading-garden');
+ assert.equal(await garden.locator('.reading-chapter').count(),5);
 
-await page.getByRole('button',{name:/004.*글자 t를 만나요/}).click();
-await page.getByRole('button',{name:'혼자 읽기',exact:true}).click();
-assert.equal(await page.locator('.reading-card img').count(),0);
-assert.equal(await page.getByRole('button',{name:'단어 듣기',exact:true}).count(),0);
-assert.equal(await page.locator('.reading-segments').count(),0);
-await page.getByRole('button',{name:'도움이 필요해요',exact:true}).click();
-assert(await page.getByRole('button',{name:'혼자 읽었어요',exact:true}).isDisabled());
-await page.getByRole('button',{name:'함께 읽었어요',exact:true}).click();
-let record=await page.evaluate(()=>JSON.parse(localStorage.getItem('little-english.reading.v1')));
-assert.equal(record.attempts.at(-1).result,'assisted');
-await page.getByRole('button',{name:'단원 목록',exact:true}).click();
-await page.getByRole('button',{name:/005.*글자 p를 만나요/}).click();
-await page.getByRole('button',{name:'오늘의 읽기 도전',exact:true}).click();
-await page.getByText('처음 만난 읽기 단어',{exact:true}).waitFor();
-assert.equal(await page.locator('.reading-card img').count(),0);
-await page.getByRole('button',{name:'혼자 읽어 봤어요',exact:true}).click();
-await page.getByRole('button',{name:'읽었으니 소리와 뜻 확인하기',exact:true}).click();
-await page.getByRole('button',{name:'혼자 읽었어요',exact:true}).click();
-record=await page.evaluate(()=>JSON.parse(localStorage.getItem('little-english.reading.v1')));
-assert.equal(record.attempts.at(-1).skill,'transfer');assert.equal(record.attempts.at(-1).novel,true);
-await page.getByRole('button',{name:'소리 모으기',exact:true}).click();
-await page.getByRole('button',{name:'오늘의 읽기 도전',exact:true}).click();
-await page.getByText('다시 만난 읽기 단어',{exact:true}).waitFor();
-await page.getByRole('button',{name:'소리 나누고 만들기',exact:true}).click();
-for(const letter of ['p','a','t'])await page.locator('.reading-tile').filter({hasText:new RegExp('^'+letter+'$')}).click();
-await page.getByRole('button',{name:'만든 단어 확인',exact:true}).click();
-await page.getByText('글자들이 모였어요!',{exact:true}).waitFor();
-await page.getByRole('button',{name:'소리 찾기',exact:true}).click();
-const choice=page.getByRole('button',{name:'p',exact:true});
-assert(await choice.isDisabled());
-const audioResponse=page.waitForResponse(r=>r.url().endsWith('/audio/reading/sound-112.wav')&&r.ok());
-await page.getByRole('button',{name:'문제 소리 듣기',exact:true}).click();
-await audioResponse;
-await choice.click();
-await page.getByText('소리를 찾았어요!',{exact:true}).waitFor();
-record=await page.evaluate(()=>JSON.parse(localStorage.getItem('little-english.reading.v1')));
-assert.equal(record.attempts.at(-1).itemId,'p');
-assert.equal(record.attempts.at(-1).skill,'sound');
-await page.getByRole('button',{name:'소리 모으기',exact:true}).click();
-assert(await page.getByRole('button',{name:'p 소리 듣기',exact:true}).isEnabled());
-const modelResponse=page.waitForResponse(r=>r.url().endsWith('/audio/reading/model-pat.mp3')&&r.ok());
-await page.getByRole('button',{name:'소리 이어 읽기',exact:true}).click();
-await modelResponse;
-await page.locator('.reading-model-whole').waitFor();
+ async function open(title){
+  const back=garden.getByRole('button',{name:'전체 단원'});
+  if(await back.count()) await back.click();
+  await garden.getByRole('button',{name:new RegExp(title)}).click();
+ }
+ async function plays(filename, action) {
+  await Promise.all([
+   page.waitForResponse(r=>r.url().endsWith('/audio/reading/'+filename)&&r.ok()),
+   action(),
+  ]);
+ }
+ await open('알파벳 한 바퀴');
+ const alphabet=garden.locator('.reading-alphabet > button');
+ assert.equal(await alphabet.count(),26);
+ assert.equal((await alphabet.allTextContents()).map(text=>text[0]).join(''),'ABCDEFGHIJKLMNOPQRSTUVWXYZ');
+ await plays('sound-230.wav',()=>alphabet.first().click());
+ await plays('sound-122.wav',()=>alphabet.last().click());
 
-const count=record.attempts.length;
-await page.reload();await page.getByRole('button',{name:'읽기 정원',exact:true}).click();
-record=await page.evaluate(()=>JSON.parse(localStorage.getItem('little-english.reading.v1')));assert(record.attempts.length>=count);
-for(const n of [2,3,4,5,6,7]){
- await page.getByRole('button',{name:new RegExp('^Level '+n+' ')}).click();
- await page.locator('.reading-unit').first().click();
- if(n===4){
-  await page.getByRole('button',{name:'새로운 소리 만나기',exact:true}).click();
-  const example=page.waitForResponse(r=>r.url().endsWith('/audio/reading/example-sound-101-618.mp3')&&r.ok());
-  await page.getByRole('button',{name:'단어 속 소리 듣기',exact:true}).click();
-  await example;
-  await page.getByRole('button',{name:'소리 모으기',exact:true}).click();
-  await page.getByRole('button',{name:'다음 카드',exact:true}).click();
-  const model=page.waitForResponse(r=>r.url().endsWith('/audio/reading/model-cape.mp3')&&r.ok());
-  await page.getByRole('button',{name:'소리 이어 읽기',exact:true}).click();
-  await model;
-  await page.getByText('이 소리는 내가 말해 볼 차례!',{exact:true}).waitFor();
-  await page.locator('.reading-model-whole').waitFor();
- }
- if(n===3){
-  await page.getByRole('button',{name:'새로운 소리 만나기',exact:true}).click();
-  const response=page.waitForResponse(r=>r.url().endsWith('/audio/reading/sound-643.mp3')&&r.ok());
-  await page.getByRole('button',{name:'글자 소리 듣기',exact:true}).click();
-  await response;
- }
- const names=await page.locator('.reading-steps button').allTextContents();
- for(const name of names){await page.locator('.reading-steps').getByRole('button',{name,exact:true}).click();await page.locator('.reading-card').waitFor();}
- await page.getByRole('button',{name:'단원 목록',exact:true}).click();
+ await open('자음과 모음');
+ await garden.getByRole('button',{name:'Q',exact:true}).click();
+ assert.equal(await garden.locator('.reading-word').count(),3);
+ assert.equal(await garden.locator('.reading-word .reading-highlight').first().textContent(),'q');
+ await garden.getByRole('button',{name:'모음 (Vowel)',exact:true}).click();
+ const cat=garden.locator('article').filter({has:page.getByRole('button',{name:'cat 전체 듣기'})});
+ assert.equal(await cat.locator('.reading-highlight').textContent(),'a');
+ assert(await cat.getByRole('img',{name:'고양이'}).count());
+ await plays('sound-107.wav',()=>cat.getByRole('button',{name:'c 소리 듣기'}).click());
+ await plays('model-cat.mp3',()=>cat.getByRole('button',{name:'cat 전체 듣기'}).click());
+
+ await open('자음이 만나면');
+ const fish=garden.locator('article').filter({has:page.getByRole('button',{name:'fish 전체 듣기'})});
+ assert.equal(await fish.locator('.reading-highlight').textContent(),'sh');
+ await plays('sound-643.mp3',()=>fish.getByRole('button',{name:'sh 소리 듣기'}).click());
+ await open('마법의 글자 e');
+ const cape=garden.locator('article').filter({has:page.getByRole('button',{name:'cape 전체 듣기'})});
+ assert.deepEqual(await cape.locator('.reading-highlight').allTextContents(),['a','e']);
+ await plays('model-cap.mp3',()=>cape.getByRole('button',{name:'cap',exact:true}).click());
+ await cape.getByRole('button',{name:'e 소리 없음',exact:true}).click();
+ await garden.getByText('이 글자는 여기서 소리가 나지 않아요.',{exact:true}).waitFor();
+ await plays('model-cape.mp3',()=>cape.getByRole('button',{name:'a 단어 속 소리 듣기',exact:true}).click());
+ await open('모음이 만나면');
+ await garden.getByRole('button',{name:'oo 두 번째 소리',exact:true}).click();
+ const book=garden.locator('article').filter({has:page.getByRole('button',{name:'book 전체 듣기'})});
+ await plays('sound-650.mp3',()=>book.getByRole('button',{name:'oo 소리 듣기',exact:true}).click());
+
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await page.setViewportSize({width:1440,height:1000});
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await garden.getByRole('button',{name:'전체 단원'}).click();
+ await garden.getByText('부모님 자료',{exact:true}).click();
+ const download=page.waitForEvent('download');
+ await garden.getByRole('button',{name:'이전 읽기 기록 백업'}).click();
+ assert.equal((await download).suggestedFilename(),'seola-reading-progress.json');
+ const guide=await page.request.get(new URL('downloads/READING_GARDEN_GUIDE.md',url).href);
+ assert(guide.ok());
+ assert.deepEqual(errors,[]);
+ console.log('Five reading units, sound and word playback, highlighting, reused images, archive and mobile layout passed.');
+} finally {
+ await browser.close();
 }
-await page.getByRole('button',{name:/Level 2 /}).click();
-await page.getByRole('button',{name:/세 소리를 모아요/}).click();
-await page.getByRole('button',{name:'혼자 읽기',exact:true}).click();
-assert.equal(await page.locator('.reading-card img').count(),0);
-await page.getByRole('button',{name:'혼자 읽어 봤어요',exact:true}).click();
-await page.getByRole('button',{name:'읽었으니 소리와 뜻 확인하기',exact:true}).click();
-await page.locator('.reading-card img').waitFor();
-assert(await page.locator('.reading-card img').evaluate(img=>img.complete&&img.naturalWidth>0));
-await page.screenshot({path:shots+'/reveal-cat.png',fullPage:true,animations:'disabled'});
-for(const width of [360,390,768,1024,1440]){
- await page.setViewportSize({width,height:900});
- if(width<=650)await page.waitForFunction(()=>document.querySelector('.sidebar').getBoundingClientRect().right<=0);
- assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),`overflow ${width}`);
- await page.screenshot({path:`${shots}/reading-${width}.png`,fullPage:true,animations:'disabled'});
-}
-await page.setViewportSize({width:1440,height:1000});
-await page.getByRole('button',{name:'읽기 기록 · 부모님',exact:true}).click();
-await page.getByRole('heading',{name:'부모님과 함께 살펴봐요',exact:true}).waitFor();
-const response=await page.request.get('http://127.0.0.1:3000/downloads/READING_CURRICULUM_REVIEW.md');assert(response.ok());assert((await response.text()).includes('Level 7'));
-await page.getByRole('button',{name:'상황별 학습',exact:true}).click();
-assert.equal(await page.locator('.reading-garden').count(),0);
-assert.deepEqual(errors,[]);
-console.log(JSON.stringify({passed:['hidden answers','assisted scoring','first-time transfer','repeat probe','word construction','audio readiness','reload persistence','all levels and activities','existing illustration reuse','mobile layouts','download report','speaking navigation'],pageErrors:errors},null,2));
-await browser.close();

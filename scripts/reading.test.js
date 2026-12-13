@@ -88,3 +88,23 @@ test('every reading word has a playable model; unsupported isolated vowels have 
   }
  }
 });
+
+test('the five-unit curriculum presents playable, correctly highlighted examples', async()=>{
+ const {chapters,letters,vowels,consonantPairs,magicE,vowelPairs,lessonWord,highlights}=await import('../src/reading-lessons.js');
+ const extras=JSON.parse(fs.readFileSync(path.join(root,'src/reading-example-audio.json')));
+ const groups=[[letters,'letters'],[vowels,'letters'],[consonantPairs,'consonants'],[magicE,'magic-e'],[vowelPairs,'vowels']];
+ assert.deepEqual(chapters.map(chapter=>chapter.id),['alphabet','letters','consonants','magic-e','vowels']);
+ for(const [rows,chapter] of groups){
+  for(const row of rows){
+   assert.equal(new Set(row.words).size,3,row.label);
+   for(const name of row.words){
+    const word=lessonWord(name,catalog);
+    assert.equal(word.segments.map(segment=>segment.text).join(''),name);
+    assert(word.segments.some((segment,index)=>highlights(segment,row,chapter,index===word.segments.length-1)),name);
+    assert(word.ko||original.vocabulary.some(item=>item.en.toLowerCase()===word.id&&item.ko),name);
+    assert(audioReady(catalog.audio['model-'+word.id])||extras[name],name);
+   }
+  }
+ }
+ for(const file of Object.values(extras)) assert(fs.existsSync(path.join(root,'public',file)),file);
+});

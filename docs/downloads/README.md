@@ -126,14 +126,6 @@ git push origin main
 
 ## 6살을 위한 읽기 정원
 
-사이드바 **읽기 정원**에 합성 파닉스 기반 7단계, 112개 짧은 단원을 추가했습니다. 288개 읽기 어휘 중 121개는 기존 단어 ID와 삽화를 연결합니다. 소리 단위 카드, 글자 조합과 바꾸기, 그림 없이 먼저 읽기, 짧은 문장·이야기, 뜻 이해를 활동별로 선택할 수 있습니다. 강제 진급이나 시간 제한은 없습니다.
+알파벳 둘러보기, 자음과 모음, 자음 조합, 마법의 e, 모음 조합의 다섯 단원입니다. 카드에서 목표 글자를 빨갛게 표시하고, 각 소리와 전체 단어를 들을 수 있습니다. 기존 낱말과 삽화, 발음 파일을 우선 재사용합니다.
 
-기본 글자 소리는 [Open Letter Sounds](https://github.com/purplecomputerorg/openlettersounds)의 CC0 미국식 합성 음원을 사용합니다. 원본 프로젝트에서 사람이 듣고 골랐으며 c와 k는 같은 /k/ 파일을 사용합니다. 추가 음소, 288개 전체 단어의 이어 읽기와 귀로 듣기 6문제를 제공합니다. 단독 음원이 없는 모음 6개는 예시 단어로 들을 수 있고 이어 읽기 중 직접 발음할 차례를 표시합니다. 음원별 출처와 편집 내역은 `public/audio/reading/SOURCES.md`에 있습니다. 이어 읽기 시범은 개별 소리와 전체 단어 녹음을 순서대로 재생합니다. 기존 TTS는 글자 이름·완성 단어·문장에 사용합니다.
-
-- 상세 내용: `reports/READING_CURRICULUM_REVIEW.md` (앱의 읽기 부모님 화면/설정에서 다운로드)
-- 데이터: `src/reading-content.json`; 편집 원본: `scripts/build-reading.py`
-- 음원 제작 목록: `public/reading-audio-manifest.json`
-- 별도 기록: `little-english.reading.v1`; 읽기 부모님 화면에서 백업·가져오기
-- 검증: `npm test`, `npm run validate`, `npm run build`, 개발 서버 실행 후 `node scripts/reading-browser-check.js`
-
-데이터를 재생성하려면 `python3 scripts/build-reading.py`를 실행합니다. 음원 등록 정보는 `content/reading-audio-sources.json`에서 관리합니다. 음원 사용에는 `status: ready`, 앱 내부 `/audio/reading/` 경로, 검수자, 사용 권한이 모두 필요합니다. 파닉스 발음·교육 내용에 대한 전문가 검수는 자동 테스트와 별도로 필요합니다.
+현재 안내는 reports/READING_GARDEN_GUIDE.md이며, 예시와 소리 그룹은 src/reading-lessons.js에서 관리합니다. 기존 읽기 자료와 그 검토 보고서는 참고 자료로 남아 있습니다. 이전 읽기 기록은 읽기 정원의 **부모님 자료**에서 백업할 수 있습니다.
