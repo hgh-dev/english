@@ -9,6 +9,7 @@ try {
  page.on('pageerror', error=>errors.push(error.message));
  await page.addInitScript(()=>{
   window.testSpokenWords=[];
+  window.testWordVoices=[];
   window.testAudioFiles=[];
   const NativeAudio=window.Audio;
   window.Audio=function(src){
@@ -19,9 +20,9 @@ try {
    constructor(text){this.text=text;}
   };
   Object.defineProperty(window,'speechSynthesis',{value:{
-   getVoices:()=>[{name:'Test English',lang:'en-US'}],
+   getVoices:()=>[{name:'Guy Natural',lang:'en-US'},{name:'Samantha',lang:'en-US'}],
    cancel(){},
-   speak(utterance){window.testSpokenWords.push(utterance.text); utterance.onend?.();},
+   speak(utterance){window.testSpokenWords.push(utterance.text); window.testWordVoices.push(utterance.voice.name); utterance.onend?.();},
   }});
  });
  await page.goto(url);
@@ -87,6 +88,7 @@ try {
  assert.deepEqual(await page.evaluate(()=>window.testSpokenWords),['cat','cap']);
  await rain.getByRole('button',{name:'rain 전체 듣기',exact:true}).click();
  assert.deepEqual(await page.evaluate(()=>window.testSpokenWords),['cat','cap','rain']);
+ assert.deepEqual(await page.evaluate(()=>window.testWordVoices),['Samantha','Samantha','Samantha']);
  const vowelCases=[
   ['igh','sound-97-618.wav'], ['oa','sound-111-650.wav'],
   ['oi','sound-596-618.wav'], ['ou','sound-97-650.wav'],
