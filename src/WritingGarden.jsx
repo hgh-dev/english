@@ -20,7 +20,7 @@ function LetterModel({letter,kind,speak}){
   <button type="button" className="writing-model-button" onClick={show} aria-label={`${kind==='upper'?'대문자':'소문자'} ${kind==='upper'?letter:letter.toLowerCase()} 이름 듣고 획순 보기`}>
    <Notebook/>
    <svg key={replay} viewBox="0 0 100 100" preserveAspectRatio="none" className="writing-glyph" aria-hidden="true">
-    {paths.map((path,i)=><path key={i} d={path} pathLength="1" fill="none" stroke="#8e9996" strokeWidth="3.8" strokeLinecap="round" strokeLinejoin="round" className={replay?'writing-stroke-animated':''} style={replay?{'--stroke-delay':`${i*1.2}s`}:undefined}/>)}
+    {paths.map((path,i)=><path key={i} d={path} pathLength="1" fill="none" stroke="#242824" strokeWidth="3.8" strokeLinecap="round" strokeLinejoin="round" className={replay?'writing-stroke-animated':''} style={replay?{'--stroke-delay':`${i*1.2}s`}:undefined}/>)}
     {start&&<circle cx={start[1]} cy={start[2]} r="2.7" fill="#db665f"/>}
    </svg>
    <span className="writing-play"><Volume2 size={15}/> 획순 보기</span>
