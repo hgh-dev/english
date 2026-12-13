@@ -123,3 +123,17 @@ git push origin main
 ## 삽화 추가
 
 정적 파일은 `public/illustrations/words`, `sentences`, `units`, `dialogues`에 둡니다. 각 콘텐츠 ID를 파일명으로 사용하며 SVG/PNG를 지원합니다. 예: `public/illustrations/words/v-apple.svg`. 원본을 넣은 뒤 `python3 scripts/build-content.py`, `npm run validate`, `npm run build:pages`를 실행합니다. 매니페스트 `public/media-manifest.json`에는 대상·텍스트·경로·상태·프롬프트·우선순위가 들어 있습니다. `reports/ILLUSTRATION_REPORT.md`가 존재·경로·중복을 검사합니다. 사용자 학습 기록의 ID는 바뀌지 않습니다.
+
+## 6살을 위한 읽기 정원
+
+사이드바 **읽기 정원**에 합성 파닉스 기반 7단계, 112개 짧은 단원을 추가했습니다. 288개 읽기 어휘 중 121개는 기존 단어 ID와 삽화를 연결합니다. 소리 단위 카드, 글자 조합과 바꾸기, 그림 없이 먼저 읽기, 짧은 문장·이야기, 뜻 이해를 활동별로 선택할 수 있습니다. 강제 진급이나 시간 제한은 없습니다.
+
+개별 음소·연속 결합 시범·귀로만 듣는 활동은 **검수 음원 미준비**입니다. 일반 TTS를 개별 음소 대신 사용하지 않습니다. 지금은 보호자와 함께 시각 활동과 읽기를 살펴볼 수 있으며, 아이 혼자 사용하는 완성된 파닉스 음성 과정은 아닙니다. 기존 TTS는 글자 이름·완성 단어·문장에만 사용합니다. 새 삽화 167개와 검수 음원 343항목이 남아 있습니다.
+
+- 상세 내용: `reports/READING_CURRICULUM_REVIEW.md` (앱의 읽기 부모님 화면/설정에서 다운로드)
+- 데이터: `src/reading-content.json`; 편집 원본: `scripts/build-reading.py`
+- 음원 제작 목록: `public/reading-audio-manifest.json`
+- 별도 기록: `little-english.reading.v1`; 읽기 부모님 화면에서 백업·가져오기
+- 검증: `npm test`, `npm run validate`, `npm run build`, 개발 서버 실행 후 `node scripts/reading-browser-check.js`
+
+데이터를 재생성하려면 `python3 scripts/build-reading.py`를 실행합니다. 생성기는 전체 읽기 데이터·보고서·음원 목록을 재작성하므로 실제 검수 음원을 등록할 때는 생성기에도 상태와 경로 보존 절차를 추가해야 합니다. 음원 사용에는 `status: ready`, 앱 내부 `/audio/reading/` 경로, 검수자, 사용 권한이 모두 필요합니다. 파닉스 발음·교육 내용에 대한 전문가 검수는 자동 테스트와 별도로 필요합니다.
