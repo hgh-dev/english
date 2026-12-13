@@ -172,9 +172,25 @@ for rid,r in rules.items():
   sid='sound-'+ '-'.join(str(ord(c)) for c in ' '.join(r['phonemes']))
   r['soundId']=sid
   manifest.setdefault(sid,{'id':sid,'kind':'phoneme' if len(r['phonemes'])==1 else 'sequence','ipa':' / '.join(r['phonemes']),'examples':[r['label']],'status':'missing','path':None,'reviewer':None,'license':None})
-oral=[('같은 첫소리 찾기','sun / sit', '두 단어는 같은 첫소리로 시작해요.'),('다른 첫소리 찾기','sun / sun / dog','마지막 소리가 다르게 시작해요.'),('첫소리 듣기','sun → /s/','처음 소리를 따라 해요.'),('끝소리 듣기','sit → /t/','마지막 소리를 따라 해요.'),('소리 나누기','sit → /s/ /ɪ/ /t/','소리마다 손가락을 하나씩 펴요.'),('소리 모으기','/s/ /ɪ/ /t/ → sit','이어진 소리가 어떤 말인지 말해요.')]
-units[0]['oralActivities']=[{'title':t,'script':s,'prompt':p,'audioId':f'oral-{i+1}'} for i,(t,s,p) in enumerate(oral)]
-for a in units[0]['oralActivities']:manifest[a['audioId']]={'id':a['audioId'],'kind':'oral','script':a['script'],'status':'missing','path':None,'reviewer':None,'license':None}
+for r in rules.values():
+ if r['kind'] in ('pattern','split','advanced') and r['phonemes']:
+  sound_id='sound-'+'-'.join(str(ord(c)) for c in ' '.join(r['phonemes']))
+  if sound_id in manifest:
+   r['soundId']=sound_id
+oral=[
+ ('같은 첫소리 찾기','sun / sip','두 말의 첫소리가 같나요?', ['같아요','달라요'],0),
+ ('다른 첫소리 찾기','sun / sip / dog','첫소리가 다른 말은 몇 번째인가요?', ['첫 번째','두 번째','세 번째'],2),
+ ('첫소리 듣기','sun → /s/','처음 들린 소리를 골라요.', ['oral-option-d','oral-option-s'],1),
+ ('끝소리 듣기','sip → /p/','마지막에 들린 소리를 골라요.', ['oral-option-p','oral-option-t'],0),
+ ('소리 나누기','sip → /s/ /ɪ/ /p/','소리마다 손가락을 펴 보세요. 모두 몇 개였나요?', ['2개','3개','4개'],1),
+ ('소리 모으기','/s/ /ɪ/ /p/ → sip','소리를 붙여서 어떤 말인지 골라요.', ['oral-option-sun','oral-option-sip'],1),
+]
+units[0]['oralActivities']=[{'title':t,'script':s,'prompt':p,'audioId':f'oral-{i+1}','options':opts,'answer':answer} for i,(t,s,p,opts,answer) in enumerate(oral)]
+for a in units[0]['oralActivities']:
+ manifest[a['audioId']]={'id':a['audioId'],'kind':'oral','script':a['script'],'status':'missing','path':None,'reviewer':None,'license':None}
+ for option in a['options']:
+  if option.startswith('oral-option-'):
+   manifest[option]={'id':option,'kind':'oral-choice','status':'missing','path':None,'reviewer':None,'license':None}
 for w in lex.values():
  sid='model-'+w['id'];w['modelAudioId']=sid
  manifest[sid]={'id':sid,'kind':'blending-model','script': ' → '.join([' / '.join(' '.join(p['phonemes']) for p in w['segments'] if p['phonemes']),w['en']]),'status':'missing','path':None,'reviewer':None,'license':None}
@@ -192,7 +208,7 @@ lines=['# 설아의 영어 정원 — 읽기 교육과정 검토 보고서','',f
 '','## 적용과 한계','',
 '기존 듣기·말하기 데이터와 기록은 유지합니다. 읽기 기록은 별도 저장하며 화면 완료, 스스로 읽기, 도움받기, 부모 관찰, 뜻 이해를 구분합니다. 읽기 메뉴에서 별도 백업·가져오기를 제공합니다.',
 f'기존 어휘·삽화 {sum(bool(w["vocabularyId"]) for w in lex.values())}개를 정확한 표제어 일치로 재사용합니다. 굴절형이나 뜻이 다른 단어에 비슷한 그림을 임의 연결하지 않습니다. 추가 어휘는 읽은 뒤 한국어 뜻을 제공하며 삽화는 준비 중으로 표시합니다.',
-'기본 글자 소리는 Purple Computer의 Open Letter Sounds에서 사람이 듣고 선별한 미국식 합성 음원(CC0 1.0)을 사용합니다. c와 k의 /k/는 같은 파일을 공유합니다. 완성 단어·문장·알파벳 이름은 기존 브라우저 TTS를 사용합니다. 나머지 음소와 이어 읽기 시범, 귀로만 듣는 활동은 음원이 준비되는 대로 연결합니다.',
+'기본 글자 소리는 Purple Computer의 Open Letter Sounds에서 사람이 듣고 선별한 미국식 합성 음원(CC0 1.0)을 사용합니다. c와 k의 /k/는 같은 파일을 공유합니다. 완성 단어·문장·알파벳 이름은 기존 브라우저 TTS를 사용합니다. 추가 음소에는 Curious Learning의 미국식 읽기 자료와 Wikimedia Commons IPA 표본을 사용합니다. 이어 읽기 시범은 분리된 소리와 자연스럽게 읽은 전체 단어 녹음을 차례로 재생합니다. 귀로 듣기 놀이 6개를 제공합니다. 출처와 편집 내역은 audio/reading/SOURCES.md에 있습니다.',
 '원어민 미국식 발음, 불필요한 모음 첨가 유무, 연결 시범, 사용 권한을 검수한 후 음원을 연결해야 합니다. 외부 유료 API는 도입하지 않았습니다.',
 '녹음은 기존 기기 내 녹음 기능을 재사용하며 자동 발음 평가를 하지 않습니다. 부모 확인 또는 자기 관찰로 남깁니다. 녹음은 화면을 떠나면 해제되며 서버로 보내지 않습니다.',
 '','## 학습·평가 운영','',
@@ -220,7 +236,7 @@ for l in content['levels']:
   lines+=['','| 단어 | 소리/철자 단위 | 뜻 | 기존 삽화 | 필요한 음원 |','|---|---|---|---|---|']
   for wid in dict.fromkeys(u['practice']+u['challenge']):
    w=lex[wid];lines += [f'| {w["en"]} | {" / ".join(p["text"] for p in w["segments"])} | {w["ko"]} | {w["image"] or "미제작"} | {w["modelAudioId"]} + 개별 음소 |']
-  if u['kind']=='oral':lines += ['']+[f'- {a["title"]}: {a["script"]} ({a["audioId"]}, 미준비)' for a in u['oralActivities']]
+  if u['kind']=='oral':lines += ['']+[f'- {a["title"]}: {a["script"]} ({a["audioId"]})' for a in u['oralActivities']]
 lines += ['','## 필요한 음원 목록','',f'총 {len(manifest)}개 항목 중 {len(audio_sources)}개 준비, {missing_audio}개 미준비. 공개 목록: `reading-audio-manifest.json`.','', '| ID | 종류 | 음소 또는 녹음 지시 | 상태 |','|---|---|---|---|']+[f'| {a["id"]} | {a["kind"]} | {a.get("ipa",a.get("script",""))} | {"사용 가능" if a["status"]=="ready" else "미준비"} |' for a in manifest.values()]
 (root/'reports/READING_CURRICULUM_REVIEW.md').write_text('\n'.join(lines)+'\n')
 (root/'public/downloads').mkdir(exist_ok=True)

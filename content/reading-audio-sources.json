@@ -148,5 +148,1066 @@
     "reviewer": "Purple Computer published human-selected take",
     "license": "CC0-1.0",
     "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/z.wav"
+  },
+  "sound-643": {
+    "path": "/audio/reading/sound-643.mp3",
+    "license": "Feed the Monster attribution (CC BY); see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/letters/sh.wav",
+    "reviewer": "Curious Learning US English teaching corpus"
+  },
+  "sound-116-643": {
+    "path": "/audio/reading/sound-116-643.mp3",
+    "license": "Feed the Monster attribution (CC BY); see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/letters/ch.wav",
+    "reviewer": "Curious Learning US English teaching corpus"
+  },
+  "sound-105": {
+    "path": "/audio/reading/sound-105.mp3",
+    "license": "Feed the Monster attribution (CC BY); see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/letters/ee.wav",
+    "reviewer": "Curious Learning US English teaching corpus"
+  },
+  "sound-952": {
+    "path": "/audio/reading/sound-952.mp3",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Voiceless_dental_fricative.ogg",
+    "reviewer": "Wikimedia Commons IPA reference",
+    "author": "Peter Isotalo",
+    "modification": "Isolated first token where needed; trimmed, level-adjusted and converted to MP3"
+  },
+  "sound-240": {
+    "path": "/audio/reading/sound-240.mp3",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Voiced_dental_fricative.ogg",
+    "reviewer": "Wikimedia Commons IPA reference",
+    "author": "Peter Isotalo",
+    "modification": "Isolated first token where needed; trimmed, level-adjusted and converted to MP3"
+  },
+  "sound-331": {
+    "path": "/audio/reading/sound-331.mp3",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Velar_nasal.ogg",
+    "reviewer": "Wikimedia Commons IPA reference",
+    "author": "Karmosin~commonswiki",
+    "modification": "Isolated first token where needed; trimmed, level-adjusted and converted to MP3"
+  },
+  "sound-650": {
+    "path": "/audio/reading/sound-650.mp3",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Near_close_near_back_rounded_vowel.ogg",
+    "reviewer": "Wikimedia Commons IPA reference",
+    "author": "Denelson83 (attributed)",
+    "modification": "Isolated first token where needed; trimmed, level-adjusted and converted to MP3"
+  },
+  "sound-117": {
+    "path": "/audio/reading/sound-117.mp3",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Close_back_rounded_vowel.ogg",
+    "reviewer": "Wikimedia Commons IPA reference",
+    "author": "Denelson83 (attributed)",
+    "modification": "Isolated first token where needed; trimmed, level-adjusted and converted to MP3"
+  },
+  "sound-596": {
+    "path": "/audio/reading/sound-596.mp3",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Open_mid_back_rounded_vowel.ogg",
+    "reviewer": "Wikimedia Commons IPA reference",
+    "author": "Denelson83 (attributed)",
+    "modification": "Isolated first token where needed; trimmed, level-adjusted and converted to MP3"
+  },
+  "sound-601": {
+    "path": "/audio/reading/sound-601.mp3",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mid_central_vowel.ogg",
+    "reviewer": "Wikimedia Commons IPA reference",
+    "author": "Denelson83 (attributed)",
+    "modification": "Isolated first token where needed; trimmed, level-adjusted and converted to MP3"
+  },
+  "model-sun": {
+    "path": "/audio/reading/model-sun.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/sun.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-115",
+      "sound-652",
+      "sound-110"
+    ],
+    "starts": [
+      0,
+      0.65,
+      1.08
+    ],
+    "wholeAt": 2.06
+  },
+  "model-at": {
+    "path": "/audio/reading/model-at.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/letters/at.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-230",
+      "sound-116"
+    ],
+    "starts": [
+      0,
+      0.525
+    ],
+    "wholeAt": 1.025
+  },
+  "model-pat": {
+    "path": "/audio/reading/model-pat.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/pat.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-112",
+      "sound-230",
+      "sound-116"
+    ],
+    "starts": [
+      0,
+      0.28,
+      0.805
+    ],
+    "wholeAt": 1.305
+  },
+  "model-tap": {
+    "path": "/audio/reading/model-tap.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/tap.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-116",
+      "sound-230",
+      "sound-112"
+    ],
+    "starts": [
+      0,
+      0.32,
+      0.845
+    ],
+    "wholeAt": 1.305
+  },
+  "model-it": {
+    "path": "/audio/reading/model-it.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/it.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-618",
+      "sound-116"
+    ],
+    "starts": [
+      0,
+      0.36
+    ],
+    "wholeAt": 0.86
+  },
+  "model-pit": {
+    "path": "/audio/reading/model-pit.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/pit.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-112",
+      "sound-618",
+      "sound-116"
+    ],
+    "starts": [
+      0,
+      0.28,
+      0.64
+    ],
+    "wholeAt": 1.14
+  },
+  "model-in": {
+    "path": "/audio/reading/model-in.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/letters/in.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-618",
+      "sound-110"
+    ],
+    "starts": [
+      0,
+      0.36
+    ],
+    "wholeAt": 1.34
+  },
+  "model-nap": {
+    "path": "/audio/reading/model-nap.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/nap.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-110",
+      "sound-230",
+      "sound-112"
+    ],
+    "starts": [
+      0,
+      0.8,
+      1.325
+    ],
+    "wholeAt": 1.785
+  },
+  "model-nip": {
+    "path": "/audio/reading/model-nip.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/nip.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-110",
+      "sound-618",
+      "sound-112"
+    ],
+    "starts": [
+      0,
+      0.8,
+      1.16
+    ],
+    "wholeAt": 1.62
+  },
+  "model-pan": {
+    "path": "/audio/reading/model-pan.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/pan.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-112",
+      "sound-230",
+      "sound-110"
+    ],
+    "starts": [
+      0,
+      0.28,
+      0.805
+    ],
+    "wholeAt": 1.785
+  },
+  "model-pin": {
+    "path": "/audio/reading/model-pin.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/pin.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-112",
+      "sound-618",
+      "sound-110"
+    ],
+    "starts": [
+      0,
+      0.28,
+      0.64
+    ],
+    "wholeAt": 1.62
+  },
+  "model-man": {
+    "path": "/audio/reading/model-man.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/man.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-109",
+      "sound-230",
+      "sound-110"
+    ],
+    "starts": [
+      0,
+      0.78,
+      1.305
+    ],
+    "wholeAt": 2.285
+  },
+  "model-map": {
+    "path": "/audio/reading/model-map.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/map.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-109",
+      "sound-230",
+      "sound-112"
+    ],
+    "starts": [
+      0,
+      0.78,
+      1.305
+    ],
+    "wholeAt": 1.765
+  },
+  "model-mat": {
+    "path": "/audio/reading/model-mat.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/mat.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-109",
+      "sound-230",
+      "sound-116"
+    ],
+    "starts": [
+      0,
+      0.78,
+      1.305
+    ],
+    "wholeAt": 1.805
+  },
+  "model-pig": {
+    "path": "/audio/reading/model-pig.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/pig.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-112",
+      "sound-618",
+      "sound-609"
+    ],
+    "starts": [
+      0,
+      0.28,
+      0.64
+    ],
+    "wholeAt": 1.215
+  },
+  "model-dog": {
+    "path": "/audio/reading/model-dog.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/dog.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-100",
+      "sound-593",
+      "sound-609"
+    ],
+    "starts": [
+      0,
+      0.26,
+      0.705
+    ],
+    "wholeAt": 1.28
+  },
+  "model-pot": {
+    "path": "/audio/reading/model-pot.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/pot.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-112",
+      "sound-593",
+      "sound-116"
+    ],
+    "starts": [
+      0,
+      0.28,
+      0.725
+    ],
+    "wholeAt": 1.225
+  },
+  "model-can": {
+    "path": "/audio/reading/model-can.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/can.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-107",
+      "sound-230",
+      "sound-110"
+    ],
+    "starts": [
+      0,
+      0.26,
+      0.785
+    ],
+    "wholeAt": 1.765
+  },
+  "model-cat": {
+    "path": "/audio/reading/model-cat.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/cat.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-107",
+      "sound-230",
+      "sound-116"
+    ],
+    "starts": [
+      0,
+      0.26,
+      0.785
+    ],
+    "wholeAt": 1.285
+  },
+  "model-kid": {
+    "path": "/audio/reading/model-kid.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/kid.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-107",
+      "sound-618",
+      "sound-100"
+    ],
+    "starts": [
+      0,
+      0.26,
+      0.62
+    ],
+    "wholeAt": 1.06
+  },
+  "model-net": {
+    "path": "/audio/reading/model-net.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/net.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-110",
+      "sound-603",
+      "sound-116"
+    ],
+    "starts": [
+      0,
+      0.8,
+      1.27
+    ],
+    "wholeAt": 1.77
+  },
+  "model-ten": {
+    "path": "/audio/reading/model-ten.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/ten.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-116",
+      "sound-603",
+      "sound-110"
+    ],
+    "starts": [
+      0,
+      0.32,
+      0.79
+    ],
+    "wholeAt": 1.77
+  },
+  "model-cup": {
+    "path": "/audio/reading/model-cup.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/cup.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-107",
+      "sound-652",
+      "sound-112"
+    ],
+    "starts": [
+      0,
+      0.26,
+      0.69
+    ],
+    "wholeAt": 1.15
+  },
+  "model-rat": {
+    "path": "/audio/reading/model-rat.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/rat.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-633",
+      "sound-230",
+      "sound-116"
+    ],
+    "starts": [
+      0,
+      0.8,
+      1.325
+    ],
+    "wholeAt": 1.825
+  },
+  "model-run": {
+    "path": "/audio/reading/model-run.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/run.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-633",
+      "sound-652",
+      "sound-110"
+    ],
+    "starts": [
+      0,
+      0.8,
+      1.23
+    ],
+    "wholeAt": 2.21
+  },
+  "model-hat": {
+    "path": "/audio/reading/model-hat.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/hat.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-104",
+      "sound-230",
+      "sound-116"
+    ],
+    "starts": [
+      0,
+      0.37,
+      0.895
+    ],
+    "wholeAt": 1.395
+  },
+  "model-hen": {
+    "path": "/audio/reading/model-hen.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/hen.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-104",
+      "sound-603",
+      "sound-110"
+    ],
+    "starts": [
+      0,
+      0.37,
+      0.84
+    ],
+    "wholeAt": 1.82
+  },
+  "model-hot": {
+    "path": "/audio/reading/model-hot.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/hot.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-104",
+      "sound-593",
+      "sound-116"
+    ],
+    "starts": [
+      0,
+      0.37,
+      0.815
+    ],
+    "wholeAt": 1.315
+  },
+  "model-bat": {
+    "path": "/audio/reading/model-bat.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/bat.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-98",
+      "sound-230",
+      "sound-116"
+    ],
+    "starts": [
+      0,
+      0.34,
+      0.865
+    ],
+    "wholeAt": 1.365
+  },
+  "model-fan": {
+    "path": "/audio/reading/model-fan.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/fan.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-102",
+      "sound-230",
+      "sound-110"
+    ],
+    "starts": [
+      0,
+      0.65,
+      1.175
+    ],
+    "wholeAt": 2.155
+  },
+  "model-fin": {
+    "path": "/audio/reading/model-fin.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/fin.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-102",
+      "sound-618",
+      "sound-110"
+    ],
+    "starts": [
+      0,
+      0.65,
+      1.01
+    ],
+    "wholeAt": 1.99
+  },
+  "model-lip": {
+    "path": "/audio/reading/model-lip.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/lip.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-108",
+      "sound-618",
+      "sound-112"
+    ],
+    "starts": [
+      0,
+      0.785,
+      1.145
+    ],
+    "wholeAt": 1.605
+  },
+  "model-jet": {
+    "path": "/audio/reading/model-jet.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/jet.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-100-658",
+      "sound-603",
+      "sound-116"
+    ],
+    "starts": [
+      0,
+      0.36,
+      0.83
+    ],
+    "wholeAt": 1.33
+  },
+  "model-van": {
+    "path": "/audio/reading/model-van.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/van.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-118",
+      "sound-230",
+      "sound-110"
+    ],
+    "starts": [
+      0,
+      0.8,
+      1.325
+    ],
+    "wholeAt": 2.305
+  },
+  "model-wet": {
+    "path": "/audio/reading/model-wet.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/wet.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-119",
+      "sound-603",
+      "sound-116"
+    ],
+    "starts": [
+      0,
+      0.44,
+      0.91
+    ],
+    "wholeAt": 1.41
+  },
+  "model-box": {
+    "path": "/audio/reading/model-box.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/box.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-98",
+      "sound-593",
+      "sound-107-32-115"
+    ],
+    "starts": [
+      0,
+      0.34,
+      0.785
+    ],
+    "wholeAt": 1.665
+  },
+  "model-fox": {
+    "path": "/audio/reading/model-fox.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/fox.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-102",
+      "sound-593",
+      "sound-107-32-115"
+    ],
+    "starts": [
+      0,
+      0.65,
+      1.095
+    ],
+    "wholeAt": 1.975
+  },
+  "model-zip": {
+    "path": "/audio/reading/model-zip.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/zip.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-122",
+      "sound-618",
+      "sound-112"
+    ],
+    "starts": [
+      0,
+      0.775,
+      1.135
+    ],
+    "wholeAt": 1.595
+  },
+  "model-an": {
+    "path": "/audio/reading/model-an.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/letters/an.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-230",
+      "sound-110"
+    ],
+    "starts": [
+      0,
+      0.525
+    ],
+    "wholeAt": 1.505
+  },
+  "model-sip": {
+    "path": "/audio/reading/model-sip.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/sip.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-115",
+      "sound-618",
+      "sound-112"
+    ],
+    "starts": [
+      0,
+      0.65,
+      1.01
+    ],
+    "wholeAt": 1.47
+  },
+  "model-top": {
+    "path": "/audio/reading/model-top.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/top.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-116",
+      "sound-593",
+      "sound-112"
+    ],
+    "starts": [
+      0,
+      0.32,
+      0.765
+    ],
+    "wholeAt": 1.225
+  },
+  "model-bus": {
+    "path": "/audio/reading/model-bus.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/bus.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-98",
+      "sound-652",
+      "sound-115"
+    ],
+    "starts": [
+      0,
+      0.34,
+      0.77
+    ],
+    "wholeAt": 1.6
+  },
+  "model-cut": {
+    "path": "/audio/reading/model-cut.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/cut.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-107",
+      "sound-652",
+      "sound-116"
+    ],
+    "starts": [
+      0,
+      0.26,
+      0.69
+    ],
+    "wholeAt": 1.19
+  },
+  "model-mop": {
+    "path": "/audio/reading/model-mop.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/mop.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-109",
+      "sound-593",
+      "sound-112"
+    ],
+    "starts": [
+      0,
+      0.78,
+      1.225
+    ],
+    "wholeAt": 1.685
+  },
+  "model-tan": {
+    "path": "/audio/reading/model-tan.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/tan.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-116",
+      "sound-230",
+      "sound-110"
+    ],
+    "starts": [
+      0,
+      0.32,
+      0.845
+    ],
+    "wholeAt": 1.825
+  },
+  "model-is": {
+    "path": "/audio/reading/model-is.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/is.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-618",
+      "sound-122"
+    ],
+    "starts": [
+      0,
+      0.36
+    ],
+    "wholeAt": 1.315
+  },
+  "model-cap": {
+    "path": "/audio/reading/model-cap.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/cap.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-107",
+      "sound-230",
+      "sound-112"
+    ],
+    "starts": [
+      0,
+      0.26,
+      0.785
+    ],
+    "wholeAt": 1.245
+  },
+  "model-hop": {
+    "path": "/audio/reading/model-hop.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/hop.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-104",
+      "sound-593",
+      "sound-112"
+    ],
+    "starts": [
+      0,
+      0.37,
+      0.815
+    ],
+    "wholeAt": 1.275
+  },
+  "model-cub": {
+    "path": "/audio/reading/model-cub.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/cub.WAV",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-107",
+      "sound-652",
+      "sound-98"
+    ],
+    "starts": [
+      0,
+      0.26,
+      0.69
+    ],
+    "wholeAt": 1.21
+  },
+  "model-tree": {
+    "path": "/audio/reading/model-tree.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/tree.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-116",
+      "sound-633",
+      "sound-105"
+    ],
+    "starts": [
+      0,
+      0.32,
+      1.12
+    ],
+    "wholeAt": 1.98
+  },
+  "model-blue": {
+    "path": "/audio/reading/model-blue.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/blue.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-98",
+      "sound-108",
+      "sound-117"
+    ],
+    "starts": [
+      0,
+      0.34,
+      1.125
+    ],
+    "wholeAt": 2.095
+  },
+  "model-glue": {
+    "path": "/audio/reading/model-glue.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/glue.wav",
+    "reviewer": "Source audio assembled as a paced exercise",
+    "segmentSources": [
+      "sound-609",
+      "sound-108",
+      "sound-117"
+    ],
+    "starts": [
+      0,
+      0.395,
+      1.18
+    ],
+    "wholeAt": 2.15
+  },
+  "oral-1": {
+    "path": "/audio/reading/oral-1.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks",
+    "reviewer": "Source audio assembled for listening practice",
+    "components": [
+      "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/sun.wav",
+      "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/sip.WAV"
+    ]
+  },
+  "oral-2": {
+    "path": "/audio/reading/oral-2.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks",
+    "reviewer": "Source audio assembled for listening practice",
+    "components": [
+      "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/sun.wav",
+      "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/sip.WAV",
+      "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/dog.wav"
+    ]
+  },
+  "oral-3": {
+    "path": "/audio/reading/oral-3.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks",
+    "reviewer": "Source audio assembled for listening practice",
+    "components": [
+      "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/sun.wav"
+    ]
+  },
+  "oral-4": {
+    "path": "/audio/reading/oral-4.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks",
+    "reviewer": "Source audio assembled for listening practice",
+    "components": [
+      "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/sip.WAV"
+    ]
+  },
+  "oral-5": {
+    "path": "/audio/reading/oral-5.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks",
+    "reviewer": "Source audio assembled for listening practice",
+    "components": [
+      "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/sip.WAV"
+    ]
+  },
+  "oral-6": {
+    "path": "/audio/reading/oral-6.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks",
+    "reviewer": "Source audio assembled for listening practice",
+    "components": [
+      "sound-115",
+      "sound-618",
+      "sound-112"
+    ]
+  },
+  "oral-option-s": {
+    "path": "/audio/reading/oral-option-s.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks",
+    "reviewer": "Source audio assembled for listening practice",
+    "components": [
+      "sound-115"
+    ]
+  },
+  "oral-option-d": {
+    "path": "/audio/reading/oral-option-d.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks",
+    "reviewer": "Source audio assembled for listening practice",
+    "components": [
+      "sound-100"
+    ]
+  },
+  "oral-option-p": {
+    "path": "/audio/reading/oral-option-p.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks",
+    "reviewer": "Source audio assembled for listening practice",
+    "components": [
+      "sound-112"
+    ]
+  },
+  "oral-option-t": {
+    "path": "/audio/reading/oral-option-t.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks",
+    "reviewer": "Source audio assembled for listening practice",
+    "components": [
+      "sound-116"
+    ]
+  },
+  "oral-option-sun": {
+    "path": "/audio/reading/oral-option-sun.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks",
+    "reviewer": "Source audio assembled for listening practice",
+    "components": [
+      "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/sun.wav"
+    ]
+  },
+  "oral-option-sip": {
+    "path": "/audio/reading/oral-option-sip.mp3",
+    "license": "Mixed sources; see SOURCES.md",
+    "source": "https://github.com/curiouslearning/ftm-languagepacks",
+    "reviewer": "Source audio assembled for listening practice",
+    "components": [
+      "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/words/sip.WAV"
+    ]
   }
 }

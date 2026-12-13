@@ -9,6 +9,24 @@ await page.goto('http://127.0.0.1:3000');
 await page.getByRole('button',{name:'읽기 정원',exact:true}).click();
 await page.getByRole('heading',{name:'읽기 정원',exact:true}).waitFor();
 await page.screenshot({path:shots+'/catalog.png',fullPage:true,animations:'disabled'});
+await page.getByRole('button',{name:/001.*귀로 소리를 찾아요/}).click();
+const oralCard=page.locator('.reading-card');
+assert.equal(await oralCard.locator('[lang="en"]').count(),0);
+const same=oralCard.getByRole('button',{name:'같아요',exact:true});
+assert(await same.isDisabled());
+await oralCard.getByRole('button',{name:'문제 듣기',exact:true}).click();
+await same.click();
+await oralCard.getByText('잘 들었어요!',{exact:true}).waitFor();
+for(let i=0;i<2;i++) await oralCard.getByRole('button',{name:'다음 문제'}).click();
+const pick=oralCard.getByRole('button',{name:'2번 고르기'});
+await oralCard.getByRole('button',{name:'문제 듣기',exact:true}).click();
+await oralCard.getByRole('button',{name:'선택지 1 듣기'}).click();
+await oralCard.getByRole('button',{name:'선택지 1 듣기',pressed:true}).waitFor();
+await oralCard.getByRole('button',{name:'선택지 2 듣기'}).click();
+await pick.click();
+await oralCard.getByText('잘 들었어요!',{exact:true}).waitFor();
+await page.getByRole('button',{name:'단원 목록',exact:true}).click();
+
 await page.getByRole('button',{name:/004.*글자 t를 만나요/}).click();
 await page.getByRole('button',{name:'혼자 읽기',exact:true}).click();
 assert.equal(await page.locator('.reading-card img').count(),0);
@@ -49,13 +67,23 @@ assert.equal(record.attempts.at(-1).itemId,'p');
 assert.equal(record.attempts.at(-1).skill,'sound');
 await page.getByRole('button',{name:'소리 모으기',exact:true}).click();
 assert(await page.getByRole('button',{name:'p 소리 듣기',exact:true}).isEnabled());
-assert(await page.getByRole('button',{name:'소리 이어 읽기 · 준비 중',exact:true}).isDisabled());
+const modelResponse=page.waitForResponse(r=>r.url().endsWith('/audio/reading/model-pat.mp3')&&r.ok());
+await page.getByRole('button',{name:'소리 이어 읽기',exact:true}).click();
+await modelResponse;
+await page.locator('.reading-model-whole').waitFor();
+
 const count=record.attempts.length;
 await page.reload();await page.getByRole('button',{name:'읽기 정원',exact:true}).click();
 record=await page.evaluate(()=>JSON.parse(localStorage.getItem('little-english.reading.v1')));assert(record.attempts.length>=count);
 for(const n of [2,3,4,5,6,7]){
  await page.getByRole('button',{name:new RegExp('^Level '+n+' ')}).click();
  await page.locator('.reading-unit').first().click();
+ if(n===3){
+  await page.getByRole('button',{name:'새로운 소리 만나기',exact:true}).click();
+  const response=page.waitForResponse(r=>r.url().endsWith('/audio/reading/sound-643.mp3')&&r.ok());
+  await page.getByRole('button',{name:'글자 소리 듣기',exact:true}).click();
+  await response;
+ }
  const names=await page.locator('.reading-steps button').allTextContents();
  for(const name of names){await page.locator('.reading-steps').getByRole('button',{name,exact:true}).click();await page.locator('.reading-card').waitFor();}
  await page.getByRole('button',{name:'단원 목록',exact:true}).click();

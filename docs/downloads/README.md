@@ -128,7 +128,7 @@ git push origin main
 
 사이드바 **읽기 정원**에 합성 파닉스 기반 7단계, 112개 짧은 단원을 추가했습니다. 288개 읽기 어휘 중 121개는 기존 단어 ID와 삽화를 연결합니다. 소리 단위 카드, 글자 조합과 바꾸기, 그림 없이 먼저 읽기, 짧은 문장·이야기, 뜻 이해를 활동별로 선택할 수 있습니다. 강제 진급이나 시간 제한은 없습니다.
 
-기본 글자 소리는 [Open Letter Sounds](https://github.com/purplecomputerorg/openlettersounds)의 CC0 미국식 합성 음원을 사용합니다. 원본 프로젝트에서 사람이 듣고 골랐으며 c와 k는 같은 /k/ 파일을 사용합니다. 고급 음소, 이어 읽기 시범, 귀로만 듣기에는 추가 음원이 필요합니다. 기존 TTS는 글자 이름·완성 단어·문장에 사용합니다.
+기본 글자 소리는 [Open Letter Sounds](https://github.com/purplecomputerorg/openlettersounds)의 CC0 미국식 합성 음원을 사용합니다. 원본 프로젝트에서 사람이 듣고 골랐으며 c와 k는 같은 /k/ 파일을 사용합니다. 추가 음소, 단어별 이어 읽기 시범 및 귀로 듣기 6문제를 제공합니다. 음원별 출처와 편집 내역은 `public/audio/reading/SOURCES.md`에 있습니다. 이어 읽기 시범은 개별 소리와 전체 단어 녹음을 순서대로 재생합니다. 기존 TTS는 글자 이름·완성 단어·문장에 사용합니다.
 
 - 상세 내용: `reports/READING_CURRICULUM_REVIEW.md` (앱의 읽기 부모님 화면/설정에서 다운로드)
 - 데이터: `src/reading-content.json`; 편집 원본: `scripts/build-reading.py`

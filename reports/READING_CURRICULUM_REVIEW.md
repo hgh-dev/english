@@ -6,7 +6,7 @@
 
 기존 듣기·말하기 데이터와 기록은 유지합니다. 읽기 기록은 별도 저장하며 화면 완료, 스스로 읽기, 도움받기, 부모 관찰, 뜻 이해를 구분합니다. 읽기 메뉴에서 별도 백업·가져오기를 제공합니다.
 기존 어휘·삽화 121개를 정확한 표제어 일치로 재사용합니다. 굴절형이나 뜻이 다른 단어에 비슷한 그림을 임의 연결하지 않습니다. 추가 어휘는 읽은 뒤 한국어 뜻을 제공하며 삽화는 준비 중으로 표시합니다.
-기본 글자 소리는 Purple Computer의 Open Letter Sounds에서 사람이 듣고 선별한 미국식 합성 음원(CC0 1.0)을 사용합니다. c와 k의 /k/는 같은 파일을 공유합니다. 완성 단어·문장·알파벳 이름은 기존 브라우저 TTS를 사용합니다. 나머지 음소와 이어 읽기 시범, 귀로만 듣는 활동은 음원이 준비되는 대로 연결합니다.
+기본 글자 소리는 Purple Computer의 Open Letter Sounds에서 사람이 듣고 선별한 미국식 합성 음원(CC0 1.0)을 사용합니다. c와 k의 /k/는 같은 파일을 공유합니다. 완성 단어·문장·알파벳 이름은 기존 브라우저 TTS를 사용합니다. 추가 음소에는 Curious Learning의 미국식 읽기 자료와 Wikimedia Commons IPA 표본을 사용합니다. 이어 읽기 시범은 분리된 소리와 자연스럽게 읽은 전체 단어 녹음을 차례로 재생합니다. 귀로 듣기 놀이 6개를 제공합니다. 출처와 편집 내역은 audio/reading/SOURCES.md에 있습니다.
 원어민 미국식 발음, 불필요한 모음 첨가 유무, 연결 시범, 사용 권한을 검수한 후 음원을 연결해야 합니다. 외부 유료 API는 도입하지 않았습니다.
 녹음은 기존 기기 내 녹음 기능을 재사용하며 자동 발음 평가를 하지 않습니다. 부모 확인 또는 자기 관찰로 남깁니다. 녹음은 화면을 떠나면 해제되며 서버로 보내지 않습니다.
 
@@ -35,7 +35,7 @@
 
 2026-12-13: npm test 31개 통과, npm run validate 오류 0개, npm run build 성공. 읽기 브라우저 점검에서 답 노출 방지, 도움받기 기록, 첫 단어/재도전 구분, 글자 조합, 새로고침 보존, 7단계 활동, 기존 삽화 로드, 360·390·768·1024·1440px 화면, 보고서 다운로드를 확인했습니다. 브라우저 실행 오류는 없었습니다. 빌드에는 기존 전체 콘텐츠를 포함하는 큰 번들 경고가 있습니다.
 
-추가 제작 대상: 음소·결합·귀로 듣기 음원 318항목과 신규 읽기 어휘 삽화 167개. 교육 전문가의 별도 검수는 남아 있습니다.
+추가 제작 대상: 음소·결합·귀로 듣기 음원 250항목과 신규 읽기 어휘 삽화 167개. 교육 전문가의 별도 검수는 남아 있습니다.
 
 ## 단원별 상세 설계
 
@@ -73,12 +73,12 @@
 | sit | s / i / t | 앉다 | /illustrations/words/v-sit.webp | model-sit + 개별 음소 |
 | sun | s / u / n | 해 | 미제작 | model-sun + 개별 음소 |
 
-- 같은 첫소리 찾기: sun / sit (oral-1, 미준비)
-- 다른 첫소리 찾기: sun / sun / dog (oral-2, 미준비)
-- 첫소리 듣기: sun → /s/ (oral-3, 미준비)
-- 끝소리 듣기: sit → /t/ (oral-4, 미준비)
-- 소리 나누기: sit → /s/ /ɪ/ /t/ (oral-5, 미준비)
-- 소리 모으기: /s/ /ɪ/ /t/ → sit (oral-6, 미준비)
+- 같은 첫소리 찾기: sun / sip (oral-1)
+- 다른 첫소리 찾기: sun / sip / dog (oral-2)
+- 첫소리 듣기: sun → /s/ (oral-3)
+- 끝소리 듣기: sip → /p/ (oral-4)
+- 소리 나누기: sip → /s/ /ɪ/ /p/ (oral-5)
+- 소리 모으기: /s/ /ɪ/ /p/ → sip (oral-6)
 ### r002 · 글자 s를 만나요
 
 - 아이의 목표: S와 s는 같은 글자 친구야. 이름과 소리를 따로 만나 봐요.
@@ -3561,7 +3561,7 @@
 
 ## 필요한 음원 목록
 
-총 343개 항목 중 25개 준비, 318개 미준비. 공개 목록: `reading-audio-manifest.json`.
+총 349개 항목 중 99개 준비, 250개 미준비. 공개 목록: `reading-audio-manifest.json`.
 
 | ID | 종류 | 음소 또는 녹음 지시 | 상태 |
 |---|---|---|---|
@@ -3590,22 +3590,22 @@
 | sound-106 | phoneme | j | 사용 가능 |
 | sound-122 | phoneme | z | 사용 가능 |
 | sound-107-32-119 | sequence | k / w | 사용 가능 |
-| sound-601 | phoneme | ə | 미준비 |
+| sound-601 | phoneme | ə | 사용 가능 |
 | sound-97-618 | phoneme | aɪ | 미준비 |
-| sound-240 | phoneme | ð | 미준비 |
-| sound-643 | phoneme | ʃ | 미준비 |
-| sound-116-643 | phoneme | tʃ | 미준비 |
-| sound-952 | phoneme | θ | 미준비 |
-| sound-331 | phoneme | ŋ | 미준비 |
+| sound-240 | phoneme | ð | 사용 가능 |
+| sound-643 | phoneme | ʃ | 사용 가능 |
+| sound-116-643 | phoneme | tʃ | 사용 가능 |
+| sound-952 | phoneme | θ | 사용 가능 |
+| sound-331 | phoneme | ŋ | 사용 가능 |
 | sound-101-618 | phoneme | eɪ | 미준비 |
 | sound-111-650 | phoneme | oʊ | 미준비 |
 | sound-106-32-117 | sequence | j / u | 미준비 |
-| sound-105 | phoneme | i | 미준비 |
-| sound-117 | phoneme | u | 미준비 |
-| sound-650 | phoneme | ʊ | 미준비 |
+| sound-105 | phoneme | i | 사용 가능 |
+| sound-117 | phoneme | u | 사용 가능 |
+| sound-650 | phoneme | ʊ | 사용 가능 |
 | sound-596-618 | phoneme | ɔɪ | 미준비 |
 | sound-97-650 | phoneme | aʊ | 미준비 |
-| sound-596 | phoneme | ɔ | 미준비 |
+| sound-596 | phoneme | ɔ | 사용 가능 |
 | sound-593-32-633 | sequence | ɑ / ɹ | 미준비 |
 | sound-596-32-633 | sequence | ɔ / ɹ | 미준비 |
 | sound-605 | phoneme | ɝ | 미준비 |
@@ -3614,102 +3614,108 @@
 | sound-618-32-100 | sequence | ɪ / d | 미준비 |
 | sound-102-32-601-32-108 | sequence | f / ə / l | 미준비 |
 | sound-119-32-652 | sequence | w / ʌ | 미준비 |
-| oral-1 | oral | sun / sit | 미준비 |
-| oral-2 | oral | sun / sun / dog | 미준비 |
-| oral-3 | oral | sun → /s/ | 미준비 |
-| oral-4 | oral | sit → /t/ | 미준비 |
-| oral-5 | oral | sit → /s/ /ɪ/ /t/ | 미준비 |
-| oral-6 | oral | /s/ /ɪ/ /t/ → sit | 미준비 |
+| oral-1 | oral | sun / sip | 사용 가능 |
+| oral-2 | oral | sun / sip / dog | 사용 가능 |
+| oral-3 | oral | sun → /s/ | 사용 가능 |
+| oral-option-d | oral-choice |  | 사용 가능 |
+| oral-option-s | oral-choice |  | 사용 가능 |
+| oral-4 | oral | sip → /p/ | 사용 가능 |
+| oral-option-p | oral-choice |  | 사용 가능 |
+| oral-option-t | oral-choice |  | 사용 가능 |
+| oral-5 | oral | sip → /s/ /ɪ/ /p/ | 사용 가능 |
+| oral-6 | oral | /s/ /ɪ/ /p/ → sip | 사용 가능 |
+| oral-option-sun | oral-choice |  | 사용 가능 |
+| oral-option-sip | oral-choice |  | 사용 가능 |
 | model-sit | blending-model | s / ɪ / t → sit | 미준비 |
-| model-sun | blending-model | s / ʌ / n → sun | 미준비 |
-| model-at | blending-model | æ / t → at | 미준비 |
+| model-sun | blending-model | s / ʌ / n → sun | 사용 가능 |
+| model-at | blending-model | æ / t → at | 사용 가능 |
 | model-sat | blending-model | s / æ / t → sat | 미준비 |
-| model-pat | blending-model | p / æ / t → pat | 미준비 |
+| model-pat | blending-model | p / æ / t → pat | 사용 가능 |
 | model-sap | blending-model | s / æ / p → sap | 미준비 |
-| model-tap | blending-model | t / æ / p → tap | 미준비 |
-| model-it | blending-model | ɪ / t → it | 미준비 |
-| model-pit | blending-model | p / ɪ / t → pit | 미준비 |
+| model-tap | blending-model | t / æ / p → tap | 사용 가능 |
+| model-it | blending-model | ɪ / t → it | 사용 가능 |
+| model-pit | blending-model | p / ɪ / t → pit | 사용 가능 |
 | model-tip | blending-model | t / ɪ / p → tip | 미준비 |
-| model-in | blending-model | ɪ / n → in | 미준비 |
-| model-nap | blending-model | n / æ / p → nap | 미준비 |
-| model-nip | blending-model | n / ɪ / p → nip | 미준비 |
-| model-pan | blending-model | p / æ / n → pan | 미준비 |
-| model-pin | blending-model | p / ɪ / n → pin | 미준비 |
+| model-in | blending-model | ɪ / n → in | 사용 가능 |
+| model-nap | blending-model | n / æ / p → nap | 사용 가능 |
+| model-nip | blending-model | n / ɪ / p → nip | 사용 가능 |
+| model-pan | blending-model | p / æ / n → pan | 사용 가능 |
+| model-pin | blending-model | p / ɪ / n → pin | 사용 가능 |
 | model-tin | blending-model | t / ɪ / n → tin | 미준비 |
-| model-man | blending-model | m / æ / n → man | 미준비 |
-| model-map | blending-model | m / æ / p → map | 미준비 |
-| model-mat | blending-model | m / æ / t → mat | 미준비 |
+| model-man | blending-model | m / æ / n → man | 사용 가능 |
+| model-map | blending-model | m / æ / p → map | 사용 가능 |
+| model-mat | blending-model | m / æ / t → mat | 사용 가능 |
 | model-dad | blending-model | d / æ / d → dad | 미준비 |
 | model-dim | blending-model | d / ɪ / m → dim | 미준비 |
 | model-sad | blending-model | s / æ / d → sad | 미준비 |
 | model-dig | blending-model | d / ɪ / ɡ → dig | 미준비 |
 | model-gap | blending-model | ɡ / æ / p → gap | 미준비 |
-| model-pig | blending-model | p / ɪ / ɡ → pig | 미준비 |
-| model-dog | blending-model | d / ɑ / ɡ → dog | 미준비 |
+| model-pig | blending-model | p / ɪ / ɡ → pig | 사용 가능 |
+| model-dog | blending-model | d / ɑ / ɡ → dog | 사용 가능 |
 | model-on | blending-model | ɑ / n → on | 미준비 |
-| model-pot | blending-model | p / ɑ / t → pot | 미준비 |
-| model-can | blending-model | k / æ / n → can | 미준비 |
-| model-cat | blending-model | k / æ / t → cat | 미준비 |
+| model-pot | blending-model | p / ɑ / t → pot | 사용 가능 |
+| model-can | blending-model | k / æ / n → can | 사용 가능 |
+| model-cat | blending-model | k / æ / t → cat | 사용 가능 |
 | model-cot | blending-model | k / ɑ / t → cot | 미준비 |
-| model-kid | blending-model | k / ɪ / d → kid | 미준비 |
+| model-kid | blending-model | k / ɪ / d → kid | 사용 가능 |
 | model-kit | blending-model | k / ɪ / t → kit | 미준비 |
-| model-net | blending-model | n / ɛ / t → net | 미준비 |
+| model-net | blending-model | n / ɛ / t → net | 사용 가능 |
 | model-pen | blending-model | p / ɛ / n → pen | 미준비 |
-| model-ten | blending-model | t / ɛ / n → ten | 미준비 |
-| model-cup | blending-model | k / ʌ / p → cup | 미준비 |
+| model-ten | blending-model | t / ɛ / n → ten | 사용 가능 |
+| model-cup | blending-model | k / ʌ / p → cup | 사용 가능 |
 | model-pup | blending-model | p / ʌ / p → pup | 미준비 |
-| model-rat | blending-model | ɹ / æ / t → rat | 미준비 |
+| model-rat | blending-model | ɹ / æ / t → rat | 사용 가능 |
 | model-red | blending-model | ɹ / ɛ / d → red | 미준비 |
-| model-run | blending-model | ɹ / ʌ / n → run | 미준비 |
-| model-hat | blending-model | h / æ / t → hat | 미준비 |
-| model-hen | blending-model | h / ɛ / n → hen | 미준비 |
-| model-hot | blending-model | h / ɑ / t → hot | 미준비 |
+| model-run | blending-model | ɹ / ʌ / n → run | 사용 가능 |
+| model-hat | blending-model | h / æ / t → hat | 사용 가능 |
+| model-hen | blending-model | h / ɛ / n → hen | 사용 가능 |
+| model-hot | blending-model | h / ɑ / t → hot | 사용 가능 |
 | model-bag | blending-model | b / æ / ɡ → bag | 미준비 |
-| model-bat | blending-model | b / æ / t → bat | 미준비 |
+| model-bat | blending-model | b / æ / t → bat | 사용 가능 |
 | model-bed | blending-model | b / ɛ / d → bed | 미준비 |
-| model-fan | blending-model | f / æ / n → fan | 미준비 |
-| model-fin | blending-model | f / ɪ / n → fin | 미준비 |
+| model-fan | blending-model | f / æ / n → fan | 사용 가능 |
+| model-fin | blending-model | f / ɪ / n → fin | 사용 가능 |
 | model-fit | blending-model | f / ɪ / t → fit | 미준비 |
 | model-lap | blending-model | l / æ / p → lap | 미준비 |
-| model-lip | blending-model | l / ɪ / p → lip | 미준비 |
+| model-lip | blending-model | l / ɪ / p → lip | 사용 가능 |
 | model-log | blending-model | l / ɑ / ɡ → log | 미준비 |
 | model-jam | blending-model | dʒ / æ / m → jam | 미준비 |
-| model-jet | blending-model | dʒ / ɛ / t → jet | 미준비 |
+| model-jet | blending-model | dʒ / ɛ / t → jet | 사용 가능 |
 | model-jog | blending-model | dʒ / ɑ / ɡ → jog | 미준비 |
-| model-van | blending-model | v / æ / n → van | 미준비 |
+| model-van | blending-model | v / æ / n → van | 사용 가능 |
 | model-vet | blending-model | v / ɛ / t → vet | 미준비 |
 | model-wag | blending-model | w / æ / ɡ → wag | 미준비 |
-| model-wet | blending-model | w / ɛ / t → wet | 미준비 |
+| model-wet | blending-model | w / ɛ / t → wet | 사용 가능 |
 | model-win | blending-model | w / ɪ / n → win | 미준비 |
-| model-box | blending-model | b / ɑ / k s → box | 미준비 |
-| model-fox | blending-model | f / ɑ / k s → fox | 미준비 |
+| model-box | blending-model | b / ɑ / k s → box | 사용 가능 |
+| model-fox | blending-model | f / ɑ / k s → fox | 사용 가능 |
 | model-six | blending-model | s / ɪ / k s → six | 미준비 |
 | model-yam | blending-model | j / æ / m → yam | 미준비 |
 | model-yes | blending-model | j / ɛ / s → yes | 미준비 |
 | model-yet | blending-model | j / ɛ / t → yet | 미준비 |
-| model-zip | blending-model | z / ɪ / p → zip | 미준비 |
+| model-zip | blending-model | z / ɪ / p → zip | 사용 가능 |
 | model-quit | blending-model | k w / ɪ / t → quit | 미준비 |
 | model-quiz | blending-model | k w / ɪ / z → quiz | 미준비 |
-| model-an | blending-model | æ / n → an | 미준비 |
+| model-an | blending-model | æ / n → an | 사용 가능 |
 | model-up | blending-model | ʌ / p → up | 미준비 |
 | model-gum | blending-model | ɡ / ʌ / m → gum | 미준비 |
 | model-cab | blending-model | k / æ / b → cab | 미준비 |
 | model-big | blending-model | b / ɪ / ɡ → big | 미준비 |
 | model-rim | blending-model | ɹ / ɪ / m → rim | 미준비 |
-| model-sip | blending-model | s / ɪ / p → sip | 미준비 |
+| model-sip | blending-model | s / ɪ / p → sip | 사용 가능 |
 | model-rod | blending-model | ɹ / ɑ / d → rod | 미준비 |
-| model-top | blending-model | t / ɑ / p → top | 미준비 |
+| model-top | blending-model | t / ɑ / p → top | 사용 가능 |
 | model-peg | blending-model | p / ɛ / ɡ → peg | 미준비 |
-| model-bus | blending-model | b / ʌ / s → bus | 미준비 |
+| model-bus | blending-model | b / ʌ / s → bus | 사용 가능 |
 | model-fun | blending-model | f / ʌ / n → fun | 미준비 |
 | model-mud | blending-model | m / ʌ / d → mud | 미준비 |
-| model-cut | blending-model | k / ʌ / t → cut | 미준비 |
-| model-mop | blending-model | m / ɑ / p → mop | 미준비 |
-| model-tan | blending-model | t / æ / n → tan | 미준비 |
+| model-cut | blending-model | k / ʌ / t → cut | 사용 가능 |
+| model-mop | blending-model | m / ɑ / p → mop | 사용 가능 |
+| model-tan | blending-model | t / æ / n → tan | 사용 가능 |
 | model-a | blending-model | ə → a | 미준비 |
 | model-cop | blending-model | k / ɑ / p → cop | 미준비 |
 | model-i | blending-model | aɪ → I | 미준비 |
-| model-is | blending-model | ɪ / z → is | 미준비 |
+| model-is | blending-model | ɪ / z → is | 사용 가능 |
 | model-the | blending-model | ð / ə → the | 미준비 |
 | model-fish | blending-model | f / ɪ / ʃ → fish | 미준비 |
 | model-shed | blending-model | ʃ / ɛ / d → shed | 미준비 |
@@ -3772,19 +3778,19 @@
 | model-lamp | blending-model | l / æ / m / p → lamp | 미준비 |
 | model-pond | blending-model | p / ɑ / n / d → pond | 미준비 |
 | model-ramp | blending-model | ɹ / æ / m / p → ramp | 미준비 |
-| model-cap | blending-model | k / æ / p → cap | 미준비 |
+| model-cap | blending-model | k / æ / p → cap | 사용 가능 |
 | model-cape | blending-model | k / eɪ / p → cape | 미준비 |
 | model-hate | blending-model | h / eɪ / t → hate | 미준비 |
 | model-tape | blending-model | t / eɪ / p → tape | 미준비 |
 | model-fine | blending-model | f / aɪ / n → fine | 미준비 |
 | model-kite | blending-model | k / aɪ / t → kite | 미준비 |
 | model-pine | blending-model | p / aɪ / n → pine | 미준비 |
-| model-hop | blending-model | h / ɑ / p → hop | 미준비 |
+| model-hop | blending-model | h / ɑ / p → hop | 사용 가능 |
 | model-hope | blending-model | h / oʊ / p → hope | 미준비 |
 | model-not | blending-model | n / ɑ / t → not | 미준비 |
 | model-note | blending-model | n / oʊ / t → note | 미준비 |
 | model-robe | blending-model | ɹ / oʊ / b → robe | 미준비 |
-| model-cub | blending-model | k / ʌ / b → cub | 미준비 |
+| model-cub | blending-model | k / ʌ / b → cub | 사용 가능 |
 | model-cube | blending-model | k / j u / b → cube | 미준비 |
 | model-cute | blending-model | k / j u / t → cute | 미준비 |
 | model-go | blending-model | ɡ / oʊ → go | 미준비 |
@@ -3804,7 +3810,7 @@
 | model-feet | blending-model | f / i / t → feet | 미준비 |
 | model-see | blending-model | s / i → see | 미준비 |
 | model-seed | blending-model | s / i / d → seed | 미준비 |
-| model-tree | blending-model | t / ɹ / i → tree | 미준비 |
+| model-tree | blending-model | t / ɹ / i → tree | 사용 가능 |
 | model-eat | blending-model | i / t → eat | 미준비 |
 | model-sea | blending-model | s / i → sea | 미준비 |
 | model-team | blending-model | t / i / m → team | 미준비 |
@@ -3823,8 +3829,8 @@
 | model-book | blending-model | b / ʊ / k → book | 미준비 |
 | model-foot | blending-model | f / ʊ / t → foot | 미준비 |
 | model-look | blending-model | l / ʊ / k → look | 미준비 |
-| model-blue | blending-model | b / l / u → blue | 미준비 |
-| model-glue | blending-model | ɡ / l / u → glue | 미준비 |
+| model-blue | blending-model | b / l / u → blue | 사용 가능 |
+| model-glue | blending-model | ɡ / l / u → glue | 사용 가능 |
 | model-flew | blending-model | f / l / u → flew | 미준비 |
 | model-new | blending-model | n / u → new | 미준비 |
 | model-coin | blending-model | k / ɔɪ / n → coin | 미준비 |
