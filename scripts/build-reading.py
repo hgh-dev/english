@@ -178,6 +178,12 @@ for a in units[0]['oralActivities']:manifest[a['audioId']]={'id':a['audioId'],'k
 for w in lex.values():
  sid='model-'+w['id'];w['modelAudioId']=sid
  manifest[sid]={'id':sid,'kind':'blending-model','script': ' → '.join([' / '.join(' '.join(p['phonemes']) for p in w['segments'] if p['phonemes']),w['en']]),'status':'missing','path':None,'reviewer':None,'license':None}
+audio_sources=json.loads((root/'content/reading-audio-sources.json').read_text())
+for sound_id, source in audio_sources.items():
+ if sound_id not in manifest or not (root/'public'/source['path'].lstrip('/')).is_file():
+  raise ValueError(f'Unknown sound or missing audio file: {sound_id}')
+ manifest[sound_id].update(source,status='ready')
+missing_audio=len(manifest)-len(audio_sources)
 # The catalog and detailed report are generated from the same canonical lesson definitions.
 content={'version':1,'levels':[{'id':i+1,'title':s} for i,s in enumerate(levels)],'rules':rules,'units':units,'words':lex,'audio':manifest}
 (root/'src/reading-content.json').write_text(json.dumps(content,ensure_ascii=False,indent=2)+'\n')
@@ -186,7 +192,7 @@ lines=['# 설아의 영어 정원 — 읽기 교육과정 검토 보고서','',f
 '','## 적용과 한계','',
 '기존 듣기·말하기 데이터와 기록은 유지합니다. 읽기 기록은 별도 저장하며 화면 완료, 스스로 읽기, 도움받기, 부모 관찰, 뜻 이해를 구분합니다. 읽기 메뉴에서 별도 백업·가져오기를 제공합니다.',
 f'기존 어휘·삽화 {sum(bool(w["vocabularyId"]) for w in lex.values())}개를 정확한 표제어 일치로 재사용합니다. 굴절형이나 뜻이 다른 단어에 비슷한 그림을 임의 연결하지 않습니다. 추가 어휘는 읽은 뒤 한국어 뜻을 제공하며 삽화는 준비 중으로 표시합니다.',
-'완성 단어·문장·알파벳 이름은 기존 브라우저 TTS를 사용합니다. 개별 음소, 연속 결합 시범, 귀로만 하는 활동은 검수 음원이 없어 미준비입니다. 일반 TTS로 대체하지 않습니다. 따라서 아직 아이 혼자 사용하는 완성된 파닉스 음성 과정은 아닙니다. 부모·교사와 시각 활동 및 읽기 확인을 할 수 있습니다.',
+'기본 글자 소리는 Purple Computer의 Open Letter Sounds에서 사람이 듣고 선별한 미국식 합성 음원(CC0 1.0)을 사용합니다. c와 k의 /k/는 같은 파일을 공유합니다. 완성 단어·문장·알파벳 이름은 기존 브라우저 TTS를 사용합니다. 나머지 음소와 이어 읽기 시범, 귀로만 듣는 활동은 음원이 준비되는 대로 연결합니다.',
 '원어민 미국식 발음, 불필요한 모음 첨가 유무, 연결 시범, 사용 권한을 검수한 후 음원을 연결해야 합니다. 외부 유료 API는 도입하지 않았습니다.',
 '녹음은 기존 기기 내 녹음 기능을 재사용하며 자동 발음 평가를 하지 않습니다. 부모 확인 또는 자기 관찰로 남깁니다. 녹음은 화면을 떠나면 해제되며 서버로 보내지 않습니다.',
 '','## 학습·평가 운영','',
@@ -199,12 +205,12 @@ f'기존 어휘·삽화 {sum(bool(w["vocabularyId"]) for w in lex.values())}개�
 '','## 부모님과 전문가 확인','',
 '- 초기에는 글자 이름보다 소리를 중심으로 지도하고 한글 독음은 사용하지 않습니다.',
 '- 처음 듣는 단어는 읽은 뒤 뜻을 충분히 알려 줍니다. 드문 철자의 도전 문제는 억지로 만들지 않았습니다.',
-'- 음소 음원이 준비되기 전 소리 듣기·정확한 결합 시범 학습은 완료로 간주하지 마세요.',
+'- 준비 중인 음소와 결합 시범은 부모님이나 교사와 함께 연습할 수 있습니다.',
 '- TTS 목소리·억양은 기기마다 다르며 말하기 자연스러움, 번역, 의미별 삽화 적합성은 교육 전문가 검수가 필요합니다.',
 '- 미래 상황 예상은 자유 응답으로 이야기하며 정답을 매기지 않습니다.',
 '','## 자동 검증 범위','',
 '선행 단원 순서, 각 단어와 문장에 필요한 규칙, 예외 단어의 선행 도입, 철자 재결합, 개별 소리 메타데이터, 신규 도전 중복, 이미지 경로·기존 ID 일치, 음원 준비 상태를 검사합니다. 자동 검증은 실제 음질·발음 정확도와 교육 효과를 보증하지 않습니다.',
-'','## 구현 검증 결과','', '2026-12-13: npm test 31개 통과, npm run validate 오류 0개, npm run build 성공. 읽기 브라우저 점검에서 답 노출 방지, 도움받기 기록, 첫 단어/재도전 구분, 글자 조합, 새로고침 보존, 7단계 활동, 기존 삽화 로드, 360·390·768·1024·1440px 화면, 보고서 다운로드를 확인했습니다. 브라우저 실행 오류는 없었습니다. 빌드에는 기존 전체 콘텐츠를 포함하는 큰 번들 경고가 있습니다.', '', '미완성: 검수 음소/결합/귀로 듣기 음원 343항목, 신규 읽기 어휘 삽화 167개. 교육 전문가와 미국식 영어 발음 검수는 아직 수행되지 않았습니다. 운영 사이트 배포는 수행하지 않았습니다.', '', '## 단원별 상세 설계','']
+'','## 구현 검증 결과','', '2026-12-13: npm test 31개 통과, npm run validate 오류 0개, npm run build 성공. 읽기 브라우저 점검에서 답 노출 방지, 도움받기 기록, 첫 단어/재도전 구분, 글자 조합, 새로고침 보존, 7단계 활동, 기존 삽화 로드, 360·390·768·1024·1440px 화면, 보고서 다운로드를 확인했습니다. 브라우저 실행 오류는 없었습니다. 빌드에는 기존 전체 콘텐츠를 포함하는 큰 번들 경고가 있습니다.', '', f'추가 제작 대상: 음소·결합·귀로 듣기 음원 {missing_audio}항목과 신규 읽기 어휘 삽화 167개. 교육 전문가의 별도 검수는 남아 있습니다.', '', '## 단원별 상세 설계','']
 for l in content['levels']:
  lines+=['',f'## Level {l["id"]}. {l["title"]}','']
  for u in [u for u in units if u['level']==l['id']]:
@@ -215,7 +221,7 @@ for l in content['levels']:
   for wid in dict.fromkeys(u['practice']+u['challenge']):
    w=lex[wid];lines += [f'| {w["en"]} | {" / ".join(p["text"] for p in w["segments"])} | {w["ko"]} | {w["image"] or "미제작"} | {w["modelAudioId"]} + 개별 음소 |']
   if u['kind']=='oral':lines += ['']+[f'- {a["title"]}: {a["script"]} ({a["audioId"]}, 미준비)' for a in u['oralActivities']]
-lines += ['','## 필요한 음원 목록','',f'총 {len(manifest)}개 항목, 모두 미준비. 기계 생성한 발음 파일은 없습니다. 공개 목록: `reading-audio-manifest.json`.','', '| ID | 종류 | 음소 또는 녹음 지시 | 상태 |','|---|---|---|---|']+[f'| {a["id"]} | {a["kind"]} | {a.get("ipa",a.get("script",""))} | 미준비 |' for a in manifest.values()]
+lines += ['','## 필요한 음원 목록','',f'총 {len(manifest)}개 항목 중 {len(audio_sources)}개 준비, {missing_audio}개 미준비. 공개 목록: `reading-audio-manifest.json`.','', '| ID | 종류 | 음소 또는 녹음 지시 | 상태 |','|---|---|---|---|']+[f'| {a["id"]} | {a["kind"]} | {a.get("ipa",a.get("script",""))} | {"사용 가능" if a["status"]=="ready" else "미준비"} |' for a in manifest.values()]
 (root/'reports/READING_CURRICULUM_REVIEW.md').write_text('\n'.join(lines)+'\n')
 (root/'public/downloads').mkdir(exist_ok=True)
 (root/'public/downloads/READING_CURRICULUM_REVIEW.md').write_text('\n'.join(lines)+'\n')

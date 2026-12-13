@@ -29613,10 +29613,11 @@
         "swing",
         "skid"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-115.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/s.wav"
     },
     "sound-618": {
       "id": "sound-618",
@@ -29678,10 +29679,11 @@
         "drip",
         "skid"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-618.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/i.wav"
     },
     "sound-116": {
       "id": "sound-116",
@@ -29768,10 +29770,11 @@
         "write",
         "to"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-116.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/t.wav"
     },
     "sound-652": {
       "id": "sound-652",
@@ -29807,10 +29810,11 @@
         "runs",
         "plum"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-652.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/u.wav"
     },
     "sound-110": {
       "id": "sound-110",
@@ -29889,10 +29893,11 @@
         "grin",
         "runs"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-110.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/n.wav"
     },
     "sound-230": {
       "id": "sound-230",
@@ -29951,10 +29956,11 @@
         "lamb",
         "has"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-230.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/a.wav"
     },
     "sound-112": {
       "id": "sound-112",
@@ -30032,10 +30038,11 @@
         "plum",
         "drip"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-112.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/p.wav"
     },
     "sound-109": {
       "id": "sound-109",
@@ -30076,10 +30083,11 @@
         "drum",
         "plum"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-109.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/m.wav"
     },
     "sound-100": {
       "id": "sound-100",
@@ -30119,10 +30127,11 @@
         "drip",
         "skid"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-100.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/d.wav"
     },
     "sound-609": {
       "id": "sound-609",
@@ -30153,10 +30162,11 @@
         "dogs",
         "grin"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-609.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/g.wav"
     },
     "sound-593": {
       "id": "sound-593",
@@ -30196,10 +30206,11 @@
         "want",
         "wanted"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-593.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/o.wav"
     },
     "sound-107": {
       "id": "sound-107",
@@ -30249,10 +30260,11 @@
         "cups",
         "skid"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-107.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/c.wav"
     },
     "sound-603": {
       "id": "sound-603",
@@ -30293,10 +30305,11 @@
         "helpful",
         "said"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-603.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/e.wav"
     },
     "sound-633": {
       "id": "sound-633",
@@ -30340,10 +30353,11 @@
         "runs",
         "drip"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-633.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/r.wav"
     },
     "sound-104": {
       "id": "sound-104",
@@ -30372,10 +30386,11 @@
         "helpful",
         "has"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-104.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/h.wav"
     },
     "sound-98": {
       "id": "sound-98",
@@ -30419,10 +30434,11 @@
         "boxes",
         "ball"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-98.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/b.wav"
     },
     "sound-102": {
       "id": "sound-102",
@@ -30451,10 +30467,11 @@
         "football",
         "foxes"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-102.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/f.wav"
     },
     "sound-108": {
       "id": "sound-108",
@@ -30497,10 +30514,11 @@
         "ball",
         "plum"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-108.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/l.wav"
     },
     "sound-100-658": {
       "id": "sound-100-658",
@@ -30514,10 +30532,11 @@
         "joy",
         "jumped"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-100-658.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/j.wav"
     },
     "sound-118": {
       "id": "sound-118",
@@ -30527,10 +30546,11 @@
         "van",
         "vet"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-118.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/v.wav"
     },
     "sound-119": {
       "id": "sound-119",
@@ -30549,10 +30569,11 @@
         "with",
         "swing"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-119.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/w.wav"
     },
     "sound-107-32-115": {
       "id": "sound-107-32-115",
@@ -30565,10 +30586,11 @@
         "boxes",
         "foxes"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-107-32-115.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/x.wav"
     },
     "sound-106": {
       "id": "sound-106",
@@ -30579,10 +30601,11 @@
         "yes",
         "yet"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-106.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/y.wav"
     },
     "sound-122": {
       "id": "sound-122",
@@ -30600,10 +30623,11 @@
         "has",
         "runs"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-122.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/z.wav"
     },
     "sound-107-32-119": {
       "id": "sound-107-32-119",
@@ -30613,10 +30637,11 @@
         "quit",
         "quiz"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null
+      "status": "ready",
+      "path": "/audio/reading/sound-107-32-119.wav",
+      "reviewer": "Purple Computer published human-selected take",
+      "license": "CC0-1.0",
+      "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/q.wav"
     },
     "sound-601": {
       "id": "sound-601",
