@@ -39,7 +39,7 @@ export function generateQuestions(data,state,{unitId='u01',level=null,type='mixe
  const vocabIds=new Set(units.flatMap(u=>[...u.newVocabIds,...u.reviewVocabIds]));
  const patternIds=new Set(units.flatMap(u=>[...u.newPatternIds,...u.reviewPatternIds]));
  const sentences=data.sentences.filter(s=>sentenceIds.has(s.id));
- const vocabulary=data.vocabulary.filter(v=>vocabIds.has(v.id));
+ const vocabulary=data.vocabulary.filter(v=>vocabIds.has(v.id)&&isStandaloneVocabulary(v));
  const pictureReady=v=>v.imageStatus==='ready'&&v.image&&v.pictureQuizEligible!==false;
  let items=sentences;
  if(type==='mixed')items=[...sentences,...vocabulary];

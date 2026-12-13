@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {initialState,learnItem,recordAnswer,finishSession,generateQuestions,eligibleApplication,validateContent,materialize,dueItems,DAY,loadState} from '../src/engine.js';
+import {initialState,learnItem,recordAnswer,finishSession,generateQuestions,eligibleApplication,validateContent,materialize,dueItems,DAY,loadState,isStandaloneVocabulary} from '../src/engine.js';
 const data=JSON.parse(fs.readFileSync(new URL('../src/content.json',import.meta.url)));
 test('catalog has all units, unique IDs and valid references',()=>{assert.deepEqual(validateContent(data),[]);assert.equal(data.units.length,79);assert.equal(data.sentences.length,500);assert.equal(data.patterns.length,50);assert.equal(data.dialogues.length,79);assert.ok(data.vocabulary.length>=500);assert.ok(data.units.every(u=>u.sentenceIds.length>=5));});
 test('invalid imported data is rejected without altering original',()=>{const d=structuredClone(data);d.sentences[0].vocabIds.push('nonexistent');d.units.push({...d.units[0]});assert.ok(validateContent(d).length>=2);assert.deepEqual(validateContent(data),[]);});
@@ -9,11 +9,21 @@ test('viewing/learning does not grant recognition or mastery',()=>{const s=learn
 test('single correct choice only reaches recognition',()=>{const s=recordAnswer(initialState(),{id:'s01-1',correct:true},1000);assert.equal(s.records['s01-1'].stage,2);assert.equal(s.records['s01-1'].dueAt,1000+DAY);});
 test('mastery requires recall, application and delayed reviews',()=>{let s=initialState();for(const mode of ['recall','recall','application','application'])s=recordAnswer(s,{id:'s01-1',correct:true,mode,scoring:'self'},1000);assert.equal(s.records['s01-1'].stage,4);s=recordAnswer(s,{id:'s01-1',correct:true,review:true},1000+14*DAY);assert.equal(s.records['s01-1'].stage,4);s=recordAnswer(s,{id:'s01-1',correct:true,review:true},1000+44*DAY);assert.equal(s.records['s01-1'].stage,5);});
 test('incorrect answers schedule near review and preserve evidence',()=>{let s=recordAnswer(initialState(),{id:'s01-1',correct:true},1000);s=recordAnswer(s,{id:'s01-1',correct:false},2000);assert.equal(s.records['s01-1'].dueAt,602000);assert.equal(s.records['s01-1'].interval,0);assert.equal(s.attempts.length,2);});
-test('fresh profiles can be tested on all words and sentences in the selected unit',()=>{
+test('fresh profiles are tested on lesson words and sentences in the selected unit',()=>{
  const unit=data.units.find(u=>u.receptiveSentenceIds.length);
- const expected=new Set([...unit.sentenceIds,...unit.newVocabIds,...unit.reviewVocabIds]);
+ const standaloneIds=new Set(data.vocabulary.filter(isStandaloneVocabulary).map(v=>v.id));
+ const expected=new Set([...unit.sentenceIds,...[...unit.newVocabIds,...unit.reviewVocabIds].filter(id=>standaloneIds.has(id))]);
  const questions=generateQuestions(data,initialState(),{unitId:unit.id,limit:1000});
  assert.deepEqual(new Set(questions.map(q=>q.id)),expected);
+});
+test('function words do not appear as questions or distractors in memory tests',()=>{
+ for(const type of ['mixed','word-meaning','word-speak','listen-picture','picture-word']){
+  const questions=generateQuestions(data,initialState(),{scope:'level',level:7,type,limit:1000},()=>0.5);
+  for(const question of questions){
+   if(question.item.pos)assert.ok(isStandaloneVocabulary(question.item),`${type}: ${question.item.en}`);
+   for(const option of question.options)if(option.pos)assert.ok(isStandaloneVocabulary(option),`${type} option: ${option.en}`);
+  }
+ }
 });
 test('application requires every known vocabulary and pattern prerequisite',()=>{const a=data.applications[0];let s=initialState();assert.equal(eligibleApplication(a,s),false);for(const id of a.prerequisites.vocabIds)s=learnItem(s,id);assert.equal(eligibleApplication(a,s),false);for(const id of a.prerequisites.patternIds)s=learnItem(s,id);assert.equal(eligibleApplication(a,s),true);});
 test('small pools shrink without using distractors from other units',()=>{
