@@ -14,7 +14,10 @@
 .reading-picker button { min-width: 44px; padding-inline: 12px; justify-content: center; }
 .reading-picker small { margin-inline-start: 3px; font-weight: 500; }
 .reading-focus { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding-block: 12px; }
-.reading-focus h2 { margin: 0; font-size: 32px; color: #a5282d; }
+.reading-focus h2 { margin: 0; font-size: clamp(44px, 8vw, 58px); line-height: 1.15; color: #a5282d; }
+.reading-focus-ipa { color: #855b5b; font-size: clamp(22px, 4vw, 29px); font-weight: 600; }
+.reading-focus .outline { min-height: 52px; padding-inline: 19px; font-size: 16px; }
+.reading-focus .outline svg { width: 22px; height: 22px; }
 .reading-focus p { flex-basis: 100%; margin: 0; }
 .reading-word-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; }
 .reading-word { display: flex; align-items: center; flex-direction: column; text-align: center; gap: 10px; padding: 14px; margin: 0; }

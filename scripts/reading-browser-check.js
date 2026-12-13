@@ -57,6 +57,7 @@ try {
 
  await open('자음과 모음');
  await garden.getByRole('button',{name:'Q',exact:true}).click();
+ assert.equal(await garden.locator('.reading-focus-ipa').textContent(),'(/kw/)');
  assert.equal(await garden.locator('.reading-word').count(),3);
  assert.equal(await garden.locator('.reading-word .reading-highlight').first().textContent(),'q');
  await garden.getByRole('button',{name:'모음 (Vowel)',exact:true}).click();

@@ -89,6 +89,9 @@ export default function ReadingGarden({data, speak, stop}) {
   const rows = chapterId === 'letters' ? (category === 'vowels' ? vowels : letters)
     : chapterId === 'consonants' ? consonantPairs : chapterId === 'magic-e' ? magicE : vowelPairs;
   const selectedRow = rows[choice] || rows[0];
+  const selectedSound = soundFor(selectedRow?.rule);
+  const pronunciation = selectedSound === 'voiced-x' ? 'ɡz'
+    : catalog.audio[selectedSound]?.ipa?.replace(/\s*\/\s*/g, '') || catalog.rules[selectedRow?.rule]?.phonemes?.join('');
 
   return <div className="reading-garden">
     <header className="reading-heading">
@@ -154,6 +157,7 @@ export default function ReadingGarden({data, speak, stop}) {
       </div>
       <div className="reading-focus">
         <h2 lang="en">{selectedRow.label}</h2>
+        {pronunciation && <span className="reading-focus-ipa" lang="en">(/{pronunciation}/)</span>}
         <button className="outline" disabled={!hasClip(soundFor(selectedRow.rule))} onClick={() => playSound(soundFor(selectedRow.rule))}>
           <Volume2 size={17}/> {hasClip(soundFor(selectedRow.rule)) ? '소리 듣기' : '소리 준비 중'}
         </button>
