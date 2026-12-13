@@ -19,7 +19,7 @@ function LetterModel({letter,kind,speak}){
   <button type="button" className="writing-model-button" onClick={show} aria-label={`${kind==='upper'?'대문자':'소문자'} ${kind==='upper'?letter:letter.toLowerCase()} 이름 듣고 획순 보기`}>
    <Notebook/>
    <svg key={replay} viewBox="0 0 100 100" preserveAspectRatio="none" className="writing-glyph" aria-hidden="true">
-    {paths.map((path,i)=><path key={i} d={path} pathLength="1" fill="none" stroke="#46704b" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" className={replay?'writing-stroke-animated':''} style={replay?{'--stroke-delay':`${i*1.2}s`}:undefined}/>)}
+    {paths.map((path,i)=><path key={i} d={path} pathLength="1" fill="none" stroke="#4d7356" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" className={replay?'writing-stroke-animated':''} style={replay?{'--stroke-delay':`${i*1.2}s`}:undefined}/>)}
    </svg>
    <span className="writing-play"><Volume2 size={15}/> 획순 보기</span>
   </button>
@@ -51,7 +51,7 @@ function WritingPad({letter,kind,guide}){
   <div className="writing-pad-surface">
    <Notebook/>
    <svg ref={svg} viewBox="0 0 100 100" preserveAspectRatio="none" className="writing-ink" role="img" aria-label={`${kind==='upper'?'대문자':'소문자'} ${kind==='upper'?letter:letter.toLowerCase()} ${guide?'따라 쓰기':'혼자 쓰기'} 공간`} onPointerDown={start} onPointerMove={move} onPointerUp={end} onPointerCancel={end} onLostPointerCapture={end}>
-    {guide&&shape.map((path,i)=><path key={i} d={path} fill="none" stroke="#aebaae" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" opacity=".55" pointerEvents="none"/>)}
+    {guide&&shape.map((path,i)=><path key={i} d={path} fill="none" stroke="#a7b9aa" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" opacity=".52" pointerEvents="none"/>)}
     {marks.map((mark,i)=><polyline key={i} points={mark.map(p=>p.join(',')).join(' ')} fill="none" stroke="#34473b" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" pointerEvents="none"/>)}
    </svg>
   </div>

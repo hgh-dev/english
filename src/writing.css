@@ -2,3 +2,6 @@
 
 /* Keep every notebook square so paths and tracing guides retain their proportions. */
 .writing-model-button,.writing-pad-surface{height:auto;aspect-ratio:1}
+/* Rounded line caps reveal a small dot before a delayed dashed stroke begins. */
+.writing-stroke-animated{stroke-linecap:butt}
+@keyframes writing-draw{0%,99%{stroke-linecap:butt}to{stroke-dashoffset:0;stroke-linecap:round}}
