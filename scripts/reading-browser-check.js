@@ -7,6 +7,23 @@ try {
  const page=await browser.newPage({viewport:{width:390,height:844},acceptDownloads:true});
  const errors=[];
  page.on('pageerror', error=>errors.push(error.message));
+ await page.addInitScript(()=>{
+  window.testSpokenWords=[];
+  window.testAudioFiles=[];
+  const NativeAudio=window.Audio;
+  window.Audio=function(src){
+   window.testAudioFiles.push(src);
+   return new NativeAudio(src);
+  };
+  window.SpeechSynthesisUtterance=class {
+   constructor(text){this.text=text;}
+  };
+  Object.defineProperty(window,'speechSynthesis',{value:{
+   getVoices:()=>[{name:'Test English',lang:'en-US'}],
+   cancel(){},
+   speak(utterance){window.testSpokenWords.push(utterance.text); utterance.onend?.();},
+  }});
+ });
  await page.goto(url);
  await page.getByRole('button',{name:'메뉴 열기'}).click();
  await page.getByRole('button',{name:'읽기 정원',exact:true}).click();
@@ -40,7 +57,8 @@ try {
  assert.equal(await cat.locator('.reading-highlight').textContent(),'a');
  assert(await cat.getByRole('img',{name:'고양이'}).count());
  await plays('sound-107.wav',()=>cat.getByRole('button',{name:'c 소리 듣기'}).click());
- await plays('model-cat.mp3',()=>cat.getByRole('button',{name:'cat 전체 듣기'}).click());
+ await cat.getByRole('button',{name:'cat 전체 듣기'}).click();
+ assert.deepEqual(await page.evaluate(()=>window.testSpokenWords),['cat']);
 
  await open('자음이 만나면');
  const fish=garden.locator('article').filter({has:page.getByRole('button',{name:'fish 전체 듣기'})});
@@ -49,11 +67,19 @@ try {
  await open('마법의 글자 e');
  const cape=garden.locator('article').filter({has:page.getByRole('button',{name:'cape 전체 듣기'})});
  assert.deepEqual(await cape.locator('.reading-highlight').allTextContents(),['a','e']);
- await plays('model-cap.mp3',()=>cape.getByRole('button',{name:'cap',exact:true}).click());
+ await cape.getByRole('button',{name:'cap',exact:true}).click();
+ assert.deepEqual(await page.evaluate(()=>window.testSpokenWords),['cat','cap']);
  await cape.getByRole('button',{name:'e 소리 없음',exact:true}).click();
  await garden.getByText('이 글자는 여기서 소리가 나지 않아요.',{exact:true}).waitFor();
- await plays('model-cape.mp3',()=>cape.getByRole('button',{name:'a 단어 속 소리 듣기',exact:true}).click());
+ await plays('sound-101-618.wav',()=>cape.getByRole('button',{name:'a 소리 듣기',exact:true}).click());
  await open('모음이 만나면');
+ await garden.getByRole('button',{name:'ai',exact:true}).click();
+ const rain=garden.locator('article').filter({has:page.getByRole('button',{name:'rain 전체 듣기',exact:true})});
+ await rain.getByRole('button',{name:'ai 소리 듣기',exact:true}).click();
+ assert((await page.evaluate(()=>window.testAudioFiles.at(-1))).endsWith('/audio/reading/sound-101-618.wav'));
+ assert.deepEqual(await page.evaluate(()=>window.testSpokenWords),['cat','cap']);
+ await rain.getByRole('button',{name:'rain 전체 듣기',exact:true}).click();
+ assert.deepEqual(await page.evaluate(()=>window.testSpokenWords),['cat','cap','rain']);
  await garden.getByRole('button',{name:'oo 두 번째 소리',exact:true}).click();
  const book=garden.locator('article').filter({has:page.getByRole('button',{name:'book 전체 듣기'})});
  await plays('sound-650.mp3',()=>book.getByRole('button',{name:'oo 소리 듣기',exact:true}).click());

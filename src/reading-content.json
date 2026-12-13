@@ -30881,11 +30881,13 @@
         "rained",
         "playful"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null,
-      "contextAudioId": "example-sound-101-618"
+      "status": "ready",
+      "path": "/audio/reading/sound-101-618.wav",
+      "reviewer": "Curious Learning US English teaching corpus; vowel boundaries checked against waveform",
+      "license": "Feed the Monster attribution (CC BY); see SOURCES.md",
+      "contextAudioId": "example-sound-101-618",
+      "source": "https://github.com/curiouslearning/ftm-languagepacks/blob/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/letters/ape.wav",
+      "modification": "Kept the voiced opening vowel from 0.272 to 0.535 seconds in ape.wav, before the final /p/. Fades, padding, and a level adjustment were applied."
     },
     "sound-111-650": {
       "id": "sound-111-650",

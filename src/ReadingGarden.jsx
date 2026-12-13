@@ -46,12 +46,11 @@ export default function ReadingGarden({data, speak, stop}) {
     setChapterId(id);
   }
 
-  async function playClip(entry, from = 0) {
+  async function playClip(entry) {
     stopAudio();
     setMessage('');
     const clip = new Audio(asset(entry.path));
     audio.current = clip;
-    if (from > 0) clip.currentTime = from;
     try {
       await clip.play();
     } catch {
@@ -60,18 +59,9 @@ export default function ReadingGarden({data, speak, stop}) {
   }
 
   function playWord(name, explanation = '') {
-    const word = exampleWord(name);
-    const model = catalog.audio[word?.modelAudioId || `model-${name.toLowerCase()}`];
-    if (examples[name]) {
-      void playClip({path:examples[name]});
-    } else if (audioReady(model)) {
-      void playClip(model, model.wholeAt);
-    } else {
-      stopAudio();
-      setMessage('');
-      speak(name);
-    }
-    if (explanation) setMessage(explanation);
+    stopAudio();
+    setMessage(explanation);
+    speak(name);
   }
 
   function playSound(soundId, fallback) {
