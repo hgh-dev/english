@@ -35,7 +35,7 @@
 
 2026-12-13: npm test 31개 통과, npm run validate 오류 0개, npm run build 성공. 읽기 브라우저 점검에서 답 노출 방지, 도움받기 기록, 첫 단어/재도전 구분, 글자 조합, 새로고침 보존, 7단계 활동, 기존 삽화 로드, 360·390·768·1024·1440px 화면, 보고서 다운로드를 확인했습니다. 브라우저 실행 오류는 없었습니다. 빌드에는 기존 전체 콘텐츠를 포함하는 큰 번들 경고가 있습니다.
 
-추가 제작 대상: 단독 음소 음원 5항목과 신규 읽기 어휘 삽화 167개. 교육 전문가의 별도 검수는 남아 있습니다.
+추가 제작 대상: 단독 음소 음원 0항목과 신규 읽기 어휘 삽화 167개. 교육 전문가의 별도 검수는 남아 있습니다.
 
 ## 단원별 상세 설계
 
@@ -3561,7 +3561,7 @@
 
 ## 필요한 음원 목록
 
-총 355개 항목 중 350개 준비, 5개 미준비. 공개 목록: `reading-audio-manifest.json`.
+총 355개 항목 중 355개 준비, 0개 미준비. 공개 목록: `reading-audio-manifest.json`.
 
 | ID | 종류 | 음소 또는 녹음 지시 | 상태 |
 |---|---|---|---|
@@ -3591,24 +3591,24 @@
 | sound-122 | phoneme | z | 사용 가능 |
 | sound-107-32-119 | sequence | k / w | 사용 가능 |
 | sound-601 | phoneme | ə | 사용 가능 |
-| sound-97-618 | phoneme | aɪ | 예시 단어로 듣기 |
+| sound-97-618 | phoneme | aɪ | 사용 가능 |
 | sound-240 | phoneme | ð | 사용 가능 |
 | sound-643 | phoneme | ʃ | 사용 가능 |
 | sound-116-643 | phoneme | tʃ | 사용 가능 |
 | sound-952 | phoneme | θ | 사용 가능 |
 | sound-331 | phoneme | ŋ | 사용 가능 |
 | sound-101-618 | phoneme | eɪ | 사용 가능 |
-| sound-111-650 | phoneme | oʊ | 예시 단어로 듣기 |
+| sound-111-650 | phoneme | oʊ | 사용 가능 |
 | sound-106-32-117 | sequence | j / u | 사용 가능 |
 | sound-105 | phoneme | i | 사용 가능 |
 | sound-117 | phoneme | u | 사용 가능 |
 | sound-650 | phoneme | ʊ | 사용 가능 |
-| sound-596-618 | phoneme | ɔɪ | 예시 단어로 듣기 |
-| sound-97-650 | phoneme | aʊ | 예시 단어로 듣기 |
+| sound-596-618 | phoneme | ɔɪ | 사용 가능 |
+| sound-97-650 | phoneme | aʊ | 사용 가능 |
 | sound-596 | phoneme | ɔ | 사용 가능 |
 | sound-593-32-633 | sequence | ɑ / ɹ | 사용 가능 |
 | sound-596-32-633 | sequence | ɔ / ɹ | 사용 가능 |
-| sound-605 | phoneme | ɝ | 예시 단어로 듣기 |
+| sound-605 | phoneme | ɝ | 사용 가능 |
 | sound-618-32-122 | sequence | ɪ / z | 사용 가능 |
 | sound-618-32-331 | sequence | ɪ / ŋ | 사용 가능 |
 | sound-618-32-100 | sequence | ɪ / d | 사용 가능 |

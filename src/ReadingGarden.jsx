@@ -58,26 +58,21 @@ export default function ReadingGarden({data, speak, stop}) {
     }
   }
 
-  function playWord(name, explanation = '') {
+  function playWord(name) {
     stopAudio();
-    setMessage(explanation);
+    setMessage('');
     speak(name);
   }
 
-  function playSound(soundId, fallback) {
+  function playSound(soundId) {
     const entry = catalog.audio[soundId];
     if (soundId === 'voiced-x') {
       void playClip({path:examples['voiced-x']});
     } else if (audioReady(entry)) {
       void playClip(entry);
-    } else if (fallback) {
-      playWord(fallback, `‘${fallback}’ 속에서 이 소리를 들어요.`);
     } else {
-      const context = catalog.audio[entry?.contextAudioId];
-      if (audioReady(context)) {
-        void playClip(context);
-        setMessage(`‘${context.exampleWord}’ 속에서 이 소리를 들어요.`);
-      }
+      stopAudio();
+      setMessage('이 소리의 음원을 준비하고 있어요.');
     }
   }
 
@@ -158,8 +153,8 @@ export default function ReadingGarden({data, speak, stop}) {
       </div>
       <div className="reading-focus">
         <h2 lang="en">{selectedRow.label}</h2>
-        <button className="outline" onClick={() => playSound(soundFor(selectedRow.rule), selectedRow.words[0])}>
-          <Volume2 size={17}/> {hasClip(soundFor(selectedRow.rule)) ? '소리 듣기' : '단어 속 소리 듣기'}
+        <button className="outline" disabled={!hasClip(soundFor(selectedRow.rule))} onClick={() => playSound(soundFor(selectedRow.rule))}>
+          <Volume2 size={17}/> {hasClip(soundFor(selectedRow.rule)) ? '소리 듣기' : '소리 준비 중'}
         </button>
         {selectedRow.note && <p>{selectedRow.note}</p>}
         {chapterId === 'magic-e' && <p>끝 e 자체는 소리가 안 나요. 앞 모음의 소리가 어떻게 바뀌는지 들어 봐요.</p>}
@@ -194,10 +189,10 @@ function WordCard({word, item, row, chapter, before, onSound, onWord, onSilent})
         const highlight = highlights(segment, row, chapter, index === word.segments.length - 1);
         const silent = segment.rule.startsWith('silent');
         const isolated = hasClip(segment.soundId);
-        const label = silent ? '소리 없음' : isolated ? '소리 듣기' : '단어 속 소리 듣기';
+        const label = silent ? '소리 없음' : isolated ? '소리 듣기' : '소리 준비 중';
         return <button key={index} className={highlight ? 'reading-target' : undefined}
           aria-label={`${segment.text} ${label}`} title={label}
-          onClick={() => silent ? onSilent() : onSound(segment.soundId, word.en)}>
+          disabled={!silent && !isolated} onClick={() => silent ? onSilent() : onSound(segment.soundId)}>
           <span lang="en">{highlight && chapter === 'letters'
             ? Array.from(segment.text, (letter, position) => letter.toUpperCase() === row.label
               ? <strong className="reading-highlight" key={position}>{letter}</strong>

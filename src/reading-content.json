@@ -30758,11 +30758,13 @@
         "sunshine",
         "write"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null,
-      "contextAudioId": "example-sound-97-618"
+      "status": "ready",
+      "path": "/audio/reading/sound-97-618.wav",
+      "reviewer": "Vowel boundaries checked against source waveform and spectrogram",
+      "license": "Feed the Monster attribution (CC BY); see SOURCES.md",
+      "contextAudioId": "example-sound-97-618",
+      "source": "https://raw.githubusercontent.com/curiouslearning/ftm-languagepacks/7be4c9c922a6266b11f3f7821bb8ca6574f2cacd/USENGLISH/sounds/letters/ice.wav",
+      "modification": "Kept the vowel portion of ice from 0.309 to 0.536 seconds. Trimmed, faded, padded and level-adjusted."
     },
     "sound-240": {
       "id": "sound-240",
@@ -30908,11 +30910,13 @@
         "snow",
         "robot"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null,
-      "contextAudioId": "example-sound-111-650"
+      "status": "ready",
+      "path": "/audio/reading/sound-111-650.wav",
+      "reviewer": "Vowel boundaries checked against source waveform and spectrogram",
+      "license": "CC0-1.0",
+      "contextAudioId": "example-sound-111-650",
+      "source": "https://raw.githubusercontent.com/rhasspy/dataset-voice-kathleen/c51cb971036a127359b43c621f26ca5081eab13e/data/arctic_b0334_1592531510.wav",
+      "modification": "Kept the vowel portion of oh from 0.035 to 0.338 seconds. Trimmed, faded, padded and level-adjusted."
     },
     "sound-106-32-117": {
       "id": "sound-106-32-117",
@@ -31011,11 +31015,13 @@
         "joy",
         "toy"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null,
-      "contextAudioId": "example-sound-596-618"
+      "status": "ready",
+      "path": "/audio/reading/sound-596-618.wav",
+      "reviewer": "Vowel boundaries checked against source waveform and spectrogram",
+      "license": "CC0-1.0",
+      "contextAudioId": "example-sound-596-618",
+      "source": "https://raw.githubusercontent.com/rhasspy/dataset-voice-kathleen/c51cb971036a127359b43c621f26ca5081eab13e/data/arctic_a0289_1592710469.wav",
+      "modification": "Kept the vowel portion of oyster from 1.457 to 1.589 seconds. Trimmed, faded, padded and level-adjusted."
     },
     "sound-97-650": {
       "id": "sound-97-650",
@@ -31028,11 +31034,13 @@
         "cow",
         "how"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null,
-      "contextAudioId": "example-sound-97-650"
+      "status": "ready",
+      "path": "/audio/reading/sound-97-650.wav",
+      "reviewer": "Vowel boundaries checked against source waveform and spectrogram",
+      "license": "CC0-1.0",
+      "contextAudioId": "example-sound-97-650",
+      "source": "https://raw.githubusercontent.com/rhasspy/dataset-voice-kathleen/c51cb971036a127359b43c621f26ca5081eab13e/data/arctic_a0042_1592747590.wav",
+      "modification": "Kept the vowel portion of how from 0.176 to 0.372 seconds. Trimmed, faded, padded and level-adjusted."
     },
     "sound-596": {
       "id": "sound-596",
@@ -31108,11 +31116,13 @@
         "hurt",
         "turn"
       ],
-      "status": "missing",
-      "path": null,
-      "reviewer": null,
-      "license": null,
-      "contextAudioId": "example-sound-605"
+      "status": "ready",
+      "path": "/audio/reading/sound-605.wav",
+      "reviewer": "Vowel boundaries checked against source waveform and spectrogram",
+      "license": "CC0-1.0",
+      "contextAudioId": "example-sound-605",
+      "source": "https://raw.githubusercontent.com/rhasspy/dataset-voice-kathleen/c51cb971036a127359b43c621f26ca5081eab13e/data/arctic_a0359_1592708766.wav",
+      "modification": "Kept the vowel portion of earth from 0.067 to 0.236 seconds. Trimmed, faded, padded and level-adjusted."
     },
     "sound-618-32-122": {
       "id": "sound-618-32-122",

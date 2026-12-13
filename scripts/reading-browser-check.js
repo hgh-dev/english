@@ -80,6 +80,16 @@ try {
  assert.deepEqual(await page.evaluate(()=>window.testSpokenWords),['cat','cap']);
  await rain.getByRole('button',{name:'rain 전체 듣기',exact:true}).click();
  assert.deepEqual(await page.evaluate(()=>window.testSpokenWords),['cat','cap','rain']);
+ const vowelCases=[
+  ['igh','sound-97-618.wav'], ['oa','sound-111-650.wav'],
+  ['oi','sound-596-618.wav'], ['ou','sound-97-650.wav'],
+  ['ir','sound-605.wav'],
+ ];
+ for(const [name,file] of vowelCases){
+  await garden.getByRole('button',{name,exact:true}).click();
+  await plays(file,()=>garden.locator('.reading-focus').getByRole('button',{name:'소리 듣기',exact:true}).click());
+  assert.deepEqual(await page.evaluate(()=>window.testSpokenWords),['cat','cap','rain']);
+ }
  await garden.getByRole('button',{name:'oo 두 번째 소리',exact:true}).click();
  const book=garden.locator('article').filter({has:page.getByRole('button',{name:'book 전체 듣기'})});
  await plays('sound-650.mp3',()=>book.getByRole('button',{name:'oo 소리 듣기',exact:true}).click());

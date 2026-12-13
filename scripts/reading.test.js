@@ -97,12 +97,20 @@ test('the five-unit curriculum presents playable, correctly highlighted examples
  for(const [rows,chapter] of groups){
   for(const row of rows){
    assert.equal(new Set(row.words).size,3,row.label);
+   if(chapter==='vowels'){
+    const sound=catalog.audio[catalog.rules[row.rule].soundId];
+    assert(audioReady(sound)&&sound.kind!=='context-example',row.rule);
+   }
    for(const name of row.words){
     const word=lessonWord(name,catalog);
     assert.equal(word.segments.map(segment=>segment.text).join(''),name);
     assert(word.segments.some((segment,index)=>highlights(segment,row,chapter,index===word.segments.length-1)),name);
     assert(word.ko||original.vocabulary.some(item=>item.en.toLowerCase()===word.id&&item.ko),name);
     assert(audioReady(catalog.audio['model-'+word.id])||extras[name],name);
+    for(const segment of word.segments){
+     if(segment.rule.startsWith('silent'))continue;
+     assert(segment.soundId==='voiced-x'||audioReady(catalog.audio[segment.soundId]),name+' / '+segment.text);
+    }
    }
   }
  }
