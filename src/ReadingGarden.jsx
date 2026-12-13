@@ -62,7 +62,7 @@ export default function ReadingGarden({data, speak, stop}) {
   function playWord(name) {
     stopAudio();
     setMessage('');
-    speak(name, undefined, 'reading');
+    speak(name);
   }
 
   function playSound(soundId) {

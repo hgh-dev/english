@@ -22,10 +22,6 @@ const maleVoice=/\b(guy|davis|andrew|brian|ryan|christopher|eric|roger|david|mar
 export function chooseSpeakerVoice(voices,settings,speaker='A'){
   const available=sortedEnglishVoices(voices);
   const adults=available.filter(v=>!isChildVoice(v));
-  if(speaker==='reading'){
-    const female=adults.filter(v=>naturalFemale.test(v.name)||/^Google US English$/i.test(v.name));
-    return female.find(v=>/^en[-_]US$/i.test(v.lang))||female[0]||null;
-  }
   const parentPattern=settings.parentRole==='dad'?maleVoice:naturalFemale;
   const first=available.find(v=>voiceKey(v)===settings.voiceKey)||adults.find(v=>parentPattern.test(v.name))||adults[0]||available[0]||null;
   if(speaker!=='B'||!first)return first;
