@@ -52,6 +52,7 @@ try {
  assert.equal(await alphabet.count(),26);
  assert.equal((await alphabet.allTextContents()).map(text=>text[0]).join(''),'ABCDEFGHIJKLMNOPQRSTUVWXYZ');
  await plays('sound-230.wav',()=>alphabet.first().click());
+ await plays('sound-108-light.wav',()=>alphabet.nth(11).click());
  await plays('sound-122.wav',()=>alphabet.last().click());
 
  await open('자음과 모음');

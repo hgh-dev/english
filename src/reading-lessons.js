@@ -13,7 +13,7 @@ export const letters = [
   row('H', 'h', 'hat hand hot'),
   row('J', 'j', 'jump juice jacket'),
   row('K', 'k', 'kite key park'),
-  row('L', 'l', 'lamp lemon light'),
+  row('L', 'l', 'lamp lemon light', '혀끝을 윗니 바로 뒤에 살짝 대고, 목소리를 내요.'),
   row('M', 'm', 'map moon me'),
   row('N', 'n', 'no nose night'),
   row('P', 'p', 'pig pot park'),

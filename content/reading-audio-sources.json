@@ -60,10 +60,12 @@
     "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/j.wav"
   },
   "sound-108": {
-    "path": "/audio/reading/sound-108.wav",
-    "reviewer": "Purple Computer published human-selected take",
-    "license": "CC0-1.0",
-    "source": "https://raw.githubusercontent.com/purplecomputerorg/openlettersounds/4f3263be3a961587d175f73b19553e3c07a016e5/sounds/en-us/marin/l.wav"
+    "path": "/audio/reading/sound-108-light.wav",
+    "reviewer": "Wikimedia Commons IPA reference; consonant boundary checked using waveform and formants",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Alveolar_lateral_approximant.ogg",
+    "author": "Karmosin~commonswiki",
+    "modification": "Kept the initial 0.212–0.472 s consonant, before the following vowel; faded, padded and level-adjusted."
   },
   "sound-109": {
     "path": "/audio/reading/sound-109.wav",
