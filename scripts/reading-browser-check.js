@@ -30,7 +30,7 @@ try {
   items.map(item=>item.tagName==='HR'?'|':item.textContent.trim())
  );
  assert.deepEqual(navItems,[
-  '나의 정원','|','말하기 정원','읽기 정원','|','문장 놀이터','이야기 친구','나의 영어 사전','|','성장 기록',
+  '나의 정원','|','말하기 정원','쓰기 정원','읽기 정원','|','문장 놀이터','이야기 친구','나의 영어 사전','|','성장 기록',
  ]);
  await page.getByRole('button',{name:'읽기 정원',exact:true}).click();
  const garden=page.locator('.reading-garden');

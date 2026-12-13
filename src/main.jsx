@@ -1,6 +1,6 @@
 import React,{useState,useEffect,useRef} from 'react';
 import {createRoot} from 'react-dom/client';
-import {Sprout,House,BookOpen,Shapes,MessageCircle,ChartNoAxesCombined,Settings,ChevronRight,ChevronLeft,ArrowRight,Volume2,Star,Leaf,Sun,RotateCcw,Search,X,Play,Pause,Headphones,Speech,Trash2,Download,Upload,CheckCircle2,CalendarDays,Heart,Menu,Info} from 'lucide-react';
+import {Sprout,House,BookOpen,Shapes,MessageCircle,ChartNoAxesCombined,Settings,ChevronRight,ChevronLeft,ArrowRight,Volume2,Star,Leaf,Sun,RotateCcw,Search,X,Play,Pause,Headphones,Speech,PencilLine,Trash2,Download,Upload,CheckCircle2,CalendarDays,Heart,Menu,Info} from 'lucide-react';
 import initialContent from './content.json';
 import {STORAGE_KEY,initialState,loadState,recordAnswer,finishSession,dueItems,materialize,generateQuestions,latestMistakes,eligibleApplication,isStandaloneVocabulary,validateContent,shuffle} from './engine';
 import {sortedEnglishVoices,voiceKey,chooseVoice,chooseSpeakerVoice,isChildVoice,makeUtterance} from './voice';
@@ -11,8 +11,9 @@ import StudyGuide from './StudyGuide';
 import RecallRecorder from './RecallRecorder';
 import './style.css';
 import ReadingGarden from './ReadingGarden';
-const icons={home:House,learn:Speech,reading:BookOpen,patterns:Shapes,dialogue:MessageCircle,dictionary:Search,records:ChartNoAxesCombined};
-const labels={home:'나의 정원',learn:'말하기 정원',reading:'읽기 정원',patterns:'문장 놀이터',dialogue:'이야기 친구',dictionary:'나의 영어 사전',records:'성장 기록'};
+import WritingGarden from './WritingGarden';
+const icons={home:House,learn:Speech,writing:PencilLine,reading:BookOpen,patterns:Shapes,dialogue:MessageCircle,dictionary:Search,records:ChartNoAxesCombined};
+const labels={home:'나의 정원',learn:'말하기 정원',writing:'쓰기 정원',reading:'읽기 정원',patterns:'문장 놀이터',dialogue:'이야기 친구',dictionary:'나의 영어 사전',records:'성장 기록'};
 const stages=['미학습','인식','암기','활용','숙달'];
 const STEPS=['상황 듣기','단어 만나기','문장 듣기','기억해 말하기','문장 놀이터','역할 대화','암기 테스트','응용 테스트','복습 약속'];
 const assetUrl=path=>import.meta.env.BASE_URL+path.replace(/^\//,'');
@@ -329,7 +330,7 @@ function App(){
     </div>
     <div className="top-actions"><span className="soft-pill"><Leaf size={16}/> 나만의 속도로</span><button className="profile-dot" aria-label="설정 열기" onClick={openSettings}>S</button></div>
    </header>
-   <main>{page==='home'?renderHome():page==='learn'?renderLearn():page==='lesson'?renderLesson():page==='patterns'?<><span className="eyebrow">PLAY WITH YOUR WORDS</span><h1>문장 놀이터</h1><p className="subheading">알고 있는 말을 바꾸고, 덧붙이고, 이어 봐요.</p>{renderPattern()}</>:page==='dialogue'?<><span className="eyebrow">LET'S TALK TOGETHER</span><h1>이야기 친구</h1><p className="subheading">대화를 듣고 함께 말해요.</p><select className="dialogue-select" value={unitId} onChange={e=>{setUnitId(e.target.value);setTurn(0);setRevealed(false);stop();}}>{data.units.map(u=><option key={u.id} value={u.id}>{u.number}. {u.title}</option>)}</select>{renderDialogue()}<div className="row between"><button className="quiet" disabled={unit.number===1} onClick={()=>{setUnitId(data.units[unit.number-2].id);setTurn(0);stop();}}><ChevronLeft size={18}/> 이전 이야기</button><button className="quiet" disabled={unit.number===79} onClick={()=>{setUnitId(data.units[unit.number].id);setTurn(0);stop();}}>다음 이야기 <ChevronRight size={18}/></button></div></>:page==='dictionary'?renderDictionary():page==='reading'?<ReadingGarden data={data} speak={speak} stop={stop}/>:renderRecords()}<footer><Sprout size={14}/><span>little by little</span><span>작은 시작, 커다란 세상.</span></footer></main></div><StudyGuide open={modal==='study-guide'} onDismiss={()=>setModal(null)}/><Modal open={settingsOpen} onDismiss={closeSettings} label="설정" className="settings-dialog">
+   <main>{page==='home'?renderHome():page==='learn'?renderLearn():page==='lesson'?renderLesson():page==='writing'?<WritingGarden speak={speak}/>:page==='patterns'?<><span className="eyebrow">PLAY WITH YOUR WORDS</span><h1>문장 놀이터</h1><p className="subheading">알고 있는 말을 바꾸고, 덧붙이고, 이어 봐요.</p>{renderPattern()}</>:page==='dialogue'?<><span className="eyebrow">LET'S TALK TOGETHER</span><h1>이야기 친구</h1><p className="subheading">대화를 듣고 함께 말해요.</p><select className="dialogue-select" value={unitId} onChange={e=>{setUnitId(e.target.value);setTurn(0);setRevealed(false);stop();}}>{data.units.map(u=><option key={u.id} value={u.id}>{u.number}. {u.title}</option>)}</select>{renderDialogue()}<div className="row between"><button className="quiet" disabled={unit.number===1} onClick={()=>{setUnitId(data.units[unit.number-2].id);setTurn(0);stop();}}><ChevronLeft size={18}/> 이전 이야기</button><button className="quiet" disabled={unit.number===79} onClick={()=>{setUnitId(data.units[unit.number].id);setTurn(0);stop();}}>다음 이야기 <ChevronRight size={18}/></button></div></>:page==='dictionary'?renderDictionary():page==='reading'?<ReadingGarden data={data} speak={speak} stop={stop}/>:renderRecords()}<footer><Sprout size={14}/><span>little by little</span><span>작은 시작, 커다란 세상.</span></footer></main></div><StudyGuide open={modal==='study-guide'} onDismiss={()=>setModal(null)}/><Modal open={settingsOpen} onDismiss={closeSettings} label="설정" className="settings-dialog">
  <div className="settings-dialog-header">
   <h2>설정</h2>
   <button className="quiet" onClick={closeSettings} aria-label="설정 닫기" autoFocus><X size={22}/></button>
