@@ -11,7 +11,7 @@ export function recordAnswer(state,{id,correct,mode='recognition',scoring='autom
  r.dueAt=now+(correct?INTERVALS[r.interval]*DAY:10*60*1000);
  r.stage=r.recognition>=1?2:1;
  if(r.recall>=2)r.stage=3;
- if(r.recall>=2&&r.application>=2)r.stage=4;
+ if(r.recall>=2&&r.delayed>=1)r.stage=4;
  if(r.stage===4&&r.delayed>=2&&now-r.learnedAt>=7*DAY)r.stage=5;
  r.lastCorrect=correct;
  return {...s,records:{...s.records,[id]:r},attempts:[...s.attempts,{id,correct,mode,scoring,unitId,testId,review,at:now}].slice(-10000)};

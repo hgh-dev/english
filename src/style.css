@@ -96,7 +96,7 @@ html:has(dialog[open]) {
 .spoken-english svg { flex: none; color: #66834e; }
 .spoken-english:hover { color: #496637; }
 .lesson-view .steps {
-  grid-template-columns: repeat(9, minmax(0, 1fr));
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   overflow-x: auto;
 }
 .lesson-view .steps button { min-width: 0; white-space: nowrap; }
@@ -129,7 +129,7 @@ html:has(dialog[open]) {
 .learning-card .word-ko { margin: 0; }
 .learning-card .word-context { margin: 0; }
 @media (max-width: 560px) {
-  .lesson-view .steps { grid-template-columns: repeat(9, minmax(57px, 1fr)); }
+  .lesson-view .steps { grid-template-columns: repeat(7, minmax(57px, 1fr)); }
   .learning-card { padding-inline: 49px; }
 }
 @media (orientation: portrait) and (min-width: 600px) {
