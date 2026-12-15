@@ -1,29 +1,34 @@
-import React,{useRef,useState} from 'react';
+import React,{useEffect,useRef,useState} from 'react';
 import {Volume2,RotateCcw} from 'lucide-react';
 import {alphabet,strokes} from './writing-strokes';
 import './writing.css';
 
 const notebookLines=[12,35,62,88];
 let pencilAudio;
-function playPencilSound(){
+let pencilNoise;
+function startPencilSound(){
  const AudioContext=window.AudioContext||window.webkitAudioContext;
- if(!AudioContext)return;
+ if(!AudioContext)return null;
  try{
   pencilAudio??=new AudioContext();
   if(pencilAudio.state==='suspended')pencilAudio.resume().catch(()=>{});
-  const length=Math.round(pencilAudio.sampleRate*.075);
-  const buffer=pencilAudio.createBuffer(1,length,pencilAudio.sampleRate);
-  const samples=buffer.getChannelData(0);
-  for(let i=0;i<length;i++)samples[i]=(Math.random()*2-1)*Math.sin(Math.PI*i/length);
+  if(!pencilNoise){
+   const length=pencilAudio.sampleRate*2;
+   pencilNoise=pencilAudio.createBuffer(1,length,pencilAudio.sampleRate);
+   const samples=pencilNoise.getChannelData(0);
+   for(let i=0;i<length;i++)samples[i]=Math.random()*2-1;
+  }
   const source=pencilAudio.createBufferSource();
   const filter=pencilAudio.createBiquadFilter();
   const gain=pencilAudio.createGain();
-  source.buffer=buffer;
-  filter.type='lowpass';filter.frequency.value=1600;
-  gain.gain.value=.07;
+  source.buffer=pencilNoise;
+  source.loop=true;
+  filter.type='bandpass';filter.frequency.value=1100;filter.Q.value=.7;
+  gain.gain.value=0;
   source.connect(filter).connect(gain).connect(pencilAudio.destination);
   source.start();
- }catch{}
+  return {source,gain};
+ }catch{return null;}
 }
 function Notebook({children}){
  return <svg viewBox="0 0 100 100" preserveAspectRatio="none" className="writing-notebook" aria-hidden="true">
@@ -50,9 +55,20 @@ function LetterModel({letter,kind,speak}){
 }
 function WritingPad({letter,kind,guide,marks,setMarks}){
  const active=useRef(null);
- const lastSound=useRef(0);
+ const sound=useRef(null);
+ const quietTimer=useRef(null);
  const svg=useRef(null);
  const shape=strokes[letter][kind==='upper'?0:1];
+ const endSound=()=>{
+  clearTimeout(quietTimer.current);
+  if(!sound.current)return;
+  const {source,gain}=sound.current;
+  const now=pencilAudio.currentTime;
+  gain.gain.setTargetAtTime(0,now,.025);
+  source.stop(now+.15);
+  sound.current=null;
+ };
+ useEffect(()=>()=>{endSound();},[]);
  const point=event=>{
   const bounds=svg.current.getBoundingClientRect();
   return [(event.clientX-bounds.left)*100/bounds.width,(event.clientY-bounds.top)*100/bounds.height];
@@ -62,15 +78,20 @@ function WritingPad({letter,kind,guide,marks,setMarks}){
   active.current=event.pointerId;
   event.currentTarget.setPointerCapture(event.pointerId);
   setMarks(existing=>[...existing,[point(event)]]);
-  playPencilSound();lastSound.current=performance.now();
+  sound.current=startPencilSound();
  };
  const move=event=>{
   if(active.current!==event.pointerId)return;
   const incoming=(event.nativeEvent.getCoalescedEvents?.()||[event.nativeEvent]).map(point);
   setMarks(existing=>existing.map((mark,i)=>i===existing.length-1?[...mark,...incoming]:mark));
-  if(performance.now()-lastSound.current>75){playPencilSound();lastSound.current=performance.now();}
+  if(sound.current){
+   const gain=sound.current.gain.gain;
+   gain.setTargetAtTime(.065,pencilAudio.currentTime,.018);
+   clearTimeout(quietTimer.current);
+   quietTimer.current=setTimeout(()=>gain.setTargetAtTime(0,pencilAudio.currentTime,.035),100);
+  }
  };
- const end=()=>{active.current=null;};
+ const end=()=>{active.current=null;endSound();};
  return <div className="writing-cell writing-pad">
   <span className="writing-cell-label">{guide?'따라 써요':'혼자 써요'}</span>
   <div className="writing-pad-surface">
