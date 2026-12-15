@@ -4,6 +4,27 @@ import {alphabet,strokes} from './writing-strokes';
 import './writing.css';
 
 const notebookLines=[12,35,62,88];
+let pencilAudio;
+function playPencilSound(){
+ const AudioContext=window.AudioContext||window.webkitAudioContext;
+ if(!AudioContext)return;
+ try{
+  pencilAudio??=new AudioContext();
+  if(pencilAudio.state==='suspended')pencilAudio.resume().catch(()=>{});
+  const length=Math.round(pencilAudio.sampleRate*.075);
+  const buffer=pencilAudio.createBuffer(1,length,pencilAudio.sampleRate);
+  const samples=buffer.getChannelData(0);
+  for(let i=0;i<length;i++)samples[i]=(Math.random()*2-1)*Math.sin(Math.PI*i/length);
+  const source=pencilAudio.createBufferSource();
+  const filter=pencilAudio.createBiquadFilter();
+  const gain=pencilAudio.createGain();
+  source.buffer=buffer;
+  filter.type='lowpass';filter.frequency.value=1600;
+  gain.gain.value=.07;
+  source.connect(filter).connect(gain).connect(pencilAudio.destination);
+  source.start();
+ }catch{}
+}
 function Notebook({children}){
  return <svg viewBox="0 0 100 100" preserveAspectRatio="none" className="writing-notebook" aria-hidden="true">
   {notebookLines.map((y,i)=><line key={y} x1="0" x2="100" y1={y} y2={y} stroke={i===2?'#df7775':'#bacbd7'} strokeWidth={i===2?'1.15':'.85'}/>)}
@@ -27,9 +48,9 @@ function LetterModel({letter,kind,speak}){
   </button>
  </div>;
 }
-function WritingPad({letter,kind,guide}){
- const [marks,setMarks]=useState([]);
+function WritingPad({letter,kind,guide,marks,setMarks}){
  const active=useRef(null);
+ const lastSound=useRef(0);
  const svg=useRef(null);
  const shape=strokes[letter][kind==='upper'?0:1];
  const point=event=>{
@@ -41,11 +62,13 @@ function WritingPad({letter,kind,guide}){
   active.current=event.pointerId;
   event.currentTarget.setPointerCapture(event.pointerId);
   setMarks(existing=>[...existing,[point(event)]]);
+  playPencilSound();lastSound.current=performance.now();
  };
  const move=event=>{
   if(active.current!==event.pointerId)return;
   const incoming=(event.nativeEvent.getCoalescedEvents?.()||[event.nativeEvent]).map(point);
   setMarks(existing=>existing.map((mark,i)=>i===existing.length-1?[...mark,...incoming]:mark));
+  if(performance.now()-lastSound.current>75){playPencilSound();lastSound.current=performance.now();}
  };
  const end=()=>{active.current=null;};
  return <div className="writing-cell writing-pad">
@@ -57,18 +80,20 @@ function WritingPad({letter,kind,guide}){
     {marks.map((mark,i)=><polyline key={i} points={mark.map(p=>p.join(',')).join(' ')} fill="none" stroke="#34473b" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" pointerEvents="none"/>)}
    </svg>
   </div>
-  <button type="button" className="writing-clear" onClick={()=>setMarks([])} aria-label={`${guide?'따라 쓰기':'혼자 쓰기'} 지우기`}><RotateCcw size={14}/> 지우기</button>
  </div>;
 }
 function PracticeRow({letter,kind,speak}){
  const name=kind==='upper'?'대문자':'소문자';
+ const [traceMarks,setTraceMarks]=useState([]);
+ const [freeMarks,setFreeMarks]=useState([]);
  return <section className="writing-row" aria-label={`${letter} ${name} 연습`}>
   <h2>{name} <strong>{kind==='upper'?letter:letter.toLowerCase()}</strong></h2>
   <div className="writing-row-cells">
    <LetterModel key={`${letter}-${kind}-model`} letter={letter} kind={kind} speak={speak}/>
-   <WritingPad key={`${letter}-${kind}-trace`} letter={letter} kind={kind} guide/>
-   <WritingPad key={`${letter}-${kind}-free`} letter={letter} kind={kind}/>
+   <WritingPad letter={letter} kind={kind} guide marks={traceMarks} setMarks={setTraceMarks}/>
+   <WritingPad letter={letter} kind={kind} marks={freeMarks} setMarks={setFreeMarks}/>
   </div>
+  <button type="button" className="writing-clear" onClick={()=>{setTraceMarks([]);setFreeMarks([]);}} aria-label={`${name} 따라 쓰기와 혼자 쓰기 모두 지우기`}><RotateCcw size={14}/> 지우기</button>
  </section>;
 }
 export default function WritingGarden({speak}){

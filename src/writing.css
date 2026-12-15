@@ -6,3 +6,5 @@
 .writing-stroke-animated{stroke-linecap:round;stroke-dasharray:1 2;stroke-dashoffset:1;visibility:hidden;animation:writing-draw .95s linear forwards;animation-delay:var(--stroke-delay)}
 @keyframes writing-draw{0%{visibility:hidden;stroke-dashoffset:1}1%{visibility:visible}to{visibility:visible;stroke-dashoffset:0}}
 @media(prefers-reduced-motion:reduce){.writing-stroke-animated{animation:none;visibility:visible;stroke-dasharray:none;stroke-dashoffset:0}}
+
+.writing-row > .writing-clear{margin:8px 0 0 auto}
